@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T08:00:20.210877-05:00",
+ "updated": "2026-11-29T13:46:25.637998-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3653.49,
-   "feed": "real-time gold (PAXG, matched to spot +4.54)",
-   "time": "2026-11-29T07:55:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot -8.54)",
+   "time": "2026-11-29T13:40:00-05:00"
   }
  },
  "stats": {
@@ -121,11 +121,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "'Adriana Mater' review \u2014 this opera about the brutality of war makes a powerful plea for peace - London Theatre",
-    "Saudi Arabia says the Yemen war could end 'tomorrow' if Houthis accept plan - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-    "Lukas Dhont\u2019s queer war romance Coward gets a new trailer before its UK release on 1 January - Flicker Magazine"
+    "A World War II control tower in Yorkshire that once supported Halifax bomber operations has been converte - The Times of India",
+    "Incoming Democratic veterans call for end to Iran war \u2014 and Hegseth\u2019s tenure - Politico",
+    "No one is safe: Russia seizes assets even from Kremlin loyalists to fund war \u2014 WSJ - The New Voice of Ukraine"
    ]
   },
   "today": [],
