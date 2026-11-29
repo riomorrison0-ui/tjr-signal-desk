@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T18:40:20.312838-05:00",
+ "updated": "2026-11-29T18:45:20.365084-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3696.34,
-   "feed": "real-time gold (PAXG, matched to spot +7.39)",
-   "time": "2026-11-29T18:35:00-05:00"
+   "price": 3692.48,
+   "feed": "real-time gold (PAXG, matched to spot +10.19)",
+   "time": "2026-11-29T18:40:00-05:00"
   }
  },
  "stats": {
@@ -123,9 +123,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "A Pre-War Flashback: Director Mamuka Tkeshelashvili Details the Making of His Oscar-Qualifed Short, \u2018When the Sea Was Calm\u2019 - Animation Magazine",
     "Trio of incoming Dems say ending Iran war and booting Hegseth are top priorities - The Independent",
-    "North Korean barbecue boom points to cash influx from war and cyber-crime - BBC",
-    "How Corporations Sell the Fantasy of War - Home \u2767 Current Affairs"
+    "Rodrigo Duterte's trial to begin at ICC over drug war killings - Nikkei Asia"
    ]
   },
   "today": [],
