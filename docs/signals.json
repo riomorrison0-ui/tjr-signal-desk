@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T18:10:20.330262-05:00",
+ "updated": "2026-11-29T18:15:20.312149-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3666.44,
-   "feed": "real-time gold (PAXG, matched to spot +6.54)",
-   "time": "2026-11-29T18:05:00-05:00"
+   "price": 3673.66,
+   "feed": "real-time gold (PAXG, matched to spot +8.94)",
+   "time": "2026-11-29T18:10:00-05:00"
   }
  },
  "stats": {
@@ -121,11 +121,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says - CoinDesk",
-    "Iran\u2019s currency collapses as US sanctions, inflation bite - Semafor",
-    "Ukraine's accession to NATO was merely an excuse for Russia's invasion \u2014 Scholz - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
+    "How Corporations Sell the Fantasy of War - Home \u2767 Current Affairs",
+    "Russia Crypto Legalization Shows Western Sanctions Are Working, Latvia FIU Says - bloomingbit",
+    "Yemen Announces Five Strikes inside Saudi Arabia, Sets Out Ceasefire Terms - Palestine Chronicle"
    ]
   },
   "today": [],
