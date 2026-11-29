@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-28T20:28:40.451095-05:00",
+ "updated": "2026-11-29T02:14:48.478761-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3653.49,
-   "feed": "real-time gold (PAXG, matched to spot +1.96)",
-   "time": "2026-11-28T20:20:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +3.34)",
+   "time": "2026-11-29T02:05:00-05:00"
   }
  },
  "stats": {
@@ -93,14 +93,39 @@
  },
  "news": {
   "blackout": null,
-  "next": [],
+  "next": [
+   {
+    "title": "Average Hourly Earnings m/m",
+    "country": "USD",
+    "impact": "High",
+    "time": "2026-12-04T13:30:00+00:00",
+    "forecast": "0.3%",
+    "previous": "0.4%"
+   },
+   {
+    "title": "Non-Farm Employment Change",
+    "country": "USD",
+    "impact": "High",
+    "time": "2026-12-04T13:30:00+00:00",
+    "forecast": "92K",
+    "previous": "165K"
+   },
+   {
+    "title": "Unemployment Rate",
+    "country": "USD",
+    "impact": "High",
+    "time": "2026-12-04T13:30:00+00:00",
+    "forecast": "4.1%",
+    "previous": "4.1%"
+   }
+  ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "The Map Error Behind the Falklands War - Howl.Link",
-    "New Dawn of War IV trailer \u2013 and desk mat offer - Warhammer Community",
-    "Aftermath of Saudi airstrike in Yemen's Sanaa - Global Times"
+    "Controversial \u2018cash bribes\u2019 aimed at ending world\u2019s worst civil war - The Telegraph",
+    "The blurred lines behind Arsenal and Manchester City\u2019s \u2018war\u2019 - The Telegraph",
+    "Narnia author CS Lewis and the World War experiences that shaped his imagination - AOL.co.uk"
    ]
   },
   "today": [],
