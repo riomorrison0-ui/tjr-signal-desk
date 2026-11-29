@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T18:25:20.301820-05:00",
+ "updated": "2026-11-29T18:30:20.336281-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3696.26,
-   "feed": "real-time gold (PAXG, matched to spot +16.47)",
-   "time": "2026-11-29T18:20:00-05:00"
+   "price": 3696.78,
+   "feed": "real-time gold (PAXG, matched to spot +8.57)",
+   "time": "2026-11-29T18:25:00-05:00"
   }
  },
  "stats": {
@@ -121,11 +121,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "How Corporations Sell the Fantasy of War - Home \u2767 Current Affairs",
-    "Russia Crypto Legalization Shows Western Sanctions Are Working, Latvia FIU Says - bloomingbit",
-    "Yemen Announces Five Strikes inside Saudi Arabia, Sets Out Ceasefire Terms - Palestine Chronicle"
+    "Trio of incoming Dems say ending Iran war and booting Hegseth are top priorities - The Independent",
+    "North Korean barbecue boom points to cash influx from war and cyber-crime - BBC",
+    "How Corporations Sell the Fantasy of War - Home \u2767 Current Affairs"
    ]
   },
   "today": [],
