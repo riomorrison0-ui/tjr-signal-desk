@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T13:46:25.637998-05:00",
+ "updated": "2026-11-29T18:00:20.298317-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3653.49,
-   "feed": "real-time gold (PAXG, matched to spot -8.54)",
-   "time": "2026-11-29T13:40:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot -0.22)",
+   "time": "2026-11-29T17:55:00-05:00"
   }
  },
  "stats": {
@@ -121,11 +121,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "A World War II control tower in Yorkshire that once supported Halifax bomber operations has been converte - The Times of India",
-    "Incoming Democratic veterans call for end to Iran war \u2014 and Hegseth\u2019s tenure - Politico",
-    "No one is safe: Russia seizes assets even from Kremlin loyalists to fund war \u2014 WSJ - The New Voice of Ukraine"
+    "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says - CoinDesk",
+    "Iran\u2019s currency collapses as US sanctions, inflation bite - Semafor",
+    "Ukraine's accession to NATO was merely an excuse for Russia's invasion \u2014 Scholz - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
    ]
   },
   "today": [],
