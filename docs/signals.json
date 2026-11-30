@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T06:40:20.346343-05:00",
+ "updated": "2026-11-30T06:45:20.338617-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3657.79,
-   "feed": "real-time gold (PAXG, matched to spot +8.13)",
-   "time": "2026-11-30T06:35:00-05:00"
+   "price": 3654.07,
+   "feed": "real-time gold (PAXG, matched to spot +7.64)",
+   "time": "2026-11-30T06:40:00-05:00"
   }
  },
  "stats": {
@@ -131,9 +131,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Plunging rial deepens Iran's economic crisis as US blockade and sanctions bite - www.thenationalnews.com",
-    "Ukraine Hits Russian Military Airfield and the Osa Missile System Supposed to Defend It - UNITED24 Media",
-    "Coin of \u2018evil\u2019 King Antiochus, featuring war elephant, unearthed in central Israel - The Times of Israel"
+    "Hamas calls for \u2018genuine ceasefire\u2019 in Gaza - Egyptian Gazette",
+    "Rezaei warns of economic damage to the U.S. if war resumes - IranWire",
+    "Much-delayed Dark Eagle hypersonic long-range missile ready to go, says US General - Forces News"
    ]
   },
   "today": [
