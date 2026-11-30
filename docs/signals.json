@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T07:00:20.332676-05:00",
+ "updated": "2026-11-30T07:04:44.992763-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3650.34,
-   "feed": "real-time gold (PAXG, matched to spot +6.25)",
+   "price": 3649.57,
+   "feed": "real-time gold (PAXG, matched to spot +5.48)",
    "time": "2026-11-30T06:55:00-05:00"
   }
  },
@@ -128,13 +128,9 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
-   "examples": [
-    "Hamas calls for \u2018genuine ceasefire\u2019 in Gaza - Egyptian Gazette",
-    "Rezaei warns of economic damage to the U.S. if war resumes - IranWire",
-    "Much-delayed Dark Eagle hypersonic long-range missile ready to go, says US General - Forces News"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
