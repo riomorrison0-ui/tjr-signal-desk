@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T03:50:20.399243-05:00",
+ "updated": "2026-11-30T03:55:20.312513-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3657.18,
-   "feed": "real-time gold (PAXG, matched to spot +7.72)",
-   "time": "2026-11-30T03:45:00-05:00"
+   "price": 3652.68,
+   "feed": "real-time gold (PAXG, matched to spot +6.53)",
+   "time": "2026-11-30T03:50:00-05:00"
   }
  },
  "stats": {
@@ -125,11 +125,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
-    "Former Philippine president Duterte\u2019s ICC trial over drug war killings begins - AOL.co.uk",
-    "ICC Opens Annual Meeting Under Pressure From US Sanctions - Arise News",
-    "INSIGHT-UK defence firms wait as 1,000-day war-readiness clock ticks - London South East"
+    "Niger sanctions Chinese oil firms over $5 billion oil export revenue dispute - Businessfront",
+    "UK defence firms wait as 1,000-day war-readiness clock ticks - Reuters",
+    "ROMAN INVASION! - Vive Le Rock Magazine"
    ]
   },
   "today": [
