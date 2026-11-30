@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T19:10:20.315528-05:00",
+ "updated": "2026-11-29T19:15:20.292229-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3684.14,
-   "feed": "real-time gold (PAXG, matched to spot +5.96)",
-   "time": "2026-11-29T19:05:00-05:00"
+   "price": 3682.8,
+   "feed": "real-time gold (PAXG, matched to spot +4.90)",
+   "time": "2026-11-29T19:10:00-05:00"
   }
  },
  "stats": {
@@ -123,12 +123,21 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "India claims victory in Kashmir as Pakistan war threat hangs - IntelliNews",
     "US lawmaker presses SpaceX over reports Iran used Starlink during war - Iran International",
-    "A Pre-War Flashback: Director Mamuka Tkeshelashvili Details the Making of His Oscar-Qualifed Short, \u2018When the Sea Was Calm\u2019 - Animation Magazine",
-    "Iran's Ghalibaf claims victory over Israel, US, warns Tehran ready for another war - The Jerusalem Post"
+    "War ich mit der Hand oder der Brust am Ball? \u26bd\ufe0f - OneFootball"
    ]
   },
-  "today": [],
+  "today": [
+   {
+    "title": "Chicago PMI",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-11-30T14:45:00+00:00",
+    "forecast": "54.2",
+    "previous": "55.3"
+   }
+  ],
   "ok_calendar": true,
   "ok_headlines": true
  },
