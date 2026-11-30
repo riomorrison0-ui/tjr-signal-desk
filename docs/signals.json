@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T03:35:20.389587-05:00",
+ "updated": "2026-11-30T03:40:20.299071-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3655.36,
-   "feed": "real-time gold (PAXG, matched to spot +7.93)",
-   "time": "2026-11-30T03:30:00-05:00"
+   "price": 3649.16,
+   "feed": "real-time gold (PAXG, matched to spot +7.48)",
+   "time": "2026-11-30T03:35:00-05:00"
   }
  },
  "stats": {
@@ -125,11 +125,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
-    "Hamas says international force deployment to Gaza must not overshadow ceasefire obligations - Anadolu Ajans\u0131",
-    "Tide Shifts in Sudan\u2019s War as Commanders Defect from RSF - ASHARQ AL-AWSAT English",
-    "Trump calls Zelenskyy\u2019s front-line ceasefire offer progress - Mezha.net"
+    "Former Philippine president Duterte\u2019s ICC trial over drug war killings begins - AOL.co.uk",
+    "ICC Opens Annual Meeting Under Pressure From US Sanctions - Arise News",
+    "INSIGHT-UK defence firms wait as 1,000-day war-readiness clock ticks - London South East"
    ]
   },
   "today": [
