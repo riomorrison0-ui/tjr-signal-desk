@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T15:25:20.233654-05:00",
+ "updated": "2026-11-30T15:30:20.235768-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3630.68,
-   "feed": "real-time gold (PAXG, matched to spot +7.88)",
-   "time": "2026-11-30T15:20:00-05:00"
+   "price": 3627.61,
+   "feed": "real-time gold (PAXG, matched to spot +8.26)",
+   "time": "2026-11-30T15:25:00-05:00"
   }
  },
  "stats": {
@@ -139,9 +139,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Global conflicts could spill over into one big World War 3 under Trump\u2019s watch, experts warn - Yahoo News UK",
     "Warhammer 40,000: Dawn Of War IV Brings Back Classic RTS Action \u2013 Review - Bell of Lost Souls",
-    "Washington Policy Weekly: United States Continues Pressure on Iran Through Sanctions and Blockade - Arab Center Washington DC",
-    "ARC Raiders PvE mode becomes a permanent Ceasefire map condition - TheSixthAxis"
+    "Washington Policy Weekly: United States Continues Pressure on Iran Through Sanctions and Blockade - Arab Center Washington DC"
    ]
   },
   "today": [
