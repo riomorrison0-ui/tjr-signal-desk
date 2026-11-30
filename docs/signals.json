@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T12:50:20.279305-05:00",
+ "updated": "2026-11-30T12:51:48.015334-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3636.8,
-   "feed": "real-time gold (PAXG, matched to spot +7.11)",
+   "price": 3639.64,
+   "feed": "real-time gold (PAXG, matched to spot +9.95)",
    "time": "2026-11-30T12:45:00-05:00"
   }
  },
@@ -132,12 +132,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
+    "Ukraine\u2019s Deep Strikes Grow in Scale and Scope Across Russia and Beyond - The New York Times",
     "Plunging rial deepens Iran's economic crisis as US blockade and sanctions bite - The National",
-    "Season 2: Legacy Brings 20 Years of Gears to Gears of War: E-Day - XBOX Wire",
-    "Warhammer 40,000: Dawn of War 4's campaign is a search for finesse in a strategy game of enveloping attrition - Rock Paper Shotgun"
+    "Season 2: Legacy Brings 20 Years of Gears to Gears of War: E-Day - XBOX Wire"
    ]
   },
   "today": [
@@ -157,8 +157,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 52.24,
-  "gbpusd": 1.30598
+  "stop_cap_usd": 52.11,
+  "gbpusd": 1.30274
  },
  "backtest": {
   "portfolio": {
