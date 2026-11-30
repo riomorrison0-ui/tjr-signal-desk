@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T18:00:20.223941-05:00",
+ "updated": "2026-11-30T18:05:20.235889-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3628.11,
-   "feed": "real-time gold (PAXG, matched to spot +3.99)",
-   "time": "2026-11-30T17:55:00-05:00"
+   "price": 3629.75,
+   "feed": "real-time gold (PAXG, matched to spot +6.73)",
+   "time": "2026-11-30T18:00:00-05:00"
   }
  },
  "stats": {
@@ -141,7 +141,7 @@
    "examples": [
     "Iranian woman blogger sentenced to death over missile strike photo - France 24",
     "Merz urges Ukraine not to expand war after Libya, Baltic Sea strikes - Macau Business",
-    "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post"
+    "Russia proposes local ceasefire from December 5 to repair power line to Zaporizhzhia nuclear plant - Reuters"
    ]
   },
   "today": [
