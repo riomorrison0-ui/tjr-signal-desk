@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T21:20:20.293241-05:00",
+ "updated": "2026-11-29T21:25:20.357646-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3664.95,
-   "feed": "real-time gold (PAXG, matched to spot +8.82)",
-   "time": "2026-11-29T21:15:00-05:00"
+   "price": 3667.12,
+   "feed": "real-time gold (PAXG, matched to spot +7.36)",
+   "time": "2026-11-29T21:20:00-05:00"
   }
  },
  "stats": {
@@ -120,12 +120,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 4,
    "examples": [
+    "Ukraine war briefing: Russian attacks kill five as teenager pulled alive from rubble - The Guardian",
     "Libya ship attacks: Keep war out of Mediterranean, says Italy to Kyiv - Shipping Telegraph",
-    "Norwegian owners and unions agree on seafarer\u2019s war risk pay - Shipping Telegraph",
-    "Trump considers Zelenskyy's readiness for a ceasefire along the line of contact to be progress - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
+    "ICC member states to discuss response to planned U.S. sanctions - Mezha.net"
    ]
   },
   "today": [
