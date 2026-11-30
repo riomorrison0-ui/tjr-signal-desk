@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T07:04:44.992763-05:00",
+ "updated": "2026-11-30T07:05:39.699529-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3649.57,
-   "feed": "real-time gold (PAXG, matched to spot +5.48)",
-   "time": "2026-11-30T06:55:00-05:00"
+   "price": 3648.28,
+   "feed": "real-time gold (PAXG, matched to spot +7.23)",
+   "time": "2026-11-30T07:00:00-05:00"
   }
  },
  "stats": {
@@ -128,9 +128,13 @@
    }
   ],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 6,
+   "examples": [
+    "The Trade War Is Back, and US Farmers Are Paying the Price - The Equation - Union of Concerned Scientists",
+    "War in Iran and soaring oil prices trigger worst toy inflation in 50 years - www.the-independent.com",
+    "Missile War Monitor: Kyiv chases missing interceptors as intelligence warns Russia is stockpiling missiles - IntelliNews"
+   ]
   },
   "today": [
    {
@@ -149,8 +153,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 52.33,
-  "gbpusd": 1.30837
+  "stop_cap_usd": 52.24,
+  "gbpusd": 1.30598
  },
  "backtest": {
   "portfolio": {
