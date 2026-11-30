@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T17:15:20.246621-05:00",
+ "updated": "2026-11-30T17:20:20.235132-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3628.11,
-   "feed": "real-time gold (PAXG, matched to spot +4.35)",
-   "time": "2026-11-30T17:10:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +4.19)",
+   "time": "2026-11-30T17:15:00-05:00"
   }
  },
  "stats": {
@@ -136,9 +136,13 @@
    }
   ],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 5,
+   "examples": [
+    "Oil prices post first monthly loss since June despite Iran war supply risks - Iran International",
+    "Will Iran\u2019s Declining Rial Lead to Renewed War? - The Media Line",
+    "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post"
+   ]
   },
   "today": [
    {
