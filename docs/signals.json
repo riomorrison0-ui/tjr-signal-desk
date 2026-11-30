@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T06:25:20.332980-05:00",
+ "updated": "2026-11-30T06:30:20.342421-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3660.65,
-   "feed": "real-time gold (PAXG, matched to spot +8.83)",
-   "time": "2026-11-30T06:20:00-05:00"
+   "price": 3662.51,
+   "feed": "real-time gold (PAXG, matched to spot +9.23)",
+   "time": "2026-11-30T06:25:00-05:00"
   }
  },
  "stats": {
@@ -131,9 +131,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Bottles Under Fire: War, identity and new ways of engaging the consumer - Harpers Wine & Spirit",
-    "Rezaei warns of economic damage to the U.S. if war resumes - IranWire",
-    "In Cinemas This Week: 'Maatrubhumi: May War Rest in Peace,' 'Eetha,' 'Train' and More - IMDb"
+    "Plunging rial deepens Iran's economic crisis as US blockade and sanctions bite - www.thenationalnews.com",
+    "Ukraine Hits Russian Military Airfield and the Osa Missile System Supposed to Defend It - UNITED24 Media",
+    "Coin of \u2018evil\u2019 King Antiochus, featuring war elephant, unearthed in central Israel - The Times of Israel"
    ]
   },
   "today": [
