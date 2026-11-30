@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T20:00:20.305387-05:00",
+ "updated": "2026-11-29T20:05:20.301519-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3698.58,
-   "feed": "real-time gold (PAXG, matched to spot +15.58)",
-   "time": "2026-11-29T19:55:00-05:00"
+   "price": 3694.97,
+   "feed": "real-time gold (PAXG, matched to spot +6.12)",
+   "time": "2026-11-29T20:00:00-05:00"
   }
  },
  "stats": {
@@ -123,9 +123,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Cambodian, Thai military stage talks to protect fragile border ceasefire - Asia News Network",
-    "The Malvinas, Oil and the Risk of an Energy War - India Narrative",
-    "India claims victory in Kashmir as Pakistan war threat hangs - IntelliNews"
+    "Ukrainian children: As many as 38,000 children taken from Ukraine to Russia during war, report finds - CNN",
+    "Ukraine War Crossroads: Trump\u2019s Warns Both Russia And Ukraine, And NATO's Dilemma - OpEd - Eurasia Review",
+    "Airstrike on Kherson: 70-year-old man hospitalized - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
    ]
   },
   "today": [
