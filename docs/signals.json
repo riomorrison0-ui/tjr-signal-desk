@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T12:45:20.247391-05:00",
+ "updated": "2026-11-30T12:50:20.279305-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3634.13,
-   "feed": "real-time gold (PAXG, matched to spot +5.51)",
-   "time": "2026-11-30T12:40:00-05:00"
+   "price": 3636.8,
+   "feed": "real-time gold (PAXG, matched to spot +7.11)",
+   "time": "2026-11-30T12:45:00-05:00"
   }
  },
  "stats": {
@@ -133,11 +133,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Warhammer 40,000: Dawn of War 4's campaign is a search for finesse in a strategy game of enveloping attrition - Rock Paper Shotgun",
-    "KAZAKHSTAN : Closed 10-minute hearing rejects anti-war priest's appeal in absentia - Forum 18",
-    "Estonia prepares to shut Russia border amid Ukraine war tensions - Arab News"
+    "Plunging rial deepens Iran's economic crisis as US blockade and sanctions bite - The National",
+    "Season 2: Legacy Brings 20 Years of Gears to Gears of War: E-Day - XBOX Wire",
+    "Warhammer 40,000: Dawn of War 4's campaign is a search for finesse in a strategy game of enveloping attrition - Rock Paper Shotgun"
    ]
   },
   "today": [
