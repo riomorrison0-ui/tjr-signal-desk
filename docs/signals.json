@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T20:35:20.302121-05:00",
+ "updated": "2026-11-29T20:40:20.292953-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3683.98,
-   "feed": "real-time gold (PAXG, matched to spot +9.36)",
-   "time": "2026-11-29T20:30:00-05:00"
+   "price": 3672.95,
+   "feed": "real-time gold (PAXG, matched to spot +8.97)",
+   "time": "2026-11-29T20:35:00-05:00"
   }
  },
  "stats": {
@@ -123,9 +123,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "ICC discusses planned US sanctions - The Jerusalem Post",
     "Zelenskyy says he proposed Trump give Ukraine a 'victory package' of weapons to push Russia to end war - Anadolu Ajans\u0131",
-    "International Criminal Court meets under cloud of US sanctions - Internazionale",
-    "Niger Military Government Sanctions Chinese Oil Giant - The China-Global South Project"
+    "International Criminal Court meets under cloud of US sanctions - Internazionale"
    ]
   },
   "today": [
