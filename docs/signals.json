@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T04:40:20.337783-05:00",
+ "updated": "2026-11-30T04:45:20.320027-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3655.65,
-   "feed": "real-time gold (PAXG, matched to spot +9.33)",
-   "time": "2026-11-30T04:35:00-05:00"
+   "price": 3653.34,
+   "feed": "real-time gold (PAXG, matched to spot +8.12)",
+   "time": "2026-11-30T04:40:00-05:00"
   }
  },
  "stats": {
@@ -131,9 +131,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Sara Ishaq Talks Processing Trauma Of War To Create Yemeni Comedy-Drama \u2018The Station\u2019 \u2013 Doha - IMDb",
-    "Iran threatens to target US data centers in Middle East if war resumes - Anadolu Ajans\u0131",
-    "EU drives fresh surge in global sanctions - TheBanker.com"
+    "Middle East war: Oil above $95/bbl amid incessant attacks on commercial vessels - www.engine.online",
+    "War, latest news. Iran: \u2018If the conflict resumes, we will trigger the biggest economic crisis of the century\u2019 - Il Sole 24 ORE",
+    "Sanctions force Putin to divert warships to protect his illicit oil trade - London Business News"
    ]
   },
   "today": [
