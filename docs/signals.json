@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T11:30:20.254490-05:00",
+ "updated": "2026-11-30T11:35:20.276019-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3626.37,
-   "feed": "real-time gold (PAXG, matched to spot +7.01)",
-   "time": "2026-11-30T11:25:00-05:00"
+   "price": 3629.14,
+   "feed": "real-time gold (PAXG, matched to spot +7.37)",
+   "time": "2026-11-30T11:30:00-05:00"
   }
  },
  "stats": {
@@ -135,9 +135,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russia commissions Zircon missile-fitted Perm nuclear submarine - Naval Technology",
-    "REVIEW \u2013 \u201cWarhammer 40,000: Dawn of War IV\u201d is big on content and presentation making it a worthwhile, needed return of the RTS series - SmashPad",
-    "Toy Prices Surge Ahead of Christmas\u2014And Trump\u2019s Illegal Iran War Is the Biggest Culprit - Common Dreams"
+    "British arm of Iranian bank collapses after months of sanctions - The Times",
+    "European firms keep feeding Russia's weapons plants despite sanctions. Russian subsidiaries of 27 companies post \u20ac1.62 billion turnover since 2022 - investigation - Euromaidan Press",
+    "Bank Sepah International Plc to Enter Administration Following Reintroduced UK Sanctions - FF News"
    ]
   },
   "today": [
