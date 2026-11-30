@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T14:25:20.230047-05:00",
+ "updated": "2026-11-30T14:30:20.266722-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3629.66,
-   "feed": "real-time gold (PAXG, matched to spot +7.33)",
-   "time": "2026-11-30T14:20:00-05:00"
+   "price": 3631.54,
+   "feed": "real-time gold (PAXG, matched to spot +6.78)",
+   "time": "2026-11-30T14:25:00-05:00"
   }
  },
  "stats": {
@@ -139,9 +139,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Bringing Ukraine war to Mediterranean would be \u2018 mistake,\u2019 Italian premier says - Anadolu Ajans\u0131",
-    "Ukraine war latest: Russian mechanized assault repelled in Zaporizhzhia Oblast, military says - The Kyiv Independent",
-    "Saudi Arabia unveils $136B in industry deals as Iran war strains economy - Al-Monitor"
+    "Iranian blogger faces execution over alleged photo of missile strike - Iran International",
+    "Iran to overhaul intelligence services after war failures - The Telegraph",
+    "How Can the Iran War End in Long-Term Peace? - The National Interest"
    ]
   },
   "today": [
@@ -6792,6 +6792,59 @@
   "runtime_s": 5078
  },
  "signals": [
+  {
+   "id": "XAUUSD-rsi2-20261130-1425-BUY",
+   "instrument": "XAUUSD",
+   "side": "BUY",
+   "level_name": "rsi2",
+   "level": 3631.54,
+   "sweep_time": "2026-11-30T14:30:00-05:00",
+   "confirm_time": "2026-11-30T14:30:00-05:00",
+   "entry": 3631.54,
+   "stop": 3593.71,
+   "target": 3669.37,
+   "rr": 1.0,
+   "bias": "",
+   "killzone": "",
+   "valid_until": "2026-11-30T14:30:00-05:00",
+   "status": "open",
+   "fill_time": "2026-11-30T14:30:00-05:00",
+   "exit_time": null,
+   "exit_price": null,
+   "r": null,
+   "notes": [],
+   "strategy": "rsi2",
+   "entry_type": "market",
+   "hold_until": "2026-12-10T14:30:00-05:00",
+   "why": "Sharp dip (RSI(2) 20) against the 30min trend: fade it back to the 5-bar average",
+   "sent_at": "2026-11-30T14:30:20.266722-05:00",
+   "initial_status": "open",
+   "feed": "real-time gold (PAXG, matched to spot +6.78)",
+   "gbpusd": 1.30274,
+   "account_gbp": 2114.92,
+   "lots": 0.01,
+   "risk_pct": 2.0,
+   "legs": [
+    {
+     "n": 2,
+     "tp": 3669.37,
+     "r_mult": 1.0,
+     "lots": 0.01,
+     "status": "open"
+    }
+   ],
+   "news": {
+    "risk": "high",
+    "next": {
+     "title": "Average Hourly Earnings m/m",
+     "country": "USD",
+     "impact": "High",
+     "time": "2026-12-04T13:30:00+00:00",
+     "forecast": "0.3%",
+     "previous": "0.4%"
+    }
+   }
+  },
   {
    "id": "XAUUSD-rsi2-20261130-1125-BUY",
    "instrument": "XAUUSD",
