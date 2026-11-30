@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T17:45:20.268709-05:00",
+ "updated": "2026-11-30T17:50:20.245025-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3628.11,
    "feed": "real-time gold (PAXG, matched to spot +4.79)",
-   "time": "2026-11-30T17:40:00-05:00"
+   "time": "2026-11-30T17:45:00-05:00"
   }
  },
  "stats": {
@@ -139,9 +139,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post",
-    "Contracts for Nov. 30, 2026 - U.S. Department of War (.gov)",
-    "DW News. . In Ukraine\u2019s war, the hardest part of being wounded can be getting out. Enemy drones watch the frontline around the clock, and even armoured vehicles struggle to move. Now, a new kind of drone is rescuing wounded Ukrainian soldiers from plac - Facebook"
+    "Iranian woman blogger sentenced to death over missile strike photo - France 24",
+    "Merz urges Ukraine not to expand war after Libya, Baltic Sea strikes - Macau Business",
+    "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post"
    ]
   },
   "today": [
