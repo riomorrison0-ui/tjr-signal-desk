@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T15:55:20.238983-05:00",
+ "updated": "2026-11-30T16:00:20.292654-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3632.86,
-   "feed": "real-time gold (PAXG, matched to spot +5.98)",
-   "time": "2026-11-30T15:50:00-05:00"
+   "price": 3624.39,
+   "feed": "real-time gold (PAXG, matched to spot +6.32)",
+   "time": "2026-11-30T15:55:00-05:00"
   }
  },
  "stats": {
@@ -123,7 +123,7 @@
     "country": "USD",
     "impact": "High",
     "time": "2026-12-04T13:30:00+00:00",
-    "forecast": "92K",
+    "forecast": "94K",
     "previous": "165K"
    },
    {
@@ -139,9 +139,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Inside Ukraine\u2019s Underground War - Foreign Policy",
-    "Warhammer 40,000: Dawn Of War IV Brings Back Classic RTS Action \u2013 Review - Bell of Lost Souls",
-    "Washington Policy Weekly: United States Continues Pressure on Iran Through Sanctions and Blockade - Arab Center Washington DC"
+    "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post",
+    "US war on Iran \u2018driving up cost of living in Wales\u2019 - Nation.Cymru",
+    "Latvian financial intelligence official explains why Russia cannot be hit with all sanctions at once - Ukrinform"
    ]
   },
   "today": [
