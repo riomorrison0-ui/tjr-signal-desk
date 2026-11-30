@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T09:55:20.233805-05:00",
+ "updated": "2026-11-30T10:00:20.257612-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3638.18,
-   "feed": "real-time gold (PAXG, matched to spot +8.50)",
-   "time": "2026-11-30T09:50:00-05:00"
+   "price": 3652.47,
+   "feed": "real-time gold (PAXG, matched to spot +5.59)",
+   "time": "2026-11-30T09:55:00-05:00"
   }
  },
  "stats": {
@@ -133,11 +133,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "German chancellor says Berlin told Ukraine not to expand war into Baltic or Mediterranean - Anadolu Ajans\u0131",
-    "Ukraine\u2019s missile supplies are dwindling as the US looks on - The Telegraph",
-    "Italy's Meloni says she fears Russia-Ukraine war could widen - A News"
+    "Cheniere sanctions phase one expansion at Sabine Pass LNG terminal - Upstream Online",
+    "Ukraine listed a Chinese Telefly jet engine in a Russian drone in September 2025, yet US Treasury, EU, UK, and Ukrainian sanctions lists still don't name the maker - Euromaidan Press",
+    "German chancellor says Berlin told Ukraine not to expand war into Baltic or Mediterranean - Anadolu Ajans\u0131"
    ]
   },
   "today": [
