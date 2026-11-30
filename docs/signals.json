@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T09:25:20.264988-05:00",
+ "updated": "2026-11-30T09:30:20.276053-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3612.12,
-   "feed": "real-time gold (PAXG, matched to spot +8.14)",
-   "time": "2026-11-30T09:20:00-05:00"
+   "price": 3614.26,
+   "feed": "real-time gold (PAXG, matched to spot +6.05)",
+   "time": "2026-11-30T09:25:00-05:00"
   }
  },
  "stats": {
@@ -135,9 +135,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "OSCE set to elect its presidency amid war and mistrust - Euronews.com",
-    "Brandt scaglia un missile sotto la traversa nel pareggio dell'Ajax contro il Feyenoord - OneFootball",
-    "Brandt exp\u00e9die un missile sous la barre lors du nul de l'Ajax \u00e0 Feyenoord - OneFootball"
+    "Israeli attacks wound 15 Palestinians in southern Gaza despite ceasefire - Anadolu Ajans\u0131",
+    "Archnemesis of the ancient Maccabees: Antiochus IV coin displaying war elephant uncovered in Ness Ziona - i24NEWS",
+    "OSCE set to elect its presidency amid war and mistrust - Euronews.com"
    ]
   },
   "today": [
