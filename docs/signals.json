@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T14:05:20.228038-05:00",
+ "updated": "2026-11-30T14:10:20.279406-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3634.32,
-   "feed": "real-time gold (PAXG, matched to spot +4.83)",
-   "time": "2026-11-30T14:00:00-05:00"
+   "price": 3632.36,
+   "feed": "real-time gold (PAXG, matched to spot +6.52)",
+   "time": "2026-11-30T14:05:00-05:00"
   }
  },
  "stats": {
@@ -137,11 +137,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "24 of 55 Russian Pre-War Tu-95MS Bombers Remain Operational \u2014 AviVector - \u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439",
-    "Britain gives itself just over 1,000 days to get ready for war. Its defense firms are still waiting for orders, with fewest contracts posted since 2021 - Euromaidan Press",
-    "Latvian financial intelligence official: If sanctions were ineffective, Russia would not be asking for them to - Ukrinform"
+    "Bringing Ukraine war to Mediterranean would be \u2018 mistake,\u2019 Italian premier says - Anadolu Ajans\u0131",
+    "Ukraine war latest: Russian mechanized assault repelled in Zaporizhzhia Oblast, military says - The Kyiv Independent",
+    "Saudi Arabia unveils $136B in industry deals as Iran war strains economy - Al-Monitor"
    ]
   },
   "today": [
