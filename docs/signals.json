@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T01:15:20.374859-05:00",
+ "updated": "2026-11-30T01:18:43.698184-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3666.55,
-   "feed": "real-time gold (PAXG, matched to spot +6.33)",
+   "price": 3668.11,
+   "feed": "real-time gold (PAXG, matched to spot +7.89)",
    "time": "2026-11-30T01:10:00-05:00"
   }
  },
@@ -124,8 +124,8 @@
    "count": 5,
    "examples": [
     "Dundee lout gets \u2018direct alternative\u2019 to prison for home invasion - The Courier",
-    "Lee calls for \u2018all-out war\u2019 on drug crime - The Korea Herald",
-    "Tide shifts in Sudan\u2019s war as commanders defect from a notorious militia - Toronto Star"
+    "OFAC Adds Lebanon Metals Entity to SDGT Sanctions - CASRAI",
+    "Under sanctions from Washington, the International Criminal Court holds its annual meeting - Alton Telegraph"
    ]
   },
   "today": [
