@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T12:30:20.236168-05:00",
+ "updated": "2026-11-30T12:35:20.251005-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3633.01,
-   "feed": "real-time gold (PAXG, matched to spot +6.18)",
-   "time": "2026-11-30T12:25:00-05:00"
+   "price": 3631.13,
+   "feed": "real-time gold (PAXG, matched to spot +4.60)",
+   "time": "2026-11-30T12:30:00-05:00"
   }
  },
  "stats": {
@@ -135,9 +135,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Hamas Calls for \u2018Genuine Ceasefire\u2019 in Gaza - ASHARQ AL-AWSAT English",
-    "Estonia prepares to shut Russia border amid Ukraine war tensions - Arab News",
-    "Tony Blair mocked over 'space war with Russia' warning - The National Scot"
+    "Warhammer 40,000: Dawn of War 4's campaign is a search for finesse in a strategy game of enveloping attrition - Rock Paper Shotgun",
+    "KAZAKHSTAN : Closed 10-minute hearing rejects anti-war priest's appeal in absentia - Forum 18",
+    "Estonia prepares to shut Russia border amid Ukraine war tensions - Arab News"
    ]
   },
   "today": [
