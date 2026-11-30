@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T08:05:20.251893-05:00",
+ "updated": "2026-11-30T08:10:20.242684-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3647.84,
-   "feed": "real-time gold (PAXG, matched to spot +8.54)",
-   "time": "2026-11-30T08:00:00-05:00"
+   "price": 3645.3,
+   "feed": "real-time gold (PAXG, matched to spot +8.22)",
+   "time": "2026-11-30T08:05:00-05:00"
   }
  },
  "stats": {
@@ -128,12 +128,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Louder Than War Top 100 Albums OF The Year - Louder Than War",
-    "More than a third of Ukrainians support ending the war only with a return to the borders of 1991 - Mezha.net",
-    "Beyond the Crimean Bridge: Ukraine intensifies Neptune strikes on Russian targets \u2014 NV infographic - The New Voice of Ukraine"
+    "Russian T-90s head off to a new war. Moscow arms the bloody junta - Defence24.com",
+    "Conference Examines Impact of War, Terrorism on Children in West Asia - Tasnim",
+    "Hamas calls for 'genuine ceasefire' in Gaza after Israel approves international stabilization force - Scripps News"
    ]
   },
   "today": [
