@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T11:15:20.264530-05:00",
+ "updated": "2026-11-30T11:20:20.262406-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3637.57,
-   "feed": "real-time gold (PAXG, matched to spot +7.89)",
-   "time": "2026-11-30T11:10:00-05:00"
+   "price": 3641.36,
+   "feed": "real-time gold (PAXG, matched to spot +7.09)",
+   "time": "2026-11-30T11:15:00-05:00"
   }
  },
  "stats": {
@@ -135,9 +135,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Bank Sepah International Plc to Enter Administration Following Reintroduced UK Sanctions - FF News",
-    "[Video] Goodwood Live: Pre-war motorsport marathon | GRR - Goodwood",
-    "Israeli attacks kill 3 Palestinians, wound 19 in Gaza despite ceasefire - Anadolu Ajans\u0131"
+    "Russia commissions Zircon missile-fitted Perm nuclear submarine - Naval Technology",
+    "REVIEW \u2013 \u201cWarhammer 40,000: Dawn of War IV\u201d is big on content and presentation making it a worthwhile, needed return of the RTS series - SmashPad",
+    "Toy Prices Surge Ahead of Christmas\u2014And Trump\u2019s Illegal Iran War Is the Biggest Culprit - Common Dreams"
    ]
   },
   "today": [
