@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T08:20:20.233285-05:00",
+ "updated": "2026-11-30T08:25:20.262450-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3645.85,
-   "feed": "real-time gold (PAXG, matched to spot +6.55)",
-   "time": "2026-11-30T08:15:00-05:00"
+   "price": 3638.67,
+   "feed": "real-time gold (PAXG, matched to spot +6.79)",
+   "time": "2026-11-30T08:20:00-05:00"
   }
  },
  "stats": {
@@ -129,11 +129,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Russian T-90s head off to a new war. Moscow arms the bloody junta - Defence24.com",
-    "Conference Examines Impact of War, Terrorism on Children in West Asia - Tasnim",
-    "Hamas calls for 'genuine ceasefire' in Gaza after Israel approves international stabilization force - Scripps News"
+    "Russia's war crimes against Ukrainian children keep growing: up to 38,601 deported, Yale finds. As many as 3,285 are trained to fly drones, assemble guns, and operate military vehicles - Euromaidan Press",
+    "Iran's Bank Sepah closes UK arm after sanctions pressure - www.thenationalnews.com",
+    "Israel boycotts Labour\u2019s Friends of Israel lunch after Miliband sanctions - The Telegraph"
    ]
   },
   "today": [
