@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T09:10:20.234799-05:00",
+ "updated": "2026-11-30T09:15:20.260931-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3614.72,
-   "feed": "real-time gold (PAXG, matched to spot +8.34)",
-   "time": "2026-11-30T09:05:00-05:00"
+   "price": 3613.97,
+   "feed": "real-time gold (PAXG, matched to spot +8.23)",
+   "time": "2026-11-30T09:10:00-05:00"
   }
  },
  "stats": {
@@ -133,11 +133,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Iranian Bank Sepah begins closing London unit after sanctions \u2014 The National - UA.NEWS",
-    "Treasury OFAC Issues Blocking Sanctions Designation Under Executive Order 14059 Authority - CASRAI",
-    "Scotland facing \u00a325m extra costs for every week the war in the Middle East continues - Energy & Climate Intelligence Unit | ECIU"
+    "OSCE set to elect its presidency amid war and mistrust - Euronews.com",
+    "Brandt scaglia un missile sotto la traversa nel pareggio dell'Ajax contro il Feyenoord - OneFootball",
+    "Brandt exp\u00e9die un missile sous la barre lors du nul de l'Ajax \u00e0 Feyenoord - OneFootball"
    ]
   },
   "today": [
