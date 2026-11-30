@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T10:55:20.258948-05:00",
+ "updated": "2026-11-30T11:00:20.283775-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3643.82,
-   "feed": "real-time gold (PAXG, matched to spot +6.68)",
-   "time": "2026-11-30T10:50:00-05:00"
+   "price": 3640.36,
+   "feed": "real-time gold (PAXG, matched to spot +5.96)",
+   "time": "2026-11-30T10:55:00-05:00"
   }
  },
  "stats": {
@@ -132,12 +132,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 6,
    "examples": [
-    "Israeli attacks kill 3 Palestinians, wound 19 in Gaza despite ceasefire - Anadolu Ajans\u0131",
-    "Iran vows 'economic crisis of century' if US resumes war - The New Arab",
-    "PvE is returning to Topside: Ceasefire map condition - ARC Raiders"
+    "Bank Sepah International Plc to Enter Administration Following Reintroduced UK Sanctions - FF News",
+    "[Video] Goodwood Live: Pre-war motorsport marathon | GRR - Goodwood",
+    "Israeli attacks kill 3 Palestinians, wound 19 in Gaza despite ceasefire - Anadolu Ajans\u0131"
    ]
   },
   "today": [
