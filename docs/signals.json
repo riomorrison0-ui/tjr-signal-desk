@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T03:05:20.330349-05:00",
+ "updated": "2026-11-30T03:10:20.381291-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3662.0,
-   "feed": "real-time gold (PAXG, matched to spot +9.04)",
-   "time": "2026-11-30T03:00:00-05:00"
+   "price": 3656.35,
+   "feed": "real-time gold (PAXG, matched to spot +8.13)",
+   "time": "2026-11-30T03:05:00-05:00"
   }
  },
  "stats": {
@@ -127,9 +127,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Tide Shifts in Sudan\u2019s War as Commanders Defect from RSF - ASHARQ AL-AWSAT English",
     "Trump calls Zelenskyy\u2019s front-line ceasefire offer progress - Mezha.net",
-    "COMMANDER\u2019S ARREST EXPOSES BURIED TERRORIST ARSENAL; OVER 100 WAR MATERIEL RECOVERED IN CAGAYAN The Philippine National Police (PNP), under the leadership of Chief PNP Police General Jose Melencio C. Nartatez Jr., recovere - Facebook",
-    "Zelensky Imposes Sanctions on Russian Drone and Robotics Manufacturers - Oj - Odessa Journal"
+    "Chile: wastewater regulations account for half of salmon farming sanctions - Salmon Business"
    ]
   },
   "today": [
