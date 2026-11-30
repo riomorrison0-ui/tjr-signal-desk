@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T02:20:20.304678-05:00",
+ "updated": "2026-11-30T02:25:20.337289-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3666.1,
-   "feed": "real-time gold (PAXG, matched to spot +10.25)",
-   "time": "2026-11-30T02:15:00-05:00"
+   "price": 3664.03,
+   "feed": "real-time gold (PAXG, matched to spot +8.82)",
+   "time": "2026-11-30T02:20:00-05:00"
   }
  },
  "stats": {
@@ -123,9 +123,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "EU targets 70 more ships in Russia shadow fleet sanctions - Heavy Lift & Project Forwarding International",
-    "Iran Threatens To Target US Companies\u2019 Data Centers If War Resumes - i24NEWS",
-    "War Through Weakness - Liberal Currents"
+    "Europe Hits Russian Refineries With Sanctions - Industrial Info Resources",
+    "Ukraine War, Day 1,740: 5+ Civilians Murdered, Dozens Wounded by Russia - EA WorldView",
+    "Rezaei Warns US of Wider War, Says Iran Has Identified Key Economic Targets in Region - Tasnim"
    ]
   },
   "today": [
