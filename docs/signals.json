@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T00:45:20.293337-05:00",
+ "updated": "2026-11-30T00:50:20.321990-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3650.08,
-   "feed": "real-time gold (PAXG, matched to spot +7.71)",
-   "time": "2026-11-30T00:40:00-05:00"
+   "price": 3657.29,
+   "feed": "real-time gold (PAXG, matched to spot +9.65)",
+   "time": "2026-11-30T00:45:00-05:00"
   }
  },
  "stats": {
@@ -123,9 +123,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Iran\u2019s top security official threatens \u2018greatest economic crisis\u2019 if Trump restarts war - Mezha.net",
-    "The Maddest World: Gears Of War at 20-Years-Old - Wall of Sound: HQ",
-    "Iran has a powerful card up its sleeve for a new round of war - Responsible Statecraft"
+    "OFAC Adds Lebanon Metals Entity to SDGT Sanctions - CASRAI",
+    "Under sanctions from Washington, the International Criminal Court holds its annual meeting - \u5df4\u58eb\u7684\u5831",
+    "Japan to Deploy Transport Aircraft Missile System - \uc870\uc120\uc77c\ubcf4"
    ]
   },
   "today": [
