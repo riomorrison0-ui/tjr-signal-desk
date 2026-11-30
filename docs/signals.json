@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T14:55:20.251668-05:00",
+ "updated": "2026-11-30T15:00:20.247912-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3633.23,
-   "feed": "real-time gold (PAXG, matched to spot +7.38)",
-   "time": "2026-11-30T14:50:00-05:00"
+   "price": 3630.68,
+   "feed": "real-time gold (PAXG, matched to spot +6.91)",
+   "time": "2026-11-30T14:55:00-05:00"
   }
  },
  "stats": {
@@ -139,9 +139,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine\u2019s Deep Strikes Grow in Scale and Scope Across Russia and Beyond - The New York Times",
-    "Australia Sanctions Two Men Over IRGC-Linked Arson Attacks on Melbourne Synagogue and Sydney Kosher Deli - Combat Antisemitism Movement",
-    "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post"
+    "Under sanctions, Iranian bank fails in the U.K. - Investment Executive",
+    "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes - Al Jazeera",
+    "SpaceX, Other Firms Cut From Golden Dome Space Missile Defense - Bloomberg.com"
    ]
   },
   "today": [
