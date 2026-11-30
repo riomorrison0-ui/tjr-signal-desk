@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T19:25:20.295222-05:00",
+ "updated": "2026-11-29T19:30:20.337000-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3681.0,
-   "feed": "real-time gold (PAXG, matched to spot +2.55)",
-   "time": "2026-11-29T19:20:00-05:00"
+   "price": 3681.16,
+   "feed": "real-time gold (PAXG, matched to spot +8.43)",
+   "time": "2026-11-29T19:25:00-05:00"
   }
  },
  "stats": {
@@ -125,7 +125,7 @@
    "examples": [
     "India claims victory in Kashmir as Pakistan war threat hangs - IntelliNews",
     "US lawmaker presses SpaceX over reports Iran used Starlink during war - Iran International",
-    "War ich mit der Hand oder der Brust am Ball? \u26bd\ufe0f - OneFootball"
+    "This war on landlords is hobbling the young - The Times"
    ]
   },
   "today": [
