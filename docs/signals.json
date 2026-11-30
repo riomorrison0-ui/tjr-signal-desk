@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T17:00:20.251249-05:00",
+ "updated": "2026-11-30T17:05:20.269394-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3628.11,
-   "feed": "real-time gold (PAXG, matched to spot +8.04)",
-   "time": "2026-11-30T16:55:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +7.18)",
+   "time": "2026-11-30T17:00:00-05:00"
   }
  },
  "stats": {
@@ -136,13 +136,9 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
-   "examples": [
-    "German Chancellor Merz warns Ukraine against expanding the war with Russia - France 24",
-    "U.N. warns hunger will deepen in Middle East as war, fuel costs and aid cuts collide - Japan Today",
-    "\u201cWar is our business \u2026a subject we know well,\u201d Turkey\u2019s foreign minister tells Mecca pact critics - IntelliNews"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
