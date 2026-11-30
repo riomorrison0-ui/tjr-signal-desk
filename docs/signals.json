@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T10:40:20.256717-05:00",
+ "updated": "2026-11-30T10:45:20.248364-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3635.15,
-   "feed": "real-time gold (PAXG, matched to spot +5.09)",
-   "time": "2026-11-30T10:35:00-05:00"
+   "price": 3636.61,
+   "feed": "real-time gold (PAXG, matched to spot +8.78)",
+   "time": "2026-11-30T10:40:00-05:00"
   }
  },
  "stats": {
@@ -132,12 +132,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "Norway warns Gaza ceasefire remains \u2018extremely fragile,\u2019 backs Palestinian statehood - Anadolu Ajans\u0131",
-    "Putin\u2019s nuke satellite sparks sobering warning: \u2018UK must prepare for space war\u2019 - Metro.co.uk",
-    "IAF establishes 2 new air defense wings as array expands after war lessons - The Times of Israel"
+    "Israeli attacks kill 3 Palestinians, wound 19 in Gaza despite ceasefire - Anadolu Ajans\u0131",
+    "Iran vows 'economic crisis of century' if US resumes war - The New Arab",
+    "PvE is returning to Topside: Ceasefire map condition - ARC Raiders"
    ]
   },
   "today": [
