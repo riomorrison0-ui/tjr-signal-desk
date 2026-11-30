@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T21:50:20.307316-05:00",
+ "updated": "2026-11-29T21:55:20.318712-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3664.61,
-   "feed": "real-time gold (PAXG, matched to spot +10.67)",
-   "time": "2026-11-29T21:45:00-05:00"
+   "price": 3669.66,
+   "feed": "real-time gold (PAXG, matched to spot +8.65)",
+   "time": "2026-11-29T21:50:00-05:00"
   }
  },
  "stats": {
@@ -120,12 +120,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
     "Victoria Ivleva, the Russian photographer who documents the war from Ukraine - Le Monde.fr",
-    "Ukraine war briefing: Russian attacks kill five as teenager pulled alive from rubble - The Guardian",
-    "Libya ship attacks: Keep war out of Mediterranean, says Italy to Kyiv - Shipping Telegraph"
+    "Incoming US lawmakers urge Iran war diplomacy, back Hegseth impeachment - Iran International",
+    "Ukraine war briefing: Russian attacks kill five as teenager pulled alive from rubble - AOL.co.uk"
    ]
   },
   "today": [
