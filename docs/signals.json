@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T13:05:20.228174-05:00",
+ "updated": "2026-11-30T13:10:20.241809-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3636.41,
-   "feed": "real-time gold (PAXG, matched to spot +6.20)",
-   "time": "2026-11-30T13:00:00-05:00"
+   "price": 3636.53,
+   "feed": "real-time gold (PAXG, matched to spot +6.74)",
+   "time": "2026-11-30T13:05:00-05:00"
   }
  },
  "stats": {
@@ -136,12 +136,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 6,
    "examples": [
-    "Ukraine\u2019s Deep Strikes Grow in Scale and Scope Across Russia and Beyond - The New York Times",
-    "Plunging rial deepens Iran's economic crisis as US blockade and sanctions bite - The National",
-    "Season 2: Legacy Brings 20 Years of Gears to Gears of War: E-Day - XBOX Wire"
+    "The limits of friendship: North Korea, Russia and the internationalisation of the war in Ukraine - www.lvivherald.com",
+    "Thousands of workers rally in Istanbul against poverty, corruption and war - World Socialist Web Site",
+    "UK armed forces chiefs write to former service personnel to prepare mobilisation for war with Russia - World Socialist Web Site"
    ]
   },
   "today": [
