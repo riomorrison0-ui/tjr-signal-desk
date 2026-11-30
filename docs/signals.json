@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T22:55:20.292871-05:00",
+ "updated": "2026-11-29T23:00:20.305179-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3663.59,
-   "feed": "real-time gold (PAXG, matched to spot +7.35)",
-   "time": "2026-11-29T22:50:00-05:00"
+   "price": 3665.15,
+   "feed": "real-time gold (PAXG, matched to spot +8.91)",
+   "time": "2026-11-29T22:55:00-05:00"
   }
  },
  "stats": {
@@ -121,11 +121,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Yemen's Houthis outline terms for ceasefire with Saudi Arabia - chinadailyhk",
-    "Lee to hold pan-government meeting on war against illegal drugs - The Korea Times",
-    "South Korea's Financial Regulators Issue First Sanctions Over Insurance Agency, Agent Ads on YouTube - BigGo Finance"
+    "Kim Jong Un visits missile school, watches drone demo on aviation holiday - NK News",
+    "Trump Sees 'Progress' as Zelenskyy Agrees to Ceasefire Along Current Line of Contact - Open Magazine",
+    "Senior Hamas official says withdrawal from Gaza ceasefire deal remains an option - A News"
    ]
   },
   "today": [
