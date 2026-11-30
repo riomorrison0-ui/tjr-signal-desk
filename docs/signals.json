@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T16:45:20.235723-05:00",
+ "updated": "2026-11-30T16:50:20.225473-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3627.84,
-   "feed": "real-time gold (PAXG, matched to spot +8.58)",
-   "time": "2026-11-30T16:40:00-05:00"
+   "price": 3626.11,
+   "feed": "real-time gold (PAXG, matched to spot +6.55)",
+   "time": "2026-11-30T16:45:00-05:00"
   }
  },
  "stats": {
@@ -139,9 +139,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Bank Sepah International PLC: How UN Sanctions Threaten Its Survival - Diplomacy and Law",
-    "Russian \u2018new security framework\u2019 won\u2019t end Ukraine War as claimed - Asia Times",
-    "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post"
+    "German Chancellor Merz warns Ukraine against expanding the war with Russia - France 24",
+    "U.N. warns hunger will deepen in Middle East as war, fuel costs and aid cuts collide - Japan Today",
+    "\u201cWar is our business \u2026a subject we know well,\u201d Turkey\u2019s foreign minister tells Mecca pact critics - IntelliNews"
    ]
   },
   "today": [
