@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T22:40:20.305887-05:00",
+ "updated": "2026-11-29T22:45:20.277002-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3665.13,
-   "feed": "real-time gold (PAXG, matched to spot +8.61)",
-   "time": "2026-11-29T22:35:00-05:00"
+   "price": 3664.86,
+   "feed": "real-time gold (PAXG, matched to spot +8.70)",
+   "time": "2026-11-29T22:40:00-05:00"
   }
  },
  "stats": {
@@ -120,12 +120,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Ukraine ready for ceasefire along current frontline: Zelensky - \u5df4\u58eb\u7684\u5831",
-    "Victoria Ivleva, the Russian photographer who documents the war from Ukraine - Le Monde.fr",
-    "Incoming US lawmakers urge Iran war diplomacy, back Hegseth impeachment - Iran International"
+    "Yemen's Houthis outline terms for ceasefire with Saudi Arabia - chinadailyhk",
+    "Lee to hold pan-government meeting on war against illegal drugs - The Korea Times",
+    "South Korea's Financial Regulators Issue First Sanctions Over Insurance Agency, Agent Ads on YouTube - BigGo Finance"
    ]
   },
   "today": [
