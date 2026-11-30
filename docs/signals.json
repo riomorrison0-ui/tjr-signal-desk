@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T16:25:20.234719-05:00",
+ "updated": "2026-11-30T16:30:20.274046-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3628.03,
-   "feed": "real-time gold (PAXG, matched to spot +7.38)",
-   "time": "2026-11-30T16:20:00-05:00"
+   "price": 3628.65,
+   "feed": "real-time gold (PAXG, matched to spot +8.20)",
+   "time": "2026-11-30T16:25:00-05:00"
   }
  },
  "stats": {
@@ -139,9 +139,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post",
-    "Turkish defense chief meets Hegseth to push for sanctions relief before new US Congress - Al-Monitor",
-    "US war on Iran \u2018driving up cost of living in Wales\u2019 - Nation.Cymru"
+    "Bank Sepah International PLC: How UN Sanctions Threaten Its Survival - Diplomacy and Law",
+    "Russian \u2018new security framework\u2019 won\u2019t end Ukraine War as claimed - Asia Times",
+    "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post"
    ]
   },
   "today": [
