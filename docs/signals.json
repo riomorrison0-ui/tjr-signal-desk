@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T22:10:20.304585-05:00",
+ "updated": "2026-11-29T22:15:20.345046-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3666.36,
-   "feed": "real-time gold (PAXG, matched to spot +5.03)",
-   "time": "2026-11-29T22:05:00-05:00"
+   "price": 3672.84,
+   "feed": "real-time gold (PAXG, matched to spot +6.40)",
+   "time": "2026-11-29T22:10:00-05:00"
   }
  },
  "stats": {
@@ -123,9 +123,9 @@
    "level": "elevated",
    "count": 4,
    "examples": [
+    "8 takeaways on Ukraine's stolen children as war with Russia nears its 5th year - CBS News",
     "Victoria Ivleva, the Russian photographer who documents the war from Ukraine - Le Monde.fr",
-    "Incoming US lawmakers urge Iran war diplomacy, back Hegseth impeachment - Iran International",
-    "Ukraine war briefing: Russian attacks kill five as teenager pulled alive from rubble - AOL.co.uk"
+    "Incoming US lawmakers urge Iran war diplomacy, back Hegseth impeachment - Iran International"
    ]
   },
   "today": [
