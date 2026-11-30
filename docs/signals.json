@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T23:55:20.312401-05:00",
+ "updated": "2026-11-30T00:00:20.320015-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3671.61,
-   "feed": "real-time gold (PAXG, matched to spot +6.21)",
-   "time": "2026-11-29T23:50:00-05:00"
+   "price": 3675.68,
+   "feed": "real-time gold (PAXG, matched to spot +8.88)",
+   "time": "2026-11-29T23:55:00-05:00"
   }
  },
  "stats": {
@@ -121,11 +121,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Kim Jong Un visits missile school, watches drone demo on aviation holiday - NK News",
-    "Trump Sees 'Progress' as Zelenskyy Agrees to Ceasefire Along Current Line of Contact - Open Magazine",
-    "Senior Hamas official says withdrawal from Gaza ceasefire deal remains an option - A News"
+    "Starlink in Iran war? Musk denies report of satellite network being used against US forces - The Times of India",
+    "Bessent Compares Iran\u2019s Economic Crisis to Post-World War I Germany - 8AM Media",
+    "Kim Jong Un visits missile school, watches drone demo on aviation holiday - NK News"
    ]
   },
   "today": [
