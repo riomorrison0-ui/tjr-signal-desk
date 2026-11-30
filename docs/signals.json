@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T12:15:20.236676-05:00",
+ "updated": "2026-11-30T12:20:20.274329-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3637.18,
-   "feed": "real-time gold (PAXG, matched to spot +7.56)",
-   "time": "2026-11-30T12:10:00-05:00"
+   "price": 3637.6,
+   "feed": "real-time gold (PAXG, matched to spot +7.18)",
+   "time": "2026-11-30T12:15:00-05:00"
   }
  },
  "stats": {
@@ -135,9 +135,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Tony Blair mocked over 'space war with Russia' warning - The National Scot",
-    "Dana Awartani\u2019s Mosaics Recreate Middle Eastern Heritage Sites Lost to War - Artsy",
-    "3 More Zimbabweans Convicted Over Russia War Travel Bid - Stop Russian Recruiters"
+    "Hamas Calls for \u2018Genuine Ceasefire\u2019 in Gaza - ASHARQ AL-AWSAT English",
+    "Estonia prepares to shut Russia border amid Ukraine war tensions - Arab News",
+    "Tony Blair mocked over 'space war with Russia' warning - The National Scot"
    ]
   },
   "today": [
