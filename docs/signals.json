@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T00:10:20.287575-05:00",
+ "updated": "2026-11-30T00:15:20.305831-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3670.55,
-   "feed": "real-time gold (PAXG, matched to spot +6.08)",
-   "time": "2026-11-30T00:05:00-05:00"
+   "price": 3668.19,
+   "feed": "real-time gold (PAXG, matched to spot +6.25)",
+   "time": "2026-11-30T00:10:00-05:00"
   }
  },
  "stats": {
@@ -121,11 +121,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Starlink in Iran war? Musk denies report of satellite network being used against US forces - The Times of India",
-    "Bessent Compares Iran\u2019s Economic Crisis to Post-World War I Germany - 8AM Media",
-    "Kim Jong Un visits missile school, watches drone demo on aviation holiday - NK News"
+    "Iran\u2019s top security official threatens \u2018greatest economic crisis\u2019 if Trump restarts war - Mezha.net",
+    "The Maddest World: Gears Of War at 20-Years-Old - Wall of Sound: HQ",
+    "Iran has a powerful card up its sleeve for a new round of war - Responsible Statecraft"
    ]
   },
   "today": [
