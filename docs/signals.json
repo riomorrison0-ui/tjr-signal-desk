@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T18:36:31.149714-05:00",
+ "updated": "2026-11-30T18:37:56.119080-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3629.47,
-   "feed": "real-time gold (PAXG, matched to spot +8.69)",
+   "price": 3630.49,
+   "feed": "real-time gold (PAXG, matched to spot +9.71)",
    "time": "2026-11-30T18:30:00-05:00"
   }
  },
@@ -144,8 +144,8 @@
    "count": 6,
    "examples": [
     "The latest from the Board of Peace, Trump's group to oversee ceasefire in Gaza - NPR",
-    "Iranian woman blogger sentenced to death over missile strike photo - France 24",
-    "Merz urges Ukraine not to expand war after Libya, Baltic Sea strikes - Macau Business"
+    "In a six-way bidding war, Netflix and Shonda Rhimes' Shondaland have landed Just For You, a short story by Dani Bernfeld, to develop as TV series. Read more below. - Facebook",
+    "Miss Justice Wins a Thriller in the Man o' War - BloodHorse"
    ]
   },
   "today": [
@@ -165,8 +165,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 52.11,
-  "gbpusd": 1.30274
+  "stop_cap_usd": 52.17,
+  "gbpusd": 1.30434
  },
  "backtest": {
   "portfolio": {
