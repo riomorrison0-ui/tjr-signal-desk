@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T01:18:43.698184-05:00",
+ "updated": "2026-11-30T01:21:20.522225-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3668.11,
-   "feed": "real-time gold (PAXG, matched to spot +7.89)",
-   "time": "2026-11-30T01:10:00-05:00"
+   "price": 3667.33,
+   "feed": "real-time gold (PAXG, matched to spot +8.67)",
+   "time": "2026-11-30T01:15:00-05:00"
   }
  },
  "stats": {
@@ -121,11 +121,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Dundee lout gets \u2018direct alternative\u2019 to prison for home invasion - The Courier",
-    "OFAC Adds Lebanon Metals Entity to SDGT Sanctions - CASRAI",
-    "Under sanctions from Washington, the International Criminal Court holds its annual meeting - Alton Telegraph"
+    "Essex man says World War Two animal heroes should be remembered - BBC",
+    "Russia\u2019s war casualty toll in Ukraine up by 2,878 over past day - Ukrinform",
+    "Hedgehog shells and dandelion: how tanks are mutating in the Ukraine war to survive drones - Diari ARA"
    ]
   },
   "today": [
@@ -145,8 +145,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 52.36,
-  "gbpusd": 1.3089
+  "stop_cap_usd": 52.33,
+  "gbpusd": 1.30837
  },
  "backtest": {
   "portfolio": {
