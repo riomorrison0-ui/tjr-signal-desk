@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T19:45:20.324901-05:00",
+ "updated": "2026-11-29T19:50:20.363668-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3672.99,
-   "feed": "real-time gold (PAXG, matched to spot +6.35)",
-   "time": "2026-11-29T19:40:00-05:00"
+   "price": 3670.4,
+   "feed": "real-time gold (PAXG, matched to spot +6.74)",
+   "time": "2026-11-29T19:45:00-05:00"
   }
  },
  "stats": {
@@ -121,11 +121,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "India claims victory in Kashmir as Pakistan war threat hangs - IntelliNews",
-    "Will Philippines ex-President finally face justice for his deadly drug war? | BBC News - Modern Ghana",
-    "US lawmaker presses SpaceX over reports Iran used Starlink during war - Iran International"
+    "Cambodian, Thai military stage talks to protect fragile border ceasefire - Asia News Network",
+    "The Malvinas, Oil and the Risk of an Energy War - India Narrative",
+    "India claims victory in Kashmir as Pakistan war threat hangs - IntelliNews"
    ]
   },
   "today": [
