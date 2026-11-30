@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T13:35:20.257954-05:00",
+ "updated": "2026-11-30T13:40:20.270830-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3634.44,
-   "feed": "real-time gold (PAXG, matched to spot +6.83)",
-   "time": "2026-11-30T13:30:00-05:00"
+   "price": 3633.43,
+   "feed": "real-time gold (PAXG, matched to spot +6.81)",
+   "time": "2026-11-30T13:35:00-05:00"
   }
  },
  "stats": {
@@ -137,11 +137,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Germany\u2019s Far-Right AfD Wants Nord Stream Back Online Immediately Despite Russia\u2019s War on Ukraine - UNITED24 Media",
     "The limits of friendship: North Korea, Russia and the internationalisation of the war in Ukraine - www.lvivherald.com",
-    "Thousands of workers rally in Istanbul against poverty, corruption and war - World Socialist Web Site",
-    "UK armed forces chiefs write to former service personnel to prepare mobilisation for war with Russia - World Socialist Web Site"
+    "Thousands of workers rally in Istanbul against poverty, corruption and war - World Socialist Web Site"
    ]
   },
   "today": [
