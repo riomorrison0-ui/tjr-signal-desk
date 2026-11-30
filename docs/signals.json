@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T20:50:20.307719-05:00",
+ "updated": "2026-11-29T20:55:20.299344-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3671.34,
-   "feed": "real-time gold (PAXG, matched to spot +3.68)",
-   "time": "2026-11-29T20:45:00-05:00"
+   "price": 3671.66,
+   "feed": "real-time gold (PAXG, matched to spot +6.34)",
+   "time": "2026-11-29T20:50:00-05:00"
   }
  },
  "stats": {
@@ -123,9 +123,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Houthis Claim 5 Strikes on Saudi Arabia, Offer Ceasefire Terms via Oman - https://houseofsaud.com/",
     "ICC discusses planned US sanctions - The Jerusalem Post",
-    "Zelenskyy says he proposed Trump give Ukraine a 'victory package' of weapons to push Russia to end war - Anadolu Ajans\u0131",
-    "International Criminal Court meets under cloud of US sanctions - Internazionale"
+    "Zelenskyy says he proposed Trump give Ukraine a 'victory package' of weapons to push Russia to end war - Anadolu Ajans\u0131"
    ]
   },
   "today": [
