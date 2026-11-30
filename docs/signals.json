@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T20:16:09.114583-05:00",
+ "updated": "2026-11-29T20:20:20.338101-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3681.8,
-   "feed": "real-time gold (PAXG, matched to spot +9.11)",
-   "time": "2026-11-29T20:10:00-05:00"
+   "price": 3690.03,
+   "feed": "real-time gold (PAXG, matched to spot +11.27)",
+   "time": "2026-11-29T20:15:00-05:00"
   }
  },
  "stats": {
@@ -121,11 +121,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Ukrainian children: As many as 38,000 children taken from Ukraine to Russia during war, report finds - CNN",
-    "Ukraine War Crossroads: Trump\u2019s Warns Both Russia And Ukraine, And NATO's Dilemma - OpEd - Eurasia Review",
-    "Airstrike on Kherson: 70-year-old man hospitalized - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
+    "Zelenskyy says he proposed Trump give Ukraine a 'victory package' of weapons to push Russia to end war - Anadolu Ajans\u0131",
+    "International Criminal Court meets under cloud of US sanctions - Internazionale",
+    "Niger Military Government Sanctions Chinese Oil Giant - The China-Global South Project"
    ]
   },
   "today": [
