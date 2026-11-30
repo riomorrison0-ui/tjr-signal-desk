@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T02:35:20.378925-05:00",
+ "updated": "2026-11-30T02:40:20.327291-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3662.76,
-   "feed": "real-time gold (PAXG, matched to spot +9.58)",
-   "time": "2026-11-30T02:30:00-05:00"
+   "price": 3658.06,
+   "feed": "real-time gold (PAXG, matched to spot +8.70)",
+   "time": "2026-11-30T02:35:00-05:00"
   }
  },
  "stats": {
@@ -127,9 +127,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Europe Hits Russian Refineries With Sanctions - Industrial Info Resources",
-    "Ukraine War, Day 1,740: 5+ Civilians Murdered, Dozens Wounded by Russia - EA WorldView",
-    "Rezaei Warns US of Wider War, Says Iran Has Identified Key Economic Targets in Region - Tasnim"
+    "Eleven people injured in Russian airstrike in Zaporizhzhia, including two children - Mezha.net",
+    "Iranian national security chief calls US economic blockade \u2018a war\u2019 - CNN",
+    "Trump Says \u2018It\u2019s Possible\u2019 Iran Used Musk\u2019s Starlink Early In The War\u2014After SpaceX\u2019s Denial - Forbes"
    ]
   },
   "today": [
