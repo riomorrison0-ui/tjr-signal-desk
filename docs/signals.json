@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T04:20:20.402014-05:00",
+ "updated": "2026-11-30T04:25:20.412952-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3656.11,
-   "feed": "real-time gold (PAXG, matched to spot +9.52)",
-   "time": "2026-11-30T04:15:00-05:00"
+   "price": 3655.61,
+   "feed": "real-time gold (PAXG, matched to spot +8.18)",
+   "time": "2026-11-30T04:20:00-05:00"
   }
  },
  "stats": {
@@ -125,11 +125,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 7,
    "examples": [
-    "Saudi-Led Coalition Says Yemen War Could End Immediately If Houthis Accept Peace Plan - Arise News",
-    "Former Philippine President Duterte faces ICC trial over killings during his war on drugs - DW.com",
-    "Oreshnik Missile Explained: Range, Speed, Strikes - Envanter Medya"
+    "Sara Ishaq Talks Processing Trauma Of War To Create Yemeni Comedy-Drama \u2018The Station\u2019 \u2013 Doha - IMDb",
+    "Iran threatens to target US data centers in Middle East if war resumes - Anadolu Ajans\u0131",
+    "EU drives fresh surge in global sanctions - TheBanker.com"
    ]
   },
   "today": [
