@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T13:50:20.262868-05:00",
+ "updated": "2026-11-30T13:55:20.222439-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3636.95,
-   "feed": "real-time gold (PAXG, matched to spot +8.01)",
-   "time": "2026-11-30T13:45:00-05:00"
+   "price": 3635.65,
+   "feed": "real-time gold (PAXG, matched to spot +5.54)",
+   "time": "2026-11-30T13:50:00-05:00"
   }
  },
  "stats": {
@@ -137,11 +137,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Germany\u2019s Far-Right AfD Wants Nord Stream Back Online Immediately Despite Russia\u2019s War on Ukraine - UNITED24 Media",
-    "The limits of friendship: North Korea, Russia and the internationalisation of the war in Ukraine - www.lvivherald.com",
-    "Thousands of workers rally in Istanbul against poverty, corruption and war - World Socialist Web Site"
+    "24 of 55 Russian Pre-War Tu-95MS Bombers Remain Operational \u2014 AviVector - \u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439",
+    "Britain gives itself just over 1,000 days to get ready for war. Its defense firms are still waiting for orders, with fewest contracts posted since 2021 - Euromaidan Press",
+    "Latvian financial intelligence official: If sanctions were ineffective, Russia would not be asking for them to - Ukrinform"
    ]
   },
   "today": [
