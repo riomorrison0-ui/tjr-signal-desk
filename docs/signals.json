@@ -1,20 +1,20 @@
 {
- "updated": "2026-11-30T18:30:20.218854-05:00",
+ "updated": "2026-11-30T18:35:20.259549-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3629.46,
-   "feed": "real-time gold (PAXG, matched to spot +5.90)",
-   "time": "2026-11-30T18:25:00-05:00"
+   "price": 3624.91,
+   "feed": "real-time gold (PAXG, matched to spot +4.13)",
+   "time": "2026-11-30T18:30:00-05:00"
   }
  },
  "stats": {
-  "trades": 22,
+  "trades": 23,
   "wins": 16,
-  "win_rate": 72.7,
-  "total_r": 3.73,
-  "avg_r": 0.169,
-  "balance": 2114.92,
+  "win_rate": 69.6,
+  "total_r": 3.55,
+  "avg_r": 0.154,
+  "balance": 2109.6,
   "start_balance": 2000.0,
   "curve": [
    {
@@ -104,6 +104,10 @@
    {
     "t": "2026-11-30T13:05:00-05:00",
     "balance": 2114.92
+   },
+   {
+    "t": "2026-11-30T18:35:00-05:00",
+    "balance": 2109.6
    }
   ]
  },
@@ -140,8 +144,8 @@
    "count": 6,
    "examples": [
     "The latest from the Board of Peace, Trump's group to oversee ceasefire in Gaza - NPR",
-    "Miss Justice Wins a Thriller in the Man o' War - BloodHorse",
-    "Iranian woman blogger sentenced to death over missile strike photo - France 24"
+    "Iranian woman blogger sentenced to death over missile strike photo - France 24",
+    "Merz urges Ukraine not to expand war after Libya, Baltic Sea strikes - Macau Business"
    ]
   },
   "today": [
@@ -6807,12 +6811,14 @@
    "bias": "",
    "killzone": "",
    "valid_until": "2026-11-30T14:30:00-05:00",
-   "status": "open",
+   "status": "loss",
    "fill_time": "2026-11-30T14:30:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
+   "exit_time": "2026-11-30T18:35:00-05:00",
+   "exit_price": 3624.91,
+   "r": -0.182,
+   "notes": [
+    "legs: TP2 early"
+   ],
    "strategy": "rsi2",
    "entry_type": "market",
    "hold_until": "2026-11-30T18:30:00-05:00",
@@ -6830,7 +6836,10 @@
      "tp": 3669.37,
      "r_mult": 1.0,
      "lots": 0.01,
-     "status": "open"
+     "status": "early",
+     "exit_price": 3624.91,
+     "exit_time": "2026-11-30T18:35:00-05:00",
+     "r": -0.183
     }
    ],
    "news": {
@@ -6843,7 +6852,8 @@
      "forecast": "0.3%",
      "previous": "0.4%"
     }
-   }
+   },
+   "pnl_gbp": -5.32
   },
   {
    "id": "XAUUSD-rsi2-20261130-1125-BUY",
