@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T12:00:20.277470-05:00",
+ "updated": "2026-11-30T12:05:20.244162-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3630.92,
-   "feed": "real-time gold (PAXG, matched to spot +8.10)",
-   "time": "2026-11-30T11:55:00-05:00"
+   "price": 3632.61,
+   "feed": "real-time gold (PAXG, matched to spot +7.75)",
+   "time": "2026-11-30T12:00:00-05:00"
   }
  },
  "stats": {
@@ -135,9 +135,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Taiwan Needs to Build Its Drone Arsenal Before a War Starts - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
-    "Israeli strikes hit southern Lebanon as drones fly over Beirut in latest breach of ceasefire: Lebanese media - Arab News",
-    "The Next Russian Escalation: Retaliation Beyond Ukraine - www.lvivherald.com"
+    "Tony Blair mocked over 'space war with Russia' warning - The National Scot",
+    "Dana Awartani\u2019s Mosaics Recreate Middle Eastern Heritage Sites Lost to War - Artsy",
+    "3 More Zimbabweans Convicted Over Russia War Travel Bid - Stop Russian Recruiters"
    ]
   },
   "today": [
