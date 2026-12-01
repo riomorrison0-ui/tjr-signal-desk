@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T07:40:20.266790-05:00",
+ "updated": "2026-12-01T07:45:20.238295-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3668.45,
-   "feed": "real-time gold (PAXG, matched to spot +4.73)",
-   "time": "2026-12-01T07:35:00-05:00"
+   "price": 3664.24,
+   "feed": "real-time gold (PAXG, matched to spot +3.50)",
+   "time": "2026-12-01T07:40:00-05:00"
   }
  },
  "stats": {
@@ -143,9 +143,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "UN Finds Israeli War Crimes in Lebanon, Cites Deliberate Killing of Paramedics - Palestine Chronicle",
-    "Burnham warned he must address nation over need to prepare for war - Trending Now Infrastructure",
-    "Israeli settlers attack West Bank churches, monastery in \u2018religious war\u2019 - The Arab Weekly"
+    "NHS joins MoD in war games to prepare for potential mass casualties - The Independent",
+    "NeuBird puts an AI \u2018incident commander\u2019 in the production war room - Techzine Global",
+    "HBO pre-buys Paprika Studios Cold War thriller Kill the Pope - Broadband TV News"
    ]
   },
   "today": [
