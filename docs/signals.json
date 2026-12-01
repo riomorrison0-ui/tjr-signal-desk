@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T09:00:20.244537-05:00",
+ "updated": "2026-12-01T09:05:20.241490-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3643.9,
-   "feed": "real-time gold (PAXG, matched to spot +4.40)",
-   "time": "2026-12-01T08:55:00-05:00"
+   "price": 3638.95,
+   "feed": "real-time gold (PAXG, matched to spot +3.46)",
+   "time": "2026-12-01T09:00:00-05:00"
   }
  },
  "stats": {
@@ -143,9 +143,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Italy to weigh tougher sanctions on Israeli occupiers after West Bank church attacks: Foreign minister - Anadolu Ajans\u0131",
-    "4 Palestinians killed in fresh Israeli attacks in Gaza amid ceasefire violations - Anadolu Ajans\u0131",
-    "NATO Delivers Every Pledged PAC-3 Missile to Ukraine\u2014Now Production Is the Bottleneck - UNITED24 Media"
+    "War memorial in Finedon is damaged following a road crash - BBC",
+    "The Gambia v Myanmar : Advancing International Legal Recognition of Mental Harm in War and Genocide - Just Security",
+    "Putin increases defence budget by a third and ramps up missile production - The Telegraph"
    ]
   },
   "today": [
