@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T01:25:20.257035-05:00",
+ "updated": "2026-12-01T01:30:20.226959-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3634.39,
-   "feed": "real-time gold (PAXG, matched to spot +7.08)",
-   "time": "2026-12-01T01:20:00-05:00"
+   "price": 3637.11,
+   "feed": "real-time gold (PAXG, matched to spot +7.06)",
+   "time": "2026-12-01T01:25:00-05:00"
   }
  },
  "stats": {
@@ -143,9 +143,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Shafaq News..Saudi-led coalition reports Riyadh-bound missile interceptions - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
-    "\u2018I Have More Power\u2019 \u2013 Hiromi Wajima Welcomes Kicking War With Mohammad Siasarani At ONE SAMURAI 6 - ONE Championship",
-    "Irish companies urged to access EIB\u2019s \u20ac6bn war chest for defence and security projects - The Irish Times"
+    "Iran's Baqaei slams US Treasury Secretary\u2019s sanctions campaign as 'shameful' - Middle East Eye",
+    "Waiting for the next accident? Russia\u2019s hybrid war outpaces Brussels - EU Perspectives",
+    "Saudi Arabia Has \u2018No Cap\u2019 On War Spending, But Water Jumps 900% - https://houseofsaud.com/"
    ]
   },
   "today": [
