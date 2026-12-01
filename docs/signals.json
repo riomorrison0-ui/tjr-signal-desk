@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T02:40:20.209289-05:00",
+ "updated": "2026-12-01T02:45:20.258141-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3647.41,
-   "feed": "real-time gold (PAXG, matched to spot +6.41)",
-   "time": "2026-12-01T02:35:00-05:00"
+   "price": 3647.57,
+   "feed": "real-time gold (PAXG, matched to spot +7.45)",
+   "time": "2026-12-01T02:40:00-05:00"
   }
  },
  "stats": {
@@ -143,9 +143,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "An enemy missile fell in an open area in Poltava district - Mezha.net",
-    "Russia suffers record 68,104 personnel casualties in Ukraine war in November \u2013 General Staff - Ukrinform",
-    "How Israel is helping Hamas rebuild ahead of the next war - Ynetnews"
+    "Daily Update: Russia Loses 2,031 Troops, 60 Artillery Systems in One Day - UNITED24 Media",
+    "Under US sanctions, the International Criminal Court holds its annual meeting - Tomorrow's Affairs",
+    "Israeli strikes hit southern Lebanon as drones fly over Beirut in latest breach of ceasefire: Lebanese media - \u30a2\u30e9\u30d6\u30cb\u30e5\u30fc\u30b9"
    ]
   },
   "today": [
