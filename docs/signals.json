@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T05:00:20.245162-05:00",
+ "updated": "2026-12-01T05:05:20.254467-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3648.12,
-   "feed": "real-time gold (PAXG, matched to spot +6.77)",
-   "time": "2026-12-01T04:55:00-05:00"
+   "price": 3650.02,
+   "feed": "real-time gold (PAXG, matched to spot +8.72)",
+   "time": "2026-12-01T05:00:00-05:00"
   }
  },
  "stats": {
@@ -143,9 +143,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Iran reportedly calls Bessent\u2019s economic-war remarks an \u2018admission of moral bankruptcy\u2019 - Digg",
-    "UK defence spending exceeded cold war peak as it rose to \u00a370.5bn in 2025, thinktank says - The Guardian",
-    "Ukraine hit by drones as Zelensky warns of possible ballistic missile attack - Wisbech Standard"
+    "Endoscopy Training Curriculum and AI Assistance for Gauging EAC Invasion Depth - Gastroenterology & Endoscopy News",
+    "Saudi-led coalition says Yemen war could end if Houthis negotiate - IDNFinancials",
+    "Explosions heard in Kyiv after Zelensky warns of Russian missile strikes - RTL Today"
    ]
   },
   "today": [
