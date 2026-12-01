@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T16:35:20.467599-05:00",
+ "updated": "2026-12-01T16:40:20.477051-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3605.57,
-   "feed": "real-time gold (PAXG, matched to spot +4.04)",
-   "time": "2026-12-01T16:30:00-05:00"
+   "price": 3605.81,
+   "feed": "real-time gold (PAXG, matched to spot +3.20)",
+   "time": "2026-12-01T16:35:00-05:00"
   }
  },
  "stats": {
@@ -151,9 +151,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions - Al Jazeera",
-    "Man o' War Winner Miss Justice Entered in Arqana Sale - BloodHorse",
-    "Estonia shuts Russia border over Ukraine war, alleged sabotage - France 24"
+    "Arrest warrants sought for Donald Trump and Marco Rubio for war on ICC - The National Scot",
+    "Michael Caine, Korean War Veteran and Two-Time Oscar Winner, Dies at 93 After Decades of War Films - Military.com",
+    "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions - Al Jazeera"
    ]
   },
   "today": [
