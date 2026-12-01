@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T00:35:20.236478-05:00",
+ "updated": "2026-12-01T00:40:20.243340-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3637.86,
-   "feed": "real-time gold (PAXG, matched to spot +2.42)",
-   "time": "2026-12-01T00:30:00-05:00"
+   "price": 3630.15,
+   "feed": "real-time gold (PAXG, matched to spot +1.86)",
+   "time": "2026-12-01T00:35:00-05:00"
   }
  },
  "stats": {
@@ -143,9 +143,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "This year there are fewer battles in the \u2018war on Christmas\u2019 - Baptist News Global",
     "Irish companies urged to access EIB\u2019s \u20ac6bn war chest for defence and security projects - The Irish Times",
-    "Russia proposes local ceasefire to repair power line to nuclear plant in Ukraine - South China Morning Post",
-    "Former Syrian general arrested for ties to 2013 chemical attack - Al Jazeera"
+    "Russia proposes local ceasefire to repair power line to nuclear plant in Ukraine - South China Morning Post"
    ]
   },
   "today": [
