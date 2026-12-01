@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T07:10:20.229358-05:00",
+ "updated": "2026-12-01T07:15:20.250063-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3662.34,
-   "feed": "real-time gold (PAXG, matched to spot +6.31)",
-   "time": "2026-12-01T07:05:00-05:00"
+   "price": 3665.18,
+   "feed": "real-time gold (PAXG, matched to spot +5.16)",
+   "time": "2026-12-01T07:10:00-05:00"
   }
  },
  "stats": {
@@ -141,11 +141,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "The War On Drugs To Headline Bristol Sounds 2027 On 26 June With Pillow Queens - All Music Magazine UK",
-    "Russia proposes local ceasefire to repair power line at Zaporizhzhia nuclear plant - \u0633\u0627\u0646\u0627",
-    "Resuming war with Iran must not be a vehicle to save Netanyahu - Arab News"
+    "'Like a cold war spy movie': Ivor Bennett at Estonia's closed border with Russia - Sky News",
+    "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says - Reuters",
+    "Early report - Warhammer 40,000: Dawn of War IV on Linux - GamingOnLinux"
    ]
   },
   "today": [
