@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T13:40:20.493416-05:00",
+ "updated": "2026-12-01T13:45:20.442589-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3605.13,
-   "feed": "real-time gold (PAXG, matched to spot +4.81)",
-   "time": "2026-12-01T13:35:00-05:00"
+   "price": 3606.62,
+   "feed": "real-time gold (PAXG, matched to spot +2.73)",
+   "time": "2026-12-01T13:40:00-05:00"
   }
  },
  "stats": {
@@ -147,9 +147,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Sudan\u2019s poisoned war - EU Reporter",
-    "Out of Your League, Someone Else\u2019s War named Content London Pitch Competition winners - C21media",
-    "Sumud Flotilla launches campaing to defend ICC from US sanctions - The New Arab"
+    "Thousands of civilians in DR Congo flee homes amid escalation of fighting in east - Anadolu Ajans\u0131",
+    "Israel\u2019s Bezeq reveals Saudi telecom ties amid Iran war - Al-Monitor",
+    "Trump says Turkey agreed to 'get rid of' Russian missile defense systems - TVP World"
    ]
   },
   "today": [
