@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T16:20:20.446634-05:00",
+ "updated": "2026-12-01T16:25:20.473218-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3607.12,
-   "feed": "real-time gold (PAXG, matched to spot +4.82)",
-   "time": "2026-12-01T16:15:00-05:00"
+   "price": 3604.14,
+   "feed": "real-time gold (PAXG, matched to spot +3.09)",
+   "time": "2026-12-01T16:20:00-05:00"
   }
  },
  "stats": {
@@ -149,11 +149,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Sir Michael Caine, British film icon and Korean War veteran, dies at 93 - Military Times",
-    "U.S. Stealthy Anti-Ship Missile Program Delivers 500th LRASM - Naval News",
-    "U.N. cites \u2018reasonable grounds to believe\u2019 Israel committed war crimes in Lebanon - The Washington Post"
+    "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions - Al Jazeera",
+    "Man o' War Winner Miss Justice Entered in Arqana Sale - BloodHorse",
+    "Estonia shuts Russia border over Ukraine war, alleged sabotage - France 24"
    ]
   },
   "today": [
