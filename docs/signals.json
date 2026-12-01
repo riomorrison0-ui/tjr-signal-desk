@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T07:25:20.253517-05:00",
+ "updated": "2026-12-01T07:30:20.285458-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3663.69,
-   "feed": "real-time gold (PAXG, matched to spot +3.89)",
-   "time": "2026-12-01T07:20:00-05:00"
+   "price": 3666.57,
+   "feed": "real-time gold (PAXG, matched to spot +5.29)",
+   "time": "2026-12-01T07:25:00-05:00"
   }
  },
  "stats": {
@@ -141,11 +141,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "'Like a cold war spy movie': Ivor Bennett at Estonia's closed border with Russia - Sky News",
-    "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says - Reuters",
-    "Early report - Warhammer 40,000: Dawn of War IV on Linux - GamingOnLinux"
+    "UN Finds Israeli War Crimes in Lebanon, Cites Deliberate Killing of Paramedics - Palestine Chronicle",
+    "Burnham warned he must address nation over need to prepare for war - Trending Now Infrastructure",
+    "Israeli settlers attack West Bank churches, monastery in \u2018religious war\u2019 - The Arab Weekly"
    ]
   },
   "today": [
