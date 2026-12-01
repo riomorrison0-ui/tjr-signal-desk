@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T17:35:20.453935-05:00",
+ "updated": "2026-12-01T17:40:20.455973-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3606.15,
-   "feed": "real-time gold (PAXG, matched to spot +4.01)",
-   "time": "2026-12-01T17:30:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +6.55)",
+   "time": "2026-12-01T17:35:00-05:00"
   }
  },
  "stats": {
@@ -148,12 +148,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
+    "U.N. cites \u2018reasonable grounds to believe\u2019 Israel committed war crimes in Lebanon - The Washington Post",
     "AML and Sanctions Compliance Jordan: A Budget and Operating Plan for Founders - Global Advisory Experts",
-    "Saudi-led coalition says it destroyed 2 ballistic missile launchers in Yemen - Anadolu Ajans\u0131",
-    "Call for Submissions: Deterrence in the Pacific - Modern War Institute -"
+    "Saudi-led coalition says it destroyed 2 ballistic missile launchers in Yemen - Anadolu Ajans\u0131"
    ]
   },
   "today": [
