@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T09:45:20.250897-05:00",
+ "updated": "2026-12-01T09:50:20.275795-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3636.01,
-   "feed": "real-time gold (PAXG, matched to spot +5.30)",
-   "time": "2026-12-01T09:40:00-05:00"
+   "price": 3643.57,
+   "feed": "real-time gold (PAXG, matched to spot +2.28)",
+   "time": "2026-12-01T09:45:00-05:00"
   }
  },
  "stats": {
@@ -143,9 +143,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Markel launches AI-powered marine war underwriting tool - Global Reinsurance",
-    "Russia launches massive missile attack on Ukraine, killing five and hitting key bridge - DW.com",
-    "US group urges ICC to seek Trump and Rubio arrest warrants over Israel's crimes and court sanctions - Middle East Eye"
+    "Israel committed war crimes in Lebanon, UN claims - The Telegraph",
+    "UN Report Accuses Israel and Hezbollah of War Crimes - The Media Line",
+    "Israel 'committed war crimes' in Lebanon, UN report suggests - Sky News"
    ]
   },
   "today": [
