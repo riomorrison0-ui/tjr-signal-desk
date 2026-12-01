@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T05:30:20.234263-05:00",
+ "updated": "2026-12-01T05:35:20.233393-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3654.4,
-   "feed": "real-time gold (PAXG, matched to spot +5.97)",
-   "time": "2026-12-01T05:25:00-05:00"
+   "price": 3654.59,
+   "feed": "real-time gold (PAXG, matched to spot +4.22)",
+   "time": "2026-12-01T05:30:00-05:00"
   }
  },
  "stats": {
@@ -141,11 +141,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Looming LNG glut offers war-scarred buyers a bargain they cannot resist - The Arab Weekly",
-    "Russia fires drones at Ukraine as Zelensky warns of possible ballistic missile attack - Naharnet",
-    "Has the US-Iran war increased grocery prices in the UK? - Economics Observatory"
+    "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says - BreakingNews.ie",
+    "UN says Israel may have committed war crimes in Lebanon since March, and Hezbollah may have, too - The Times of Israel",
+    "Middle East war: More commercial vessels get hit by missiles - https://www.engine.online/"
    ]
   },
   "today": [
