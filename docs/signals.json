@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T03:10:20.216706-05:00",
+ "updated": "2026-12-01T03:15:20.215876-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3642.77,
-   "feed": "real-time gold (PAXG, matched to spot +6.64)",
-   "time": "2026-12-01T03:05:00-05:00"
+   "price": 3643.93,
+   "feed": "real-time gold (PAXG, matched to spot +4.98)",
+   "time": "2026-12-01T03:10:00-05:00"
   }
  },
  "stats": {
@@ -141,11 +141,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Daily Update: Russia Loses 2,031 Troops, 60 Artillery Systems in One Day - UNITED24 Media",
-    "Under US sanctions, the International Criminal Court holds its annual meeting - Tomorrow's Affairs",
-    "Merz says Berlin told Ukraine not to widen war to Baltic, Mediterranean - Yeni Safak English"
+    "Brendan Fraser\u2019s Saving Private Ryan Rival World War 2 Movie Officially Lands on Netflix - IMDb",
+    "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty - WSJ",
+    "Daily Update: Russia Loses 2,031 Troops, 60 Artillery Systems in One Day - UNITED24 Media"
    ]
   },
   "today": [
