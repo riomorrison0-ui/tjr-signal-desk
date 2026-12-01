@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T11:50:20.248125-05:00",
+ "updated": "2026-12-01T11:54:54.865653-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3607.22,
-   "feed": "real-time gold (PAXG, matched to spot +1.66)",
-   "time": "2026-12-01T11:45:00-05:00"
+   "price": 3608.51,
+   "feed": "real-time gold (PAXG, matched to spot +6.78)",
+   "time": "2026-12-01T11:50:00-05:00"
   }
  },
  "stats": {
@@ -144,9 +144,13 @@
    }
   ],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 6,
+   "examples": [
+    "UK ambassador\u2019s Kyiv residence hit in Russian missile attack - Hounslow Herald",
+    "UK Treasury Responds as Bank Sepah International Plc Enters Administration Following Sanctions - FF News",
+    "Germany warns of high risks in extending Ukraine war to Baltic Sea - Anadolu Ajans\u0131"
+   ]
   },
   "today": [
    {
