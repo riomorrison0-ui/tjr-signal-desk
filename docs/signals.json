@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-01T16:00:20.454883-05:00",
+ "updated": "2026-12-01T16:05:20.486889-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3610.87,
-   "feed": "real-time gold (PAXG, matched to spot +5.27)",
-   "time": "2026-12-01T15:55:00-05:00"
+   "price": 3612.05,
+   "feed": "real-time gold (PAXG, matched to spot +4.66)",
+   "time": "2026-12-01T16:00:00-05:00"
   }
  },
  "stats": {
-  "trades": 24,
+  "trades": 25,
   "wins": 16,
-  "win_rate": 66.7,
-  "total_r": 2.89,
-  "avg_r": 0.121,
-  "balance": 2094.0,
+  "win_rate": 64.0,
+  "total_r": 2.86,
+  "avg_r": 0.114,
+  "balance": 2093.09,
   "start_balance": 2000.0,
   "curve": [
    {
@@ -112,6 +112,10 @@
    {
     "t": "2026-12-01T10:05:00-05:00",
     "balance": 2094.0
+   },
+   {
+    "t": "2026-12-01T16:05:00-05:00",
+    "balance": 2093.09
    }
   ]
  },
@@ -147,9 +151,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Gas prices fall below $3.50 for the first time since early days of Iran war - NBC News",
-    "Russia, Pakistan call for diplomacy to resolve regional disputes, adherence to ceasefire in Gaza - Anadolu Ajans\u0131",
-    "Saudi-led coalition says it intercepted Houthi ballistic missile headed toward southwestern kingdom - Anadolu Ajans\u0131"
+    "Sir Michael Caine, British film icon and Korean War veteran, dies at 93 - Military Times",
+    "U.S. Stealthy Anti-Ship Missile Program Delivers 500th LRASM - Naval News",
+    "U.N. cites \u2018reasonable grounds to believe\u2019 Israel committed war crimes in Lebanon - The Washington Post"
    ]
   },
   "today": [
@@ -6879,12 +6883,14 @@
    "bias": "",
    "killzone": "",
    "valid_until": "2026-12-01T14:30:00-05:00",
-   "status": "open",
+   "status": "loss",
    "fill_time": "2026-12-01T14:30:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
+   "exit_time": "2026-12-01T16:05:00-05:00",
+   "exit_price": 3612.05,
+   "r": -0.032,
+   "notes": [
+    "legs: TP2 early"
+   ],
    "strategy": "rsi2",
    "entry_type": "market",
    "hold_until": "2026-12-01T16:00:00-05:00",
@@ -6902,7 +6908,10 @@
      "tp": 3575.12,
      "r_mult": 1.0,
      "lots": 0.01,
-     "status": "open"
+     "status": "early",
+     "exit_price": 3612.05,
+     "exit_time": "2026-12-01T16:05:00-05:00",
+     "r": -0.033
     }
    ],
    "news": {
@@ -6915,7 +6924,8 @@
      "forecast": "0.3%",
      "previous": "0.4%"
     }
-   }
+   },
+   "pnl_gbp": -0.91
   },
   {
    "id": "XAUUSD-rsi2-20261201-0825-BUY",
