@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T04:45:20.234119-05:00",
+ "updated": "2026-12-01T04:50:20.230774-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3655.08,
-   "feed": "real-time gold (PAXG, matched to spot +5.28)",
-   "time": "2026-12-01T04:40:00-05:00"
+   "price": 3651.93,
+   "feed": "real-time gold (PAXG, matched to spot +3.94)",
+   "time": "2026-12-01T04:45:00-05:00"
   }
  },
  "stats": {
@@ -143,9 +143,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Man accused of \u2018throwing missile on Peterborough football pitch\u2019 is named - Cambridge News",
-    "Lebanon: UN Human Rights report charges war crimes and crimes against humanity in Israel\u2019s conflict with Hezbollah - ohchr",
-    "Settlers torch church, declare \u2018religious war\u2019 in West Bank village - The Arab Weekly"
+    "Iran reportedly calls Bessent\u2019s economic-war remarks an \u2018admission of moral bankruptcy\u2019 - Digg",
+    "UK defence spending exceeded cold war peak as it rose to \u00a370.5bn in 2025, thinktank says - The Guardian",
+    "Ukraine hit by drones as Zelensky warns of possible ballistic missile attack - Wisbech Standard"
    ]
   },
   "today": [
