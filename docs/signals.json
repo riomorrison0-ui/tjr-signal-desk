@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T02:25:20.244999-05:00",
+ "updated": "2026-12-01T02:30:20.245389-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3639.18,
-   "feed": "real-time gold (PAXG, matched to spot +5.62)",
-   "time": "2026-12-01T02:20:00-05:00"
+   "price": 3637.99,
+   "feed": "real-time gold (PAXG, matched to spot +4.37)",
+   "time": "2026-12-01T02:25:00-05:00"
   }
  },
  "stats": {
@@ -143,9 +143,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Putin's war machine gets record budget as pensions, healthcare face cuts - TVP World",
-    "Estonia closes border with Russia, alleging sabotage amid Ukraine war - Al Jazeera",
-    "UPDATES: US War on Iran, Day 278 \u2014 Amid Sanctions, Iran\u2019s Bank Sepah Collapses In UK - EA WorldView"
+    "An enemy missile fell in an open area in Poltava district - Mezha.net",
+    "Russia suffers record 68,104 personnel casualties in Ukraine war in November \u2013 General Staff - Ukrinform",
+    "How Israel is helping Hamas rebuild ahead of the next war - Ynetnews"
    ]
   },
   "today": [
