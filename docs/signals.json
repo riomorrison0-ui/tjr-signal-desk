@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T21:00:20.241712-05:00",
+ "updated": "2026-11-30T21:05:20.232292-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3591.56,
-   "feed": "real-time gold (PAXG, matched to spot +5.68)",
-   "time": "2026-11-30T20:55:00-05:00"
+   "price": 3593.95,
+   "feed": "real-time gold (PAXG, matched to spot +8.67)",
+   "time": "2026-11-30T21:00:00-05:00"
   }
  },
  "stats": {
@@ -143,7 +143,7 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine war briefing: Russia seizing displaced Ukrainians\u2019 homes in \u2018mass confiscation\u2019, UN warns - The Guardian",
+    "Ukraine war briefing: Russia seizing displaced Ukrainians\u2019 homes in \u2018mass confiscation\u2019, UN warns - AOL.co.uk",
     "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post",
     "Warhammer 40,000: Dawn of War IV - Analog Stick Gaming"
    ]
