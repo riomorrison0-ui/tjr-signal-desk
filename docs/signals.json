@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T14:15:20.446442-05:00",
+ "updated": "2026-12-01T14:20:20.462651-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3609.22,
-   "feed": "real-time gold (PAXG, matched to spot +2.53)",
-   "time": "2026-12-01T14:10:00-05:00"
+   "price": 3611.22,
+   "feed": "real-time gold (PAXG, matched to spot +4.33)",
+   "time": "2026-12-01T14:15:00-05:00"
   }
  },
  "stats": {
@@ -147,9 +147,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "UN probe accuses Israel of possible war crimes in Lebanon - Morning Star | The People\u2019s Daily",
-    "Thousands of civilians in DR Congo flee homes amid escalation of fighting in east - Anadolu Ajans\u0131",
-    "UAE eyes $800M Indian missile deal as it diversifies supply: What to know - Al-Monitor"
+    "Barracks Task Force Visits Alaskan Installation - U.S. Department of War (.gov)",
+    "Arrest warrants sought for Donald Trump and Marco Rubio for war on ICC - The National Scot",
+    "Trinity ending explained: Do they prevent World War III? - Radio Times"
    ]
   },
   "today": [
