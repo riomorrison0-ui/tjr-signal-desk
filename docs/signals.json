@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T09:30:20.278563-05:00",
+ "updated": "2026-12-01T09:35:20.232554-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3637.17,
-   "feed": "real-time gold (PAXG, matched to spot +4.96)",
-   "time": "2026-12-01T09:25:00-05:00"
+   "price": 3629.9,
+   "feed": "real-time gold (PAXG, matched to spot +2.19)",
+   "time": "2026-12-01T09:30:00-05:00"
   }
  },
  "stats": {
@@ -141,11 +141,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
     "Markel launches AI-powered marine war underwriting tool - Global Reinsurance",
     "Russia launches massive missile attack on Ukraine, killing five and hitting key bridge - DW.com",
-    "55 years of John Lennon classic 'Happy Xmas (War Is Over)' - Far Out Magazine"
+    "US group urges ICC to seek Trump and Rubio arrest warrants over Israel's crimes and court sanctions - Middle East Eye"
    ]
   },
   "today": [
