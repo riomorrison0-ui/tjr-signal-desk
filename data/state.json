@@ -1387,10 +1387,63 @@
     }
    },
    "pnl_gbp": -5.32
+  },
+  "XAUUSD-rsi2-20261201-0825-BUY": {
+   "id": "XAUUSD-rsi2-20261201-0825-BUY",
+   "instrument": "XAUUSD",
+   "side": "BUY",
+   "level_name": "rsi2",
+   "level": 3652.84,
+   "sweep_time": "2026-12-01T08:30:00-05:00",
+   "confirm_time": "2026-12-01T08:30:00-05:00",
+   "entry": 3652.84,
+   "stop": 3621.9,
+   "target": 3683.78,
+   "rr": 1.0,
+   "bias": "",
+   "killzone": "",
+   "valid_until": "2026-12-01T08:30:00-05:00",
+   "status": "open",
+   "fill_time": "2026-12-01T08:30:00-05:00",
+   "exit_time": null,
+   "exit_price": null,
+   "r": null,
+   "notes": [],
+   "strategy": "rsi2",
+   "entry_type": "market",
+   "hold_until": "2026-12-11T08:30:00-05:00",
+   "why": "Sharp dip (RSI(2) 16) against the 30min trend: fade it back to the 5-bar average",
+   "sent_at": "2026-12-01T08:30:20.246332-05:00",
+   "initial_status": "open",
+   "feed": "real-time gold (PAXG, matched to spot +2.68)",
+   "gbpusd": 1.3076,
+   "account_gbp": 2109.6,
+   "lots": 0.01,
+   "risk_pct": 2.0,
+   "legs": [
+    {
+     "n": 2,
+     "tp": 3683.78,
+     "r_mult": 1.0,
+     "lots": 0.01,
+     "status": "open"
+    }
+   ],
+   "news": {
+    "risk": "high",
+    "next": {
+     "title": "Average Hourly Earnings m/m",
+     "country": "USD",
+     "impact": "High",
+     "time": "2026-12-04T13:30:00+00:00",
+     "forecast": "0.3%",
+     "previous": "0.4%"
+    }
+   }
   }
  },
  "created": "2026-11-06T14:07:44.404822+00:00",
- "updated": "2026-12-01T08:25:20.237289-05:00",
+ "updated": "2026-12-01T08:30:20.246332-05:00",
  "tg_chat": "-5265949283",
  "tg_hello": "2026-11-06T09:11:55.080480-05:00",
  "tg_offset": 620043535,
