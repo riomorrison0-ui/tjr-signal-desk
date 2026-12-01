@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:40:20.455973-05:00",
+ "updated": "2026-12-01T17:42:00.899632-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
@@ -148,13 +148,9 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
-   "examples": [
-    "U.N. cites \u2018reasonable grounds to believe\u2019 Israel committed war crimes in Lebanon - The Washington Post",
-    "AML and Sanctions Compliance Jordan: A Budget and Operating Plan for Founders - Global Advisory Experts",
-    "Saudi-led coalition says it destroyed 2 ballistic missile launchers in Yemen - Anadolu Ajans\u0131"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
@@ -231,14 +227,14 @@
    }
   ],
   "ok_calendar": true,
-  "ok_headlines": true
+  "ok_headlines": false
  },
  "account": {
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 52.09,
-  "gbpusd": 1.30213
+  "stop_cap_usd": 52.07,
+  "gbpusd": 1.30171
  },
  "backtest": {
   "portfolio": {
