@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T22:15:20.232334-05:00",
+ "updated": "2026-11-30T22:20:20.256334-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3617.05,
-   "feed": "real-time gold (PAXG, matched to spot +5.04)",
-   "time": "2026-11-30T22:10:00-05:00"
+   "price": 3615.39,
+   "feed": "real-time gold (PAXG, matched to spot +5.65)",
+   "time": "2026-11-30T22:15:00-05:00"
   }
  },
  "stats": {
@@ -140,12 +140,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 6,
    "examples": [
+    "IP26129 | Why the Cold War Playbook Cannot Answer the AI Security Challenge - S. Rajaratnam School of International Studies (RSIS)",
     "US sanctions bar Iranian students from key exams even abroad - Iran International",
-    "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post",
-    "T\u00fcrkiye seeks breakthrough with US on CAATSA sanctions and F-35 programme - TRT World"
+    "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post"
    ]
   },
   "today": [
