@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T13:55:20.458379-05:00",
+ "updated": "2026-12-01T14:00:20.466796-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3605.95,
-   "feed": "real-time gold (PAXG, matched to spot +1.46)",
-   "time": "2026-12-01T13:50:00-05:00"
+   "price": 3609.28,
+   "feed": "real-time gold (PAXG, matched to spot +4.15)",
+   "time": "2026-12-01T13:55:00-05:00"
   }
  },
  "stats": {
@@ -147,9 +147,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "UN probe accuses Israel of possible war crimes in Lebanon - Morning Star | The People\u2019s Daily",
     "Thousands of civilians in DR Congo flee homes amid escalation of fighting in east - Anadolu Ajans\u0131",
-    "Israel\u2019s Bezeq reveals Saudi telecom ties amid Iran war - Al-Monitor",
-    "Trump says Turkey agreed to 'get rid of' Russian missile defense systems - TVP World"
+    "UAE eyes $800M Indian missile deal as it diversifies supply: What to know - Al-Monitor"
    ]
   },
   "today": [
