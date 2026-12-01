@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T06:40:20.229815-05:00",
+ "updated": "2026-12-01T06:45:20.225271-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3668.62,
-   "feed": "real-time gold (PAXG, matched to spot +5.26)",
-   "time": "2026-12-01T06:35:00-05:00"
+   "price": 3668.24,
+   "feed": "real-time gold (PAXG, matched to spot +5.19)",
+   "time": "2026-12-01T06:40:00-05:00"
   }
  },
  "stats": {
@@ -140,12 +140,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "UN Slams Likely Israeli 'War Crimes' In Lebanon - Barron's",
-    "Israel Committed War Crimes In Lebanon - UN Investigation - - TVC News",
-    "The War On Drugs return for major summertime headline show at Bristol Sounds 2027 - Official Charts"
+    "'Noise, smells and bleeding casualties': how the Iran war is reshaping the IDF's search and rescue forces - Ynetnews",
+    "Anxious Israelis Watch for Which Comes First: New Government or Renewed War - The New York Times",
+    "Russia Launches Ballistic Missile And Drone Attack On Kyiv And Other Cities - Radio Free Europe/Radio Liberty"
    ]
   },
   "today": [
