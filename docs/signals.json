@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T15:00:20.470676-05:00",
+ "updated": "2026-12-01T15:05:20.502736-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3617.38,
-   "feed": "real-time gold (PAXG, matched to spot +5.34)",
-   "time": "2026-12-01T14:55:00-05:00"
+   "price": 3618.03,
+   "feed": "real-time gold (PAXG, matched to spot +5.02)",
+   "time": "2026-12-01T15:00:00-05:00"
   }
  },
  "stats": {
@@ -144,11 +144,11 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 3,
    "examples": [
     "Houthis Extend Ceasefire Olive Branch to Riyadh - Energy Intelligence",
-    "Barracks Task Force Visits Alaskan Installation - U.S. Department of War (.gov)",
+    "Sudan\u2019s Drone War Harms Civilians - Africa Defense Forum",
     "Arrest warrants sought for Donald Trump and Marco Rubio for war on ICC - The National Scot"
    ]
   },
