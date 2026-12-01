@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T09:15:20.225416-05:00",
+ "updated": "2026-12-01T09:20:20.243848-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3637.41,
-   "feed": "real-time gold (PAXG, matched to spot +2.11)",
-   "time": "2026-12-01T09:10:00-05:00"
+   "price": 3642.42,
+   "feed": "real-time gold (PAXG, matched to spot +2.41)",
+   "time": "2026-12-01T09:15:00-05:00"
   }
  },
  "stats": {
@@ -143,9 +143,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "War memorial in Finedon is damaged following a road crash - BBC",
-    "The Gambia v Myanmar : Advancing International Legal Recognition of Mental Harm in War and Genocide - Just Security",
-    "Putin increases defence budget by a third and ramps up missile production - The Telegraph"
+    "Markel launches AI-powered marine war underwriting tool - Global Reinsurance",
+    "Russia launches massive missile attack on Ukraine, killing five and hitting key bridge - DW.com",
+    "55 years of John Lennon classic 'Happy Xmas (War Is Over)' - Far Out Magazine"
    ]
   },
   "today": [
