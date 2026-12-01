@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T19:55:20.264771-05:00",
+ "updated": "2026-11-30T20:00:20.237044-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3611.36,
-   "feed": "real-time gold (PAXG, matched to spot +6.64)",
-   "time": "2026-11-30T19:50:00-05:00"
+   "price": 3618.23,
+   "feed": "real-time gold (PAXG, matched to spot +13.34)",
+   "time": "2026-11-30T19:55:00-05:00"
   }
  },
  "stats": {
@@ -143,9 +143,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post",
     "Belgium applies lessons from Ukraine war to its F-16 fighter jets \u2013 defense minister - Ukrinform",
-    "Readout of Secretary of War Pete Hegseth's meeting with Turkish Minister of National Defense Ya\u015far G\u00fcler - U.S. Department of War (.gov)",
-    "Karriere war vorprogrammiert - OneFootball"
+    "Readout of Secretary of War Pete Hegseth's meeting with Turkish Minister of National Defense Ya\u015far G\u00fcler - U.S. Department of War (.gov)"
    ]
   },
   "today": [
