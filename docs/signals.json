@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T17:20:20.458170-05:00",
+ "updated": "2026-12-01T17:25:20.479416-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3606.15,
-   "feed": "real-time gold (PAXG, matched to spot +4.04)",
-   "time": "2026-12-01T17:15:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +4.16)",
+   "time": "2026-12-01T17:20:00-05:00"
   }
  },
  "stats": {
@@ -151,9 +151,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "A guide to major U.S. sanctions imposed during Trump\u2019s second term - NBC News",
-    "General Atomics CCA Fires Missile from Internal Weapons Bay - Air & Space Forces Magazine",
-    "Arrest warrants sought for Donald Trump and Marco Rubio for war on ICC - The National Scot"
+    "AML and Sanctions Compliance Jordan: A Budget and Operating Plan for Founders - Global Advisory Experts",
+    "Saudi-led coalition says it destroyed 2 ballistic missile launchers in Yemen - Anadolu Ajans\u0131",
+    "Call for Submissions: Deterrence in the Pacific - Modern War Institute -"
    ]
   },
   "today": [
