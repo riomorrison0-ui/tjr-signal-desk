@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T12:55:20.473245-05:00",
+ "updated": "2026-12-01T13:00:20.495529-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3601.95,
-   "feed": "real-time gold (PAXG, matched to spot +3.09)",
-   "time": "2026-12-01T12:50:00-05:00"
+   "price": 3596.39,
+   "feed": "real-time gold (PAXG, matched to spot +1.22)",
+   "time": "2026-12-01T12:55:00-05:00"
   }
  },
  "stats": {
@@ -147,9 +147,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Defence Insider Live: Ready or not? Britain and the threat of war - Sky News",
-    "Russia\u2019s War on Ukraine | Generators and transformers donated to Ukraine - DG ECHO Daily Map | 01/12/2026 - ReliefWeb",
-    "Trump says Turkey has agreed to get rid of Russian missile defense systems, paving way for F-35 - The Times of Israel"
+    "Palestinians 'cannot celebrate a ceasefire while mourning their children,' envoy tells UN - Anadolu Ajans\u0131",
+    "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict - BBC",
+    "Diplomacy, but also war: Ghalibaf keeps his options open - Iran International"
    ]
   },
   "today": [
