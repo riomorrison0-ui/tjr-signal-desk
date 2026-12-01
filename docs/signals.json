@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T12:25:20.528874-05:00",
+ "updated": "2026-12-01T12:30:20.459278-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3600.68,
-   "feed": "real-time gold (PAXG, matched to spot +3.92)",
-   "time": "2026-12-01T12:20:00-05:00"
+   "price": 3606.73,
+   "feed": "real-time gold (PAXG, matched to spot +5.46)",
+   "time": "2026-12-01T12:25:00-05:00"
   }
  },
  "stats": {
@@ -145,11 +145,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Russia Now Loses 50,000 Troops a Month\u2014More Than the Soviet Union Lost in Its 10-Year Afghan War - UNITED24 Media",
-    "UK Treasury Responds as Bank Sepah International Plc Enters Administration Following Sanctions - FF News",
-    "UK ambassador\u2019s Kyiv residence hit in Russian missile attack - Hounslow Herald"
+    "Death toll from missile attack on Yemeni troops in Saudi Arabia rises to 31: military source - Xinhua",
+    "Russian missile incident in Poland poses a new challenge to NATO as allies mull how to respond - Los Angeles Times",
+    "Trump says he can end Iran war whenever he wants, but looking for long-term solution - The Times of Israel"
    ]
   },
   "today": [
