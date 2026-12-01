@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T13:25:20.452886-05:00",
+ "updated": "2026-12-01T13:30:20.453048-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3598.7,
-   "feed": "real-time gold (PAXG, matched to spot +3.06)",
-   "time": "2026-12-01T13:20:00-05:00"
+   "price": 3601.84,
+   "feed": "real-time gold (PAXG, matched to spot +1.62)",
+   "time": "2026-12-01T13:25:00-05:00"
   }
  },
  "stats": {
@@ -145,11 +145,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Sumud Flotilla launches campaing to defend ICC from US sanctions - The New Arab",
-    "After 36 years together, Kyiv couple's final journey ends in Russian strike - Reuters",
-    "CERT-FR Warns of GLPI Vulnerabilities Enabling XSS and Privilege Escalation as IT Teams Face Patch Pressure + Video - Howl.Link"
+    "Sudan\u2019s poisoned war - EU Reporter",
+    "Out of Your League, Someone Else\u2019s War named Content London Pitch Competition winners - C21media",
+    "Sumud Flotilla launches campaing to defend ICC from US sanctions - The New Arab"
    ]
   },
   "today": [
