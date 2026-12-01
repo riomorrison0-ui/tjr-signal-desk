@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T07:55:20.290305-05:00",
+ "updated": "2026-12-01T08:00:20.282116-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3666.86,
-   "feed": "real-time gold (PAXG, matched to spot +3.00)",
-   "time": "2026-12-01T07:50:00-05:00"
+   "price": 3667.12,
+   "feed": "real-time gold (PAXG, matched to spot +7.32)",
+   "time": "2026-12-01T07:55:00-05:00"
   }
  },
  "stats": {
@@ -143,9 +143,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "NHS joins MoD in war games to prepare for potential mass casualties - The Independent",
-    "NeuBird puts an AI \u2018incident commander\u2019 in the production war room - Techzine Global",
-    "HBO pre-buys Paprika Studios Cold War thriller Kill the Pope - Broadband TV News"
+    "\u201cAngels of Kharkiv Region\u201d: The Most Terrible Cost of War (VIDEO) - khpg.org",
+    "T\u00fcrkiye seeks breakthrough with US on CAATSA sanctions and F-35 programme - TRT Afrika",
+    "State-backed Gulf media company folds under pressure from Iran war - The Telegraph"
    ]
   },
   "today": [
