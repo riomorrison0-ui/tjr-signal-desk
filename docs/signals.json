@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T20:25:20.245536-05:00",
+ "updated": "2026-11-30T20:30:20.226597-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3607.92,
-   "feed": "real-time gold (PAXG, matched to spot +6.40)",
-   "time": "2026-11-30T20:20:00-05:00"
+   "price": 3594.51,
+   "feed": "real-time gold (PAXG, matched to spot +6.84)",
+   "time": "2026-11-30T20:25:00-05:00"
   }
  },
  "stats": {
@@ -143,9 +143,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Dawn of War IV's early unlock is live, so the battle for Kronus starts now - GamingTrend",
+    "Warhammer 40,000: Dawn of War IV - Analog Stick Gaming",
     "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post",
-    "Readout of Secretary of War Pete Hegseth's Meeting With Turkish Minister of National Defense Ya\u015far G\u00fcler - U.S. Department of War (.gov)"
+    "T\u00fcrkiye seeks removal of CAATSA sanctions, resolution of F-35 dispute in talks with US: Minister - Anadolu Ajans\u0131"
    ]
   },
   "today": [
