@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T22:00:20.236345-05:00",
+ "updated": "2026-11-30T22:05:20.231500-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3614.55,
-   "feed": "real-time gold (PAXG, matched to spot +5.63)",
-   "time": "2026-11-30T21:55:00-05:00"
+   "price": 3616.76,
+   "feed": "real-time gold (PAXG, matched to spot +6.56)",
+   "time": "2026-11-30T22:00:00-05:00"
   }
  },
  "stats": {
@@ -143,9 +143,9 @@
    "level": "elevated",
    "count": 4,
    "examples": [
-    "China calls for genuine, lasting Gaza ceasefire - chinadailyhk",
-    "Ukraine war briefing: Russia seizing displaced Ukrainians\u2019 homes in \u2018mass confiscation\u2019, UN warns - The Guardian",
-    "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post"
+    "US sanctions bar Iranian students from key exams even abroad - Iran International",
+    "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post",
+    "T\u00fcrkiye seeks breakthrough with US on CAATSA sanctions and F-35 programme - TRT World"
    ]
   },
   "today": [
