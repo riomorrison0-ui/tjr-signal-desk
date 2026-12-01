@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T23:05:20.239213-05:00",
+ "updated": "2026-11-30T23:10:20.260180-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3636.54,
-   "feed": "real-time gold (PAXG, matched to spot +5.29)",
-   "time": "2026-11-30T23:00:00-05:00"
+   "price": 3636.44,
+   "feed": "real-time gold (PAXG, matched to spot +4.55)",
+   "time": "2026-11-30T23:05:00-05:00"
   }
  },
  "stats": {
@@ -141,11 +141,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "India's Raymond locks in freight, fully hedges FX as Iran war lifts costs - Reuters",
-    "IP26129 | Why the Cold War Playbook Cannot Answer the AI Security Challenge - S. Rajaratnam School of International Studies (RSIS)",
-    "US sanctions bar Iranian students from key exams even abroad - Iran International"
+    "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000 - Al Jazeera",
+    "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post",
+    "Iran's top security official warns of wider war while Trump cautions Israel against new strikes - \u5df4\u58eb\u7684\u5831"
    ]
   },
   "today": [
