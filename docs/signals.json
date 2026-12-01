@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T11:00:20.258937-05:00",
+ "updated": "2026-12-01T11:05:20.313244-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3604.76,
-   "feed": "real-time gold (PAXG, matched to spot +2.65)",
-   "time": "2026-12-01T10:55:00-05:00"
+   "price": 3601.84,
+   "feed": "real-time gold (PAXG, matched to spot +5.26)",
+   "time": "2026-12-01T11:00:00-05:00"
   }
  },
  "stats": {
@@ -147,9 +147,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "General Atomics CCA Fires Missile from Internal Weapons Bay - Air & Space Forces Magazine",
-    "US chokes ICC with sanctions, testing resolve of its supporters: NYT - Howl.Link",
-    "North Korea Shows Su-25 With Storm Shadow-Like Missile\u2014an Upgrade Russia Hasn\u2019t Managed - UNITED24 Media"
+    "Gears of War fans are getting a huge dose of Xbox 360 nostalgia in today's free update - GAMINGbible",
+    "Houthi rebels kill 60 Yemeni soldiers in missile attack near Saudi border - France 24",
+    "Russia's new budget sets record military spending for Ukraine war - Euronews.com"
    ]
   },
   "today": [
