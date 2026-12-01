@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T19:05:20.224091-05:00",
+ "updated": "2026-11-30T19:10:20.243455-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3616.93,
-   "feed": "real-time gold (PAXG, matched to spot +3.64)",
-   "time": "2026-11-30T19:00:00-05:00"
+   "price": 3610.49,
+   "feed": "real-time gold (PAXG, matched to spot +5.81)",
+   "time": "2026-11-30T19:05:00-05:00"
   }
  },
  "stats": {
@@ -143,19 +143,83 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post",
     "FTC relaxes merger remedy amid missile production push - Global Competition Review",
-    "Turkey Taking Key Role in Establishing NATO 3.0 - U.S. Department of War (.gov)",
-    "The latest from the Board of Peace, Trump's group to oversee ceasefire in Gaza - NPR"
+    "Turkey Taking Key Role in Establishing NATO 3.0 - U.S. Department of War (.gov)"
    ]
   },
   "today": [
    {
-    "title": "Chicago PMI",
+    "title": "Final Manufacturing PMI",
     "country": "USD",
     "impact": "Low",
-    "time": "2026-11-30T14:45:00+00:00",
-    "forecast": "54.2",
-    "previous": "55.3"
+    "time": "2026-12-01T14:45:00+00:00",
+    "forecast": "54.5",
+    "previous": "54.5"
+   },
+   {
+    "title": "ISM Manufacturing PMI",
+    "country": "USD",
+    "impact": "Medium",
+    "time": "2026-12-01T15:00:00+00:00",
+    "forecast": "55.0",
+    "previous": "55.5"
+   },
+   {
+    "title": "JOLTS Job Openings",
+    "country": "USD",
+    "impact": "Medium",
+    "time": "2026-12-01T15:00:00+00:00",
+    "forecast": "7.44M",
+    "previous": "7.52M"
+   },
+   {
+    "title": "Construction Spending m/m",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-01T15:00:00+00:00",
+    "forecast": "0.7%",
+    "previous": "-1.9%"
+   },
+   {
+    "title": "FOMC Member Bowman Speaks",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-01T15:00:00+00:00",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "title": "ISM Manufacturing Prices",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-01T15:00:00+00:00",
+    "forecast": "71.4",
+    "previous": "75.2"
+   },
+   {
+    "title": "RCM/TIPP Economic Optimism",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-01T15:10:00+00:00",
+    "forecast": "49.3",
+    "previous": "48.5"
+   },
+   {
+    "title": "Omdia Total Vehicle Sales",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-01T15:15:00+00:00",
+    "forecast": "15.8M",
+    "previous": "15.5M"
+   },
+   {
+    "title": "API Weekly Statistical Bulletin",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-01T21:30:00+00:00",
+    "forecast": "",
+    "previous": ""
    }
   ],
   "ok_calendar": true,
