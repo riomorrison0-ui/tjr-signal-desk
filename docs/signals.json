@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T08:45:20.232809-05:00",
+ "updated": "2026-12-01T08:50:20.223462-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3648.52,
-   "feed": "real-time gold (PAXG, matched to spot +5.74)",
-   "time": "2026-12-01T08:40:00-05:00"
+   "price": 3648.59,
+   "feed": "real-time gold (PAXG, matched to spot +5.14)",
+   "time": "2026-12-01T08:45:00-05:00"
   }
  },
  "stats": {
@@ -143,9 +143,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Sudan\u2019s War is no longer the war it was - The New Arab",
-    "ArianeGroup Unveils B-Strike 1000 Anti-Ship Ballistic Missile - Naval News",
-    "AI agent to automate marine war risk breach assessments - Smart Maritime Network"
+    "Italy to weigh tougher sanctions on Israeli occupiers after West Bank church attacks: Foreign minister - Anadolu Ajans\u0131",
+    "4 Palestinians killed in fresh Israeli attacks in Gaza amid ceasefire violations - Anadolu Ajans\u0131",
+    "NATO Delivers Every Pledged PAC-3 Missile to Ukraine\u2014Now Production Is the Bottleneck - UNITED24 Media"
    ]
   },
   "today": [
