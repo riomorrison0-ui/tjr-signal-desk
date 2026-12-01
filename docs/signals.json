@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T04:00:20.245116-05:00",
+ "updated": "2026-12-01T04:05:20.231048-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3650.1,
-   "feed": "real-time gold (PAXG, matched to spot +7.42)",
-   "time": "2026-12-01T03:55:00-05:00"
+   "price": 3655.7,
+   "feed": "real-time gold (PAXG, matched to spot +7.32)",
+   "time": "2026-12-01T04:00:00-05:00"
   }
  },
  "stats": {
@@ -143,9 +143,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine-Russia war: Five updates from the conflict this morning - The Independent",
-    "Zelensky warns of possible Russian missile attacks on Tuesday - Arab News",
-    "EXCLUSIVE: UAE in advanced talks to buy $800 million BrahMos missile system from India - Reuters"
+    "Missile War Monitor: Sanctioned Russian cargo ship presumed sunk off Egypt after suspected drone attack - IntelliNews",
+    "Major Indian Refiner Stands by Mideast Oil Suppliers Despite War - Bloomberg.com",
+    "Gears of War: E-Day's season 2, titled Legacy, is scheduled for December 1 - Instant Gaming News"
    ]
   },
   "today": [
