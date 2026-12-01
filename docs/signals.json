@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T15:30:20.455329-05:00",
+ "updated": "2026-12-01T15:35:20.475304-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3616.34,
-   "feed": "real-time gold (PAXG, matched to spot +4.31)",
-   "time": "2026-12-01T15:25:00-05:00"
+   "price": 3617.16,
+   "feed": "real-time gold (PAXG, matched to spot +5.09)",
+   "time": "2026-12-01T15:30:00-05:00"
   }
  },
  "stats": {
@@ -145,11 +145,11 @@
   ],
   "risk": {
    "level": "elevated",
-   "count": 3,
+   "count": 4,
    "examples": [
-    "UK Defence Spending Now Tops Cold War Peak - Novara Media",
-    "Zelensky orders escalation of strikes against Russia - Ukrinform",
-    "Houthis Extend Ceasefire Olive Branch to Riyadh - Energy Intelligence"
+    "an endless escalator of more military spending - Stop the War",
+    "Threat of cyber-attacks today akin to that of war in 1939, head of UK financial regulator says - The Guardian",
+    "UK Defence Spending Now Tops Cold War Peak - Novara Media"
    ]
   },
   "today": [
