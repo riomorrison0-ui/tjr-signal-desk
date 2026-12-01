@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T04:15:20.335087-05:00",
+ "updated": "2026-12-01T04:20:20.235465-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3654.63,
-   "feed": "real-time gold (PAXG, matched to spot +5.55)",
-   "time": "2026-12-01T04:10:00-05:00"
+   "price": 3654.99,
+   "feed": "real-time gold (PAXG, matched to spot +5.92)",
+   "time": "2026-12-01T04:15:00-05:00"
   }
  },
  "stats": {
@@ -143,9 +143,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Missile War Monitor: Sanctioned Russian cargo ship presumed sunk off Egypt after suspected drone attack - IntelliNews",
-    "Major Indian Refiner Stands by Mideast Oil Suppliers Despite War - Bloomberg.com",
-    "Gears of War: E-Day's season 2, titled Legacy, is scheduled for December 1 - Instant Gaming News"
+    "Settlers torch church, declare \u2018religious war\u2019 in West Bank village - The Arab Weekly",
+    "Russia Started the War With 55 Tu-95 Bombers\u2014Now Just 24 Appear Active, Satellite Images Show - UNITED24 Media",
+    "Howden appointed technical advisor to support Ukraine's war-risk insurance market, unlocking reconstruction investment - Howden Insurance: Group"
    ]
   },
   "today": [
