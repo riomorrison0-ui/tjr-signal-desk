@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T03:45:20.229756-05:00",
+ "updated": "2026-12-01T03:50:20.238592-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3650.16,
-   "feed": "real-time gold (PAXG, matched to spot +6.37)",
-   "time": "2026-12-01T03:40:00-05:00"
+   "price": 3649.4,
+   "feed": "real-time gold (PAXG, matched to spot +5.99)",
+   "time": "2026-12-01T03:45:00-05:00"
   }
  },
  "stats": {
@@ -143,8 +143,8 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Ukraine-Russia war: Five updates from the conflict this morning - The Independent",
     "Zelensky warns of possible Russian missile attacks on Tuesday - Arab News",
-    "Merz tells Pope Leo XIV German support for Ukraine aims to end the war - EWTN Vatican",
     "EXCLUSIVE: UAE in advanced talks to buy $800 million BrahMos missile system from India - Reuters"
    ]
   },
