@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T10:45:20.289212-05:00",
+ "updated": "2026-12-01T10:50:20.257174-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3610.14,
-   "feed": "real-time gold (PAXG, matched to spot +5.73)",
-   "time": "2026-12-01T10:40:00-05:00"
+   "price": 3610.72,
+   "feed": "real-time gold (PAXG, matched to spot +4.94)",
+   "time": "2026-12-01T10:45:00-05:00"
   }
  },
  "stats": {
@@ -144,12 +144,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 6,
    "examples": [
-    "Arrest warrants sought for Donald Trump and Marco Rubio for war on ICC - The National Scot",
-    "Man o'War Heroine Miss Justice Joins Arqana Vente d'Elevage - Thoroughbred Daily News",
-    "How Sudan's shifting battle lines could prolong a bloody war - The New Arab"
+    "General Atomics CCA Fires Missile from Internal Weapons Bay - Air & Space Forces Magazine",
+    "US chokes ICC with sanctions, testing resolve of its supporters: NYT - Howl.Link",
+    "North Korea Shows Su-25 With Storm Shadow-Like Missile\u2014an Upgrade Russia Hasn\u2019t Managed - UNITED24 Media"
    ]
   },
   "today": [
@@ -205,7 +205,7 @@
     "title": "RCM/TIPP Economic Optimism",
     "country": "USD",
     "impact": "Low",
-    "time": "2026-12-01T15:10:00+00:00",
+    "time": "2026-12-01T15:02:00+00:00",
     "forecast": "49.3",
     "previous": "48.5"
    },
