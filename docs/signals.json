@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T05:45:20.253416-05:00",
+ "updated": "2026-12-01T05:50:20.274718-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3652.54,
-   "feed": "real-time gold (PAXG, matched to spot +6.34)",
-   "time": "2026-12-01T05:40:00-05:00"
+   "price": 3652.62,
+   "feed": "real-time gold (PAXG, matched to spot +4.99)",
+   "time": "2026-12-01T05:45:00-05:00"
   }
  },
  "stats": {
@@ -143,9 +143,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says - BreakingNews.ie",
-    "UN says Israel may have committed war crimes in Lebanon since March, and Hezbollah may have, too - The Times of Israel",
-    "Middle East war: More commercial vessels get hit by missiles - https://www.engine.online/"
+    "Amid war damage to energy installations, Tehran plans daily power cuts - The Arab Weekly",
+    "UN finds grounds to believe Israel committed war crimes in Lebanon - The National Scot",
+    "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says - Reuters"
    ]
   },
   "today": [
