@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T12:40:20.740745-05:00",
+ "updated": "2026-12-01T12:45:20.449446-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3604.74,
-   "feed": "real-time gold (PAXG, matched to spot +2.83)",
-   "time": "2026-12-01T12:35:00-05:00"
+   "price": 3602.16,
+   "feed": "real-time gold (PAXG, matched to spot +2.30)",
+   "time": "2026-12-01T12:40:00-05:00"
   }
  },
  "stats": {
@@ -147,9 +147,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Death toll from missile attack on Yemeni troops in Saudi Arabia rises to 31: military source - Xinhua",
-    "Russian missile incident in Poland poses a new challenge to NATO as allies mull how to respond - Los Angeles Times",
-    "Trump says he can end Iran war whenever he wants, but looking for long-term solution - The Times of Israel"
+    "Defence Insider Live: Ready or not? Britain and the threat of war - Sky News",
+    "Russia\u2019s War on Ukraine | Generators and transformers donated to Ukraine - DG ECHO Daily Map | 01/12/2026 - ReliefWeb",
+    "Trump says Turkey has agreed to get rid of Russian missile defense systems, paving way for F-35 - The Times of Israel"
    ]
   },
   "today": [
