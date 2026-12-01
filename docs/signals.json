@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T11:20:20.261972-05:00",
+ "updated": "2026-12-01T11:25:20.235479-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3599.53,
-   "feed": "real-time gold (PAXG, matched to spot +5.28)",
-   "time": "2026-12-01T11:15:00-05:00"
+   "price": 3601.7,
+   "feed": "real-time gold (PAXG, matched to spot +2.61)",
+   "time": "2026-12-01T11:20:00-05:00"
   }
  },
  "stats": {
@@ -147,9 +147,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Gears of War fans are getting a huge dose of Xbox 360 nostalgia in today's free update - GAMINGbible",
-    "Houthi rebels kill 60 Yemeni soldiers in missile attack near Saudi border - France 24",
-    "Russia's new budget sets record military spending for Ukraine war - Euronews.com"
+    "Previewing Reagan and other conferences, plus the future of missile defense - Breaking Defense",
+    "Iran war exposed Britain's inability to rapidly reinforce Gulf, defence experts warn - The National",
+    "Russia is losing more troops in the war every month than it can recruit - The Independent"
    ]
   },
   "today": [
