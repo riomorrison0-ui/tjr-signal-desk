@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T01:40:20.213195-05:00",
+ "updated": "2026-12-01T01:45:20.232433-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3639.25,
-   "feed": "real-time gold (PAXG, matched to spot +3.85)",
-   "time": "2026-12-01T01:35:00-05:00"
+   "price": 3642.65,
+   "feed": "real-time gold (PAXG, matched to spot +7.25)",
+   "time": "2026-12-01T01:40:00-05:00"
   }
  },
  "stats": {
@@ -143,9 +143,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "T\u00fcrkiye Calls on US to Lift Defense Sanctions, Resolve F-35 Dispute \u2013 The Pakistan Daily - Howl.Link",
     "Iran's Baqaei slams US Treasury Secretary\u2019s sanctions campaign as 'shameful' - Middle East Eye",
-    "Waiting for the next accident? Russia\u2019s hybrid war outpaces Brussels - EU Perspectives",
-    "Saudi Arabia Has \u2018No Cap\u2019 On War Spending, But Water Jumps 900% - https://houseofsaud.com/"
+    "Waiting for the next accident? Russia\u2019s hybrid war outpaces Brussels - EU Perspectives"
    ]
   },
   "today": [
