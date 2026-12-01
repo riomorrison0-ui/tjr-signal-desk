@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T19:20:20.229575-05:00",
+ "updated": "2026-11-30T19:25:20.260800-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3611.86,
-   "feed": "real-time gold (PAXG, matched to spot +7.67)",
-   "time": "2026-11-30T19:15:00-05:00"
+   "price": 3611.88,
+   "feed": "real-time gold (PAXG, matched to spot +5.88)",
+   "time": "2026-11-30T19:20:00-05:00"
   }
  },
  "stats": {
@@ -143,9 +143,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post",
-    "FTC relaxes merger remedy amid missile production push - Global Competition Review",
-    "Turkey Taking Key Role in Establishing NATO 3.0 - U.S. Department of War (.gov)"
+    "Readout of Secretary of War Pete Hegseth's meeting with Turkish Minister of National Defen - U.S. Department of War (.gov)",
+    "Karriere war vorprogrammiert - OneFootball",
+    "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post"
    ]
   },
   "today": [
