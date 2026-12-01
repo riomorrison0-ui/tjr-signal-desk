@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T00:05:20.262371-05:00",
+ "updated": "2026-12-01T00:10:20.242096-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3637.62,
-   "feed": "real-time gold (PAXG, matched to spot +4.03)",
-   "time": "2026-12-01T00:00:00-05:00"
+   "price": 3636.08,
+   "feed": "real-time gold (PAXG, matched to spot +3.76)",
+   "time": "2026-12-01T00:05:00-05:00"
   }
  },
  "stats": {
@@ -140,12 +140,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 6,
    "examples": [
-    "One of Britain's 'most dangerous' World War I factories was in Stoke-on-Trent\u2014its legacy lives on - Medical Xpress",
-    "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post",
-    "U.S. Air Force Uses Drone To Fire Supersonic Missile At Digital Target - Forbes"
+    "Irish companies urged to access EIB\u2019s \u20ac6bn war chest for defence and security projects - The Irish Times",
+    "Russia proposes local ceasefire to repair power line to nuclear plant in Ukraine - South China Morning Post",
+    "Former Syrian general arrested for ties to 2013 chemical attack - Al Jazeera"
    ]
   },
   "today": [
