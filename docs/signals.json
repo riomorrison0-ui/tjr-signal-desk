@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T02:10:20.254456-05:00",
+ "updated": "2026-12-01T02:15:20.223655-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3646.76,
-   "feed": "real-time gold (PAXG, matched to spot +5.66)",
-   "time": "2026-12-01T02:05:00-05:00"
+   "price": 3642.12,
+   "feed": "real-time gold (PAXG, matched to spot +5.22)",
+   "time": "2026-12-01T02:10:00-05:00"
   }
  },
  "stats": {
@@ -143,9 +143,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "UPDATES: US War on Iran, Day 278 \u2014 Amid Sanctions, Iran\u2019s Bank Sepah Collapses In UK - EA WorldView",
-    "How Would China Respond if Hamas Withdraws from the Gaza Ceasefire? - Modern Diplomacy",
-    "T\u00fcrkiye Calls on US to Lift Defense Sanctions, Resolve F-35 Dispute \u2013 The Pakistan Daily - Howl.Link"
+    "Putin's war machine gets record budget as pensions, healthcare face cuts - TVP World",
+    "Estonia closes border with Russia, alleging sabotage amid Ukraine war - Al Jazeera",
+    "UPDATES: US War on Iran, Day 278 \u2014 Amid Sanctions, Iran\u2019s Bank Sepah Collapses In UK - EA WorldView"
    ]
   },
   "today": [
