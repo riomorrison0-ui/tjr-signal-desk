@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T10:30:20.268350-05:00",
+ "updated": "2026-12-01T10:35:20.231535-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3618.05,
-   "feed": "real-time gold (PAXG, matched to spot +6.04)",
-   "time": "2026-12-01T10:25:00-05:00"
+   "price": 3615.15,
+   "feed": "real-time gold (PAXG, matched to spot +6.88)",
+   "time": "2026-12-01T10:30:00-05:00"
   }
  },
  "stats": {
@@ -144,12 +144,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "UN Report Accuses Israel and Hezbollah of War Crimes - The Media Line",
-    "Human Rights: Council renews EU sanctions regime for five years - Council, European Union",
-    "The UN suspected Israel of crimes against humanity during the war in Lebanon - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
+    "Arrest warrants sought for Donald Trump and Marco Rubio for war on ICC - The National Scot",
+    "Man o'War Heroine Miss Justice Joins Arqana Vente d'Elevage - Thoroughbred Daily News",
+    "How Sudan's shifting battle lines could prolong a bloody war - The New Arab"
    ]
   },
   "today": [
