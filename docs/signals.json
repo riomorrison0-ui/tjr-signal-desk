@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T23:50:20.216443-05:00",
+ "updated": "2026-11-30T23:55:20.231549-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3640.09,
-   "feed": "real-time gold (PAXG, matched to spot +5.93)",
-   "time": "2026-11-30T23:45:00-05:00"
+   "price": 3639.98,
+   "feed": "real-time gold (PAXG, matched to spot +4.59)",
+   "time": "2026-11-30T23:50:00-05:00"
   }
  },
  "stats": {
@@ -143,9 +143,9 @@
    "level": "elevated",
    "count": 4,
    "examples": [
+    "One of Britain's 'most dangerous' World War I factories was in Stoke-on-Trent\u2014its legacy lives on - Medical Xpress",
     "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post",
-    "U.S. Air Force Uses Drone To Fire Supersonic Missile At Digital Target - Forbes",
-    "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000 - Al Jazeera"
+    "U.S. Air Force Uses Drone To Fire Supersonic Missile At Digital Target - Forbes"
    ]
   },
   "today": [
