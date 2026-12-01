@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T11:35:20.261354-05:00",
+ "updated": "2026-12-01T11:40:20.254352-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3604.39,
-   "feed": "real-time gold (PAXG, matched to spot +4.90)",
-   "time": "2026-12-01T11:30:00-05:00"
+   "price": 3605.79,
+   "feed": "real-time gold (PAXG, matched to spot +3.40)",
+   "time": "2026-12-01T11:35:00-05:00"
   }
  },
  "stats": {
@@ -144,13 +144,9 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
-   "examples": [
-    "Previewing Reagan and other conferences, plus the future of missile defense - Breaking Defense",
-    "Iran war exposed Britain's inability to rapidly reinforce Gulf, defence experts warn - The National",
-    "Russia is losing more troops in the war every month than it can recruit - The Independent"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
