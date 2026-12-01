@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T08:10:20.233527-05:00",
+ "updated": "2026-12-01T08:15:20.231428-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3665.22,
-   "feed": "real-time gold (PAXG, matched to spot +3.52)",
-   "time": "2026-12-01T08:05:00-05:00"
+   "price": 3662.54,
+   "feed": "real-time gold (PAXG, matched to spot +2.11)",
+   "time": "2026-12-01T08:10:00-05:00"
   }
  },
  "stats": {
@@ -143,9 +143,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "\u201cAngels of Kharkiv Region\u201d: The Most Terrible Cost of War (VIDEO) - khpg.org",
-    "T\u00fcrkiye seeks breakthrough with US on CAATSA sanctions and F-35 programme - TRT Afrika",
-    "State-backed Gulf media company folds under pressure from Iran war - The Telegraph"
+    "Howden targets private capital with Ukraine war-risk insurance facility - Insurance Times",
+    "Sanctions sink London arm of Iran's military-linked Bank Sepah - Iran International",
+    "On the Beach shares rise on buyback plan despite war-hit annual profit - London South East"
    ]
   },
   "today": [
