@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T03:25:20.238733-05:00",
+ "updated": "2026-12-01T03:30:20.271443-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3644.79,
-   "feed": "real-time gold (PAXG, matched to spot +5.06)",
-   "time": "2026-12-01T03:20:00-05:00"
+   "price": 3646.03,
+   "feed": "real-time gold (PAXG, matched to spot +5.55)",
+   "time": "2026-12-01T03:25:00-05:00"
   }
  },
  "stats": {
@@ -141,11 +141,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Brendan Fraser\u2019s Saving Private Ryan Rival World War 2 Movie Officially Lands on Netflix - IMDb",
-    "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty - WSJ",
-    "Daily Update: Russia Loses 2,031 Troops, 60 Artillery Systems in One Day - UNITED24 Media"
+    "Zelensky warns of possible Russian missile attacks on Tuesday - Arab News",
+    "Merz tells Pope Leo XIV German support for Ukraine aims to end the war - EWTN Vatican",
+    "EXCLUSIVE: UAE in advanced talks to buy $800 million BrahMos missile system from India - Reuters"
    ]
   },
   "today": [
