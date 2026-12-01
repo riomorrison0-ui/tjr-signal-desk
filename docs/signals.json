@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T15:45:20.466735-05:00",
+ "updated": "2026-12-01T15:50:20.465329-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3619.7,
-   "feed": "real-time gold (PAXG, matched to spot +5.72)",
-   "time": "2026-12-01T15:40:00-05:00"
+   "price": 3618.47,
+   "feed": "real-time gold (PAXG, matched to spot +4.14)",
+   "time": "2026-12-01T15:45:00-05:00"
   }
  },
  "stats": {
@@ -144,12 +144,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 6,
    "examples": [
-    "an endless escalator of more military spending - Stop the War",
-    "Threat of cyber-attacks today akin to that of war in 1939, head of UK financial regulator says - The Guardian",
-    "UK Defence Spending Now Tops Cold War Peak - Novara Media"
+    "Gas prices fall below $3.50 for the first time since early days of Iran war - NBC News",
+    "Russia, Pakistan call for diplomacy to resolve regional disputes, adherence to ceasefire in Gaza - Anadolu Ajans\u0131",
+    "Saudi-led coalition says it intercepted Houthi ballistic missile headed toward southwestern kingdom - Anadolu Ajans\u0131"
    ]
   },
   "today": [
