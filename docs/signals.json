@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T02:55:20.221026-05:00",
+ "updated": "2026-12-01T03:00:20.226837-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3647.17,
-   "feed": "real-time gold (PAXG, matched to spot +5.77)",
-   "time": "2026-12-01T02:50:00-05:00"
+   "price": 3651.24,
+   "feed": "real-time gold (PAXG, matched to spot +7.75)",
+   "time": "2026-12-01T02:55:00-05:00"
   }
  },
  "stats": {
@@ -145,7 +145,7 @@
    "examples": [
     "Daily Update: Russia Loses 2,031 Troops, 60 Artillery Systems in One Day - UNITED24 Media",
     "Under US sanctions, the International Criminal Court holds its annual meeting - Tomorrow's Affairs",
-    "Israeli strikes hit southern Lebanon as drones fly over Beirut in latest breach of ceasefire: Lebanese media - \u30a2\u30e9\u30d6\u30cb\u30e5\u30fc\u30b9"
+    "Merz says Berlin told Ukraine not to widen war to Baltic, Mediterranean - Yeni Safak English"
    ]
   },
   "today": [
