@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T23:20:20.250704-05:00",
+ "updated": "2026-11-30T23:25:20.225193-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3629.71,
-   "feed": "real-time gold (PAXG, matched to spot +5.27)",
-   "time": "2026-11-30T23:15:00-05:00"
+   "price": 3632.07,
+   "feed": "real-time gold (PAXG, matched to spot +6.93)",
+   "time": "2026-11-30T23:20:00-05:00"
   }
  },
  "stats": {
@@ -141,7 +141,7 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
     "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000 - Al Jazeera",
     "Iran calls seized Starlink gear \u2018lawful spoils\u2019 of war - The Washington Post",
