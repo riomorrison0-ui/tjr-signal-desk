@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T06:20:20.225427-05:00",
+ "updated": "2026-12-01T06:25:20.239300-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3663.51,
-   "feed": "real-time gold (PAXG, matched to spot +4.98)",
-   "time": "2026-12-01T06:15:00-05:00"
+   "price": 3662.55,
+   "feed": "real-time gold (PAXG, matched to spot +6.91)",
+   "time": "2026-12-01T06:20:00-05:00"
   }
  },
  "stats": {
@@ -140,12 +140,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "Demanding reforms from war-time Ukraine \u2018most-difficult\u2019 but necessary part of job, says EU enlargement chief - The Kyiv Independent",
-    "Russia launches mass missile and drone strikes on Ukraine - The Guardian",
-    "The War Room newsletter: China\u2019s shifting nuclear strategy - The Economist"
+    "UN Slams Likely Israeli 'War Crimes' In Lebanon - Barron's",
+    "Israel Committed War Crimes In Lebanon - UN Investigation - - TVC News",
+    "The War On Drugs return for major summertime headline show at Bristol Sounds 2027 - Official Charts"
    ]
   },
   "today": [
