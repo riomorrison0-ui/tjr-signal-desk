@@ -1411,7 +1411,7 @@
    "notes": [],
    "strategy": "rsi2",
    "entry_type": "market",
-   "hold_until": "2026-12-11T08:30:00-05:00",
+   "hold_until": "2026-12-01T10:00:00-05:00",
    "why": "Sharp dip (RSI(2) 16) against the 30min trend: fade it back to the 5-bar average",
    "sent_at": "2026-12-01T08:30:20.246332-05:00",
    "initial_status": "open",
@@ -1443,7 +1443,7 @@
   }
  },
  "created": "2026-11-06T14:07:44.404822+00:00",
- "updated": "2026-12-01T09:55:20.231475-05:00",
+ "updated": "2026-12-01T10:00:20.256603-05:00",
  "tg_chat": "-5265949283",
  "tg_hello": "2026-11-06T09:11:55.080480-05:00",
  "tg_offset": 620043535,
