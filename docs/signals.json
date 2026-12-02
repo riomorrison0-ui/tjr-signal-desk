@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T09:50:20.332700-05:00",
+ "updated": "2026-12-02T09:55:20.680114-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3660.24,
-   "feed": "real-time gold (PAXG, matched to spot +5.42)",
-   "time": "2026-12-02T09:45:00-05:00"
+   "price": 3656.22,
+   "feed": "real-time gold (PAXG, matched to spot +2.72)",
+   "time": "2026-12-02T09:50:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Taylor Students Learn Deeply Through Balkans Semester for the Study of War and Peace - Taylor University",
-    "UK War Risk switches to Tindall Riley - Lloyd's List",
-    "How Putin\u2019s War Could Turn Global Public Opinion Against Russia - Oj - Odessa Journal"
+    "Russia Lures Georgians to the War With Civilian Job Ads - Stop Russian Recruiters",
+    "Rubio warns of a growing risk of war in Ukraine spreading to other countries - The Washington Post",
+    "'Religious war': Jewish extremism targets West Bank Christians - The New Arab"
    ]
   },
   "today": [
