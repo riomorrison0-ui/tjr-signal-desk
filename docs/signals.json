@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T04:20:20.341867-05:00",
+ "updated": "2026-12-02T04:25:20.376999-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3623.14,
-   "feed": "real-time gold (PAXG, matched to spot +2.33)",
-   "time": "2026-12-02T04:15:00-05:00"
+   "price": 3623.39,
+   "feed": "real-time gold (PAXG, matched to spot +3.78)",
+   "time": "2026-12-02T04:20:00-05:00"
   }
  },
  "stats": {
@@ -151,9 +151,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Italy condemns Israeli settler violence and opens the door to tougher EU sanctions - Decode39",
-    "Russia Strikes Kharkiv Bus Station With Banderol Missile, Killing Six and Injuring 13 - UNITED24 Media",
-    "SRA announces sanctions for solicitors - Solicitors Journal"
+    "What will missile defense look like in 2046? - Breaking Defense",
+    "UK targets Kremlin\u2019s attempts to weaponise space with new round of sanctions - GOV.UK",
+    "The triviality of politics in the shadow of war - www.lvivherald.com"
    ]
   },
   "today": [
