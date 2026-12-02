@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T16:10:20.410957-05:00",
+ "updated": "2026-12-02T16:15:20.388520-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3660.66,
-   "feed": "real-time gold (PAXG, matched to spot +7.94)",
-   "time": "2026-12-02T16:05:00-05:00"
+   "price": 3660.84,
+   "feed": "real-time gold (PAXG, matched to spot +8.07)",
+   "time": "2026-12-02T16:10:00-05:00"
   }
  },
  "stats": {
@@ -152,12 +152,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Rubio warns of a growing risk of Ukraine war spreading to other countries - The Washington Post",
-    "Saudi-led coalition says it destroyed Houthi cruise missile, ballistic missile launch platform - Anadolu Ajans\u0131",
-    "UAE Withdraws From Group Established to End the War in Sudan - \u0627\u0644\u062d\u0631\u0629"
+    "Secretary of War General Officer Announcements for December 2, 2026 - U.S. Department of War (.gov)",
+    "\u201cOur Country Is at War With Our People\u201d - Word on the Street | Jeremy Ben-Ami",
+    "Every aid worker or civilian killed erodes respect for the international rules of war. Violations must have consequences - The Guardian"
    ]
   },
   "today": [
