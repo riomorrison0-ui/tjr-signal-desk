@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T07:30:20.405477-05:00",
+ "updated": "2026-12-02T07:35:20.345150-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3638.05,
-   "feed": "real-time gold (PAXG, matched to spot +5.90)",
-   "time": "2026-12-02T07:25:00-05:00"
+   "price": 3635.68,
+   "feed": "real-time gold (PAXG, matched to spot +5.22)",
+   "time": "2026-12-02T07:30:00-05:00"
   }
  },
  "stats": {
@@ -151,9 +151,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Rubio warns of growing threat of Ukraine war spilling over - France 24",
-    "US sees sanctions strangulating Iran\u2019s economy, vows more pressure - The Arab Weekly",
-    "Adnoc Logistics & Services swoops on Sinokor VLCCs amid Iran war squeeze - TradeWinds News"
+    "Human Rights: EU renews EU sanctions regime for five years - EU NEIGHBOURS east",
+    "Why Britain\u2019s stepping up war readiness, and what that means - Al Jazeera",
+    "Rubio warns of growing Russia-Ukraine war spillover threats - Al Jazeera"
    ]
   },
   "today": [
