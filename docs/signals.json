@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T00:25:20.366825-05:00",
+ "updated": "2026-12-02T00:30:20.315368-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3612.13,
-   "feed": "real-time gold (PAXG, matched to spot +6.84)",
-   "time": "2026-12-02T00:20:00-05:00"
+   "price": 3615.49,
+   "feed": "real-time gold (PAXG, matched to spot +5.72)",
+   "time": "2026-12-02T00:25:00-05:00"
   }
  },
  "stats": {
@@ -151,9 +151,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "War tops Czechs\u2019 fears as concern over oil and gas shortages grows - Expats.cz",
     "The answer to the energy crisis is not war in the east - The National Scot",
-    "War in Our Feeds, Responsibility in Our Hands - tovima.com",
-    "Settlers wage \u2018religious war\u2019 in dying days of Netanyahu era - The Telegraph"
+    "The invisible war threatening oil and gas tankers - Escudo Digital"
    ]
   },
   "today": [
