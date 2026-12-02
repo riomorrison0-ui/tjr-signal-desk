@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T07:15:20.450147-05:00",
+ "updated": "2026-12-02T07:20:20.335103-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3635.85,
-   "feed": "real-time gold (PAXG, matched to spot +5.66)",
-   "time": "2026-12-02T07:10:00-05:00"
+   "price": 3637.03,
+   "feed": "real-time gold (PAXG, matched to spot +5.50)",
+   "time": "2026-12-02T07:15:00-05:00"
   }
  },
  "stats": {
@@ -151,9 +151,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Adnoc Logistics & Services swoops on Sinokor VLCCs amid Iran war squeeze - TradeWinds News",
-    "EU: Protect the ICC from financial strangulation under US sanctions \u2013 European Institutions Office - European Institutions Office",
-    "World War I veteran honoured over 100 years after his death in Stroud - Rayo"
+    "Rubio warns of growing threat of Ukraine war spilling over - France 24",
+    "US sees sanctions strangulating Iran\u2019s economy, vows more pressure - The Arab Weekly",
+    "Adnoc Logistics & Services swoops on Sinokor VLCCs amid Iran war squeeze - TradeWinds News"
    ]
   },
   "today": [
