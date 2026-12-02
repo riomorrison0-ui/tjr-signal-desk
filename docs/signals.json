@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T12:15:20.665192-05:00",
+ "updated": "2026-12-02T12:20:20.409977-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3640.53,
-   "feed": "real-time gold (PAXG, matched to spot +8.14)",
-   "time": "2026-12-02T12:10:00-05:00"
+   "price": 3642.52,
+   "feed": "real-time gold (PAXG, matched to spot +8.29)",
+   "time": "2026-12-02T12:15:00-05:00"
   }
  },
  "stats": {
@@ -153,11 +153,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Witnessing the Wounds: War survivors in Lebanon and Iraq heal through art - Al Jazeera",
     "Lithuania Reinforces Border Against Russian Threats, Moscow Calls It NATO War Preparations - UNITED24 Media",
-    "Putin clears Lukoil's $12.5% CPC stake transfer out of sanctions-hit overseas unit - Dealroom",
-    "NATO War Simulation Finds Russia Could Seize Part of Estonia but Fail to Take Tallinn - UNITED24 Media"
+    "Putin clears Lukoil's $12.5% CPC stake transfer out of sanctions-hit overseas unit - Dealroom"
    ]
   },
   "today": [
