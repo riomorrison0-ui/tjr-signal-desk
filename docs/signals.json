@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T04:05:20.381912-05:00",
+ "updated": "2026-12-02T04:10:20.360896-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3626.09,
-   "feed": "real-time gold (PAXG, matched to spot +3.82)",
-   "time": "2026-12-02T04:00:00-05:00"
+   "price": 3625.0,
+   "feed": "real-time gold (PAXG, matched to spot +3.26)",
+   "time": "2026-12-02T04:05:00-05:00"
   }
  },
  "stats": {
@@ -149,11 +149,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Ethiopian army-allied forces claim 97 killed in airstrike near Eritrean border - Anadolu Ajans\u0131",
-    "There will be no end to the war: Putin approved Russia\u2019s budget with a record 21.3 trillion rubles for the army - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "Five of the latest updates from the Ukraine-Russia war - The Independent"
+    "Italy condemns Israeli settler violence and opens the door to tougher EU sanctions - Decode39",
+    "Russia Strikes Kharkiv Bus Station With Banderol Missile, Killing Six and Injuring 13 - UNITED24 Media",
+    "SRA announces sanctions for solicitors - Solicitors Journal"
    ]
   },
   "today": [
