@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T05:40:20.509898-05:00",
+ "updated": "2026-12-02T05:45:20.307461-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3630.14,
-   "feed": "real-time gold (PAXG, matched to spot +4.82)",
-   "time": "2026-12-02T05:35:00-05:00"
+   "price": 3629.62,
+   "feed": "real-time gold (PAXG, matched to spot +5.73)",
+   "time": "2026-12-02T05:40:00-05:00"
   }
  },
  "stats": {
@@ -149,11 +149,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Ed Miliband hits Russia's military space ambitions with new sanctions after Kyiv residence is damaged - www.labourhome.co.uk",
-    "UAE leaves US-Saudi-Egypt Quad group working to end Sudan war - The Jerusalem Post",
-    "Rubio faces European concerns over Ukraine war at NATO talks - \u0633\u0627\u0646\u0627"
+    "UAE withdraws from Quad grouping set up to end war in Sudan - Arab News",
+    "Britain has imposed sanctions on the developers of Russia\u2019s Starlink analogue, \"Rassvet\" - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "Israel completes first Arrow 4 missile defense interceptor flight test, prepares for serial production - Defence Industry Europe"
    ]
   },
   "today": [
