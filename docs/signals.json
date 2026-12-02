@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T10:05:20.645231-05:00",
+ "updated": "2026-12-02T10:10:20.321025-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3652.99,
-   "feed": "real-time gold (PAXG, matched to spot +5.47)",
-   "time": "2026-12-02T10:00:00-05:00"
+   "price": 3656.18,
+   "feed": "real-time gold (PAXG, matched to spot +7.58)",
+   "time": "2026-12-02T10:05:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russia Lures Georgians to the War With Civilian Job Ads - Stop Russian Recruiters",
-    "Rubio warns of a growing risk of war in Ukraine spreading to other countries - The Washington Post",
-    "'Religious war': Jewish extremism targets West Bank Christians - The New Arab"
+    "US Secretary of State: Expansion of war in Ukraine could bring unimaginable consequences - Baltic News Network",
+    "NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders - WSJ",
+    "Rubio warns of a growing risk of war in Ukraine spreading to other countries - The Washington Post"
    ]
   },
   "today": [
