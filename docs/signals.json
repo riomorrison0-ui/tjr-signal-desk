@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T13:50:20.422312-05:00",
+ "updated": "2026-12-02T13:55:20.368435-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3653.29,
-   "feed": "real-time gold (PAXG, matched to spot +8.48)",
-   "time": "2026-12-02T13:45:00-05:00"
+   "price": 3655.21,
+   "feed": "real-time gold (PAXG, matched to spot +6.66)",
+   "time": "2026-12-02T13:50:00-05:00"
   }
  },
  "stats": {
@@ -153,11 +153,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "The Iran War Is Weakening Trump\u2019s Top Allies - Foreign Policy",
-    "UN envoy says Yemen war has entered 'downward spiral' - www.thenationalnews.com",
-    "Ukraine\u2019s New Sapsan Ballistic Missile Enters Final Combat Trials Against Real Targets in Russia, Reaches 280 Kilometers - UNITED24 Media"
+    "Allied Maintenance Team Successfully Completes Submarine Maintenance Period - U.S. Department of War (.gov)",
+    "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers - LBC",
+    "Top Paramount officials and Russia-based mercenary held secret talks during Warner Bros bidding war - The Guardian"
    ]
   },
   "today": [
