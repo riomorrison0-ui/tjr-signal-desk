@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T08:35:20.351636-05:00",
+ "updated": "2026-12-02T08:40:20.363788-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3658.8,
-   "feed": "real-time gold (PAXG, matched to spot +7.25)",
-   "time": "2026-12-02T08:30:00-05:00"
+   "price": 3666.85,
+   "feed": "real-time gold (PAXG, matched to spot +4.71)",
+   "time": "2026-12-02T08:35:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Sweden urges additional EU sanctions on \u2018extremist settlers\u2019 after West Bank church attacks - A News",
-    "Ukraine\u2019s Front Line: A Stubborn War of Infiltrations and Counterattacks - www.lvivherald.com",
-    "Win a gaming PC with Warhammer+ and Dawn of War IV - Warhammer Community"
+    "Russia Says It Won\u2019t Pay Ukraine in War Reparations\u2014Despite EU Loan Plans - UNITED24 Media",
+    "Russia\u2019s war against Ukraine could spread across the globe, US warns - The Guardian",
+    "Rubio warns of a growing risk of war in Ukraine spreading to other countries - The Washington Post"
    ]
   },
   "today": [
