@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T05:25:20.370531-05:00",
+ "updated": "2026-12-02T05:30:20.368622-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3625.19,
-   "feed": "real-time gold (PAXG, matched to spot +5.63)",
-   "time": "2026-12-02T05:20:00-05:00"
+   "price": 3629.49,
+   "feed": "real-time gold (PAXG, matched to spot +4.49)",
+   "time": "2026-12-02T05:25:00-05:00"
   }
  },
  "stats": {
@@ -151,9 +151,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russian-style drone killed six US soldiers in early Iran war strike - The Telegraph",
-    "Marco Rubio warns Ukraine war risks spreading to other countries - www.lbc.co.uk",
-    "T\u00fcrkiye warns against spreading the war beyond the Black Sea after Ukraine sinks a Russian warship in Libya. Fourth country pushes back in nine days - Euromaidan Press"
+    "Ed Miliband hits Russia's military space ambitions with new sanctions after Kyiv residence is damaged - www.labourhome.co.uk",
+    "UAE leaves US-Saudi-Egypt Quad group working to end Sudan war - The Jerusalem Post",
+    "Rubio faces European concerns over Ukraine war at NATO talks - \u0633\u0627\u0646\u0627"
    ]
   },
   "today": [
