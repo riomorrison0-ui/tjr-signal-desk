@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T03:35:20.361297-05:00",
+ "updated": "2026-12-02T03:40:20.357153-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3625.18,
-   "feed": "real-time gold (PAXG, matched to spot +4.75)",
-   "time": "2026-12-02T03:30:00-05:00"
+   "price": 3625.96,
+   "feed": "real-time gold (PAXG, matched to spot +4.00)",
+   "time": "2026-12-02T03:35:00-05:00"
   }
  },
  "stats": {
@@ -149,11 +149,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Gold is falling despite the US-Iran war: Why the safe-haven asset is losing its shine and will it rise again? - TradingView",
-    "Major blow for Putin as UK hammers Russia with more sanctions - AOL.co.uk",
-    "UK targets Russia\u2019s answer to Starlink satellite system with new sanctions - Yahoo News New Zealand"
+    "UAE withdraws from Quad grouping set up to end war in Sudan - Reuters",
+    "Canada Imposes New Sanctions on Russia\u2019s Missile Programme - Oj - Odessa Journal",
+    "Gold is falling despite the US-Iran war: Why the safe-haven asset is losing its shine and will it rise again? - TradingView"
    ]
   },
   "today": [
