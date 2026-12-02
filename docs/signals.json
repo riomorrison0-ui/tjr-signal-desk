@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T18:15:20.378269-05:00",
+ "updated": "2026-12-02T18:20:20.395352-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3657.51,
-   "feed": "real-time gold (PAXG, matched to spot +7.96)",
-   "time": "2026-12-02T18:10:00-05:00"
+   "price": 3655.6,
+   "feed": "real-time gold (PAXG, matched to spot +7.48)",
+   "time": "2026-12-02T18:15:00-05:00"
   }
  },
  "stats": {
@@ -156,8 +156,8 @@
    "count": 5,
    "examples": [
     "The intellectual at war: bringing the remnants of civilisation to a world of violence - www.lvivherald.com",
-    "NATO\u2019s fear of escalation divides allies on responding to Russia - POLITICO.eu",
-    "Rubio warns of a growing risk of Ukraine war spreading to other countries - The Washington Post"
+    "Ukraine\u2019s best cruise missile is about to get a German eye - Euromaidan Press",
+    "Every aid worker or civilian killed erodes respect for the international rules of war. Violations must have consequences - The Guardian"
    ]
   },
   "today": [
