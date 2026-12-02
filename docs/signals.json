@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T07:45:21.378759-05:00",
+ "updated": "2026-12-02T07:50:20.358242-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3639.6,
-   "feed": "real-time gold (PAXG, matched to spot +6.17)",
-   "time": "2026-12-02T07:40:00-05:00"
+   "price": 3641.45,
+   "feed": "real-time gold (PAXG, matched to spot +5.90)",
+   "time": "2026-12-02T07:45:00-05:00"
   }
  },
  "stats": {
@@ -151,9 +151,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Human Rights: EU renews EU sanctions regime for five years - EU NEIGHBOURS east",
-    "Why Britain\u2019s stepping up war readiness, and what that means - Al Jazeera",
-    "Rubio warns of growing Russia-Ukraine war spillover threats - Al Jazeera"
+    "Moscow Photographer Captures How War in Ukraine Became Part of Everyday Life - The Moscow Times",
+    "UK Sanctions Five Companies Involved in Developing Russia\u2019s Starlink Alternative - \u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439",
+    "Tha\u00e7i appeals Kosovo war crimes conviction - Tamil Guardian"
    ]
   },
   "today": [
