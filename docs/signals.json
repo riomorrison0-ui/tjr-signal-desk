@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T08:50:20.411513-05:00",
+ "updated": "2026-12-02T08:55:20.410973-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3665.21,
-   "feed": "real-time gold (PAXG, matched to spot +3.13)",
-   "time": "2026-12-02T08:45:00-05:00"
+   "price": 3662.3,
+   "feed": "real-time gold (PAXG, matched to spot +4.13)",
+   "time": "2026-12-02T08:50:00-05:00"
   }
  },
  "stats": {
@@ -153,11 +153,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Russia Says It Won\u2019t Pay Ukraine in War Reparations\u2014Despite EU Loan Plans - UNITED24 Media",
-    "Russia\u2019s war against Ukraine could spread across the globe, US warns - The Guardian",
-    "Rubio warns of a growing risk of war in Ukraine spreading to other countries - The Washington Post"
+    "UK sanctions satellite firms over Russia\u2019s 'growing military ambitions' in space - TRT World",
+    "Putin launches new Arctic platinum group metals project after sanctions delays - Reuters",
+    "Putin launches new Arctic platinum group metals project after sanctions delays - Euronext Markets: Real-time Stock Market Data | live"
    ]
   },
   "today": [
