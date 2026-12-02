@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-01T23:26:10.928677-05:00",
+ "updated": "2026-12-01T23:27:39.740303-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3597.11,
-   "feed": "real-time gold (PAXG, matched to spot +1.85)",
+   "price": 3598.31,
+   "feed": "real-time gold (PAXG, matched to spot +3.05)",
    "time": "2026-12-01T23:20:00-05:00"
   }
  },
@@ -148,9 +148,13 @@
    }
   ],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 5,
+   "examples": [
+    "The Iran War Is Reshaping Missile Competition in the Middle East - RANE Worldview",
+    "Saudi-led coalition says it destroyed 2 ballistic missile launchers in Yemen - A News",
+    "Saudis Destroy 2 Houthi Missile Launchers in Yemen Dec 2026 - https://houseofsaud.com/"
+   ]
   },
   "today": [
    {
@@ -171,7 +175,7 @@
    }
   ],
   "ok_calendar": true,
-  "ok_headlines": false
+  "ok_headlines": true
  },
  "account": {
   "gbp": 2000.0,
