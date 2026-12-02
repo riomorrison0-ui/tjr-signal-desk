@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T08:20:20.337680-05:00",
+ "updated": "2026-12-02T08:25:20.358411-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3646.43,
-   "feed": "real-time gold (PAXG, matched to spot +7.12)",
-   "time": "2026-12-02T08:15:00-05:00"
+   "price": 3645.65,
+   "feed": "real-time gold (PAXG, matched to spot +5.35)",
+   "time": "2026-12-02T08:20:00-05:00"
   }
  },
  "stats": {
@@ -153,10 +153,10 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Sweden urges additional EU sanctions on \u2018extremist settlers\u2019 after West Bank church attacks - A News",
     "Ukraine\u2019s Front Line: A Stubborn War of Infiltrations and Counterattacks - www.lvivherald.com",
-    "UAE quits Quad group working to end war in Sudan - Macau Business",
     "Win a gaming PC with Warhammer+ and Dawn of War IV - Warhammer Community"
    ]
   },
