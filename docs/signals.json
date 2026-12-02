@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T17:30:20.383436-05:00",
+ "updated": "2026-12-02T17:35:20.405539-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3660.95,
-   "feed": "real-time gold (PAXG, matched to spot +7.43)",
-   "time": "2026-12-02T17:25:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +7.42)",
+   "time": "2026-12-02T17:30:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "elevated",
    "count": 4,
    "examples": [
-    "Contracts for Dec. 2, 2026 - U.S. Department of War (.gov)",
-    "Truth or Fake - Ukraine war: Viral \u2018Flying Sword\u2019 bladed drones are AI fakes - France 24",
-    "Ukraine is already testing its Sapsan ballistic missile against targets in Russia, top commander says - Defence Industry Europe"
+    "Recruiting Community's Top Performers Recognized at Pentagon - U.S. Department of War (.gov)",
+    "Rubio warns of a growing risk of Ukraine war spreading to other countries - The Washington Post",
+    "Will the US go to war with Russia in the event of an attack on NATO countries? Trump gave an ambiguous answer - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
    ]
   },
   "today": [
