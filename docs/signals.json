@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T14:05:20.343306-05:00",
+ "updated": "2026-12-02T14:10:20.425000-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3657.11,
-   "feed": "real-time gold (PAXG, matched to spot +7.63)",
-   "time": "2026-12-02T14:00:00-05:00"
+   "price": 3660.09,
+   "feed": "real-time gold (PAXG, matched to spot +6.87)",
+   "time": "2026-12-02T14:05:00-05:00"
   }
  },
  "stats": {
@@ -153,11 +153,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Allied Maintenance Team Successfully Completes Submarine Maintenance Period - U.S. Department of War (.gov)",
-    "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers - LBC",
-    "Top Paramount officials and Russia-based mercenary held secret talks during Warner Bros bidding war - The Guardian"
+    "The former presenter compared the waiting room to a 'war zone' - Facebook",
+    "Saudi-led coalition says it destroyed missile launch platform in Yemen used by Houthis in 'attempted attack' on Jazan - Anadolu Ajans\u0131",
+    "Iran Affirms Right to Counter US Blockade and Sanctions - WANA News Agency"
    ]
   },
   "today": [
