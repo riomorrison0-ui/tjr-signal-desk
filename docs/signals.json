@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T02:15:20.364537-05:00",
+ "updated": "2026-12-02T02:20:20.370538-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3609.16,
-   "feed": "real-time gold (PAXG, matched to spot +4.60)",
-   "time": "2026-12-02T02:10:00-05:00"
+   "price": 3609.77,
+   "feed": "real-time gold (PAXG, matched to spot +3.53)",
+   "time": "2026-12-02T02:15:00-05:00"
   }
  },
  "stats": {
@@ -149,11 +149,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Jobs or war? Ghana\u2019s dangerous bargain with Russia\u2019s Alabuga Start programme - The Africa Report",
-    "From fridges to cyber-attacks, Russia is escalating its hybrid war on Europe. Isn\u2019t it time we really hit back? - The Guardian",
-    "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade - CNBC"
+    "Ukraine War, Day 1,742: Zelensky \u2014 Russia \u201cTrying to Break Us\u201d With Attacks - EA WorldView",
+    "Rubio attends NATO meeting amid rising frustration over US handling of Ukraine war - Arab News",
+    "New UK sanctions follow Russia into outer space in bid to thwart Moscow's answer to Starlink - The Kyiv Independent"
    ]
   },
   "today": [
