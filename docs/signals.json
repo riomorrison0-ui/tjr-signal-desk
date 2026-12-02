@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T01:10:20.347063-05:00",
+ "updated": "2026-12-02T01:15:20.365121-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3600.87,
-   "feed": "real-time gold (PAXG, matched to spot +2.50)",
-   "time": "2026-12-02T01:05:00-05:00"
+   "price": 3597.3,
+   "feed": "real-time gold (PAXG, matched to spot +4.19)",
+   "time": "2026-12-02T01:10:00-05:00"
   }
  },
  "stats": {
@@ -151,9 +151,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Iran War to Create Lasting Risk Premium for LNG Flow, Vitol Says - Bloomberg.com",
     "AFCA backs Chubb war exclusion after airline cancels Gulf route - Insurance Business",
-    "Sudan \u2022 Khartoum government increases provincial tax burden to fund war - Africa Intelligence",
-    "War tops Czechs\u2019 fears as concern over oil and gas shortages grows - Expats.cz"
+    "Sudan \u2022 Khartoum government increases provincial tax burden to fund war - Africa Intelligence"
    ]
   },
   "today": [
