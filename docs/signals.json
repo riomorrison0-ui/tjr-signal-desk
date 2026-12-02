@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T02:00:20.362875-05:00",
+ "updated": "2026-12-02T02:05:20.369393-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3606.29,
-   "feed": "real-time gold (PAXG, matched to spot +0.58)",
-   "time": "2026-12-02T01:55:00-05:00"
+   "price": 3605.8,
+   "feed": "real-time gold (PAXG, matched to spot +4.24)",
+   "time": "2026-12-02T02:00:00-05:00"
   }
  },
  "stats": {
@@ -149,11 +149,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "China and Pakistan call for genuine ceasefire in Gaza; warning over halt to hospital fuel supplies - ABNA English",
-    "Iran War to Create Lasting Risk Premium for LNG Flow, Vitol Says - Bloomberg.com",
-    "AFCA backs Chubb war exclusion after airline cancels Gulf route - Insurance Business"
+    "Jobs or war? Ghana\u2019s dangerous bargain with Russia\u2019s Alabuga Start programme - The Africa Report",
+    "From fridges to cyber-attacks, Russia is escalating its hybrid war on Europe. Isn\u2019t it time we really hit back? - The Guardian",
+    "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade - CNBC"
    ]
   },
   "today": [
