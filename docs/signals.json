@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T06:15:20.335281-05:00",
+ "updated": "2026-12-02T06:20:20.334930-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3629.34,
-   "feed": "real-time gold (PAXG, matched to spot +5.56)",
-   "time": "2026-12-02T06:10:00-05:00"
+   "price": 3630.27,
+   "feed": "real-time gold (PAXG, matched to spot +4.46)",
+   "time": "2026-12-02T06:15:00-05:00"
   }
  },
  "stats": {
@@ -151,9 +151,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "The UN Report on the Israel\u2013Hezbollah War: Comparing Findings on the Ground with the Investigation\u2019s Conclusions - Alma Research and Education Center",
-    "Tindall Riley to assume management of the UK Mutual War Risks Association \u2014 SMI DIGITAL - https://www.shipmanagementinternational.com/",
-    "YJ-21E/S: China Shows a Ballistic Missile for the J-10 Fighter - MiGFlug"
+    "Munitions and Money: A High-Stakes Bet on the US Missile Magazine - Modern War Institute -",
+    "Four-nation initiative to end Africa's most devastating civil war faces setback as UAE exits, leaving US, Saudi Arabia and Egypt 18 months after formation - Business Insider Africa",
+    "shownews - Ukraine War: Kyiv's forces counterattack, but Moscow's campaign takes its toll - FW-MAG Future Warfare Magazine"
    ]
   },
   "today": [
