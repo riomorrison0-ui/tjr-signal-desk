@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T17:15:20.417599-05:00",
+ "updated": "2026-12-02T17:20:20.499525-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3660.95,
-   "feed": "real-time gold (PAXG, matched to spot +9.29)",
-   "time": "2026-12-02T17:10:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +8.35)",
+   "time": "2026-12-02T17:15:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "elevated",
    "count": 4,
    "examples": [
+    "Contracts for Dec. 2, 2026 - U.S. Department of War (.gov)",
     "Truth or Fake - Ukraine war: Viral \u2018Flying Sword\u2019 bladed drones are AI fakes - France 24",
-    "Ukraine is already testing its Sapsan ballistic missile against targets in Russia, top commander says - Defence Industry Europe",
-    "Ukraine conflict: Marco Rubio warns war risks spreading as Russian drones hit embassies - AFR"
+    "Ukraine is already testing its Sapsan ballistic missile against targets in Russia, top commander says - Defence Industry Europe"
    ]
   },
   "today": [
