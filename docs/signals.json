@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-02T08:05:20.433989-05:00",
+ "updated": "2026-12-02T08:10:20.406936-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3633.53,
-   "feed": "real-time gold (PAXG, matched to spot +4.73)",
-   "time": "2026-12-02T08:00:00-05:00"
+   "price": 3633.85,
+   "feed": "real-time gold (PAXG, matched to spot +6.74)",
+   "time": "2026-12-02T08:05:00-05:00"
   }
  },
  "stats": {
-  "trades": 25,
+  "trades": 26,
   "wins": 16,
-  "win_rate": 64.0,
-  "total_r": 2.86,
-  "avg_r": 0.114,
-  "balance": 2093.09,
+  "win_rate": 61.5,
+  "total_r": 1.86,
+  "avg_r": 0.072,
+  "balance": 2070.37,
   "start_balance": 2000.0,
   "curve": [
    {
@@ -116,6 +116,10 @@
    {
     "t": "2026-12-01T16:05:00-05:00",
     "balance": 2093.09
+   },
+   {
+    "t": "2026-12-02T07:55:00-05:00",
+    "balance": 2070.37
    }
   ]
  },
@@ -6827,12 +6831,14 @@
    "bias": "",
    "killzone": "",
    "valid_until": "2026-12-02T03:00:00-05:00",
-   "status": "open",
+   "status": "loss",
    "fill_time": "2026-12-02T03:00:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
+   "exit_time": "2026-12-02T07:55:00-05:00",
+   "exit_price": 3643.23,
+   "r": -1.0,
+   "notes": [
+    "legs: TP2 sl"
+   ],
    "strategy": "rsi2",
    "entry_type": "market",
    "hold_until": "2026-12-12T03:00:00-05:00",
@@ -6850,7 +6856,10 @@
      "tp": 3584.67,
      "r_mult": 1.0,
      "lots": 0.01,
-     "status": "open"
+     "status": "sl",
+     "exit_price": 3643.23,
+     "exit_time": "2026-12-02T07:55:00-05:00",
+     "r": -1.01
     }
    ],
    "news": {
@@ -6863,7 +6872,8 @@
      "forecast": "0.3%",
      "previous": "0.4%"
     }
-   }
+   },
+   "pnl_gbp": -22.72
   },
   {
    "id": "XAUUSD-rsi2-20261201-1425-SELL",
