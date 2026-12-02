@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T18:50:20.368536-05:00",
+ "updated": "2026-12-02T18:55:20.357543-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3646.55,
-   "feed": "real-time gold (PAXG, matched to spot +8.38)",
-   "time": "2026-12-02T18:45:00-05:00"
+   "price": 3643.03,
+   "feed": "real-time gold (PAXG, matched to spot +8.06)",
+   "time": "2026-12-02T18:50:00-05:00"
   }
  },
  "stats": {
@@ -153,11 +153,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "The intellectual at war: bringing the remnants of civilisation to a world of violence - www.lvivherald.com",
-    "Ukraine\u2019s best cruise missile is about to get a German eye - Euromaidan Press",
-    "Every aid worker or civilian killed erodes respect for the international rules of war. Violations must have consequences - The Guardian"
+    "Review: Dawn of War IV (PC) - Digitally Downloaded",
+    "Momentum grows for Iran war funding guardrails ahead of shutdown deadline - Politico",
+    "The intellectual at war: bringing the remnants of civilisation to a world of violence - www.lvivherald.com"
    ]
   },
   "today": [
