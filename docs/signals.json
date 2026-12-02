@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T00:10:20.391875-05:00",
+ "updated": "2026-12-02T00:15:20.340513-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3604.16,
-   "feed": "real-time gold (PAXG, matched to spot +6.00)",
-   "time": "2026-12-02T00:05:00-05:00"
+   "price": 3602.95,
+   "feed": "real-time gold (PAXG, matched to spot +3.45)",
+   "time": "2026-12-02T00:10:00-05:00"
   }
  },
  "stats": {
@@ -148,12 +148,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 6,
    "examples": [
-    "Markel launches AI agent for marine war risk requests - Insurance Business",
-    "Markel deploys AI to speed marine war breach decisions - Insurance Business",
-    "Markel launches AI agent to speed marine war breach decisions - Insurance Business"
+    "The answer to the energy crisis is not war in the east - The National Scot",
+    "War in Our Feeds, Responsibility in Our Hands - tovima.com",
+    "Settlers wage \u2018religious war\u2019 in dying days of Netanyahu era - The Telegraph"
    ]
   },
   "today": [
