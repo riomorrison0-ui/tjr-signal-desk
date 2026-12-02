@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T02:30:20.396289-05:00",
+ "updated": "2026-12-02T02:35:20.301387-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3608.43,
-   "feed": "real-time gold (PAXG, matched to spot +3.40)",
-   "time": "2026-12-02T02:25:00-05:00"
+   "price": 3611.05,
+   "feed": "real-time gold (PAXG, matched to spot +6.38)",
+   "time": "2026-12-02T02:30:00-05:00"
   }
  },
  "stats": {
@@ -151,9 +151,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine War, Day 1,742: Zelensky \u2014 Russia \u201cTrying to Break Us\u201d With Attacks - EA WorldView",
-    "Rubio attends NATO meeting amid rising frustration over US handling of Ukraine war - Arab News",
-    "New UK sanctions follow Russia into outer space in bid to thwart Moscow's answer to Starlink - The Kyiv Independent"
+    "The United Kingdom sanctions ICS Holding, Bureau 1440 and Gazprom Space Systems - Mezha.net",
+    "Guterres warns Iran war has come at a heavy global cost - middle-east-online.com",
+    "Oil futures: Crude extends gains as conflict escalation fears mount - Quantum Commodity Intelligence"
    ]
   },
   "today": [
