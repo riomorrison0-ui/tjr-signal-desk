@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T06:45:20.502459-05:00",
+ "updated": "2026-12-02T06:50:20.379061-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3635.35,
-   "feed": "real-time gold (PAXG, matched to spot +5.62)",
-   "time": "2026-12-02T06:40:00-05:00"
+   "price": 3633.43,
+   "feed": "real-time gold (PAXG, matched to spot +3.55)",
+   "time": "2026-12-02T06:45:00-05:00"
   }
  },
  "stats": {
@@ -148,9 +148,13 @@
    }
   ],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 6,
+   "examples": [
+    "UK announces new sanctions targeting Russia\u2019s \u2018growing military ambitions\u2019 in space - Anadolu Ajans\u0131",
+    "EU: Protect the ICC from financial strangulation under US sanctions - Amnesty International",
+    "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers - Reuters"
+   ]
   },
   "today": [
    {
