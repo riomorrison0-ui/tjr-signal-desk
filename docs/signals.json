@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-02T16:40:20.354765-05:00",
+ "updated": "2026-12-02T16:44:43.836672-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3660.82,
-   "feed": "real-time gold (PAXG, matched to spot +8.34)",
+   "price": 3660.74,
+   "feed": "real-time gold (PAXG, matched to spot +8.26)",
    "time": "2026-12-02T16:35:00-05:00"
   }
  },
@@ -153,9 +153,9 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Shutdown Talks Pick Up as Democrats Press to Limit Iran War - Bloomberg.com",
+    "Ukraine conflict: Marco Rubio warns war risks spreading as Russian drones hit embassies - AFR",
     "The U.A.E. Quits Group Aiming to End Sudan\u2019s War - The New York Times",
     "Secretary of War General Officer Announcements for December 2, 2026 - U.S. Department of War (.gov)"
    ]
