@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T03:00:20.336844-05:00",
+ "updated": "2026-12-02T03:05:20.396883-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3613.95,
-   "feed": "real-time gold (PAXG, matched to spot +4.95)",
-   "time": "2026-12-02T02:55:00-05:00"
+   "price": 3617.89,
+   "feed": "real-time gold (PAXG, matched to spot +3.77)",
+   "time": "2026-12-02T03:00:00-05:00"
   }
  },
  "stats": {
@@ -151,9 +151,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "UK Targets Russia's Space & Finance Networks with New Sanctions - Global Banking & Finance Review",
-    "After UK sanctions hit Israel, charity backing Israeli settlements shuts down as Egypt denounces expansion and delivers 2,596 tonnes of food to Gaza - Business Insider Africa",
-    "Daily Update: Russia Loses 1,965 Troops, One Aircraft and 71 Artillery Systems in One Day - UNITED24 Media"
+    "UK targets Russia\u2019s answer to Starlink satellite system with new sanctions - Yahoo News New Zealand",
+    "UK targets Russia's space ambitions with new round of sanctions - The Straits Times",
+    "The genocide that continued through the ceasefire - Middle East Monitor"
    ]
   },
   "today": [
