@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T12:45:20.423317-05:00",
+ "updated": "2026-12-02T12:50:20.358019-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3650.56,
-   "feed": "real-time gold (PAXG, matched to spot +6.50)",
-   "time": "2026-12-02T12:40:00-05:00"
+   "price": 3649.2,
+   "feed": "real-time gold (PAXG, matched to spot +7.09)",
+   "time": "2026-12-02T12:45:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Radioisotopes from Cold War nuclear tests serve as paleoenvironmental markers - American Nuclear Society -- ANS",
-    "Witnessing the Wounds: War survivors in Lebanon and Iraq heal through art - Al Jazeera",
-    "Iran War Energy Shock Threatens to Force Another UK Rate Hike - Crude Oil Prices Today | OilPrice.com"
+    "Rubio warns of a growing risk of Ukraine war spreading to other countries - The Washington Post",
+    "When is CoDMas 2026? Start date speculation and what to expect in War on Christmas - Radio Times",
+    "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers - Reuters"
    ]
   },
   "today": [
