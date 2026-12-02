@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T13:15:20.474255-05:00",
+ "updated": "2026-12-02T13:20:20.640713-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3654.1,
-   "feed": "real-time gold (PAXG, matched to spot +6.96)",
-   "time": "2026-12-02T13:10:00-05:00"
+   "price": 3653.99,
+   "feed": "real-time gold (PAXG, matched to spot +6.13)",
+   "time": "2026-12-02T13:15:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Does World War III threaten humanity: NATO Secretary General assesses the risks - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "Rubio warns of a growing risk of Ukraine war spreading to other countries - The Washington Post",
-    "Rubio warns of growing threat of Ukraine war spilling over - Yahoo News Singapore"
+    "UN envoy says Yemen war has entered 'downward spiral' - www.thenationalnews.com",
+    "Ukraine\u2019s New Sapsan Ballistic Missile Enters Final Combat Trials Against Real Targets in Russia, Reaches 280 Kilometers - UNITED24 Media",
+    "Yemen in \u2018dangerous downward spiral\u2019 as war spreads and attacks on Saudi Arabia rise, UN envoy warns - Arab News"
    ]
   },
   "today": [
