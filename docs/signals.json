@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T15:40:20.351464-05:00",
+ "updated": "2026-12-02T15:45:20.352858-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3667.51,
-   "feed": "real-time gold (PAXG, matched to spot +7.37)",
-   "time": "2026-12-02T15:35:00-05:00"
+   "price": 3667.03,
+   "feed": "real-time gold (PAXG, matched to spot +6.22)",
+   "time": "2026-12-02T15:40:00-05:00"
   }
  },
  "stats": {
@@ -153,11 +153,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Syrian general, Assad adviser Bassam Hassan extradited to France on war crimes charges - DW.com",
     "Russian \u2018terror\u2019 in Ukraine kills 17 as US warns war is spreading - Channel 4",
-    "Access Impacts Escalation of Atopic Dermatitis, Houston Faculty Say - The American Journal of Managed Care",
-    "Ukraine: How Does Democracy Work During War? - Kettering Foundation"
+    "The Risks of \u201cNo War, No Peace\u201d between Washington and Tehran - Arab Center Washington DC"
    ]
   },
   "today": [
