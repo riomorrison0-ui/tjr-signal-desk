@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T19:10:20.358065-05:00",
+ "updated": "2026-12-01T19:16:10.785046-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3595.24,
-   "feed": "real-time gold (PAXG, matched to spot +1.36)",
-   "time": "2026-12-01T19:05:00-05:00"
+   "price": 3597.99,
+   "feed": "real-time gold (PAXG, matched to spot +4.80)",
+   "time": "2026-12-01T19:10:00-05:00"
   }
  },
  "stats": {
@@ -154,76 +154,20 @@
   },
   "today": [
    {
-    "title": "Final Manufacturing PMI",
+    "title": "ADP Non-Farm Employment Change",
     "country": "USD",
     "impact": "Low",
-    "time": "2026-12-01T14:45:00+00:00",
-    "forecast": "54.5",
-    "previous": "54.5"
+    "time": "2026-12-02T13:15:00+00:00",
+    "forecast": "80K",
+    "previous": "86K"
    },
    {
-    "title": "ISM Manufacturing PMI",
-    "country": "USD",
-    "impact": "Medium",
-    "time": "2026-12-01T15:00:00+00:00",
-    "forecast": "55.0",
-    "previous": "55.5"
-   },
-   {
-    "title": "JOLTS Job Openings",
-    "country": "USD",
-    "impact": "Medium",
-    "time": "2026-12-01T15:00:00+00:00",
-    "forecast": "7.44M",
-    "previous": "7.52M"
-   },
-   {
-    "title": "Construction Spending m/m",
+    "title": "Crude Oil Inventories",
     "country": "USD",
     "impact": "Low",
-    "time": "2026-12-01T15:00:00+00:00",
-    "forecast": "0.7%",
-    "previous": "-1.9%"
-   },
-   {
-    "title": "FOMC Member Bowman Speaks",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-01T15:00:00+00:00",
-    "forecast": "",
-    "previous": ""
-   },
-   {
-    "title": "ISM Manufacturing Prices",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-01T15:00:00+00:00",
-    "forecast": "71.4",
-    "previous": "75.2"
-   },
-   {
-    "title": "RCM/TIPP Economic Optimism",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-01T15:02:00+00:00",
-    "forecast": "49.3",
-    "previous": "48.5"
-   },
-   {
-    "title": "Omdia Total Vehicle Sales",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-01T15:15:00+00:00",
-    "forecast": "15.8M",
-    "previous": "15.5M"
-   },
-   {
-    "title": "API Weekly Statistical Bulletin",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-01T21:30:00+00:00",
-    "forecast": "",
-    "previous": ""
+    "time": "2026-12-02T15:30:00+00:00",
+    "forecast": "1.0M",
+    "previous": "1.1M"
    }
   ],
   "ok_calendar": true,
