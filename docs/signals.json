@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T12:30:20.407917-05:00",
+ "updated": "2026-12-02T12:35:20.407113-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3644.96,
-   "feed": "real-time gold (PAXG, matched to spot +6.81)",
-   "time": "2026-12-02T12:25:00-05:00"
+   "price": 3646.11,
+   "feed": "real-time gold (PAXG, matched to spot +6.64)",
+   "time": "2026-12-02T12:30:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Radioisotopes from Cold War nuclear tests serve as paleoenvironmental markers - American Nuclear Society -- ANS",
     "Witnessing the Wounds: War survivors in Lebanon and Iraq heal through art - Al Jazeera",
-    "Lithuania Reinforces Border Against Russian Threats, Moscow Calls It NATO War Preparations - UNITED24 Media",
-    "Putin clears Lukoil's $12.5% CPC stake transfer out of sanctions-hit overseas unit - Dealroom"
+    "Iran War Energy Shock Threatens to Force Another UK Rate Hike - Crude Oil Prices Today | OilPrice.com"
    ]
   },
   "today": [
