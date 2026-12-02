@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T05:55:20.317234-05:00",
+ "updated": "2026-12-02T06:00:21.965283-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3631.07,
-   "feed": "real-time gold (PAXG, matched to spot +6.09)",
-   "time": "2026-12-02T05:50:00-05:00"
+   "price": 3630.49,
+   "feed": "real-time gold (PAXG, matched to spot +5.01)",
+   "time": "2026-12-02T05:55:00-05:00"
   }
  },
  "stats": {
@@ -149,11 +149,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "UAE withdraws from Quad grouping set up to end war in Sudan - Arab News",
-    "Britain has imposed sanctions on the developers of Russia\u2019s Starlink analogue, \"Rassvet\" - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "Israel completes first Arrow 4 missile defense interceptor flight test, prepares for serial production - Defence Industry Europe"
+    "The UN Report on the Israel\u2013Hezbollah War: Comparing Findings on the Ground with the Investigation\u2019s Conclusions - Alma Research and Education Center",
+    "Tindall Riley to assume management of the UK Mutual War Risks Association \u2014 SMI DIGITAL - https://www.shipmanagementinternational.com/",
+    "YJ-21E/S: China Shows a Ballistic Missile for the J-10 Fighter - MiGFlug"
    ]
   },
   "today": [
