@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T01:45:20.356403-05:00",
+ "updated": "2026-12-02T01:50:20.331874-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3612.38,
-   "feed": "real-time gold (PAXG, matched to spot +3.27)",
-   "time": "2026-12-02T01:40:00-05:00"
+   "price": 3613.49,
+   "feed": "real-time gold (PAXG, matched to spot +4.21)",
+   "time": "2026-12-02T01:45:00-05:00"
   }
  },
  "stats": {
@@ -151,9 +151,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "China and Pakistan call for genuine ceasefire in Gaza; warning over halt to hospital fuel supplies - ABNA English",
     "Iran War to Create Lasting Risk Premium for LNG Flow, Vitol Says - Bloomberg.com",
-    "AFCA backs Chubb war exclusion after airline cancels Gulf route - Insurance Business",
-    "Sudan \u2022 Khartoum government increases provincial tax burden to fund war - Africa Intelligence"
+    "AFCA backs Chubb war exclusion after airline cancels Gulf route - Insurance Business"
    ]
   },
   "today": [
