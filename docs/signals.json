@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T13:30:20.558062-05:00",
+ "updated": "2026-12-02T13:35:20.461616-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3653.59,
-   "feed": "real-time gold (PAXG, matched to spot +6.93)",
-   "time": "2026-12-02T13:25:00-05:00"
+   "price": 3655.6,
+   "feed": "real-time gold (PAXG, matched to spot +7.13)",
+   "time": "2026-12-02T13:30:00-05:00"
   }
  },
  "stats": {
@@ -153,11 +153,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
+    "The Iran War Is Weakening Trump\u2019s Top Allies - Foreign Policy",
     "UN envoy says Yemen war has entered 'downward spiral' - www.thenationalnews.com",
-    "Ukraine\u2019s New Sapsan Ballistic Missile Enters Final Combat Trials Against Real Targets in Russia, Reaches 280 Kilometers - UNITED24 Media",
-    "Yemen in \u2018dangerous downward spiral\u2019 as war spreads and attacks on Saudi Arabia rise, UN envoy warns - Arab News"
+    "Ukraine\u2019s New Sapsan Ballistic Missile Enters Final Combat Trials Against Real Targets in Russia, Reaches 280 Kilometers - UNITED24 Media"
    ]
   },
   "today": [
