@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T10:58:40.314006-05:00",
+ "updated": "2026-12-02T11:01:26.100018-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3647.28,
-   "feed": "real-time gold (PAXG, matched to spot +8.47)",
-   "time": "2026-12-02T10:50:00-05:00"
+   "price": 3649.52,
+   "feed": "real-time gold (PAXG, matched to spot +7.98)",
+   "time": "2026-12-02T10:55:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "The latest escalation is compounding an already dire humanitarian crisis in Yemen: UK statement at the UN Security Council - GOV.UK",
     "\u2018Adriana Mater\u2019: war, pardon and revenge - TheArticle",
-    "UN report alleges war crimes in Lebanon - DW.com",
-    "Rubio warns Ukraine war risks spreading into other countries - Yahoo News New Zealand"
+    "UN report alleges war crimes in Lebanon - DW.com"
    ]
   },
   "today": [
@@ -185,8 +185,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 52.07,
-  "gbpusd": 1.30169
+  "stop_cap_usd": 52.1,
+  "gbpusd": 1.30258
  },
  "backtest": {
   "portfolio": {
