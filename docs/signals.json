@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T16:44:43.836672-05:00",
+ "updated": "2026-12-02T16:45:47.246597-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3660.74,
-   "feed": "real-time gold (PAXG, matched to spot +8.26)",
-   "time": "2026-12-02T16:35:00-05:00"
+   "price": 3658.69,
+   "feed": "real-time gold (PAXG, matched to spot +5.55)",
+   "time": "2026-12-02T16:40:00-05:00"
   }
  },
  "stats": {
@@ -156,8 +156,8 @@
    "count": 5,
    "examples": [
     "Ukraine conflict: Marco Rubio warns war risks spreading as Russian drones hit embassies - AFR",
-    "The U.A.E. Quits Group Aiming to End Sudan\u2019s War - The New York Times",
-    "Secretary of War General Officer Announcements for December 2, 2026 - U.S. Department of War (.gov)"
+    "Shutdown Talks Pick Up as Democrats Press to Limit Iran War - Bloomberg.com",
+    "The U.A.E. Quits Group Aiming to End Sudan\u2019s War - The New York Times"
    ]
   },
   "today": [
@@ -185,8 +185,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 52.1,
-  "gbpusd": 1.30258
+  "stop_cap_usd": 52.05,
+  "gbpusd": 1.30132
  },
  "backtest": {
   "portfolio": {
