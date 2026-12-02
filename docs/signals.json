@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T14:50:20.452805-05:00",
+ "updated": "2026-12-02T14:55:20.382548-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3660.1,
-   "feed": "real-time gold (PAXG, matched to spot +7.52)",
-   "time": "2026-12-02T14:45:00-05:00"
+   "price": 3662.11,
+   "feed": "real-time gold (PAXG, matched to spot +8.52)",
+   "time": "2026-12-02T14:50:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "UAE walks out of talks to end Sudan civil war - The Telegraph",
     "Rubio warns of a growing risk of Ukraine war spreading to other countries - The Washington Post",
-    "Watch US Warns Russia\u2019s War in Ukraine Is at Risk of Expanding - Bloomberg.com",
-    "War, Faith and Courtly Love: The Changing Face of Medieval Chivalry - Medievalists.net"
+    "Allied Maintenance Team Successfully Completes Submarine Maintenance Period - U.S. Department of War (.gov)"
    ]
   },
   "today": [
