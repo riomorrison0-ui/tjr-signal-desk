@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T17:00:20.694195-05:00",
+ "updated": "2026-12-02T17:05:20.612192-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3660.95,
-   "feed": "real-time gold (PAXG, matched to spot +7.68)",
-   "time": "2026-12-02T16:55:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +8.75)",
+   "time": "2026-12-02T17:00:00-05:00"
   }
  },
  "stats": {
@@ -152,12 +152,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "Ukraine conflict: Marco Rubio warns war risks spreading as Russian drones hit embassies - AFR",
-    "Shutdown Talks Pick Up as Democrats Press to Limit Iran War - Bloomberg.com",
-    "The U.A.E. Quits Group Aiming to End Sudan\u2019s War - The New York Times"
+    "Truth or Fake - Ukraine war: Viral \u2018Flying Sword\u2019 bladed drones are AI fakes - France 24",
+    "Ukraine is already testing its Sapsan ballistic missile against targets in Russia, top commander says - Defence Industry Europe",
+    "Ukraine conflict: Marco Rubio warns war risks spreading as Russian drones hit embassies - AFR"
    ]
   },
   "today": [
