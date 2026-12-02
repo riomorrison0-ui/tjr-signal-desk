@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-02T05:12:35.077895-05:00",
+ "updated": "2026-12-02T05:14:08.511743-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3624.79,
-   "feed": "real-time gold (PAXG, matched to spot +6.61)",
+   "price": 3625.65,
+   "feed": "real-time gold (PAXG, matched to spot +7.47)",
    "time": "2026-12-02T05:05:00-05:00"
   }
  },
@@ -151,9 +151,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Russian-style drone killed six US soldiers in early Iran war strike - The Telegraph",
     "Marco Rubio warns Ukraine war risks spreading to other countries - www.lbc.co.uk",
-    "US 'very concerned' about risk of Russia-Ukraine war spreading to other countries: Rubio - Anadolu Ajans\u0131",
-    "Trump rules out deal with Iran, insists on lasting end to war - The Arab Weekly"
+    "T\u00fcrkiye warns against spreading the war beyond the Black Sea after Ukraine sinks a Russian warship in Libya. Fourth country pushes back in nine days - Euromaidan Press"
    ]
   },
   "today": [
@@ -182,7 +182,7 @@
   "max_risk_pct": 2.0,
   "lot": 0.01,
   "stop_cap_usd": 52.07,
-  "gbpusd": 1.30171
+  "gbpusd": 1.30169
  },
  "backtest": {
   "portfolio": {
