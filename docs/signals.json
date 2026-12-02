@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T05:05:20.370693-05:00",
+ "updated": "2026-12-02T05:10:20.333753-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3624.83,
-   "feed": "real-time gold (PAXG, matched to spot +3.89)",
-   "time": "2026-12-02T05:00:00-05:00"
+   "price": 3622.95,
+   "feed": "real-time gold (PAXG, matched to spot +4.77)",
+   "time": "2026-12-02T05:05:00-05:00"
   }
  },
  "stats": {
@@ -151,9 +151,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russian missile strike on Kharkiv bus station kills 6, injures 13 - The Kyiv Independent",
-    "FACTBOX - Key UN reports documenting Israeli war crimes and other grave offenses - Anadolu Ajans\u0131",
-    "U.K. Sanctions Developer of Russian Starlink Rival - The Moscow Times"
+    "Marco Rubio warns Ukraine war risks spreading to other countries - www.lbc.co.uk",
+    "US 'very concerned' about risk of Russia-Ukraine war spreading to other countries: Rubio - Anadolu Ajans\u0131",
+    "Trump rules out deal with Iran, insists on lasting end to war - The Arab Weekly"
    ]
   },
   "today": [
