@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T04:50:20.356411-05:00",
+ "updated": "2026-12-02T04:55:20.394098-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3623.34,
-   "feed": "real-time gold (PAXG, matched to spot +4.67)",
-   "time": "2026-12-02T04:45:00-05:00"
+   "price": 3622.2,
+   "feed": "real-time gold (PAXG, matched to spot +4.23)",
+   "time": "2026-12-02T04:50:00-05:00"
   }
  },
  "stats": {
@@ -151,9 +151,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "MLB players and owners are officially at war: baseball\u2019s battle of the century explained - The Guardian",
-    "Steve Bannon predicts a GOP \u2018civil war\u2019 over immigration and issues a stark warning for 2028 - The Independent",
-    "UK Sanctions 17 Targets Including Rassvet Satellite Developers - Securities.io"
+    "Russian missile strike on Kharkiv bus station kills 6, injures 13 - The Kyiv Independent",
+    "FACTBOX - Key UN reports documenting Israeli war crimes and other grave offenses - Anadolu Ajans\u0131",
+    "U.K. Sanctions Developer of Russian Starlink Rival - The Moscow Times"
    ]
   },
   "today": [
