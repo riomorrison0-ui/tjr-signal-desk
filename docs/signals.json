@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T07:00:20.378133-05:00",
+ "updated": "2026-12-02T07:05:20.430781-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3633.64,
-   "feed": "real-time gold (PAXG, matched to spot +4.08)",
-   "time": "2026-12-02T06:55:00-05:00"
+   "price": 3635.7,
+   "feed": "real-time gold (PAXG, matched to spot +5.25)",
+   "time": "2026-12-02T07:00:00-05:00"
   }
  },
  "stats": {
@@ -151,9 +151,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "UK announces new sanctions targeting Russia\u2019s \u2018growing military ambitions\u2019 in space - Anadolu Ajans\u0131",
-    "EU: Protect the ICC from financial strangulation under US sanctions - Amnesty International",
-    "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers - Reuters"
+    "Adnoc Logistics & Services swoops on Sinokor VLCCs amid Iran war squeeze - TradeWinds News",
+    "EU: Protect the ICC from financial strangulation under US sanctions \u2013 European Institutions Office - European Institutions Office",
+    "World War I veteran honoured over 100 years after his death in Stroud - Rayo"
    ]
   },
   "today": [
