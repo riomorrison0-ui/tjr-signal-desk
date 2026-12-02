@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T11:45:20.466976-05:00",
+ "updated": "2026-12-02T11:50:20.396867-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3642.23,
-   "feed": "real-time gold (PAXG, matched to spot +7.82)",
-   "time": "2026-12-02T11:40:00-05:00"
+   "price": 3644.24,
+   "feed": "real-time gold (PAXG, matched to spot +7.07)",
+   "time": "2026-12-02T11:45:00-05:00"
   }
  },
  "stats": {
@@ -152,13 +152,9 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
-   "examples": [
-    "Rubio warns of a growing risk of Ukraine war spreading to other countries - The Washington Post",
-    "At NATO, Rubio Warns Russia's War Against Ukraine Risks Spillover As Allies Grapple With Moscow's Threats - Radio Free Europe/Radio Liberty",
-    "A new UN report says Israel may have committed war crimes and crimes against humanity during this year's war in Lebanon, including mass displacement and deadly strikes on medics. #dwnews - Facebook"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
