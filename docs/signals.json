@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T10:20:20.634017-05:00",
+ "updated": "2026-12-02T10:25:20.485621-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3646.18,
-   "feed": "real-time gold (PAXG, matched to spot +7.38)",
-   "time": "2026-12-02T10:15:00-05:00"
+   "price": 3646.02,
+   "feed": "real-time gold (PAXG, matched to spot +5.63)",
+   "time": "2026-12-02T10:20:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "US Secretary of State: Expansion of war in Ukraine could bring unimaginable consequences - Baltic News Network",
-    "NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders - WSJ",
-    "Rubio warns of a growing risk of war in Ukraine spreading to other countries - The Washington Post"
+    "The Russians killed two people in an airstrike on Zaporizhzhia; people may remain trapped under the rubble - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "US-Iran War: Trump Rules Out Peace Deal, Raising Risks for Agriculture - AgroLatam",
+    "Rubio Warns Ukraine War Could Spread as NATO Weighs Response to Russia - Around Prague"
    ]
   },
   "today": [
