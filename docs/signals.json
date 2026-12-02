@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T08:00:20.323257-05:00",
+ "updated": "2026-12-02T08:05:20.433989-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3637.33,
-   "feed": "real-time gold (PAXG, matched to spot +3.71)",
-   "time": "2026-12-02T07:55:00-05:00"
+   "price": 3633.53,
+   "feed": "real-time gold (PAXG, matched to spot +4.73)",
+   "time": "2026-12-02T08:00:00-05:00"
   }
  },
  "stats": {
@@ -151,9 +151,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Moscow Photographer Captures How War in Ukraine Became Part of Everyday Life - The Moscow Times",
-    "UK Sanctions Five Companies Involved in Developing Russia\u2019s Starlink Alternative - \u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439",
-    "Tha\u00e7i appeals Kosovo war crimes conviction - Tamil Guardian"
+    "Ukraine\u2019s Front Line: A Stubborn War of Infiltrations and Counterattacks - www.lvivherald.com",
+    "UAE quits Quad group working to end war in Sudan - Macau Business",
+    "Win a gaming PC with Warhammer+ and Dawn of War IV - Warhammer Community"
    ]
   },
   "today": [
