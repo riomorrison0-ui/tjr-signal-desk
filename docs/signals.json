@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T04:35:20.362762-05:00",
+ "updated": "2026-12-02T04:40:20.377134-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3623.79,
-   "feed": "real-time gold (PAXG, matched to spot +5.26)",
-   "time": "2026-12-02T04:30:00-05:00"
+   "price": 3625.76,
+   "feed": "real-time gold (PAXG, matched to spot +6.28)",
+   "time": "2026-12-02T04:35:00-05:00"
   }
  },
  "stats": {
@@ -151,9 +151,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "What will missile defense look like in 2046? - Breaking Defense",
-    "UK targets Kremlin\u2019s attempts to weaponise space with new round of sanctions - GOV.UK",
-    "The triviality of politics in the shadow of war - www.lvivherald.com"
+    "MLB players and owners are officially at war: baseball\u2019s battle of the century explained - The Guardian",
+    "Steve Bannon predicts a GOP \u2018civil war\u2019 over immigration and issues a stark warning for 2028 - The Independent",
+    "UK Sanctions 17 Targets Including Rassvet Satellite Developers - Securities.io"
    ]
   },
   "today": [
