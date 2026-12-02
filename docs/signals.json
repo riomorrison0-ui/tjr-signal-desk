@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T11:30:20.370391-05:00",
+ "updated": "2026-12-02T11:35:20.349535-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3647.29,
-   "feed": "real-time gold (PAXG, matched to spot +10.25)",
-   "time": "2026-12-02T11:25:00-05:00"
+   "price": 3644.29,
+   "feed": "real-time gold (PAXG, matched to spot +7.73)",
+   "time": "2026-12-02T11:30:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "103-year-old returns to World War Two bunker - BBC",
-    "As US, China deploy weapons into orbit, Is a space war on the horizon? - Al Jazeera",
-    "Rubio warns of Ukraine war spillover - Taipei Times"
+    "Rubio warns of a growing risk of Ukraine war spreading to other countries - The Washington Post",
+    "At NATO, Rubio Warns Russia's War Against Ukraine Risks Spillover As Allies Grapple With Moscow's Threats - Radio Free Europe/Radio Liberty",
+    "A new UN report says Israel may have committed war crimes and crimes against humanity during this year's war in Lebanon, including mass displacement and deadly strikes on medics. #dwnews - Facebook"
    ]
   },
   "today": [
