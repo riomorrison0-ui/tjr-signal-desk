@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T06:30:20.351064-05:00",
+ "updated": "2026-12-02T06:35:20.436227-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3634.16,
-   "feed": "real-time gold (PAXG, matched to spot +5.43)",
-   "time": "2026-12-02T06:25:00-05:00"
+   "price": 3631.75,
+   "feed": "real-time gold (PAXG, matched to spot +3.89)",
+   "time": "2026-12-02T06:30:00-05:00"
   }
  },
  "stats": {
@@ -148,13 +148,9 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
-   "examples": [
-    "Munitions and Money: A High-Stakes Bet on the US Missile Magazine - Modern War Institute -",
-    "Four-nation initiative to end Africa's most devastating civil war faces setback as UAE exits, leaving US, Saudi Arabia and Egypt 18 months after formation - Business Insider Africa",
-    "shownews - Ukraine War: Kyiv's forces counterattack, but Moscow's campaign takes its toll - FW-MAG Future Warfare Magazine"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
