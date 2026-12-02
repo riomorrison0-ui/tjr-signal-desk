@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T14:20:20.349757-05:00",
+ "updated": "2026-12-02T14:25:20.391722-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3663.05,
-   "feed": "real-time gold (PAXG, matched to spot +6.91)",
-   "time": "2026-12-02T14:15:00-05:00"
+   "price": 3663.51,
+   "feed": "real-time gold (PAXG, matched to spot +6.18)",
+   "time": "2026-12-02T14:20:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "The former presenter compared the waiting room to a 'war zone' - Facebook",
-    "Saudi-led coalition says it destroyed missile launch platform in Yemen used by Houthis in 'attempted attack' on Jazan - Anadolu Ajans\u0131",
-    "Iran Affirms Right to Counter US Blockade and Sanctions - WANA News Agency"
+    "Rubio warns of a growing risk of Ukraine war spreading to other countries - The Washington Post",
+    "War, Faith and Courtly Love: The Changing Face of Medieval Chivalry - Medievalists.net",
+    "Trump Rules Out an Iran Deal: Can a War Legally End Without Peace? - Diplomacy and Law"
    ]
   },
   "today": [
