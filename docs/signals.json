@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T09:35:20.361457-05:00",
+ "updated": "2026-12-02T09:40:20.384638-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3649.95,
-   "feed": "real-time gold (PAXG, matched to spot +4.92)",
-   "time": "2026-12-02T09:30:00-05:00"
+   "price": 3644.88,
+   "feed": "real-time gold (PAXG, matched to spot +4.50)",
+   "time": "2026-12-02T09:35:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Kremlin aide says Ukraine selected only 117 prisoners of war out of 1,175 on exchange list - Anadolu Ajans\u0131",
-    "Every aid worker or civilian killed erodes respect for the international rules of war. Violations must have consequences - The Guardian",
-    "Russia would gain foothold in Estonia in military attack, war simulation finds - The Guardian"
+    "Taylor Students Learn Deeply Through Balkans Semester for the Study of War and Peace - Taylor University",
+    "UK War Risk switches to Tindall Riley - Lloyd's List",
+    "How Putin\u2019s War Could Turn Global Public Opinion Against Russia - Oj - Odessa Journal"
    ]
   },
   "today": [
