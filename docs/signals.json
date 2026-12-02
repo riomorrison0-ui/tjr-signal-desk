@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T00:40:20.301465-05:00",
+ "updated": "2026-12-02T00:45:20.331819-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3604.51,
-   "feed": "real-time gold (PAXG, matched to spot +4.51)",
-   "time": "2026-12-02T00:35:00-05:00"
+   "price": 3601.73,
+   "feed": "real-time gold (PAXG, matched to spot +4.61)",
+   "time": "2026-12-02T00:40:00-05:00"
   }
  },
  "stats": {
@@ -151,9 +151,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Sudan \u2022 Khartoum government increases provincial tax burden to fund war - Africa Intelligence",
     "War tops Czechs\u2019 fears as concern over oil and gas shortages grows - Expats.cz",
-    "The answer to the energy crisis is not war in the east - The National Scot",
-    "The invisible war threatening oil and gas tankers - Escudo Digital"
+    "Sanaa forces report 66 Saudi air and missile attacks across Yemen in 24 hours - ABNA English"
    ]
   },
   "today": [
