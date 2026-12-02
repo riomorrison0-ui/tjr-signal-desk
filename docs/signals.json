@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T10:35:20.454502-05:00",
+ "updated": "2026-12-02T10:40:20.513182-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3642.74,
-   "feed": "real-time gold (PAXG, matched to spot +7.06)",
-   "time": "2026-12-02T10:30:00-05:00"
+   "price": 3643.28,
+   "feed": "real-time gold (PAXG, matched to spot +6.69)",
+   "time": "2026-12-02T10:35:00-05:00"
   }
  },
  "stats": {
@@ -153,11 +153,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "The Russians killed two people in an airstrike on Zaporizhzhia; people may remain trapped under the rubble - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "US-Iran War: Trump Rules Out Peace Deal, Raising Risks for Agriculture - AgroLatam",
-    "Rubio Warns Ukraine War Could Spread as NATO Weighs Response to Russia - Around Prague"
+    "Hundreds of World War II Explosives Unearthed in a Family\u2019s Backyard - Hungary Today",
+    "Putin Approves Record $609 Billion for War Amid Tax Hikes - \u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439",
+    "Security Council LIVE: Yemen\u2019s renewed war drives record hunger and mass displacement - UN News"
    ]
   },
   "today": [
