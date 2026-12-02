@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T09:05:20.552683-05:00",
+ "updated": "2026-12-02T09:10:20.405685-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3655.7,
-   "feed": "real-time gold (PAXG, matched to spot +5.70)",
-   "time": "2026-12-02T09:00:00-05:00"
+   "price": 3654.07,
+   "feed": "real-time gold (PAXG, matched to spot +4.04)",
+   "time": "2026-12-02T09:05:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "UK sanctions satellite firms over Russia\u2019s 'growing military ambitions' in space - TRT World",
-    "Putin launches new Arctic platinum group metals project after sanctions delays - Reuters",
-    "Putin launches new Arctic platinum group metals project after sanctions delays - Euronext Markets: Real-time Stock Market Data | live"
+    "Kremlin aide says Ukraine selected only 117 prisoners of war out of 1,175 on exchange list - Anadolu Ajans\u0131",
+    "Every aid worker or civilian killed erodes respect for the international rules of war. Violations must have consequences - The Guardian",
+    "Russia would gain foothold in Estonia in military attack, war simulation finds - The Guardian"
    ]
   },
   "today": [
