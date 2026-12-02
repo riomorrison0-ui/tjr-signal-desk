@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T16:25:20.433385-05:00",
+ "updated": "2026-12-02T16:30:20.369874-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3658.93,
-   "feed": "real-time gold (PAXG, matched to spot +7.90)",
-   "time": "2026-12-02T16:20:00-05:00"
+   "price": 3660.91,
+   "feed": "real-time gold (PAXG, matched to spot +8.14)",
+   "time": "2026-12-02T16:25:00-05:00"
   }
  },
  "stats": {
@@ -153,11 +153,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Secretary of War General Officer Announcements for December 2, 2026 - U.S. Department of War (.gov)",
-    "\u201cOur Country Is at War With Our People\u201d - Word on the Street | Jeremy Ben-Ami",
-    "Every aid worker or civilian killed erodes respect for the international rules of war. Violations must have consequences - The Guardian"
+    "Shutdown Talks Pick Up as Democrats Press to Limit Iran War - Bloomberg.com",
+    "The U.A.E. Quits Group Aiming to End Sudan\u2019s War - The New York Times",
+    "Secretary of War General Officer Announcements for December 2, 2026 - U.S. Department of War (.gov)"
    ]
   },
   "today": [
