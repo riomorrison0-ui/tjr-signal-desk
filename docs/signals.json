@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T02:45:20.380113-05:00",
+ "updated": "2026-12-02T02:50:20.333776-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3610.27,
-   "feed": "real-time gold (PAXG, matched to spot +4.68)",
-   "time": "2026-12-02T02:40:00-05:00"
+   "price": 3610.39,
+   "feed": "real-time gold (PAXG, matched to spot +4.03)",
+   "time": "2026-12-02T02:45:00-05:00"
   }
  },
  "stats": {
@@ -151,9 +151,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "The United Kingdom sanctions ICS Holding, Bureau 1440 and Gazprom Space Systems - Mezha.net",
-    "Guterres warns Iran war has come at a heavy global cost - middle-east-online.com",
-    "Oil futures: Crude extends gains as conflict escalation fears mount - Quantum Commodity Intelligence"
+    "UK Targets Russia's Space & Finance Networks with New Sanctions - Global Banking & Finance Review",
+    "After UK sanctions hit Israel, charity backing Israeli settlements shuts down as Egypt denounces expansion and delivers 2,596 tonnes of food to Gaza - Business Insider Africa",
+    "Daily Update: Russia Loses 1,965 Troops, One Aircraft and 71 Artillery Systems in One Day - UNITED24 Media"
    ]
   },
   "today": [
