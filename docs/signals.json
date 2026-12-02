@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T15:55:20.400478-05:00",
+ "updated": "2026-12-02T16:00:20.421869-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3665.26,
-   "feed": "real-time gold (PAXG, matched to spot +6.38)",
-   "time": "2026-12-02T15:50:00-05:00"
+   "price": 3661.61,
+   "feed": "real-time gold (PAXG, matched to spot +6.67)",
+   "time": "2026-12-02T15:55:00-05:00"
   }
  },
  "stats": {
@@ -152,12 +152,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "Syrian general, Assad adviser Bassam Hassan extradited to France on war crimes charges - DW.com",
-    "Russian \u2018terror\u2019 in Ukraine kills 17 as US warns war is spreading - Channel 4",
-    "The Risks of \u201cNo War, No Peace\u201d between Washington and Tehran - Arab Center Washington DC"
+    "Rubio warns of a growing risk of Ukraine war spreading to other countries - The Washington Post",
+    "Saudi-led coalition says it destroyed Houthi cruise missile, ballistic missile launch platform - Anadolu Ajans\u0131",
+    "UAE Withdraws From Group Established to End the War in Sudan - \u0627\u0644\u062d\u0631\u0629"
    ]
   },
   "today": [
