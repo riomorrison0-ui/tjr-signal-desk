@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T00:30:20.713921-05:00",
+ "updated": "2026-12-03T00:35:20.686063-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3652.36,
-   "feed": "real-time gold (PAXG, matched to spot +14.94)",
-   "time": "2026-12-03T00:25:00-05:00"
+   "price": 3654.24,
+   "feed": "real-time gold (PAXG, matched to spot +9.37)",
+   "time": "2026-12-03T00:30:00-05:00"
   }
  },
  "stats": {
@@ -157,7 +157,7 @@
    "examples": [
     "Army report on the deadliest strike of Iran war leaves families\u2019 main question unanswered - MS NOW",
     "UK War Risks moves management from Thomas Miller to Tindall Riley - Insurance Business",
-    "\u2018Cold War\u2019 Director Longman Leung Sets Singapore-Taiwan Sci-Fi Family Series \u2018We Will Be Fine\u2019 - Yahoo News UK"
+    "\u2018Cold War\u2019 Director Longman Leung Sets Singapore-Taiwan Sci-Fi Family Series \u2018We Will Be Fine\u2019 - Variety"
    ]
   },
   "today": [
