@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-03T15:45:20.258121-05:00",
+ "updated": "2026-12-03T15:48:43.893475-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3748.84,
-   "feed": "real-time gold (PAXG, matched to spot +13.92)",
+   "price": 3747.4,
+   "feed": "real-time gold (PAXG, matched to spot +12.48)",
    "time": "2026-12-03T15:40:00-05:00"
   }
  },
@@ -157,11 +157,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
-    "Strait Of Hormuz Attacks Outpace The 1980s Tanker War\u2019s Worst Year - https://houseofsaud.com/",
-    "Warhammer 40,000: Dawn of War 4 gets a day one patch that makes painting your fidgety units easier, appeals to the ultrawide mointor crowd, and fixes some bugs - Rock Paper Shotgun",
-    "Iran war takes the shine off Middle East luxury market - Iran International"
+    "Egypt, Syria Restore Regular Direct Flights After Years of War and Diplomatic Estrangement - The Media Line",
+    "Brazil Conducts First MANSUP-ER Anti-Ship Missile Launch - Naval News",
+    "Germany Rushes Emergency Iris-T Missiles to Ukraine After Russian Drone Strike Near Embassy in Kyiv - UNITED24 Media"
    ]
   },
   "today": [
