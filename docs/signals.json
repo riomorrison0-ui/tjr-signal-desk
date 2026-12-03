@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T17:35:20.285875-05:00",
+ "updated": "2026-12-03T17:40:20.317212-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3733.34,
-   "feed": "real-time gold (PAXG, matched to spot +8.42)",
-   "time": "2026-12-03T17:30:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +8.39)",
+   "time": "2026-12-03T17:35:00-05:00"
   }
  },
  "stats": {
@@ -157,11 +157,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Germany to expedite missile deliveries to Ukraine after Russian drones damage embassy - The Kyiv Independent",
-    "The UK Sanctions Russian Equivalent to Starlink - Via Satellite",
-    "Putin turns to terror tactics as Russia\u2019s invasion falters on the battlefield - Atlantic Council"
+    "Khanna Vows to Block Any Iran War Funding in Stopgap Bill - The Well News",
+    "Seven Gaza War Crimes Complaints in Italy and Still No Investigation, Says Hind Rajab Foundation - greatreporter",
+    "Contracts for Dec. 3, 2026 - U.S. Department of War (.gov)"
    ]
   },
   "today": [
