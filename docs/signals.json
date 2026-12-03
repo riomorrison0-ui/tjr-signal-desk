@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T22:10:20.358063-05:00",
+ "updated": "2026-12-02T22:15:20.387316-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3670.47,
-   "feed": "real-time gold (PAXG, matched to spot +8.17)",
-   "time": "2026-12-02T22:05:00-05:00"
+   "price": 3663.53,
+   "feed": "real-time gold (PAXG, matched to spot +7.52)",
+   "time": "2026-12-02T22:10:00-05:00"
   }
  },
  "stats": {
@@ -153,7 +153,7 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
     "War in Ukraine: By sowing terror in Kyiv's embassy district, Moscow challenges Zelensky's allies - Le Monde.fr",
     "Ukraine war briefing: Third tanker of Russian diesel allowed under Trump deal shifts away from US - The Guardian",
