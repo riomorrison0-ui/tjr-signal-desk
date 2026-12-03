@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T09:55:20.364198-05:00",
+ "updated": "2026-12-03T10:00:20.404084-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3764.07,
-   "feed": "real-time gold (PAXG, matched to spot +12.64)",
-   "time": "2026-12-03T09:50:00-05:00"
+   "price": 3759.2,
+   "feed": "real-time gold (PAXG, matched to spot +9.57)",
+   "time": "2026-12-03T09:55:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "How Congress Can Use the Funding Deadline to Constrain the Iran War - Council on Foreign Relations",
-    "Germany Tests Autonomous Navigation and Target Detection System for New FEANIX Missile - \u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439",
-    "Russia accuses UK of plotting to seize Kaliningrad and provoke war - The Times"
+    "Four Injured As Houthi Missile Debris Hits Riyadh Office Tower - Bernama",
+    "Ukraine tests domestically developed Sapsan ballistic missile on targets located in Russia - Gwara Media",
+    "How Congress Can Use the Funding Deadline to Constrain the Iran War - Council on Foreign Relations"
    ]
   },
   "today": [
