@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T05:30:20.344260-05:00",
+ "updated": "2026-12-03T05:35:20.435290-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3720.08,
-   "feed": "real-time gold (PAXG, matched to spot +9.67)",
-   "time": "2026-12-03T05:25:00-05:00"
+   "price": 3722.01,
+   "feed": "real-time gold (PAXG, matched to spot +10.68)",
+   "time": "2026-12-03T05:30:00-05:00"
   }
  },
  "stats": {
@@ -157,11 +157,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "EU\u2019s Kallas: vital to reduce Russia\u2019s capacity to fund war against Ukraine - Arab News",
-    "Howden drops five powers exclusion in new war risk wording, broadens sabotage protection - InsuranceAsia News",
-    "How aviation war risk cover survived the Middle East conflict intact - Insurance Business"
+    "Italy\u2019s defense chief warns Russia-Ukraine war could spread to Mediterranean - Anadolu Ajans\u0131",
+    "Palestinian killed as Israel renews attacks across Gaza in continued ceasefire violations - Anadolu Ajans\u0131",
+    "General Staff names three factors slowing the pace of Ukraine\u2019s missile program: funding, imports of components, and Russian strikes - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
    ]
   },
   "today": [
