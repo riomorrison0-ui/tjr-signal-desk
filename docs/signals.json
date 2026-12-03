@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T00:00:20.454419-05:00",
+ "updated": "2026-12-03T00:05:20.467954-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3653.76,
-   "feed": "real-time gold (PAXG, matched to spot +9.45)",
-   "time": "2026-12-02T23:55:00-05:00"
+   "price": 3651.85,
+   "feed": "real-time gold (PAXG, matched to spot +10.17)",
+   "time": "2026-12-03T00:00:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Gulf War Risk, Fuel Costs and Super El Ni\u00f1o Shape December Outlook for Private and Charter Aviation - Avi-Go",
-    "Russia Is Helping Iran Develop Long-Range Missile Components, WSJ Reports - The SOFX Report",
-    "Barzani: Baghdad Hinted at \u2018Coup or War\u2019 Against Kurdistan - ASHARQ AL-AWSAT English"
+    "This Week in Missiles, 3 December 2026: Ukraine's Neptune Cruise Missile Production - Missile Matters \u2014 with Fabian Hoffmann",
+    "Yemen in \u2018dangerous downward spiral\u2019 as war spreads and attacks on Saudi Arabia rise, UN envoy warns - \u30a2\u30e9\u30d6\u30cb\u30e5\u30fc\u30b9",
+    "UK War Risks moves management from Thomas Miller to Tindall Riley - Insurance Business"
    ]
   },
   "today": [
