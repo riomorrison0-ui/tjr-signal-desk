@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T17:50:20.287000-05:00",
+ "updated": "2026-12-03T17:55:20.312640-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3733.34,
-   "feed": "real-time gold (PAXG, matched to spot +9.54)",
-   "time": "2026-12-03T17:45:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +8.95)",
+   "time": "2026-12-03T17:50:00-05:00"
   }
  },
  "stats": {
@@ -156,12 +156,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "Khanna Vows to Block Any Iran War Funding in Stopgap Bill - The Well News",
-    "Seven Gaza War Crimes Complaints in Italy and Still No Investigation, Says Hind Rajab Foundation - greatreporter",
-    "Contracts for Dec. 3, 2026 - U.S. Department of War (.gov)"
+    "Chicago Oncologists Weigh De-Escalation, Logistics as Treatment Options Grow - AJMC",
+    "Houthi rebels strike central Riyadh for first time in years-long war - France 24",
+    "Tanker hits Iranian mine in Hormuz as war escalates - The Telegraph"
    ]
   },
   "today": [
