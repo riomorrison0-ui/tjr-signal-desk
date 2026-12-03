@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T18:05:20.301458-05:00",
+ "updated": "2026-12-03T18:10:20.323516-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3730.89,
-   "feed": "real-time gold (PAXG, matched to spot +12.93)",
-   "time": "2026-12-03T18:00:00-05:00"
+   "price": 3732.01,
+   "feed": "real-time gold (PAXG, matched to spot +13.75)",
+   "time": "2026-12-03T18:05:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "elevated",
    "count": 4,
    "examples": [
-    "Chicago Oncologists Weigh De-Escalation, Logistics as Treatment Options Grow - AJMC",
-    "Houthi rebels strike central Riyadh for first time in years-long war - France 24",
-    "Tanker hits Iranian mine in Hormuz as war escalates - The Telegraph"
+    "Stripped of citizenship: Bahrain\u2019s Shia community faces a crackdown after Iran war - The World from PRX",
+    "Russia summons UK and French ambassadors over dubious \u2018transcript\u2019 of supposed plot to extend Ukraine war - The Guardian",
+    "Chicago Oncologists Weigh De-Escalation, Logistics as Treatment Options Grow - AJMC"
    ]
   },
   "today": [
