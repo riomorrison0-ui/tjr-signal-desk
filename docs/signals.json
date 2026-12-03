@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T04:45:20.374705-05:00",
+ "updated": "2026-12-03T04:50:20.360990-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3675.18,
-   "feed": "real-time gold (PAXG, matched to spot +9.11)",
-   "time": "2026-12-03T04:40:00-05:00"
+   "price": 3680.56,
+   "feed": "real-time gold (PAXG, matched to spot +10.04)",
+   "time": "2026-12-03T04:45:00-05:00"
   }
  },
  "stats": {
@@ -157,11 +157,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Why Has the UAE Withdrawn from Sudan\u2019s Peace Talks as War Deepens? - Modern Diplomacy",
-    "Brussels warns of Beijing\u2019s role in the Ukraine war: \u201cRussia wouldn\u2019t last a week without China\u201d - Escudo Digital",
-    "Russian Oil Wealth, European Assets and Support for Russia\u2019s War Against Ukraine: The Shamara Case Tests European Sanctions - EU Today"
+    "Italy\u2019s defence chief warns of war spillover into the Mediterranean - Decode39",
+    "Ukraine War, Day 1,743: Russia Murders Kyiv\u2019s Civilians for 3rd Straight Day - EA WorldView",
+    "Gulf energy producers head overseas to hedge Iran war risks - The Arab Weekly"
    ]
   },
   "today": [
