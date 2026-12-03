@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T09:40:20.387546-05:00",
+ "updated": "2026-12-03T09:45:20.353476-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3767.3,
-   "feed": "real-time gold (PAXG, matched to spot +9.92)",
-   "time": "2026-12-03T09:35:00-05:00"
+   "price": 3758.31,
+   "feed": "real-time gold (PAXG, matched to spot +14.19)",
+   "time": "2026-12-03T09:40:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "KLM stops flying to Belgrade over U.S. sanctions on Russian oil companies - NL Times",
-    "World War Two veteran from Northumberland dies aged 104 - Northumberland Gazette",
-    "Four injured as Houthi missile debris hits Riyadh tower - Al-Monitor"
+    "How Congress Can Use the Funding Deadline to Constrain the Iran War - Council on Foreign Relations",
+    "Germany Tests Autonomous Navigation and Target Detection System for New FEANIX Missile - \u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439",
+    "Russia accuses UK of plotting to seize Kaliningrad and provoke war - The Times"
    ]
   },
   "today": [
