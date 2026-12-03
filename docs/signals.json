@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T11:50:20.279975-05:00",
+ "updated": "2026-12-03T11:55:20.257065-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3743.9,
-   "feed": "real-time gold (PAXG, matched to spot +14.17)",
-   "time": "2026-12-03T11:45:00-05:00"
+   "price": 3741.91,
+   "feed": "real-time gold (PAXG, matched to spot +13.21)",
+   "time": "2026-12-03T11:50:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Key Indicators Reveal Russia Is Not Winning Its War Against Ukraine - Forbes",
-    "United Transport Mutual plans hull war product - Lloyd's List",
-    "Rights groups demand immediate UK sanctions against Israel's military officials - Anadolu Ajans\u0131"
+    "Elina Svitolina expands on how Russian invasion of Ukraine affected marriage to Ga\u00ebl Monfils - The New York Times",
+    "Streeting\u2019s pro-war line is against the people\u2019s interests - Morning Star | The People\u2019s Daily",
+    "Hakeen Jeffries calls for immediate end to Iran war, demands defense chief\u2019s removal - Anadolu Ajans\u0131"
    ]
   },
   "today": [
