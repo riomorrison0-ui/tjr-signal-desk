@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T08:25:20.327231-05:00",
+ "updated": "2026-12-03T08:30:20.395410-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3773.52,
-   "feed": "real-time gold (PAXG, matched to spot +14.42)",
-   "time": "2026-12-03T08:20:00-05:00"
+   "price": 3759.13,
+   "feed": "real-time gold (PAXG, matched to spot -0.09)",
+   "time": "2026-12-03T08:25:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Next Africa: A Twist in Sudan\u2019s Long-Running Civil War - Bloomberg.com",
-    "Game of bans: Netflix and the India-Pakistan culture war - The New Arab",
-    "Ukraine\u2019s Sapsan ballistic missile nears the end of state trials, tested on targets in Russia - Euromaidan Press"
+    "T\u00fcrkiye to pursue US talks on CAATSA sanctions, F-35 and F-16 issues: ministry - TRT World",
+    "Bulgaria rejects calls to cover Black Sea war risk premiums - www.businessinsurance.com",
+    "Howden launches war and political violence wording without Five Powers exclusion - The Insurer"
    ]
   },
   "today": [
