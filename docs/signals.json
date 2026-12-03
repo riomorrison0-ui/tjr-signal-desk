@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T07:05:20.373904-05:00",
+ "updated": "2026-12-03T07:10:20.395305-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3733.88,
-   "feed": "real-time gold (PAXG, matched to spot +9.22)",
-   "time": "2026-12-03T07:00:00-05:00"
+   "price": 3729.26,
+   "feed": "real-time gold (PAXG, matched to spot +10.51)",
+   "time": "2026-12-03T07:05:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "T\u00fcrkiye to continue talks with US on lifting CAATSA sanctions, resolving F-35 issues - Anadolu Ajans\u0131",
-    "Marco Rubio says Russia-Ukraine war could spill into other countries - NPR",
-    "Pakistan hints at joining Saudi's war against Yemen's Houthis - The New Arab"
+    "Here's What Pentagon Isn't Telling You About Iran War, According To NYT - Yahoo News Singapore",
+    "Warhammer 40,000 Dawn of War IV release time & countdown clock - PC Guide",
+    "Russia\u2019s space internet network takes another step forward despite sanctions - The Independent"
    ]
   },
   "today": [
