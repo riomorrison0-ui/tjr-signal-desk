@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T06:35:20.353443-05:00",
+ "updated": "2026-12-03T06:40:20.354019-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3729.12,
-   "feed": "real-time gold (PAXG, matched to spot +7.92)",
-   "time": "2026-12-03T06:30:00-05:00"
+   "price": 3724.03,
+   "feed": "real-time gold (PAXG, matched to spot +9.31)",
+   "time": "2026-12-03T06:35:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Gulf energy giants head overseas to hedge Iran war risks: Bousso - Marine News Magazine",
-    "Russia's Oil and Gas Revenue Jumps 45% in November as Iran War Lifts Prices - ASHARQ AL-AWSAT English",
-    "Rubio warns of the Ukraine war \u2018metastasizing\u2019 into a wider conflict with \u2018unimaginable dangers\u2019 - The Independent"
+    "Why Haven\u2019t We Had a Global Trade War? - Paul Krugman | Substack",
+    "Palestinian killed as Israel renews attacks across Gaza in continued ceasefire violations - A News",
+    "Attack hits heart of Saudi capital for first time in Houthi war - Yahoo News Singapore"
    ]
   },
   "today": [
