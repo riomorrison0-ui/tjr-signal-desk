@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T19:20:20.361354-05:00",
+ "updated": "2026-12-02T19:25:20.362919-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3644.16,
-   "feed": "real-time gold (PAXG, matched to spot +7.96)",
-   "time": "2026-12-02T19:15:00-05:00"
+   "price": 3644.85,
+   "feed": "real-time gold (PAXG, matched to spot +5.27)",
+   "time": "2026-12-02T19:20:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "UK sanctions five firms behind Russia's Starlink rival, which Budanov says Russia uses over Ukraine only part-time - Euromaidan Press",
-    "Critical Minerals Cold War in Madagascar - Pulitzer Center",
-    "U.S. Treasury Sanctions UAE Branch of Major Pakistani Bank, Alleging It Helped Iran Evade Sanctions - BigGo Finance"
+    "War of the Worlds by Patrick Doval: Review - Illustrate Magazine",
+    "Republicans Negotiating With Democrats On Iran War Restrictions - Yahoo",
+    "Critical Minerals Cold War in Madagascar - Pulitzer Center"
    ]
   },
   "today": [
