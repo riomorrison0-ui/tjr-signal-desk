@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T21:40:20.350217-05:00",
+ "updated": "2026-12-02T21:45:20.406562-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3665.47,
-   "feed": "real-time gold (PAXG, matched to spot +7.78)",
-   "time": "2026-12-02T21:35:00-05:00"
+   "price": 3666.51,
+   "feed": "real-time gold (PAXG, matched to spot +7.80)",
+   "time": "2026-12-02T21:40:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Pentagon Celebrates Second Annual Christmas Tree Lighting Ceremony - U.S. Department of War (.gov)",
-    "Under Secretary of War Elbridge Colby Lays Out a Realist Defense Strategy at the First Grand Strategy Forum - Richard Nixon Foundation",
-    "Democrats Cool to Shutdown Fight Over Defunding the Iran War - The New York Times"
+    "Rubio warns Ukraine war could spread to other countries - chinadailyhk",
+    "Moment missile hits central Kyiv - Al Jazeera",
+    "UN envoy says Yemen war has entered 'downward spiral' - The National"
    ]
   },
   "today": [
