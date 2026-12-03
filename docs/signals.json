@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T10:15:20.274789-05:00",
+ "updated": "2026-12-03T10:20:20.376396-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3766.39,
-   "feed": "real-time gold (PAXG, matched to spot +10.92)",
-   "time": "2026-12-03T10:10:00-05:00"
+   "price": 3765.61,
+   "feed": "real-time gold (PAXG, matched to spot +11.16)",
+   "time": "2026-12-03T10:15:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "War veteran Janet revisits Liverpool posting \u2013 and receives a royal invitation - Stratford Herald",
-    "Iranian Army Official Warns Europe of Retaliation, Claims Missile Range Limits Lifted - IranWire",
-    "You Can\u2019t Solve Russia\u2019s War With Fantasy Facts - Center for European Policy Analysis (CEPA)"
+    "UK: Rights Groups Urge Sanctions on Israeli Officials Responsible for Blocking Aid to Gaza - dawnmena.org",
+    "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv - BBC",
+    "NATO divided as Rubio supports missile interceptions - DW.com"
    ]
   },
   "today": [
