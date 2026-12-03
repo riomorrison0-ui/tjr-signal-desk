@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T05:15:20.390295-05:00",
+ "updated": "2026-12-03T05:20:20.340571-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3716.07,
-   "feed": "real-time gold (PAXG, matched to spot +9.58)",
-   "time": "2026-12-03T05:10:00-05:00"
+   "price": 3724.01,
+   "feed": "real-time gold (PAXG, matched to spot +7.79)",
+   "time": "2026-12-03T05:15:00-05:00"
   }
  },
  "stats": {
@@ -157,11 +157,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Italy\u2019s defence chief warns of war spillover into the Mediterranean - Decode39",
-    "Ukraine War, Day 1,743: Russia Murders Kyiv\u2019s Civilians for 3rd Straight Day - EA WorldView",
-    "Gulf energy producers head overseas to hedge Iran war risks - The Arab Weekly"
+    "EU\u2019s Kallas: vital to reduce Russia\u2019s capacity to fund war against Ukraine - Arab News",
+    "Howden drops five powers exclusion in new war risk wording, broadens sabotage protection - InsuranceAsia News",
+    "How aviation war risk cover survived the Middle East conflict intact - Insurance Business"
    ]
   },
   "today": [
