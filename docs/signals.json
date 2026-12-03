@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T08:55:20.322622-05:00",
+ "updated": "2026-12-03T09:00:20.381151-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3755.15,
-   "feed": "real-time gold (PAXG, matched to spot +10.11)",
-   "time": "2026-12-03T08:50:00-05:00"
+   "price": 3748.77,
+   "feed": "real-time gold (PAXG, matched to spot +10.54)",
+   "time": "2026-12-03T08:55:00-05:00"
   }
  },
  "stats": {
@@ -157,10 +157,10 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Ukrainian DJ programme launches new courses for war-affected aspiring artists - Mixmag",
     "Pakistan\u2019s UBL launches probe into alleged Iran sanctions violations - \u0633\u0627\u0646\u0627",
-    "Russia-Owned Serbian Refinery Seeks Extension of U.S. Sanctions Waiver - Crude Oil Prices Today | OilPrice.com",
     "After Israeli settlers 'holy war', Christianity faces extinction in Palestine - The New Arab"
    ]
   },
