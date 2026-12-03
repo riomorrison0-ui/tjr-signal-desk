@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T21:00:20.369236-05:00",
+ "updated": "2026-12-02T21:05:20.362566-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3662.46,
-   "feed": "real-time gold (PAXG, matched to spot +7.72)",
-   "time": "2026-12-02T20:55:00-05:00"
+   "price": 3664.51,
+   "feed": "real-time gold (PAXG, matched to spot +7.25)",
+   "time": "2026-12-02T21:00:00-05:00"
   }
  },
  "stats": {
