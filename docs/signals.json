@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T10:45:20.273232-05:00",
+ "updated": "2026-12-03T10:50:20.279584-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3761.76,
-   "feed": "real-time gold (PAXG, matched to spot +11.31)",
-   "time": "2026-12-03T10:40:00-05:00"
+   "price": 3760.67,
+   "feed": "real-time gold (PAXG, matched to spot +11.24)",
+   "time": "2026-12-03T10:45:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Fact check: Russia turns fake Macron-Burnham call into Kaliningrad war scare - The Kyiv Independent",
     "\u201cPerpetual Witness to the Devastation of Nuclear War\u201d: Bust of Burnt Mary from Bombed Nagasaki Church - Democracy Now!",
-    "Mair\u00e9ad Farrell TD condemns Central Bank\u2019s continued facilitation of Israeli War Bonds - sinnfein.ie",
-    "Mayday! Peace Conference \u2013 Unravelling War: Ukraine and Beyond - Gustavus Adolphus College"
+    "Mair\u00e9ad Farrell TD condemns Central Bank\u2019s continued facilitation of Israeli War Bonds - sinnfein.ie"
    ]
   },
   "today": [
