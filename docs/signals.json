@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T00:15:20.442289-05:00",
+ "updated": "2026-12-03T00:20:20.467368-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3651.89,
-   "feed": "real-time gold (PAXG, matched to spot +8.73)",
-   "time": "2026-12-03T00:10:00-05:00"
+   "price": 3651.69,
+   "feed": "real-time gold (PAXG, matched to spot +8.91)",
+   "time": "2026-12-03T00:15:00-05:00"
   }
  },
  "stats": {
@@ -153,11 +153,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "This Week in Missiles, 3 December 2026: Ukraine's Neptune Cruise Missile Production - Missile Matters \u2014 with Fabian Hoffmann",
-    "Yemen in \u2018dangerous downward spiral\u2019 as war spreads and attacks on Saudi Arabia rise, UN envoy warns - \u30a2\u30e9\u30d6\u30cb\u30e5\u30fc\u30b9",
-    "UK War Risks moves management from Thomas Miller to Tindall Riley - Insurance Business"
+    "Army report on the deadliest strike of Iran war leaves families\u2019 main question unanswered - MS NOW",
+    "UK War Risks moves management from Thomas Miller to Tindall Riley - Insurance Business",
+    "\u2018Cold War\u2019 Director Longman Leung Sets Singapore-Taiwan Sci-Fi Family Series \u2018We Will Be Fine\u2019 - Yahoo News UK"
    ]
   },
   "today": [
