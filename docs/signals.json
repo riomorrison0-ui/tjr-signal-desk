@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T14:25:20.259553-05:00",
+ "updated": "2026-12-03T14:30:20.284109-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3759.57,
-   "feed": "real-time gold (PAXG, matched to spot +13.72)",
-   "time": "2026-12-03T14:20:00-05:00"
+   "price": 3756.8,
+   "feed": "real-time gold (PAXG, matched to spot +15.44)",
+   "time": "2026-12-03T14:25:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Inside the Iranian school turned into a memorial after deadly missile strike - CNN",
-    "Washing Away Sins on the Battlefield: Patriarch Kirill\u2019s Theology of War - Providence Magazine",
-    "\u2018Shchedryk\u2019 echoes through Kyiv opera house after Russian attack - Al Jazeera"
+    "When will the Iran war end? - Center for International Policy",
+    "Beyond the Sanctions List: De-risking, Overcompliance, and the Chilling Effect of Sanctions - Charity & Security Network",
+    "Ukraine war latest: Russia bombards Kyiv Oblast with drones on third day of terror, kills 6 people and injures over 50 - The Kyiv Independent"
    ]
   },
   "today": [
