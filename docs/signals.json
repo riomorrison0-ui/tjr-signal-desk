@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T07:55:20.338716-05:00",
+ "updated": "2026-12-03T08:00:20.374642-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3757.13,
-   "feed": "real-time gold (PAXG, matched to spot +9.62)",
-   "time": "2026-12-03T07:50:00-05:00"
+   "price": 3758.96,
+   "feed": "real-time gold (PAXG, matched to spot +14.14)",
+   "time": "2026-12-03T07:55:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Scottish Ambulance Service at highest level of escalation amid winter pressures - Rayo",
-    "War Briefing: Ukraine's 'vicious and dynamic' battlefield - Sky News",
-    "Russia\u2019s $1.85 Billion Information War Targets Europe\u2019s Far Right and Far Left - UNITED24 Media"
+    "Serbian public television classifies Mladic as \"war criminal\" for the first time - Plataforma Media",
+    "UK sanctions West African payment firm alongside five developers of Russia\u2019s Rassvet satellite system, a rival to Elon Musk\u2019s Starlink - Business Insider Africa",
+    "Scottish Ambulance Service at highest level of escalation amid winter pressures - Rayo"
    ]
   },
   "today": [
