@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T18:20:20.312628-05:00",
+ "updated": "2026-12-03T18:25:20.326031-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3731.22,
-   "feed": "real-time gold (PAXG, matched to spot +13.25)",
-   "time": "2026-12-03T18:15:00-05:00"
+   "price": 3732.3,
+   "feed": "real-time gold (PAXG, matched to spot +14.78)",
+   "time": "2026-12-03T18:20:00-05:00"
   }
  },
  "stats": {
@@ -156,12 +156,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 6,
    "examples": [
-    "Stripped of citizenship: Bahrain\u2019s Shia community faces a crackdown after Iran war - The World from PRX",
-    "Russia summons UK and French ambassadors over dubious \u2018transcript\u2019 of supposed plot to extend Ukraine war - The Guardian",
-    "Chicago Oncologists Weigh De-Escalation, Logistics as Treatment Options Grow - AJMC"
+    "UAE moves against UBL after US sanctions over Iran links - The Arab Weekly",
+    "We Must Stop Funding Trump\u2019s War in Ian - Time Magazine",
+    "Rubio tells European diplomats Russia not \u2018serious\u2019 about ending war: WSJ - Semafor"
    ]
   },
   "today": [
