@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T09:10:20.356008-05:00",
+ "updated": "2026-12-03T09:16:08.755367-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3737.06,
-   "feed": "real-time gold (PAXG, matched to spot +9.53)",
-   "time": "2026-12-03T09:05:00-05:00"
+   "price": 3742.61,
+   "feed": "real-time gold (PAXG, matched to spot +13.25)",
+   "time": "2026-12-03T09:10:00-05:00"
   }
  },
  "stats": {
@@ -157,11 +157,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Ukrainian DJ programme launches new courses for war-affected aspiring artists - Mixmag",
-    "Pakistan\u2019s UBL launches probe into alleged Iran sanctions violations - \u0633\u0627\u0646\u0627",
-    "After Israeli settlers 'holy war', Christianity faces extinction in Palestine - The New Arab"
+    "Oil is still flowing from the Mideast. But the situation is fragile and vulnerable to escalation - Gulf Coast News and Weather",
+    "UN says there are reasonable grounds to believe Israel committed war crimes in Lebanon - Middle East Monitor",
+    "Ukrainian DJ programme launches new courses for war-affected aspiring artists - Mixmag"
    ]
   },
   "today": [
