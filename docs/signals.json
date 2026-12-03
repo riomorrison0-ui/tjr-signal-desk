@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T21:55:20.386769-05:00",
+ "updated": "2026-12-02T22:00:20.366783-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3670.32,
-   "feed": "real-time gold (PAXG, matched to spot +4.23)",
-   "time": "2026-12-02T21:50:00-05:00"
+   "price": 3676.36,
+   "feed": "real-time gold (PAXG, matched to spot +12.13)",
+   "time": "2026-12-02T21:55:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Rubio warns Ukraine war could spread to other countries - chinadailyhk",
-    "Moment missile hits central Kyiv - Al Jazeera",
-    "UN envoy says Yemen war has entered 'downward spiral' - The National"
+    "War in Ukraine: By sowing terror in Kyiv's embassy district, Moscow challenges Zelensky's allies - Le Monde.fr",
+    "Ukraine war briefing: Third tanker of Russian diesel allowed under Trump deal shifts away from US - The Guardian",
+    "Rubio warns Ukraine war could spread to other countries - chinadailyhk"
    ]
   },
   "today": [
