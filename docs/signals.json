@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-03T10:02:35.238069-05:00",
+ "updated": "2026-12-03T10:04:02.386173-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3764.16,
-   "feed": "real-time gold (PAXG, matched to spot +14.53)",
+   "price": 3761.17,
+   "feed": "real-time gold (PAXG, matched to spot +11.54)",
    "time": "2026-12-03T09:55:00-05:00"
   }
  },
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Four Injured As Houthi Missile Debris Hits Riyadh Office Tower - Bernama",
-    "Ukraine tests domestically developed Sapsan ballistic missile on targets located in Russia - Gwara Media",
-    "How Congress Can Use the Funding Deadline to Constrain the Iran War - Council on Foreign Relations"
+    "War veteran Janet revisits Liverpool posting \u2013 and receives a royal invitation - Stratford Herald",
+    "Iranian Army Official Warns Europe of Retaliation, Claims Missile Range Limits Lifted - IranWire",
+    "You Can\u2019t Solve Russia\u2019s War With Fantasy Facts - Center for European Policy Analysis (CEPA)"
    ]
   },
   "today": [
@@ -221,8 +221,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.82,
-  "gbpusd": 1.29555
+  "stop_cap_usd": 51.9,
+  "gbpusd": 1.29756
  },
  "backtest": {
   "portfolio": {
