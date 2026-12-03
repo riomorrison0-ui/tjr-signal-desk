@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T23:15:20.474075-05:00",
+ "updated": "2026-12-02T23:20:20.456646-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3666.06,
-   "feed": "real-time gold (PAXG, matched to spot +7.39)",
-   "time": "2026-12-02T23:10:00-05:00"
+   "price": 3663.1,
+   "feed": "real-time gold (PAXG, matched to spot +5.65)",
+   "time": "2026-12-02T23:15:00-05:00"
   }
  },
  "stats": {
@@ -152,9 +152,13 @@
    }
   ],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 6,
+   "examples": [
+    "Analysis \u2022 A Jewish far-right network wants a holy war. The Shin Bet can't find it - Haaretz",
+    "Fetterman defends Iran war: \u2018It\u2019s been important and it\u2019s been effective\u2019 - The Hill",
+    "The coming subsea war Russia is preparing to cut Britain off from the world - UnHerd"
+   ]
   },
   "today": [
    {
