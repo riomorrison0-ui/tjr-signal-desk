@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T23:30:20.451686-05:00",
+ "updated": "2026-12-02T23:35:20.439414-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3665.93,
-   "feed": "real-time gold (PAXG, matched to spot +6.40)",
-   "time": "2026-12-02T23:25:00-05:00"
+   "price": 3665.17,
+   "feed": "real-time gold (PAXG, matched to spot +7.19)",
+   "time": "2026-12-02T23:30:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Analysis \u2022 A Jewish far-right network wants a holy war. The Shin Bet can't find it - Haaretz",
-    "Fetterman defends Iran war: \u2018It\u2019s been important and it\u2019s been effective\u2019 - The Hill",
-    "The coming subsea war Russia is preparing to cut Britain off from the world - UnHerd"
+    "NATO: Rubio warns of the risk of Russia\u2019s war against Ukraine spreading - Table.Briefings",
+    "Four injured by shrapnel in Riyadh as intercepted Houthi missile hits office tower - The Guardian",
+    "Senate Republicans consider Iran war funding limits to avert shutdown: Report - Anadolu Ajans\u0131"
    ]
   },
   "today": [
