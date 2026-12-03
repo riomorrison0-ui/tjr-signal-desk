@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T12:05:20.275337-05:00",
+ "updated": "2026-12-03T12:10:20.341127-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3742.4,
-   "feed": "real-time gold (PAXG, matched to spot +15.27)",
-   "time": "2026-12-03T12:00:00-05:00"
+   "price": 3743.89,
+   "feed": "real-time gold (PAXG, matched to spot +14.44)",
+   "time": "2026-12-03T12:05:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Elina Svitolina expands on how Russian invasion of Ukraine affected marriage to Ga\u00ebl Monfils - The New York Times",
-    "Streeting\u2019s pro-war line is against the people\u2019s interests - Morning Star | The People\u2019s Daily",
-    "Hakeen Jeffries calls for immediate end to Iran war, demands defense chief\u2019s removal - Anadolu Ajans\u0131"
+    "Ed Miliband Urged to Sanction Israeli Generals Imposing Famine on Gaza - Novara Media",
+    "Analysis: Nowwa Coffee ups the ante in China\u2019s coffee price war with fresh investor backing - World Coffee Portal",
+    "Confidence in US military slips amid Iran war: Survey - The Hill"
    ]
   },
   "today": [
