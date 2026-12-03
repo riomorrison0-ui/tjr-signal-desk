@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T12:35:20.247411-05:00",
+ "updated": "2026-12-03T12:40:20.262791-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3745.79,
-   "feed": "real-time gold (PAXG, matched to spot +15.28)",
-   "time": "2026-12-03T12:30:00-05:00"
+   "price": 3747.94,
+   "feed": "real-time gold (PAXG, matched to spot +14.22)",
+   "time": "2026-12-03T12:35:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ed Miliband Urged to Sanction Israeli Generals Imposing Famine on Gaza - Novara Media",
-    "Analysis: Nowwa Coffee ups the ante in China\u2019s coffee price war with fresh investor backing - World Coffee Portal",
-    "Confidence in US military slips amid Iran war: Survey - The Hill"
+    "UAE's Quad exit changes little for Sudan war, rights groups warn - The New Arab",
+    "Zhanna Agalakova Quit Russian State TV Over the Invasion of Ukraine. Now She\u2019s Telling Her Story. - The Moscow Times",
+    "Rome and Berlin ask Ukraine not to expand a war Russia already expanded - Euromaidan Press"
    ]
   },
   "today": [
