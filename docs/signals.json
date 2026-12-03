@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T08:10:20.360539-05:00",
+ "updated": "2026-12-03T08:15:20.379654-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3765.08,
-   "feed": "real-time gold (PAXG, matched to spot +8.87)",
-   "time": "2026-12-03T08:05:00-05:00"
+   "price": 3773.59,
+   "feed": "real-time gold (PAXG, matched to spot +9.68)",
+   "time": "2026-12-03T08:10:00-05:00"
   }
  },
  "stats": {
@@ -157,11 +157,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Serbian public television classifies Mladic as \"war criminal\" for the first time - Plataforma Media",
-    "UK sanctions West African payment firm alongside five developers of Russia\u2019s Rassvet satellite system, a rival to Elon Musk\u2019s Starlink - Business Insider Africa",
-    "Scottish Ambulance Service at highest level of escalation amid winter pressures - Rayo"
+    "Next Africa: A Twist in Sudan\u2019s Long-Running Civil War - Bloomberg.com",
+    "Game of bans: Netflix and the India-Pakistan culture war - The New Arab",
+    "Ukraine\u2019s Sapsan ballistic missile nears the end of state trials, tested on targets in Russia - Euromaidan Press"
    ]
   },
   "today": [
