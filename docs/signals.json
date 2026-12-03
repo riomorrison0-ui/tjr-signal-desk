@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T10:30:20.343515-05:00",
+ "updated": "2026-12-03T10:35:20.256438-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3758.11,
-   "feed": "real-time gold (PAXG, matched to spot +9.49)",
-   "time": "2026-12-03T10:25:00-05:00"
+   "price": 3764.22,
+   "feed": "real-time gold (PAXG, matched to spot +11.46)",
+   "time": "2026-12-03T10:30:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "UK: Rights Groups Urge Sanctions on Israeli Officials Responsible for Blocking Aid to Gaza - dawnmena.org",
-    "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv - BBC",
-    "NATO divided as Rubio supports missile interceptions - DW.com"
+    "\u201cPerpetual Witness to the Devastation of Nuclear War\u201d: Bust of Burnt Mary from Bombed Nagasaki Church - Democracy Now!",
+    "Mair\u00e9ad Farrell TD condemns Central Bank\u2019s continued facilitation of Israeli War Bonds - sinnfein.ie",
+    "Mayday! Peace Conference \u2013 Unravelling War: Ukraine and Beyond - Gustavus Adolphus College"
    ]
   },
   "today": [
