@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T23:45:20.455311-05:00",
+ "updated": "2026-12-02T23:50:20.431810-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3661.61,
-   "feed": "real-time gold (PAXG, matched to spot +7.15)",
-   "time": "2026-12-02T23:40:00-05:00"
+   "price": 3656.66,
+   "feed": "real-time gold (PAXG, matched to spot +6.88)",
+   "time": "2026-12-02T23:45:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "NATO: Rubio warns of the risk of Russia\u2019s war against Ukraine spreading - Table.Briefings",
-    "Four injured by shrapnel in Riyadh as intercepted Houthi missile hits office tower - The Guardian",
-    "Senate Republicans consider Iran war funding limits to avert shutdown: Report - Anadolu Ajans\u0131"
+    "Gulf War Risk, Fuel Costs and Super El Ni\u00f1o Shape December Outlook for Private and Charter Aviation - Avi-Go",
+    "Russia Is Helping Iran Develop Long-Range Missile Components, WSJ Reports - The SOFX Report",
+    "Barzani: Baghdad Hinted at \u2018Coup or War\u2019 Against Kurdistan - ASHARQ AL-AWSAT English"
    ]
   },
   "today": [
