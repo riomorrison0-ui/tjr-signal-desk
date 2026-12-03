@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T02:05:20.714759-05:00",
+ "updated": "2026-12-03T02:10:20.659849-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3679.99,
-   "feed": "real-time gold (PAXG, matched to spot +6.99)",
-   "time": "2026-12-03T02:00:00-05:00"
+   "price": 3671.01,
+   "feed": "real-time gold (PAXG, matched to spot +6.20)",
+   "time": "2026-12-03T02:05:00-05:00"
   }
  },
  "stats": {
@@ -153,11 +153,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "The Ukrainian \u201cSapsan\u201d ballistic missile is already being tested against targets on the territory of russia - zsu.gov.ua",
-    "Senate Republicans consider Iran war funding limits to avert shutdown: Report - A News",
-    "Saudi Civil Defense says four injured by debris from downed Houthi missile - Al Arabiya English"
+    "Europe Today: Marco Rubio warns war in Ukraine might spread beyond the country - Euronews.com",
+    "\u2018Spartan Missile was the one who really made me want to own racehorses' - Kingofthefrontier pushing the boundaries for Critchley - Racing Post",
+    "Senate Republicans consider Iran war funding limits to avert shutdown: Report - A News"
    ]
   },
   "today": [
