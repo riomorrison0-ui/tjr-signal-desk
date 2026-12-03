@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T14:55:20.270505-05:00",
+ "updated": "2026-12-03T15:00:20.296526-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3764.89,
-   "feed": "real-time gold (PAXG, matched to spot +15.40)",
-   "time": "2026-12-03T14:50:00-05:00"
+   "price": 3757.74,
+   "feed": "real-time gold (PAXG, matched to spot +15.86)",
+   "time": "2026-12-03T14:55:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "While Preaching Peace Abroad, Russia\u2019s Home Front Points to Escalation - Georgetown University",
     "When will the Iran war end? - Center for International Policy",
-    "Beyond the Sanctions List: De-risking, Overcompliance, and the Chilling Effect of Sanctions - Charity & Security Network",
-    "Ukraine war latest: Russia bombards Kyiv Oblast with drones on third day of terror, kills 6 people and injures over 50 - The Kyiv Independent"
+    "Beyond the Sanctions List: De-risking, Overcompliance, and the Chilling Effect of Sanctions - Charity & Security Network"
    ]
   },
   "today": [
