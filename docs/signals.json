@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T15:10:20.270341-05:00",
+ "updated": "2026-12-03T15:15:20.297269-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3755.8,
-   "feed": "real-time gold (PAXG, matched to spot +12.54)",
-   "time": "2026-12-03T15:05:00-05:00"
+   "price": 3754.45,
+   "feed": "real-time gold (PAXG, matched to spot +11.86)",
+   "time": "2026-12-03T15:10:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "While Preaching Peace Abroad, Russia\u2019s Home Front Points to Escalation - Georgetown University",
-    "When will the Iran war end? - Center for International Policy",
-    "Beyond the Sanctions List: De-risking, Overcompliance, and the Chilling Effect of Sanctions - Charity & Security Network"
+    "Iran war takes the shine off Middle East luxury market - Iran International",
+    "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower - Al Jazeera",
+    "Warhammer 40,000: Dawn of War IV Review \u2013 A Return to Form - MonsterVine"
    ]
   },
   "today": [
