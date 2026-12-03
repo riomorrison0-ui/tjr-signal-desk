@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T06:50:20.361691-05:00",
+ "updated": "2026-12-03T06:55:20.325567-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3739.36,
-   "feed": "real-time gold (PAXG, matched to spot +9.83)",
-   "time": "2026-12-03T06:45:00-05:00"
+   "price": 3738.95,
+   "feed": "real-time gold (PAXG, matched to spot +8.20)",
+   "time": "2026-12-03T06:50:00-05:00"
   }
  },
  "stats": {
@@ -157,11 +157,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Why Haven\u2019t We Had a Global Trade War? - Paul Krugman | Substack",
-    "Palestinian killed as Israel renews attacks across Gaza in continued ceasefire violations - A News",
-    "Attack hits heart of Saudi capital for first time in Houthi war - Yahoo News Singapore"
+    "T\u00fcrkiye to continue talks with US on lifting CAATSA sanctions, resolving F-35 issues - Anadolu Ajans\u0131",
+    "Marco Rubio says Russia-Ukraine war could spill into other countries - NPR",
+    "Pakistan hints at joining Saudi's war against Yemen's Houthis - The New Arab"
    ]
   },
   "today": [
