@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T08:40:20.363614-05:00",
+ "updated": "2026-12-03T08:45:20.383424-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3766.15,
-   "feed": "real-time gold (PAXG, matched to spot +9.91)",
-   "time": "2026-12-03T08:35:00-05:00"
+   "price": 3761.28,
+   "feed": "real-time gold (PAXG, matched to spot +10.08)",
+   "time": "2026-12-03T08:40:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "T\u00fcrkiye to pursue US talks on CAATSA sanctions, F-35 and F-16 issues: ministry - TRT World",
-    "Bulgaria rejects calls to cover Black Sea war risk premiums - www.businessinsurance.com",
-    "Howden launches war and political violence wording without Five Powers exclusion - The Insurer"
+    "Pakistan\u2019s UBL launches probe into alleged Iran sanctions violations - \u0633\u0627\u0646\u0627",
+    "Russia-Owned Serbian Refinery Seeks Extension of U.S. Sanctions Waiver - Crude Oil Prices Today | OilPrice.com",
+    "After Israeli settlers 'holy war', Christianity faces extinction in Palestine - The New Arab"
    ]
   },
   "today": [
