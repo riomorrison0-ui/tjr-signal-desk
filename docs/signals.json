@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T01:20:20.717294-05:00",
+ "updated": "2026-12-03T01:25:20.691988-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3658.99,
-   "feed": "real-time gold (PAXG, matched to spot +10.43)",
-   "time": "2026-12-03T01:15:00-05:00"
+   "price": 3665.97,
+   "feed": "real-time gold (PAXG, matched to spot +8.73)",
+   "time": "2026-12-03T01:20:00-05:00"
   }
  },
  "stats": {
@@ -153,11 +153,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Missile debris falls on Riyadh business district, injuring four - Middle East Online",
-    "Actually, We Can Just Leave the Iran War - The Dispatch",
-    "Rubio Warns War In Ukraine Could Soon Spread - MS NOW"
+    "STRATEGIC SPACE AND THE LIMITS OF AMERICAN MILITARY POWER - War Room - U.S. Army War College",
+    "OSCE meets in Switzerland with future clouded by Ukraine war deadlock - Reuters",
+    "Missile debris falls on Riyadh business district, injuring four - Middle East Online"
    ]
   },
   "today": [
