@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T18:35:20.287087-05:00",
+ "updated": "2026-12-03T18:40:20.300540-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3727.3,
-   "feed": "real-time gold (PAXG, matched to spot +13.02)",
-   "time": "2026-12-03T18:30:00-05:00"
+   "price": 3726.93,
+   "feed": "real-time gold (PAXG, matched to spot +12.92)",
+   "time": "2026-12-03T18:35:00-05:00"
   }
  },
  "stats": {
@@ -157,11 +157,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "UAE moves against UBL after US sanctions over Iran links - The Arab Weekly",
-    "We Must Stop Funding Trump\u2019s War in Ian - Time Magazine",
-    "Rubio tells European diplomats Russia not \u2018serious\u2019 about ending war: WSJ - Semafor"
+    "From class-war prisoner to acclaimed artist: Gary Tyler's first solo museum exhibition - World Socialist Web Site",
+    "Sarawak Shell sanctions Teja/Pepulut gas project offshore Malaysia - Offshore Magazine",
+    "UAE moves against UBL after US sanctions over Iran links - The Arab Weekly"
    ]
   },
   "today": [
