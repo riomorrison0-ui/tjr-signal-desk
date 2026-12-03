@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T11:20:20.267692-05:00",
+ "updated": "2026-12-03T11:25:20.289587-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3759.25,
-   "feed": "real-time gold (PAXG, matched to spot +16.61)",
-   "time": "2026-12-03T11:15:00-05:00"
+   "price": 3755.01,
+   "feed": "real-time gold (PAXG, matched to spot +13.07)",
+   "time": "2026-12-03T11:20:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Sudan welcomes UAE exit from group seeking to end country's civil war - RFI",
-    "Russia accuses Britain and France of planning nuclear war. Its evidence is transcript that London calls fake - Euromaidan Press",
-    "Watch Gulf Spends Big to Shield Its Economies From War - Bloomberg.com"
+    "Rights groups demand immediate UK sanctions against Israel's military officials - Anadolu Ajans\u0131",
+    "NATO commanders see multi-domain operations as antidote to Russian way of war - Defense News",
+    "Covering \u2013 Our reporters look back the war in Gaza \u2013 FRANCE 24's 20th anniversary - France 24"
    ]
   },
   "today": [
