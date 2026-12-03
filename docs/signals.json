@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T01:35:20.719445-05:00",
+ "updated": "2026-12-03T01:40:20.674652-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3669.01,
-   "feed": "real-time gold (PAXG, matched to spot +7.27)",
-   "time": "2026-12-03T01:30:00-05:00"
+   "price": 3675.06,
+   "feed": "real-time gold (PAXG, matched to spot +8.75)",
+   "time": "2026-12-03T01:35:00-05:00"
   }
  },
  "stats": {
@@ -153,11 +153,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "STRATEGIC SPACE AND THE LIMITS OF AMERICAN MILITARY POWER - War Room - U.S. Army War College",
-    "OSCE meets in Switzerland with future clouded by Ukraine war deadlock - Reuters",
-    "Missile debris falls on Riyadh business district, injuring four - Middle East Online"
+    "The Ukrainian \u201cSapsan\u201d ballistic missile is already being tested against targets on the territory of russia - zsu.gov.ua",
+    "Senate Republicans consider Iran war funding limits to avert shutdown: Report - A News",
+    "Saudi Civil Defense says four injured by debris from downed Houthi missile - Al Arabiya English"
    ]
   },
   "today": [
