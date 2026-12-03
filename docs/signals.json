@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T03:40:20.456549-05:00",
+ "updated": "2026-12-03T03:45:20.461207-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3651.73,
-   "feed": "real-time gold (PAXG, matched to spot +9.78)",
-   "time": "2026-12-03T03:35:00-05:00"
+   "price": 3654.69,
+   "feed": "real-time gold (PAXG, matched to spot +7.77)",
+   "time": "2026-12-03T03:40:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Three Welsh sites \u2018on Putin\u2019s hit list of targets if World War 3 breaks out\u2019 - Nation.Cymru",
     "Daily Update: Russia Loses 2,367 Troops, Three Tanks and 23 Cruise Missiles in One Day - UNITED24 Media",
-    "Britain\u2019s war-readiness warning is nothing but \u2018hot air\u2019 unless Burnham puts money into defence - London Business News",
-    "Robert Brennan: The war-hero paradox of Jimmy Stewart - Angelus News"
+    "Britain\u2019s war-readiness warning is nothing but \u2018hot air\u2019 unless Burnham puts money into defence - London Business News"
    ]
   },
   "today": [
