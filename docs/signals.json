@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T06:05:20.355089-05:00",
+ "updated": "2026-12-03T06:10:20.361865-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3731.1,
-   "feed": "real-time gold (PAXG, matched to spot +8.46)",
-   "time": "2026-12-03T06:00:00-05:00"
+   "price": 3737.25,
+   "feed": "real-time gold (PAXG, matched to spot +12.43)",
+   "time": "2026-12-03T06:05:00-05:00"
   }
  },
  "stats": {
@@ -156,12 +156,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Rubio warns of the Ukraine war \u2018metastasizing\u2019 into a wider conflict with \u2018unimaginable dangers\u2019 - Yahoo News UK",
-    "Italy\u2019s defense chief warns Russia-Ukraine war could spread to Mediterranean - Anadolu Ajans\u0131",
-    "Israeli settlers escalate war on churches in occupied West Bank - The New Arab"
+    "Romania and Bulgaria Deepen Black Sea Security Cooperation as War Threatens Commercial Navigation - EU Today",
+    "Russia's Oil and Gas Revenue Jumps 45% in November as Iran War Lifts Prices - ASHARQ AL-AWSAT English",
+    "Rubio warns of the Ukraine war \u2018metastasizing\u2019 into a wider conflict with \u2018unimaginable dangers\u2019 - The Independent"
    ]
   },
   "today": [
