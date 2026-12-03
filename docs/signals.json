@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T12:50:20.246859-05:00",
+ "updated": "2026-12-03T12:55:20.276100-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3746.41,
-   "feed": "real-time gold (PAXG, matched to spot +14.08)",
-   "time": "2026-12-03T12:45:00-05:00"
+   "price": 3748.62,
+   "feed": "real-time gold (PAXG, matched to spot +13.77)",
+   "time": "2026-12-03T12:50:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "UAE's Quad exit changes little for Sudan war, rights groups warn - The New Arab",
-    "Zhanna Agalakova Quit Russian State TV Over the Invasion of Ukraine. Now She\u2019s Telling Her Story. - The Moscow Times",
-    "Rome and Berlin ask Ukraine not to expand a war Russia already expanded - Euromaidan Press"
+    "Iran\u2019s war within: Regime survival and the Iranian resistance - The Long War Journal",
+    "German foreign minister urges Russia not to escalate Ukraine war further - Anadolu Ajans\u0131",
+    "Americans\u2019 Confidence in Military Slumps amid Iran War: Survey - Air & Space Forces Magazine"
    ]
   },
   "today": [
