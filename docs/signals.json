@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T00:45:20.705361-05:00",
+ "updated": "2026-12-03T00:50:20.685794-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3650.95,
-   "feed": "real-time gold (PAXG, matched to spot +9.62)",
-   "time": "2026-12-03T00:40:00-05:00"
+   "price": 3654.9,
+   "feed": "real-time gold (PAXG, matched to spot +8.15)",
+   "time": "2026-12-03T00:45:00-05:00"
   }
  },
  "stats": {
@@ -153,11 +153,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
+    "This is how I took on Euro Car Parks in parking war - and won - Cumnock Chronicle",
     "Army report on the deadliest strike of Iran war leaves families\u2019 main question unanswered - MS NOW",
-    "UK War Risks moves management from Thomas Miller to Tindall Riley - Insurance Business",
-    "\u2018Cold War\u2019 Director Longman Leung Sets Singapore-Taiwan Sci-Fi Family Series \u2018We Will Be Fine\u2019 - Variety"
+    "UK War Risks moves management from Thomas Miller to Tindall Riley - Insurance Business"
    ]
   },
   "today": [
