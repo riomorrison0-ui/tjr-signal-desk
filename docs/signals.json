@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T17:20:20.345240-05:00",
+ "updated": "2026-12-03T17:25:20.324174-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3733.34,
    "feed": "real-time gold (PAXG, matched to spot +6.69)",
-   "time": "2026-12-03T17:15:00-05:00"
+   "time": "2026-12-03T17:20:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Germany to expedite missile deliveries to Ukraine after Russian drones damage embassy - The Kyiv Independent",
     "The UK Sanctions Russian Equivalent to Starlink - Via Satellite",
-    "Putin turns to terror tactics as Russia\u2019s invasion falters on the battlefield - Atlantic Council",
-    "Kushner and Witkoff Don\u2019t Understand the Ukraine War\u2014But Putin Does - The Atlantic"
+    "Putin turns to terror tactics as Russia\u2019s invasion falters on the battlefield - Atlantic Council"
    ]
   },
   "today": [
