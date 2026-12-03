@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T16:30:20.327652-05:00",
+ "updated": "2026-12-03T16:35:20.338367-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3739.68,
-   "feed": "real-time gold (PAXG, matched to spot +12.56)",
-   "time": "2026-12-03T16:25:00-05:00"
+   "price": 3737.26,
+   "feed": "real-time gold (PAXG, matched to spot +12.07)",
+   "time": "2026-12-03T16:30:00-05:00"
   }
  },
  "stats": {
@@ -156,12 +156,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 3,
    "examples": [
-    "Russia UK France Kaliningrad Dispute: Fake Call, Real Escalation Risk - Diplomacy and Law",
-    "Egypt, Syria Restore Regular Direct Flights After Years of War and Diplomatic Estrangement - The Media Line",
-    "Brazil Conducts First MANSUP-ER Anti-Ship Missile Launch - Naval News"
+    "Where the Iran war stands after nine months - Foundation for Defense of Democracies",
+    "Old oil tankers now in demand due to Iran war - MoneyWise.com",
+    "Yemen Is on \u201cCountdown to Horrific Catastrophe\u201d Amid Intensifying War, Hunger & Displacement - Democracy Now!"
    ]
   },
   "today": [
