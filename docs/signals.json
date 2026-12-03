@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T18:50:20.312348-05:00",
+ "updated": "2026-12-03T18:55:20.298762-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3733.97,
-   "feed": "real-time gold (PAXG, matched to spot +13.66)",
-   "time": "2026-12-03T18:45:00-05:00"
+   "price": 3730.06,
+   "feed": "real-time gold (PAXG, matched to spot +11.43)",
+   "time": "2026-12-03T18:50:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "From class-war prisoner to acclaimed artist: Gary Tyler's first solo museum exhibition - World Socialist Web Site",
     "Sarawak Shell sanctions Teja/Pepulut gas project offshore Malaysia - Offshore Magazine",
-    "UAE moves against UBL after US sanctions over Iran links - The Arab Weekly"
+    "UAE moves against UBL after US sanctions over Iran links - The Arab Weekly",
+    "We Must Stop Funding Trump\u2019s War in Ian - Time Magazine"
    ]
   },
   "today": [
