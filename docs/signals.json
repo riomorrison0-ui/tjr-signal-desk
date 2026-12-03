@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T21:05:20.362566-05:00",
+ "updated": "2026-12-02T21:10:20.371183-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3664.51,
-   "feed": "real-time gold (PAXG, matched to spot +7.25)",
-   "time": "2026-12-02T21:00:00-05:00"
+   "price": 3667.14,
+   "feed": "real-time gold (PAXG, matched to spot +5.96)",
+   "time": "2026-12-02T21:05:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Saudi air defenses intercept Houthi cruise missile targeting Riyadh - Arab News",
-    "As Rubio warns Ukraine war could spread, how could NATO be drawn in? - Al Jazeera",
-    "Saudi-led coalition says debris from intercepted Houthi cruise missile fell on Riyadh office tower - Anadolu Ajans\u0131"
+    "Pentagon Celebrates Second Annual Christmas Tree Lighting Ceremony - U.S. Department of War (.gov)",
+    "EU extends its global human rights sanctions until 2031 - The Brussels Times",
+    "Democrats Cool to Shutdown Fight Over Defunding the Iran War - The New York Times"
    ]
   },
   "today": [
