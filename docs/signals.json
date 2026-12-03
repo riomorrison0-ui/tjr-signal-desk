@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T03:05:20.445871-05:00",
+ "updated": "2026-12-03T03:10:20.490251-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3661.28,
-   "feed": "real-time gold (PAXG, matched to spot +8.98)",
-   "time": "2026-12-03T03:00:00-05:00"
+   "price": 3662.74,
+   "feed": "real-time gold (PAXG, matched to spot +11.02)",
+   "time": "2026-12-03T03:05:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Rubio warns Ukraine war could spread as NATO faces escalation risks - Free Press Kashmir",
-    "US Imposes Sanctions on Pakistani Bank Branches in UAE Over Ties with Iran - Caspian Post",
-    "Four Injured by Falling Missile Interception Debris in Riyadh... - www.jordannews.jo"
+    "How Siam Cement Group's Thammasak Sethaudom weathered the Iran war - Fortune",
+    "Spokesman Rejects UN Chief\u2019s Description of US War on Iran as \u2018Miscalculation\u2019 - Tasnim",
+    "War game delivers stark warning: UK could lose 60% of brigade\u2019s combat effectiveness in three days - London Business News"
    ]
   },
   "today": [
