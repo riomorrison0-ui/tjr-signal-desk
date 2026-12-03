@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T15:30:20.261092-05:00",
+ "updated": "2026-12-03T15:35:20.251899-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3749.7,
-   "feed": "real-time gold (PAXG, matched to spot +15.36)",
-   "time": "2026-12-03T15:25:00-05:00"
+   "price": 3750.14,
+   "feed": "real-time gold (PAXG, matched to spot +14.40)",
+   "time": "2026-12-03T15:30:00-05:00"
   }
  },
  "stats": {
@@ -157,11 +157,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Iran war takes the shine off Middle East luxury market - Iran International",
-    "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower - Al Jazeera",
-    "Warhammer 40,000: Dawn of War IV Review \u2013 A Return to Form - MonsterVine"
+    "Strait Of Hormuz Attacks Outpace The 1980s Tanker War\u2019s Worst Year - https://houseofsaud.com/",
+    "Warhammer 40,000: Dawn of War 4 gets a day one patch that makes painting your fidgety units easier, appeals to the ultrawide mointor crowd, and fixes some bugs - Rock Paper Shotgun",
+    "Iran war takes the shine off Middle East luxury market - Iran International"
    ]
   },
   "today": [
