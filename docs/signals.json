@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T11:35:21.366582-05:00",
+ "updated": "2026-12-03T11:40:20.252591-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3747.34,
-   "feed": "real-time gold (PAXG, matched to spot +12.06)",
-   "time": "2026-12-03T11:30:00-05:00"
+   "price": 3743.64,
+   "feed": "real-time gold (PAXG, matched to spot +13.17)",
+   "time": "2026-12-03T11:35:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Rights groups demand immediate UK sanctions against Israel's military officials - Anadolu Ajans\u0131",
-    "NATO commanders see multi-domain operations as antidote to Russian way of war - Defense News",
-    "Covering \u2013 Our reporters look back the war in Gaza \u2013 FRANCE 24's 20th anniversary - France 24"
+    "Key Indicators Reveal Russia Is Not Winning Its War Against Ukraine - Forbes",
+    "United Transport Mutual plans hull war product - Lloyd's List",
+    "Rights groups demand immediate UK sanctions against Israel's military officials - Anadolu Ajans\u0131"
    ]
   },
   "today": [
