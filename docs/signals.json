@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T07:40:20.334182-05:00",
+ "updated": "2026-12-03T07:45:20.366552-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3749.16,
-   "feed": "real-time gold (PAXG, matched to spot +10.47)",
-   "time": "2026-12-03T07:35:00-05:00"
+   "price": 3754.95,
+   "feed": "real-time gold (PAXG, matched to spot +10.10)",
+   "time": "2026-12-03T07:40:00-05:00"
   }
  },
  "stats": {
@@ -157,11 +157,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
     "Scottish Ambulance Service at highest level of escalation amid winter pressures - Rayo",
-    "What kind of war is Lukashenko preparing for? - Defence24.com",
-    "The Met denounces Russia\u2019s war crime against Kyiv opera - Slipped Disc"
+    "War Briefing: Ukraine's 'vicious and dynamic' battlefield - Sky News",
+    "Russia\u2019s $1.85 Billion Information War Targets Europe\u2019s Far Right and Far Left - UNITED24 Media"
    ]
   },
   "today": [
