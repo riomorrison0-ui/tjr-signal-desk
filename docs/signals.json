@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T06:20:20.331492-05:00",
+ "updated": "2026-12-03T06:25:20.360614-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3743.82,
-   "feed": "real-time gold (PAXG, matched to spot +8.72)",
-   "time": "2026-12-03T06:15:00-05:00"
+   "price": 3739.57,
+   "feed": "real-time gold (PAXG, matched to spot +7.98)",
+   "time": "2026-12-03T06:20:00-05:00"
   }
  },
  "stats": {
@@ -159,7 +159,7 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Romania and Bulgaria Deepen Black Sea Security Cooperation as War Threatens Commercial Navigation - EU Today",
+    "Gulf energy giants head overseas to hedge Iran war risks: Bousso - Marine News Magazine",
     "Russia's Oil and Gas Revenue Jumps 45% in November as Iran War Lifts Prices - ASHARQ AL-AWSAT English",
     "Rubio warns of the Ukraine war \u2018metastasizing\u2019 into a wider conflict with \u2018unimaginable dangers\u2019 - The Independent"
    ]
