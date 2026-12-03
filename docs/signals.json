@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T03:20:20.454042-05:00",
+ "updated": "2026-12-03T03:25:20.470473-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3655.84,
-   "feed": "real-time gold (PAXG, matched to spot +8.24)",
-   "time": "2026-12-03T03:15:00-05:00"
+   "price": 3654.6,
+   "feed": "real-time gold (PAXG, matched to spot +8.94)",
+   "time": "2026-12-03T03:20:00-05:00"
   }
  },
  "stats": {
@@ -153,11 +153,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "How Siam Cement Group's Thammasak Sethaudom weathered the Iran war - Fortune",
-    "Spokesman Rejects UN Chief\u2019s Description of US War on Iran as \u2018Miscalculation\u2019 - Tasnim",
-    "War game delivers stark warning: UK could lose 60% of brigade\u2019s combat effectiveness in three days - London Business News"
+    "Daily Update: Russia Loses 2,367 Troops, Three Tanks and 23 Cruise Missiles in One Day - UNITED24 Media",
+    "Britain\u2019s war-readiness warning is nothing but \u2018hot air\u2019 unless Burnham puts money into defence - London Business News",
+    "Robert Brennan: The war-hero paradox of Jimmy Stewart - Angelus News"
    ]
   },
   "today": [
