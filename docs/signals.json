@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T02:20:20.436190-05:00",
+ "updated": "2026-12-03T02:25:20.484988-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3666.88,
-   "feed": "real-time gold (PAXG, matched to spot +6.82)",
-   "time": "2026-12-03T02:15:00-05:00"
+   "price": 3667.39,
+   "feed": "real-time gold (PAXG, matched to spot +8.19)",
+   "time": "2026-12-03T02:20:00-05:00"
   }
  },
  "stats": {
@@ -153,11 +153,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Europe Today: Marco Rubio warns war in Ukraine might spread beyond the country - Euronews.com",
-    "\u2018Spartan Missile was the one who really made me want to own racehorses' - Kingofthefrontier pushing the boundaries for Critchley - Racing Post",
-    "Senate Republicans consider Iran war funding limits to avert shutdown: Report - A News"
+    "Four Injured by Falling Missile Interception Debris in Riyadh... - www.jordannews.jo",
+    "NeuBird pitches its AI SRE as the end of the incident war room - Dealroom",
+    "Hegseth's Time Up As US War Chief? Inside Trump's Search For New Pentagon Boss - NDTV"
    ]
   },
   "today": [
