@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T19:50:20.396778-05:00",
+ "updated": "2026-12-02T19:55:20.340944-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3644.45,
-   "feed": "real-time gold (PAXG, matched to spot +7.86)",
-   "time": "2026-12-02T19:45:00-05:00"
+   "price": 3643.3,
+   "feed": "real-time gold (PAXG, matched to spot +5.36)",
+   "time": "2026-12-02T19:50:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "La Bola Negra Timeline: Lorca, the Civil War, and Queer History in Spain - Netflix",
     "Rubio Warns Ukraine War Could Spread as Strikes Kill 25 - BBC",
-    "Democrats Cool to Shutdown Fight Over Defunding the Iran War - The New York Times",
-    "War of the Worlds by Patrick Doval: Review - Illustrate Magazine"
+    "Rubio warns of Russia-Ukraine war spillover with \u2018unimaginable\u2019 dangers - The Japan Times"
    ]
   },
   "today": [
