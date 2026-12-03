@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T13:40:20.275176-05:00",
+ "updated": "2026-12-03T13:45:20.263483-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3753.9,
-   "feed": "real-time gold (PAXG, matched to spot +15.09)",
-   "time": "2026-12-03T13:35:00-05:00"
+   "price": 3752.65,
+   "feed": "real-time gold (PAXG, matched to spot +14.31)",
+   "time": "2026-12-03T13:40:00-05:00"
   }
  },
  "stats": {
@@ -156,12 +156,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "US suffers heavier losses in Iran war than Pentagon says: report - The New Arab",
-    "LHX: Missile demand, multi-year frameworks and capacity expansion underpin the long-term growth outlook - TradingView",
-    "De-escalation: The Briefing for 3 December 2026 - Global Competition Review"
+    "\u2018Shchedryk\u2019 echoes through Kyiv opera house after Russian attack - Al Jazeera",
+    "France holds former Assad adviser for war crimes over 2013 Syria chemical attacks - France 24",
+    "US suffers heavier losses in Iran war than Pentagon says: report - The New Arab"
    ]
   },
   "today": [
