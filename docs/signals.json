@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T01:00:20.471332-05:00",
+ "updated": "2026-12-03T01:05:20.718013-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3650.55,
-   "feed": "real-time gold (PAXG, matched to spot +10.22)",
-   "time": "2026-12-03T00:55:00-05:00"
+   "price": 3649.49,
+   "feed": "real-time gold (PAXG, matched to spot +10.45)",
+   "time": "2026-12-03T01:00:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "This is how I took on Euro Car Parks in parking war - and won - Cumnock Chronicle",
-    "Army report on the deadliest strike of Iran war leaves families\u2019 main question unanswered - MS NOW",
-    "UK War Risks moves management from Thomas Miller to Tindall Riley - Insurance Business"
+    "Missile debris falls on Riyadh business district, injuring four - Middle East Online",
+    "Actually, We Can Just Leave the Iran War - The Dispatch",
+    "Rubio Warns War In Ukraine Could Soon Spread - MS NOW"
    ]
   },
   "today": [
