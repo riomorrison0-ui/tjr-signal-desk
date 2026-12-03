@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T16:50:20.298109-05:00",
+ "updated": "2026-12-03T16:55:20.293530-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3732.34,
-   "feed": "real-time gold (PAXG, matched to spot +13.07)",
-   "time": "2026-12-03T16:45:00-05:00"
+   "price": 3733.34,
+   "feed": "real-time gold (PAXG, matched to spot +12.99)",
+   "time": "2026-12-03T16:50:00-05:00"
   }
  },
  "stats": {
@@ -157,11 +157,11 @@
   ],
   "risk": {
    "level": "elevated",
-   "count": 3,
+   "count": 4,
    "examples": [
-    "Where the Iran war stands after nine months - Foundation for Defense of Democracies",
-    "Old oil tankers now in demand due to Iran war - MoneyWise.com",
-    "Yemen Is on \u201cCountdown to Horrific Catastrophe\u201d Amid Intensifying War, Hunger & Displacement - Democracy Now!"
+    "Extreme Networks : Practical Tools from the Sanctions and Export Controls Resolutions - Dentons",
+    "Sanctions - Dentons",
+    "Ukraine's army admits many officers learned to command only at war. General Staff launches review in which subordinates rate commanders anonymously - Euromaidan Press"
    ]
   },
   "today": [
