@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T11:05:20.273754-05:00",
+ "updated": "2026-12-03T11:10:20.277519-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3766.04,
-   "feed": "real-time gold (PAXG, matched to spot +18.30)",
-   "time": "2026-12-03T11:00:00-05:00"
+   "price": 3763.61,
+   "feed": "real-time gold (PAXG, matched to spot +13.11)",
+   "time": "2026-12-03T11:05:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Fact check: Russia turns fake Macron-Burnham call into Kaliningrad war scare - The Kyiv Independent",
-    "\u201cPerpetual Witness to the Devastation of Nuclear War\u201d: Bust of Burnt Mary from Bombed Nagasaki Church - Democracy Now!",
-    "Mair\u00e9ad Farrell TD condemns Central Bank\u2019s continued facilitation of Israeli War Bonds - sinnfein.ie"
+    "Sudan welcomes UAE exit from group seeking to end country's civil war - RFI",
+    "Russia accuses Britain and France of planning nuclear war. Its evidence is transcript that London calls fake - Euromaidan Press",
+    "Watch Gulf Spends Big to Shield Its Economies From War - Bloomberg.com"
    ]
   },
   "today": [
