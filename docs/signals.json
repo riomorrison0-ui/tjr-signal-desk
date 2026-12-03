@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T03:55:20.449579-05:00",
+ "updated": "2026-12-03T04:00:20.446288-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3656.99,
-   "feed": "real-time gold (PAXG, matched to spot +9.75)",
-   "time": "2026-12-03T03:50:00-05:00"
+   "price": 3654.62,
+   "feed": "real-time gold (PAXG, matched to spot +12.05)",
+   "time": "2026-12-03T03:55:00-05:00"
   }
  },
  "stats": {
@@ -153,11 +153,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Three Welsh sites \u2018on Putin\u2019s hit list of targets if World War 3 breaks out\u2019 - Nation.Cymru",
-    "Daily Update: Russia Loses 2,367 Troops, Three Tanks and 23 Cruise Missiles in One Day - UNITED24 Media",
-    "Britain\u2019s war-readiness warning is nothing but \u2018hot air\u2019 unless Burnham puts money into defence - London Business News"
+    "Russia\u2019s war in Ukraine: RSF continues to support Ukrainian media through a dedicated fund, IFRUM - RSF",
+    "Serbia's Russian-owned NIS oil firm seeks US sanctions waiver extension - Reuters",
+    "Franklin Templeton joins the price war over \u2018all cap\u2019 ETFs for Germany's new pension account - ETF Stream"
    ]
   },
   "today": [
