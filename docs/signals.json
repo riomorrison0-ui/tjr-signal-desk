@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T20:35:20.393965-05:00",
+ "updated": "2026-12-02T20:40:20.361085-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3641.51,
-   "feed": "real-time gold (PAXG, matched to spot +5.61)",
-   "time": "2026-12-02T20:30:00-05:00"
+   "price": 3643.01,
+   "feed": "real-time gold (PAXG, matched to spot +7.38)",
+   "time": "2026-12-02T20:35:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Saudi air defenses intercept Houthi cruise missile targeting Riyadh - Arab News",
     "As Rubio warns Ukraine war could spread, how could NATO be drawn in? - Al Jazeera",
-    "Saudi-led coalition says debris from intercepted Houthi cruise missile fell on Riyadh office tower - Anadolu Ajans\u0131",
-    "La Bola Negra Timeline: Lorca, the Civil War, and Queer History in Spain - Netflix"
+    "Saudi-led coalition says debris from intercepted Houthi cruise missile fell on Riyadh office tower - Anadolu Ajans\u0131"
    ]
   },
   "today": [
