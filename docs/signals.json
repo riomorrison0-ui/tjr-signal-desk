@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T04:10:20.463090-05:00",
+ "updated": "2026-12-03T04:15:20.449998-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3655.24,
-   "feed": "real-time gold (PAXG, matched to spot +10.05)",
-   "time": "2026-12-03T04:05:00-05:00"
+   "price": 3658.66,
+   "feed": "real-time gold (PAXG, matched to spot +9.56)",
+   "time": "2026-12-03T04:10:00-05:00"
   }
  },
  "stats": {
@@ -153,11 +153,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Russia\u2019s war in Ukraine: RSF continues to support Ukrainian media through a dedicated fund, IFRUM - RSF",
-    "Serbia's Russian-owned NIS oil firm seeks US sanctions waiver extension - Reuters",
-    "Franklin Templeton joins the price war over \u2018all cap\u2019 ETFs for Germany's new pension account - ETF Stream"
+    "Russian Oil Wealth, European Assets and Support for Russia\u2019s War Against Ukraine: The Shamara Case Tests European Sanctions - EU Today",
+    "Interview: Years of war have changed Cardinal Pizzaballa. He's still coming to terms with it. - National Catholic Reporter",
+    "Howden challenges conventional war insurance exclusions with new critical infrastructure cover - Howden Insurance: Group"
    ]
   },
   "today": [
