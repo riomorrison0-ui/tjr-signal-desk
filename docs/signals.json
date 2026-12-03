@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T19:35:20.368401-05:00",
+ "updated": "2026-12-02T19:40:20.361779-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3647.98,
-   "feed": "real-time gold (PAXG, matched to spot +6.55)",
-   "time": "2026-12-02T19:30:00-05:00"
+   "price": 3645.57,
+   "feed": "real-time gold (PAXG, matched to spot +6.40)",
+   "time": "2026-12-02T19:35:00-05:00"
   }
  },
  "stats": {
@@ -153,11 +153,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "War of the Worlds by Patrick Doval: Review - Illustrate Magazine",
-    "Republicans Negotiating With Democrats On Iran War Restrictions - Yahoo",
-    "Critical Minerals Cold War in Madagascar - Pulitzer Center"
+    "Rubio Warns Ukraine War Could Spread as Strikes Kill 25 - BBC",
+    "Democrats Cool to Shutdown Fight Over Defunding the Iran War - The New York Times",
+    "War of the Worlds by Patrick Doval: Review - Illustrate Magazine"
    ]
   },
   "today": [
