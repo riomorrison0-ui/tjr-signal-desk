@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-03T04:30:20.345663-05:00",
+ "updated": "2026-12-03T04:35:20.346364-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3666.35,
-   "feed": "real-time gold (PAXG, matched to spot +9.69)",
-   "time": "2026-12-03T04:25:00-05:00"
+   "price": 3665.63,
+   "feed": "real-time gold (PAXG, matched to spot +9.02)",
+   "time": "2026-12-03T04:30:00-05:00"
   }
  },
  "stats": {
-  "trades": 26,
-  "wins": 16,
-  "win_rate": 61.5,
-  "total_r": 1.86,
-  "avg_r": 0.072,
-  "balance": 2070.37,
+  "trades": 27,
+  "wins": 17,
+  "win_rate": 63.0,
+  "total_r": 2.09,
+  "avg_r": 0.077,
+  "balance": 2077.62,
   "start_balance": 2000.0,
   "curve": [
    {
@@ -120,6 +120,10 @@
    {
     "t": "2026-12-02T07:55:00-05:00",
     "balance": 2070.37
+   },
+   {
+    "t": "2026-12-03T04:35:00-05:00",
+    "balance": 2077.62
    }
   ]
  },
@@ -155,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russian Oil Wealth, European Assets and Support for Russia\u2019s War Against Ukraine: The Shamara Case Tests European Sanctions - EU Today",
-    "Interview: Years of war have changed Cardinal Pizzaballa. He's still coming to terms with it. - National Catholic Reporter",
-    "Howden challenges conventional war insurance exclusions with new critical infrastructure cover - Howden Insurance: Group"
+    "Why Has the UAE Withdrawn from Sudan\u2019s Peace Talks as War Deepens? - Modern Diplomacy",
+    "Brussels warns of Beijing\u2019s role in the Ukraine war: \u201cRussia wouldn\u2019t last a week without China\u201d - Escudo Digital",
+    "Russian Oil Wealth, European Assets and Support for Russia\u2019s War Against Ukraine: The Shamara Case Tests European Sanctions - EU Today"
    ]
   },
   "today": [
@@ -6863,12 +6867,14 @@
    "bias": "",
    "killzone": "",
    "valid_until": "2026-12-03T03:30:00-05:00",
-   "status": "open",
+   "status": "win",
    "fill_time": "2026-12-03T03:30:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
+   "exit_time": "2026-12-03T04:35:00-05:00",
+   "exit_price": 3665.63,
+   "r": 0.226,
+   "notes": [
+    "legs: TP2 early"
+   ],
    "strategy": "rsi2",
    "entry_type": "market",
    "hold_until": "2026-12-03T04:30:00-05:00",
@@ -6886,7 +6892,10 @@
      "tp": 3697.31,
      "r_mult": 1.0,
      "lots": 0.01,
-     "status": "open"
+     "status": "early",
+     "exit_price": 3665.63,
+     "exit_time": "2026-12-03T04:35:00-05:00",
+     "r": 0.227
     }
    ],
    "news": {
@@ -6899,7 +6908,8 @@
      "forecast": "0.3%",
      "previous": "0.4%"
     }
-   }
+   },
+   "pnl_gbp": 7.25
   },
   {
    "id": "XAUUSD-rsi2-20261202-0255-SELL",
