@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-02T20:20:20.349588-05:00",
+ "updated": "2026-12-02T20:25:20.360894-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3644.12,
-   "feed": "real-time gold (PAXG, matched to spot +7.17)",
-   "time": "2026-12-02T20:15:00-05:00"
+   "price": 3643.51,
+   "feed": "real-time gold (PAXG, matched to spot +5.13)",
+   "time": "2026-12-02T20:20:00-05:00"
   }
  },
  "stats": {
@@ -155,9 +155,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "As Rubio warns Ukraine war could spread, how could NATO be drawn in? - Al Jazeera",
     "Saudi-led coalition says debris from intercepted Houthi cruise missile fell on Riyadh office tower - Anadolu Ajans\u0131",
-    "La Bola Negra Timeline: Lorca, the Civil War, and Queer History in Spain - Netflix",
-    "Rubio Warns Ukraine War Could Spread as Strikes Kill 25 - BBC"
+    "La Bola Negra Timeline: Lorca, the Civil War, and Queer History in Spain - Netflix"
    ]
   },
   "today": [
