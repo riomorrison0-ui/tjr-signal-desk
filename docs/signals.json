@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T17:05:20.302521-05:00",
+ "updated": "2026-12-03T17:10:20.308486-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3733.34,
-   "feed": "real-time gold (PAXG, matched to spot +10.01)",
-   "time": "2026-12-03T17:00:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +8.75)",
+   "time": "2026-12-03T17:05:00-05:00"
   }
  },
  "stats": {
@@ -156,12 +156,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 6,
    "examples": [
-    "Extreme Networks : Practical Tools from the Sanctions and Export Controls Resolutions - Dentons",
-    "Sanctions - Dentons",
-    "Ukraine's army admits many officers learned to command only at war. General Staff launches review in which subordinates rate commanders anonymously - Euromaidan Press"
+    "The UK Sanctions Russian Equivalent to Starlink - Via Satellite",
+    "Putin turns to terror tactics as Russia\u2019s invasion falters on the battlefield - Atlantic Council",
+    "Kushner and Witkoff Don\u2019t Understand the Ukraine War\u2014But Putin Does - The Atlantic"
    ]
   },
   "today": [
