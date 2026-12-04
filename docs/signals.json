@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T11:55:20.323117-05:00",
+ "updated": "2026-12-04T12:00:20.375247-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3764.66,
-   "feed": "real-time gold (PAXG, matched to spot +17.88)",
-   "time": "2026-12-04T11:50:00-05:00"
+   "price": 3767.22,
+   "feed": "real-time gold (PAXG, matched to spot +20.82)",
+   "time": "2026-12-04T11:55:00-05:00"
   }
  },
  "stats": {
@@ -136,11 +136,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
+    "Cold War Banana Jet: Unpeeling the secrets of the Blackburn Buccaneer - Forces News",
     "Britons could be asked to prepare for war as Army chief issues stark warning - The Hereford Times",
-    "\u2018Some of my siblings were killed\u2019: Liberia\u2019s delayed war crimes court leaves survivors awaiting justice - FairPlanet",
-    "Missile manufacturer Covenant raises $500 million at $4 billion valuation - www.calcalistech.com"
+    "\u2018Some of my siblings were killed\u2019: Liberia\u2019s delayed war crimes court leaves survivors awaiting justice - FairPlanet"
    ]
   },
   "today": [
