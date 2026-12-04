@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T10:20:20.422805-05:00",
+ "updated": "2026-12-04T10:25:20.293403-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3725.02,
-   "feed": "real-time gold (PAXG, matched to spot +19.72)",
-   "time": "2026-12-04T10:15:00-05:00"
+   "price": 3713.18,
+   "feed": "real-time gold (PAXG, matched to spot +18.32)",
+   "time": "2026-12-04T10:20:00-05:00"
   }
  },
  "stats": {
@@ -135,12 +135,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 6,
    "examples": [
-    "Lockheed eyes European partners for low-cost, ground-launched JASSM cruise missile: Exec - Breaking Defense",
-    "Special event planned to mark the 85th anniversary of war time tragedy - Alloa Advertiser",
-    "Russia is Still Fighting its War Against Ukraine \u2013 But it May Already Have Failed - Just Security"
+    "Markets/Coverages: Howden Offers Critical Infrastructure Cover for War Exclusion Gaps - Insurance Journal",
+    "Ministerial conference on combating the shadow fleet and the circumvention of sanctions - Minist\u00e8re de l'Europe et des Affaires \u00e9trang\u00e8res",
+    "Saving seeds from war to the Arctic Circle - Air Cargo Week"
    ]
   },
   "today": [
