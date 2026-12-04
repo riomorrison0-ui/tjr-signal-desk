@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T23:20:20.257165-05:00",
+ "updated": "2026-12-03T23:25:20.260195-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3687.74,
-   "feed": "real-time gold (PAXG, matched to spot +14.85)",
-   "time": "2026-12-03T23:15:00-05:00"
+   "price": 3690.78,
+   "feed": "real-time gold (PAXG, matched to spot +18.19)",
+   "time": "2026-12-03T23:20:00-05:00"
   }
  },
  "stats": {
@@ -157,11 +157,11 @@
   ],
   "risk": {
    "level": "elevated",
-   "count": 3,
+   "count": 4,
    "examples": [
-    "At least 5 dead, British ambassador's residence damaged in rare daytime Russian attack, Dnipro River bridge targeted - The Kyiv Independent",
-    "International arbitration under unilateral sanctions - Law.asia",
-    "WWII, Korean War Vet Receives Medals More Than 70 Years After Serving - PACOM (.mil)"
+    "Iran Urges Islamic Unity to Counter Sanctions, Boost Regional Cooperation - Tasnim",
+    "Iran's apocalyptic rhetoric stirs fears of endless war - Iran International",
+    "Saudis Destroy Houthi Cruise Missile Over Riyadh - https://houseofsaud.com/"
    ]
   },
   "today": [
