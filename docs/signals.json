@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T15:20:20.356761-05:00",
+ "updated": "2026-12-04T15:25:20.377771-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3786.87,
-   "feed": "real-time gold (PAXG, matched to spot +23.78)",
-   "time": "2026-12-04T15:15:00-05:00"
+   "price": 3782.28,
+   "feed": "real-time gold (PAXG, matched to spot +21.72)",
+   "time": "2026-12-04T15:20:00-05:00"
   }
  },
  "stats": {
@@ -136,11 +136,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "US unveils prediction market rules for sports, war, affirming support for industry - Reuters",
-    "'Hulk War: Infernal Rage' Unleashes the Full Fury of Infernal Hulk on the Marvel Universe - Marvel.com",
-    "Ukraine war latest: Operation Whale 'eliminates' 16,000 Russian troops, Ukraine says - The Kyiv Independent"
+    "Covenant raises $500M Series C to mass-produce Anthem missile - Dealroom",
+    "Iran seeks collective cooperation as it hosts ECO summit months into war - Al Jazeera",
+    "Naghdi: Ramadan War Ceasefire Was a Diplomatic Deception - - WANA News Agency"
    ]
   },
   "today": [
