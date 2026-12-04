@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T22:05:20.234800-05:00",
+ "updated": "2026-12-03T22:10:20.223415-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3701.45,
-   "feed": "real-time gold (PAXG, matched to spot +18.49)",
-   "time": "2026-12-03T22:00:00-05:00"
+   "price": 3701.61,
+   "feed": "real-time gold (PAXG, matched to spot +17.58)",
+   "time": "2026-12-03T22:05:00-05:00"
   }
  },
  "stats": {
@@ -156,9 +156,13 @@
    }
   ],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 5,
+   "examples": [
+    "International arbitration under unilateral sanctions - Law.asia",
+    "WWII, Korean War Vet Receives Medals More Than 70 Years After Serving - PACOM (.mil)",
+    "Oil Muted as Positive Supply Signs Vie With War Risks - WSJ"
+   ]
   },
   "today": [
    {
