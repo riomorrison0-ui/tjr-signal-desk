@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T23:05:20.245132-05:00",
+ "updated": "2026-12-03T23:10:20.245081-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3690.18,
-   "feed": "real-time gold (PAXG, matched to spot +14.41)",
-   "time": "2026-12-03T23:00:00-05:00"
+   "price": 3688.95,
+   "feed": "real-time gold (PAXG, matched to spot +13.99)",
+   "time": "2026-12-03T23:05:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "elevated",
    "count": 3,
    "examples": [
+    "At least 5 dead, British ambassador's residence damaged in rare daytime Russian attack, Dnipro River bridge targeted - The Kyiv Independent",
     "International arbitration under unilateral sanctions - Law.asia",
-    "WWII, Korean War Vet Receives Medals More Than 70 Years After Serving - PACOM (.mil)",
-    "Protests in Beirut: How the US is Pushing Lebanon to Civil War - Palestine Chronicle"
+    "WWII, Korean War Vet Receives Medals More Than 70 Years After Serving - PACOM (.mil)"
    ]
   },
   "today": [
