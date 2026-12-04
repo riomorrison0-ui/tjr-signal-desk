@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T10:05:20.312526-05:00",
+ "updated": "2026-12-04T10:10:20.364918-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3719.86,
-   "feed": "real-time gold (PAXG, matched to spot +15.63)",
-   "time": "2026-12-04T10:00:00-05:00"
+   "price": 3724.09,
+   "feed": "real-time gold (PAXG, matched to spot +20.97)",
+   "time": "2026-12-04T10:05:00-05:00"
   }
  },
  "stats": {
@@ -135,12 +135,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
+    "Lockheed eyes European partners for low-cost, ground-launched JASSM cruise missile: Exec - Breaking Defense",
     "Special event planned to mark the 85th anniversary of war time tragedy - Alloa Advertiser",
-    "Russia is Still Fighting its War Against Ukraine \u2013 But it May Already Have Failed - Just Security",
-    "UK public back sanctions on Israel for blocking aid and attacks on hospitals in Gaza - The National Scot"
+    "Russia is Still Fighting its War Against Ukraine \u2013 But it May Already Have Failed - Just Security"
    ]
   },
   "today": [
