@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T08:00:20.246454-05:00",
+ "updated": "2026-12-04T08:05:20.239128-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3647.34,
-   "feed": "real-time gold (PAXG, matched to spot +13.00)",
-   "time": "2026-12-04T07:55:00-05:00"
+   "price": 3641.8,
+   "feed": "real-time gold (PAXG, matched to spot +16.28)",
+   "time": "2026-12-04T08:00:00-05:00"
   }
  },
  "stats": {
@@ -170,9 +170,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "\u2018Most Likely Outcome\u2019 to Man City Appeal, Sanctions Already Decided in U.K. Government - Sports Illustrated",
-    "Argentina sanctions four more entities it says are linked Falklands oil exploration - The Independent",
-    "JASSM ACE GL: Lockheed Pitches a Half-Price Cruise Missile to Europe - MiGFlug"
+    "The One China Goal: Pressure Below the Threshold of War \u2013 NAOC - NATO Association",
+    "Commission disburses nearly \u20ac1.8 billion to Ukraine for drones, ammunition and air and anti-missile defence systems - defence-industry-space.ec.europa.eu",
+    "Doha Forum to debate world's crises as Iran war reshapes Middle East - Euronews.com"
    ]
   },
   "today": [
