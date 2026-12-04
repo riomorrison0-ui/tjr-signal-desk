@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T21:10:20.300285-05:00",
+ "updated": "2026-12-03T21:15:20.320127-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3727.03,
-   "feed": "real-time gold (PAXG, matched to spot +17.44)",
-   "time": "2026-12-03T21:05:00-05:00"
+   "price": 3727.14,
+   "feed": "real-time gold (PAXG, matched to spot +17.64)",
+   "time": "2026-12-03T21:10:00-05:00"
   }
  },
  "stats": {
@@ -157,11 +157,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Turf War (Private View invitation) (2003) by Banksy - For Sale - Artsy",
-    "Ukraine is preparing for the toughest winter of the war, while Putin is counting on breaking its resistance \u2013 Bloomberg - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "At least 5 dead, British ambassador's residence damaged in rare daytime Russian attack, Dnipro River bridge targeted - The Kyiv Independent"
+    "Oil Muted as Positive Supply Signs Vie With War Risks - WSJ",
+    "Cardi B\u2019s War With Jamaican Festival Organizer Escalates With $10 Million Lawsuit - Rolling Stone",
+    "Second Sino-Japanese War shooter Fourteen Years of Flames showcased with 12 minutes of new gameplay - TheSixthAxis"
    ]
   },
   "today": [
