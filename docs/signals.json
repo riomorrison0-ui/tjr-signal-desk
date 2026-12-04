@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T07:55:20.238209-05:00",
+ "updated": "2026-12-04T08:00:20.246454-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3650.36,
-   "feed": "real-time gold (PAXG, matched to spot +11.97)",
-   "time": "2026-12-04T07:50:00-05:00"
+   "price": 3647.34,
+   "feed": "real-time gold (PAXG, matched to spot +13.00)",
+   "time": "2026-12-04T07:55:00-05:00"
   }
  },
  "stats": {
@@ -132,7 +132,14 @@
   ]
  },
  "news": {
-  "blackout": null,
+  "blackout": {
+   "title": "Average Hourly Earnings m/m",
+   "country": "USD",
+   "impact": "High",
+   "time": "2026-12-04T13:30:00+00:00",
+   "forecast": "0.3%",
+   "previous": "0.4%"
+  },
   "next": [
    {
     "title": "Average Hourly Earnings m/m",
