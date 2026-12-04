@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T11:40:20.347488-05:00",
+ "updated": "2026-12-04T11:45:20.361798-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3749.99,
-   "feed": "real-time gold (PAXG, matched to spot +19.36)",
-   "time": "2026-12-04T11:35:00-05:00"
+   "price": 3750.34,
+   "feed": "real-time gold (PAXG, matched to spot +19.97)",
+   "time": "2026-12-04T11:40:00-05:00"
   }
  },
  "stats": {
@@ -138,9 +138,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Lockheed Martin unveils ground-launched JASSM cruise missile - Army Technology",
-    "RSF advance on Damazin prompts military troop surge, worsening seasonal diseases hit Darfur and Kordofan, Burhan tries to steady rocky economic ship, UAE\u2019s quad exit sign of escalation in war? - \u0645\u062f\u0649 \u0645\u0635\u0631",
-    "Ecuador\u2019s Trump-Backed Dictator Is Using a 'War on Gangs' to Fuel Militarized Crony Capitalism - Foreign Policy in Focus"
+    "Britons could be asked to prepare for war as Army chief issues stark warning - The Hereford Times",
+    "\u2018Some of my siblings were killed\u2019: Liberia\u2019s delayed war crimes court leaves survivors awaiting justice - FairPlanet",
+    "Missile manufacturer Covenant raises $500 million at $4 billion valuation - www.calcalistech.com"
    ]
   },
   "today": [
