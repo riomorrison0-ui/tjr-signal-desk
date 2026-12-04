@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T09:20:20.380478-05:00",
+ "updated": "2026-12-04T09:25:20.348957-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3712.55,
-   "feed": "real-time gold (PAXG, matched to spot +14.89)",
-   "time": "2026-12-04T09:15:00-05:00"
+   "price": 3712.58,
+   "feed": "real-time gold (PAXG, matched to spot +19.83)",
+   "time": "2026-12-04T09:20:00-05:00"
   }
  },
  "stats": {
@@ -135,12 +135,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "elevated",
-   "count": 3,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Amid the Iran war and a changing region, Iraq is renegotiating its political order - Chatham House",
-    "Russian-owned Serbian refiner seeks extension on US sanctions waiver - https://www.engine.online/",
-    "China Shows New Air Defence Vehicle Carrying Two Missile Sizes Ahead of Zhuhai Airshow - Envanter Medya"
+    "Israel preps for possible new war with Iran amid US tensions - The New Arab",
+    "JASSM ACE GL: Lockheed Pitches a Half-Price Cruise Missile to Europe - MiGFlug",
+    "Exclusive: Bahrain blocks UN report implicating UAE in Sudan war as Nusseibeh leads race for secretary-general - Middle East Eye"
    ]
   },
   "today": [
