@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T01:10:20.247030-05:00",
+ "updated": "2026-12-04T01:15:20.254907-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3644.76,
-   "feed": "real-time gold (PAXG, matched to spot +12.16)",
-   "time": "2026-12-04T01:05:00-05:00"
+   "price": 3651.0,
+   "feed": "real-time gold (PAXG, matched to spot +13.22)",
+   "time": "2026-12-04T01:10:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Rising food costs pile pressure on Sudan\u2019s war-weary population - The Arab Weekly",
-    "Saudi-led coalition intercepts Houthi cruise missile over Riyadh, vows firm response - Anadolu Ajans\u0131",
-    "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war - Al Jazeera"
+    "Strikes, the War on Terror and What\u2019s Next for Organized Crime - InSight Crime",
+    "NATO says US not blocking Patriot missile deliveries to Ukraine - Ukrinform",
+    "Rising food costs pile pressure on Sudan\u2019s war-weary population - The Arab Weekly"
    ]
   },
   "today": [
