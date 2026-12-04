@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T20:25:20.304511-05:00",
+ "updated": "2026-12-03T20:30:20.300354-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3738.37,
-   "feed": "real-time gold (PAXG, matched to spot +16.58)",
-   "time": "2026-12-03T20:20:00-05:00"
+   "price": 3744.45,
+   "feed": "real-time gold (PAXG, matched to spot +15.25)",
+   "time": "2026-12-03T20:25:00-05:00"
   }
  },
  "stats": {
@@ -159,7 +159,7 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Ukraine war briefing: UK and France ridicule Russia\u2019s transcript of alleged call, labelling it fake - The Guardian",
+    "Ukraine war briefing: UK and France ridicule Russia\u2019s transcript of alleged call, labelling it fake - AOL.co.uk",
     "Sanctions on Chinese Officials: The EU Has Stalled for Five Years, the Dutch Parliament Moved Forward - Bitter Winter",
     "Russians have no place on Europe's beaches while Putin is waging war \u2013 Lithuania's Interior Ministry - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
    ]
