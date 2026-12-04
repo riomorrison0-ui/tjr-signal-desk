@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T05:55:20.258585-05:00",
+ "updated": "2026-12-04T06:00:20.259538-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3646.28,
-   "feed": "real-time gold (PAXG, matched to spot +16.79)",
-   "time": "2026-12-04T05:50:00-05:00"
+   "price": 3646.17,
+   "feed": "real-time gold (PAXG, matched to spot +15.49)",
+   "time": "2026-12-04T05:55:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "elevated",
    "count": 4,
    "examples": [
+    "Russia says no need for Ukraine negotiators seeking to prolong war until 2029 - Anadolu Ajans\u0131",
     "KLM to end flights to Belgrade over sanctions-related fuel problems - IntelliNews",
-    "Ukraine War, Day 1,744: Incident at Russian Nuclear Center Kills 5 - EA WorldView",
-    "Sanctions and ransomware attacks: What should you do about ransomware payments? - TLT LLP"
+    "Ukraine War, Day 1,744: Incident at Russian Nuclear Center Kills 5 - EA WorldView"
    ]
   },
   "today": [
@@ -6844,6 +6844,59 @@
   "runtime_s": 5078
  },
  "signals": [
+  {
+   "id": "XAUUSD-rsi2-20261204-0555-SELL",
+   "instrument": "XAUUSD",
+   "side": "SELL",
+   "level_name": "rsi2",
+   "level": 3646.17,
+   "sweep_time": "2026-12-04T06:00:00-05:00",
+   "confirm_time": "2026-12-04T06:00:00-05:00",
+   "entry": 3646.17,
+   "stop": 3679.35,
+   "target": 3612.99,
+   "rr": 1.0,
+   "bias": "",
+   "killzone": "",
+   "valid_until": "2026-12-04T06:00:00-05:00",
+   "status": "open",
+   "fill_time": "2026-12-04T06:00:00-05:00",
+   "exit_time": null,
+   "exit_price": null,
+   "r": null,
+   "notes": [],
+   "strategy": "rsi2",
+   "entry_type": "market",
+   "hold_until": "2026-12-14T06:00:00-05:00",
+   "why": "Sharp rally (RSI(2) 83) against the 30min trend: fade it back to the 5-bar average",
+   "sent_at": "2026-12-04T06:00:20.259538-05:00",
+   "initial_status": "open",
+   "feed": "real-time gold (PAXG, matched to spot +15.49)",
+   "gbpusd": 1.29415,
+   "account_gbp": 2077.62,
+   "lots": 0.01,
+   "risk_pct": 2.0,
+   "legs": [
+    {
+     "n": 2,
+     "tp": 3612.99,
+     "r_mult": 1.0,
+     "lots": 0.01,
+     "status": "open"
+    }
+   ],
+   "news": {
+    "risk": "elevated",
+    "next": {
+     "title": "Average Hourly Earnings m/m",
+     "country": "USD",
+     "impact": "High",
+     "time": "2026-12-04T13:30:00+00:00",
+     "forecast": "0.3%",
+     "previous": "0.4%"
+    }
+   }
+  },
   {
    "id": "XAUUSD-rsi2-20261203-0325-BUY",
    "instrument": "XAUUSD",
