@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T13:45:20.331713-05:00",
+ "updated": "2026-12-04T13:50:20.325252-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3759.1,
-   "feed": "real-time gold (PAXG, matched to spot +23.79)",
-   "time": "2026-12-04T13:40:00-05:00"
+   "price": 3765.76,
+   "feed": "real-time gold (PAXG, matched to spot +22.67)",
+   "time": "2026-12-04T13:45:00-05:00"
   }
  },
  "stats": {
@@ -135,12 +135,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
     "UK and France Reject Russian \u2018Disinformation\u2019 Claims Over Alleged War Plans - Modern Diplomacy",
-    "Paris talks back wider sanctions on Russia\u2019s shadow fleet network - EU Perspectives",
-    "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say - Reuters"
+    "At least 5 dead, British ambassador's residence damaged in rare daytime Russian attack, Dnipro River bridge targeted - The Kyiv Independent",
+    "Paris talks back wider sanctions on Russia\u2019s shadow fleet network - EU Perspectives"
    ]
   },
   "today": [
