@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T09:50:20.324599-05:00",
+ "updated": "2026-12-04T09:55:20.332041-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3728.0,
-   "feed": "real-time gold (PAXG, matched to spot +22.20)",
-   "time": "2026-12-04T09:45:00-05:00"
+   "price": 3732.11,
+   "feed": "real-time gold (PAXG, matched to spot +17.52)",
+   "time": "2026-12-04T09:50:00-05:00"
   }
  },
  "stats": {
@@ -138,9 +138,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "The gods of war are still here: how Ukraine\u2019s artillery is adapting to a battlefield dominated by drones - The New Voice of Ukraine",
-    "Iran courts its neighbors as it seeks relief from the US blockade and sanctions - AP News",
-    "Review: An Epic War Drama of Grand Proportions, La Bola Negra Weaves Together Multiple Timelines and Heartbreaking Consequences - Third Coast Review"
+    "Special event planned to mark the 85th anniversary of war time tragedy - Alloa Advertiser",
+    "Russia is Still Fighting its War Against Ukraine \u2013 But it May Already Have Failed - Just Security",
+    "UK public back sanctions on Israel for blocking aid and attacks on hospitals in Gaza - The National Scot"
    ]
   },
   "today": [
