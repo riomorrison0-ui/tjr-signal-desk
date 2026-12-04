@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T06:55:20.250275-05:00",
+ "updated": "2026-12-04T07:00:20.258379-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3656.82,
-   "feed": "real-time gold (PAXG, matched to spot +15.00)",
-   "time": "2026-12-04T06:50:00-05:00"
+   "price": 3656.39,
+   "feed": "real-time gold (PAXG, matched to spot +15.01)",
+   "time": "2026-12-04T06:55:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Taiwan Wants to Punish Speech That Welcomes an Invasion. The Cost May Be Its Own Credibility. - Open Global Rights",
-    "World\u2019s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns - The Guardian",
-    "War in Ukraine: Allies want to unite with Kyiv to choke off Russian maritime routes - Le Monde.fr"
+    "Yoo Doo Right: Interview Louder Than War - Louder Than War",
+    "Commissioner Lahbib to reaffirm EU commitment to international humanitarian law at Humanity in War Conference in Jordan - European Civil Protection and Humanitarian Aid Operations",
+    "Senators subpoena Nvidia's board. And, the Gulf war could expand after recent strikes - NPR"
    ]
   },
   "today": [
