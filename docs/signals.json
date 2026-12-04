@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T23:50:20.242738-05:00",
+ "updated": "2026-12-03T23:55:20.268497-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3679.5,
-   "feed": "real-time gold (PAXG, matched to spot +11.85)",
-   "time": "2026-12-03T23:45:00-05:00"
+   "price": 3677.27,
+   "feed": "real-time gold (PAXG, matched to spot +11.79)",
+   "time": "2026-12-03T23:50:00-05:00"
   }
  },
  "stats": {
@@ -156,12 +156,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 6,
    "examples": [
-    "Costs of War report says $3.3 billion in U.S. security assistance exacerbated drug war in Mexico - Brown Daily Herald",
-    "Iran Urges Islamic Unity to Counter Sanctions, Boost Regional Cooperation - Tasnim",
-    "Iran's apocalyptic rhetoric stirs fears of endless war - Iran International"
+    "Japan's expanding missile deployments raise regional security concerns - CGTN",
+    "The War That Is Beginning to Devour Its Own Borders - Pressenza - International Press Agency",
+    "Anti-War Activists Demonstrate Against South Korea\u2019s Cheonghae Unit Deployment at the White House - Pressenza - International Press Agency"
    ]
   },
   "today": [
