@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T04:20:20.275242-05:00",
+ "updated": "2026-12-04T04:25:20.269801-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3636.54,
-   "feed": "real-time gold (PAXG, matched to spot +17.68)",
-   "time": "2026-12-04T04:15:00-05:00"
+   "price": 3636.72,
+   "feed": "real-time gold (PAXG, matched to spot +18.01)",
+   "time": "2026-12-04T04:20:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "The invasion of Ukraine opens Pandora's box of Artificial Intelligence - El Mundo America",
     "International arbitration under unilateral sanctions - Law.asia",
-    "Estonia Warns It Will Close Baltic Sea to Russia If NATO Is Attacked\u2014and Take War Into Russia - UNITED24 Media",
-    "Norway doubles down on Middle East salmon market despite Iran war export slump - Salmon Business"
+    "Estonia Warns It Will Close Baltic Sea to Russia If NATO Is Attacked\u2014and Take War Into Russia - UNITED24 Media"
    ]
   },
   "today": [
