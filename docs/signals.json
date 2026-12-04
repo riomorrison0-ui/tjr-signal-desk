@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T02:10:20.261703-05:00",
+ "updated": "2026-12-04T02:15:20.243596-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3643.74,
-   "feed": "real-time gold (PAXG, matched to spot +13.76)",
-   "time": "2026-12-04T02:05:00-05:00"
+   "price": 3640.32,
+   "feed": "real-time gold (PAXG, matched to spot +14.35)",
+   "time": "2026-12-04T02:10:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "elevated",
    "count": 4,
    "examples": [
-    "Three Emerging Threats to Humanity \u2013 AI, War and Climate \u2013 All Have common Roots - CounterPunch.org",
-    "International arbitration under unilateral sanctions - Law.asia",
-    "US Threatens Shipping Sanctions Over Global Carbon Tax Proposal - Marine News Magazine"
+    "US targets Pakistani bank\u2019s dollar operations in UAE over alleged Iran sanctions evasion - DD News",
+    "Preparing For War Is Now a Way of Life In Poland - Bloomberg.com",
+    "International arbitration under unilateral sanctions - Law.asia"
    ]
   },
   "today": [
