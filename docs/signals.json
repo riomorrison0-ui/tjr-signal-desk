@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T15:05:20.411784-05:00",
+ "updated": "2026-12-04T15:10:20.423745-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3787.25,
-   "feed": "real-time gold (PAXG, matched to spot +23.55)",
-   "time": "2026-12-04T15:00:00-05:00"
+   "price": 3787.22,
+   "feed": "real-time gold (PAXG, matched to spot +22.63)",
+   "time": "2026-12-04T15:05:00-05:00"
   }
  },
  "stats": {
@@ -138,9 +138,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine war latest: Operation Whale 'eliminates' 16,000 Russian troops, Ukraine says - The Kyiv Independent",
-    "PDKI Representative Participates in Congressional Seminar on Iran\u2019s Evasion of Economic Sanctions - Democratic Party of Iranian Kurdistan \u2013 PDKI",
-    "World\u2019s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns - The Guardian"
+    "US unveils prediction market rules for sports, war, affirming support for industry - Reuters",
+    "'Hulk War: Infernal Rage' Unleashes the Full Fury of Infernal Hulk on the Marvel Universe - Marvel.com",
+    "Ukraine war latest: Operation Whale 'eliminates' 16,000 Russian troops, Ukraine says - The Kyiv Independent"
    ]
   },
   "today": [
