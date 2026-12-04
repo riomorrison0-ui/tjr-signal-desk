@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T15:40:20.357931-05:00",
+ "updated": "2026-12-04T15:45:20.317828-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3786.64,
-   "feed": "real-time gold (PAXG, matched to spot +22.96)",
-   "time": "2026-12-04T15:35:00-05:00"
+   "price": 3784.68,
+   "feed": "real-time gold (PAXG, matched to spot +21.40)",
+   "time": "2026-12-04T15:40:00-05:00"
   }
  },
  "stats": {
@@ -138,9 +138,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Covenant raises $500M Series C to mass-produce Anthem missile - Dealroom",
-    "Iran seeks collective cooperation as it hosts ECO summit months into war - Al Jazeera",
-    "Naghdi: Ramadan War Ceasefire Was a Diplomatic Deception - - WANA News Agency"
+    "Inside The Art of Commemoration at the Scottish National War Memorial - Edinburgh Reviews",
+    "Trump to make the case for his foreign policy and Iran war - MS NOW",
+    "EU Comission prepares for all scenarios to protect ICC amid US sanctions - Anadolu Ajans\u0131"
    ]
   },
   "today": [
