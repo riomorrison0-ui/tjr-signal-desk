@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T22:35:20.259003-05:00",
+ "updated": "2026-12-03T22:40:20.260482-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3696.49,
-   "feed": "real-time gold (PAXG, matched to spot +14.68)",
-   "time": "2026-12-03T22:30:00-05:00"
+   "price": 3691.07,
+   "feed": "real-time gold (PAXG, matched to spot +13.23)",
+   "time": "2026-12-03T22:35:00-05:00"
   }
  },
  "stats": {
@@ -156,12 +156,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
     "International arbitration under unilateral sanctions - Law.asia",
     "WWII, Korean War Vet Receives Medals More Than 70 Years After Serving - PACOM (.mil)",
-    "Protests in Beirut: How the US is Pushing Lebanon to Civil War - Palestine Chronicle"
+    "UPDATES: US War on Iran, Day 280 \u2014 Amid Sanctions, Iran\u2019s Bank Sepah Collapses In UK - EA WorldView"
    ]
   },
   "today": [
