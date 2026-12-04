@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T08:45:20.262568-05:00",
+ "updated": "2026-12-04T08:50:20.253881-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3702.88,
-   "feed": "real-time gold (PAXG, matched to spot +8.20)",
-   "time": "2026-12-04T08:40:00-05:00"
+   "price": 3707.66,
+   "feed": "real-time gold (PAXG, matched to spot +18.44)",
+   "time": "2026-12-04T08:45:00-05:00"
   }
  },
  "stats": {
@@ -167,12 +167,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "T\u00fcrkiye calls for return to pre-war conditions in Hormuz - TRT World",
-    "A new customer for the Polish-British anti-aircraft missile? - Defence24.com",
-    "As Russia and China expand their space weaponry, is Germany gearing up for a space war? - DW.com"
+    "Yemen: over half a million displaced in the war between Riyadh and Houthis - AsiaNews",
+    "France and its allies will discuss sanctions against vessels supplying fuel to Russia - Reuters - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "T\u00fcrkiye calls for return to pre-war conditions in Hormuz - TRT World"
    ]
   },
   "today": [
