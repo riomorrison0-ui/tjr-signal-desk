@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T11:05:20.353980-05:00",
+ "updated": "2026-12-04T11:10:20.438138-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3745.2,
-   "feed": "real-time gold (PAXG, matched to spot +21.81)",
-   "time": "2026-12-04T11:00:00-05:00"
+   "price": 3751.54,
+   "feed": "real-time gold (PAXG, matched to spot +17.89)",
+   "time": "2026-12-04T11:05:00-05:00"
   }
  },
  "stats": {
@@ -136,11 +136,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Frontline Update: Kazakhstan: Turning Advocacy Into Action - Institute for War & Peace Reporting - IWPR",
-    "Majority of Britons back sanctions on those attacking Gaza\u2019s hospitals and blocking aid, poll finds - Middle East Monitor",
-    "Bid to have names of two servicemen added to local war memorial rejected - The Herald"
+    "Ecuador\u2019s Trump-Backed Dictator Is Using a 'War on Gangs' to Fuel Militarized Crony Capitalism - Foreign Policy in Focus",
+    "Joe Rogan slams Israel over Gaza war: \u2018History is not going to look kindly on this\u2019 - Ynetnews",
+    "Frontline Update: Kazakhstan: Turning Advocacy Into Action - Institute for War & Peace Reporting - IWPR"
    ]
   },
   "today": [
