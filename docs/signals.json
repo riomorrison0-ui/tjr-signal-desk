@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T02:25:20.247301-05:00",
+ "updated": "2026-12-04T02:30:20.250989-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3638.65,
-   "feed": "real-time gold (PAXG, matched to spot +14.61)",
-   "time": "2026-12-04T02:20:00-05:00"
+   "price": 3641.35,
+   "feed": "real-time gold (PAXG, matched to spot +15.35)",
+   "time": "2026-12-04T02:25:00-05:00"
   }
  },
  "stats": {
@@ -156,12 +156,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 6,
    "examples": [
-    "US targets Pakistani bank\u2019s dollar operations in UAE over alleged Iran sanctions evasion - DD News",
-    "Preparing For War Is Now a Way of Life In Poland - Bloomberg.com",
-    "International arbitration under unilateral sanctions - Law.asia"
+    "US, ROK set up \u2018cell\u2019 to keep China and Russia out of a war with North Korea - NK News",
+    "\u2018Don\u2019t decimate funding for women in war zones,\u2019 U.N. Yemen official\u2019s plea to the EU - The Parliament Magazine",
+    "Saudi-led coalition intercepts Houthi cruise missile over Riyadh, vows firm response - Muslim Network TV"
    ]
   },
   "today": [
