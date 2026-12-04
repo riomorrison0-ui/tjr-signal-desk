@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T10:35:20.311367-05:00",
+ "updated": "2026-12-04T10:40:20.342601-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3726.11,
-   "feed": "real-time gold (PAXG, matched to spot +16.88)",
-   "time": "2026-12-04T10:30:00-05:00"
+   "price": 3728.12,
+   "feed": "real-time gold (PAXG, matched to spot +17.78)",
+   "time": "2026-12-04T10:35:00-05:00"
   }
  },
  "stats": {
@@ -138,9 +138,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Markets/Coverages: Howden Offers Critical Infrastructure Cover for War Exclusion Gaps - Insurance Journal",
-    "Ministerial conference on combating the shadow fleet and the circumvention of sanctions - Minist\u00e8re de l'Europe et des Affaires \u00e9trang\u00e8res",
-    "Saving seeds from war to the Arctic Circle - Air Cargo Week"
+    "A field in Walton-on-Thames that once housed an World War Two aircraft hangar could be turned into dozens of new homes.\n \nMore here: https://bbc.in/4jAhl0o - Facebook",
+    "Ministerial Conference on Combatting the Shadow Fleet and the Circumvention of Sanctions - GOV.UK",
+    "Islands of peace in a war-torn world - Anabaptist World"
    ]
   },
   "today": [
