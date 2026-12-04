@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T09:06:29.275076-05:00",
+ "updated": "2026-12-04T09:07:56.193653-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3719.05,
-   "feed": "real-time gold (PAXG, matched to spot +23.00)",
+   "price": 3720.8,
+   "feed": "real-time gold (PAXG, matched to spot +24.75)",
    "time": "2026-12-04T09:00:00-05:00"
   }
  },
@@ -140,7 +140,7 @@
    "examples": [
     "Amid the Iran war and a changing region, Iraq is renegotiating its political order - Chatham House",
     "Russian-owned Serbian refiner seeks extension on US sanctions waiver - https://www.engine.online/",
-    "France and its allies will discuss sanctions against vessels supplying fuel to Russia - Reuters - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
+    "China Shows New Air Defence Vehicle Carrying Two Missile Sizes Ahead of Zhuhai Airshow - Envanter Medya"
    ]
   },
   "today": [
@@ -192,8 +192,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.77,
-  "gbpusd": 1.29415
+  "stop_cap_usd": 51.96,
+  "gbpusd": 1.2989
  },
  "backtest": {
   "portfolio": {
