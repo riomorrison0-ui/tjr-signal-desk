@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T00:05:20.246825-05:00",
+ "updated": "2026-12-04T00:10:20.225314-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3671.46,
-   "feed": "real-time gold (PAXG, matched to spot +14.07)",
-   "time": "2026-12-04T00:00:00-05:00"
+   "price": 3670.15,
+   "feed": "real-time gold (PAXG, matched to spot +11.15)",
+   "time": "2026-12-04T00:05:00-05:00"
   }
  },
  "stats": {
@@ -157,11 +157,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Japan's expanding missile deployments raise regional security concerns - CGTN",
-    "The War That Is Beginning to Devour Its Own Borders - Pressenza - International Press Agency",
-    "Anti-War Activists Demonstrate Against South Korea\u2019s Cheonghae Unit Deployment at the White House - Pressenza - International Press Agency"
+    "The Iran war is squeezing the Gulf\u2019s plans for life after oil - Asociaci\u00f3n Almendr\u00f3n",
+    "Why satellite companies have become targets in war - Follow the Money - Platform for investigative journalism",
+    "Japan's expanding missile deployments raise regional security concerns - CGTN"
    ]
   },
   "today": [
