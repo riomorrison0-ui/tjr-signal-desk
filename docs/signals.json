@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T05:05:20.242382-05:00",
+ "updated": "2026-12-04T05:10:20.231704-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3637.56,
-   "feed": "real-time gold (PAXG, matched to spot +17.95)",
-   "time": "2026-12-04T05:00:00-05:00"
+   "price": 3637.39,
+   "feed": "real-time gold (PAXG, matched to spot +17.58)",
+   "time": "2026-12-04T05:05:00-05:00"
   }
  },
  "stats": {
@@ -157,11 +157,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Talabani Urges Calm, Dismisses Prospect of Invasion of Kurdistan - ASHARQ AL-AWSAT English",
-    "Deep Dive: The Hackers Hunting Nuclear and Missile Secrets - Inkstick Media",
-    "What Connects Islamic Terror, Invasion Of Ukraine, Russian Oligarchs? - Forbes"
+    "World\u2019s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns - The Guardian",
+    "They left Iraq for a better life. They died on the front lines of Russia's war - NPR",
+    "Putin Doesn\u2019t Need Russians to Believe in His War - Newsweek"
    ]
   },
   "today": [
