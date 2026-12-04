@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T19:05:20.297023-05:00",
+ "updated": "2026-12-03T19:10:20.286326-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3734.7,
-   "feed": "real-time gold (PAXG, matched to spot +18.16)",
-   "time": "2026-12-03T19:00:00-05:00"
+   "price": 3737.12,
+   "feed": "real-time gold (PAXG, matched to spot +15.90)",
+   "time": "2026-12-03T19:05:00-05:00"
   }
  },
  "stats": {
@@ -156,62 +156,54 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "Sarawak Shell sanctions Teja/Pepulut gas project offshore Malaysia - Offshore Magazine",
-    "UAE moves against UBL after US sanctions over Iran links - The Arab Weekly",
-    "We Must Stop Funding Trump\u2019s War in Ian - Time Magazine"
+    "US lawmakers see path to avert shutdown, curb Iran war - The Arab Weekly",
+    "Russia is sinking into debt because of the war, while debt payments will exceed spending on education and healthcare - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "Sarawak Shell sanctions Teja/Pepulut gas project offshore Malaysia - Offshore Magazine"
    ]
   },
   "today": [
    {
-    "title": "Challenger Job Cuts y/y",
+    "title": "Average Hourly Earnings m/m",
     "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-03T10:30:00+00:00",
-    "forecast": "",
-    "previous": "-71.3%"
+    "impact": "High",
+    "time": "2026-12-04T13:30:00+00:00",
+    "forecast": "0.3%",
+    "previous": "0.4%"
    },
    {
-    "title": "Unemployment Claims",
+    "title": "Non-Farm Employment Change",
     "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-03T13:30:00+00:00",
-    "forecast": "192K",
-    "previous": "189K"
+    "impact": "High",
+    "time": "2026-12-04T13:30:00+00:00",
+    "forecast": "92K",
+    "previous": "165K"
    },
    {
-    "title": "Final Services PMI",
+    "title": "Unemployment Rate",
     "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-03T14:45:00+00:00",
-    "forecast": "54.7",
-    "previous": "54.7"
+    "impact": "High",
+    "time": "2026-12-04T13:30:00+00:00",
+    "forecast": "4.1%",
+    "previous": "4.1%"
    },
    {
-    "title": "ISM Services PMI",
+    "title": "Prelim UoM Consumer Sentiment",
     "country": "USD",
     "impact": "Medium",
-    "time": "2026-12-03T15:00:00+00:00",
-    "forecast": "54.6",
-    "previous": "54.5"
+    "time": "2026-12-04T15:00:00+00:00",
+    "forecast": "53.4",
+    "previous": "51.0"
    },
    {
-    "title": "Factory Orders m/m",
+    "title": "Prelim UoM Inflation Expectations",
     "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-03T15:00:00+00:00",
-    "forecast": "0.4%",
-    "previous": "1.8%"
-   },
-   {
-    "title": "Natural Gas Storage",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-03T15:30:00+00:00",
-    "forecast": "-22B",
-    "previous": "-24B"
+    "impact": "Medium",
+    "time": "2026-12-04T15:00:00+00:00",
+    "forecast": "",
+    "previous": "4.3%"
    }
   ],
   "ok_calendar": true,
