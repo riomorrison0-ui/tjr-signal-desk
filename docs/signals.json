@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T14:15:20.319846-05:00",
+ "updated": "2026-12-04T14:20:20.332680-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3784.27,
-   "feed": "real-time gold (PAXG, matched to spot +22.92)",
-   "time": "2026-12-04T14:10:00-05:00"
+   "price": 3786.22,
+   "feed": "real-time gold (PAXG, matched to spot +23.92)",
+   "time": "2026-12-04T14:15:00-05:00"
   }
  },
  "stats": {
@@ -138,9 +138,9 @@
    "level": "elevated",
    "count": 4,
    "examples": [
+    "Congress Weighs Curbs on Iran War Funding to Avert Shutdown - \u0627\u0644\u062d\u0631\u0629",
     "Israeli fire kills child, wounds 3 Palestinians in Gaza despite ceasefire - Anadolu Ajans\u0131",
-    "\"New Low\": France And Britain Slam Russia For Fake Ukraine War Transcript - NDTV",
-    "Majority of Brits in favor of tougher sanctions over Gaza healthcare attacks: Poll - Anadolu Ajans\u0131"
+    "\"New Low\": France And Britain Slam Russia For Fake Ukraine War Transcript - NDTV"
    ]
   },
   "today": [
