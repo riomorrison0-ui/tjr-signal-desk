@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T03:15:20.244612-05:00",
+ "updated": "2026-12-04T03:20:20.260530-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3640.03,
-   "feed": "real-time gold (PAXG, matched to spot +16.64)",
-   "time": "2026-12-04T03:10:00-05:00"
+   "price": 3643.22,
+   "feed": "real-time gold (PAXG, matched to spot +15.41)",
+   "time": "2026-12-04T03:15:00-05:00"
   }
  },
  "stats": {
@@ -157,11 +157,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Defensive deal sparks war between Real Madrid, Barcelona and Liverpool - Goal.com",
-    "Tales of War - IGN Africa",
-    "Will UAE diplomat Lana Nusseibeh, accused of denying war crimes, be UN's next boss? - DW.com"
+    "Three-way transfer tug-of-war! Liverpool, Real Madrid and Barcelona eye cut-price swoop for Bayern Munich star Dayot Upamecano - LiveScore",
+    "Russian Offensive Campaign Assessment, December 3, 2026 - Institute for the Study of War",
+    "\u2018We don't want this war to spread\u2019: Sikorski tells Putin to end his aggression - TVP World"
    ]
   },
   "today": [
