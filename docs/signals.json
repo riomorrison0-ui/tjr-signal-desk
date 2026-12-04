@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T21:25:20.336821-05:00",
+ "updated": "2026-12-03T21:30:20.306963-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3722.15,
-   "feed": "real-time gold (PAXG, matched to spot +17.14)",
-   "time": "2026-12-03T21:20:00-05:00"
+   "price": 3724.31,
+   "feed": "real-time gold (PAXG, matched to spot +19.16)",
+   "time": "2026-12-03T21:25:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Protests in Beirut: How the US is Pushing Lebanon to Civil War - Palestine Chronicle",
     "Oil Muted as Positive Supply Signs Vie With War Risks - WSJ",
-    "Cardi B\u2019s War With Jamaican Festival Organizer Escalates With $10 Million Lawsuit - Rolling Stone",
-    "Second Sino-Japanese War shooter Fourteen Years of Flames showcased with 12 minutes of new gameplay - TheSixthAxis"
+    "Cardi B\u2019s War With Jamaican Festival Organizer Escalates With $10 Million Lawsuit - Rolling Stone"
    ]
   },
   "today": [
