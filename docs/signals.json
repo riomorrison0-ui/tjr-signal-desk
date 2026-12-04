@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T07:40:20.233285-05:00",
+ "updated": "2026-12-04T07:45:20.279812-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3649.55,
-   "feed": "real-time gold (PAXG, matched to spot +15.12)",
-   "time": "2026-12-04T07:35:00-05:00"
+   "price": 3648.5,
+   "feed": "real-time gold (PAXG, matched to spot +12.45)",
+   "time": "2026-12-04T07:40:00-05:00"
   }
  },
  "stats": {
@@ -161,11 +161,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "JASSM ACE GL: Lockheed Pitches a Half-Price Cruise Missile to Europe - MiGFlug",
-    "Strait of Hormuz traffic remains at a third of pre-war levels as shipping costs rise - safety4sea",
-    "Danish pension funds\u2019 Naturgy holdings help finance Russia\u2019s war, critic says - AMWatch"
+    "\u2018Most Likely Outcome\u2019 to Man City Appeal, Sanctions Already Decided in U.K. Government - Sports Illustrated",
+    "Argentina sanctions four more entities it says are linked Falklands oil exploration - The Independent",
+    "JASSM ACE GL: Lockheed Pitches a Half-Price Cruise Missile to Europe - MiGFlug"
    ]
   },
   "today": [
