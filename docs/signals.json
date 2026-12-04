@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T06:25:20.253404-05:00",
+ "updated": "2026-12-04T06:30:20.256515-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3654.32,
-   "feed": "real-time gold (PAXG, matched to spot +15.06)",
-   "time": "2026-12-04T06:20:00-05:00"
+   "price": 3652.99,
+   "feed": "real-time gold (PAXG, matched to spot +15.65)",
+   "time": "2026-12-04T06:25:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "War in Ukraine: Allies want to unite with Kyiv to choke off Russian maritime routes - Le Monde.fr",
     "Peacetime Production and Wartime Needs: The Industrial Capacity Paradox - Modern War Institute -",
-    "France Vows to Propose Sanctions Targeting Fuel Supplies to Russia - REFORM.news",
-    "43 Cemeteries, Two Hours of Graves\u2014Ukraine Reveals the Scale of Russia\u2019s Hidden War Losses - UNITED24 Media"
+    "France Vows to Propose Sanctions Targeting Fuel Supplies to Russia - REFORM.news"
    ]
   },
   "today": [
