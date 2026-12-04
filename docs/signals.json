@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T03:20:20.260530-05:00",
+ "updated": "2026-12-04T03:21:49.092772-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3643.22,
-   "feed": "real-time gold (PAXG, matched to spot +15.41)",
+   "price": 3644.05,
+   "feed": "real-time gold (PAXG, matched to spot +16.24)",
    "time": "2026-12-04T03:15:00-05:00"
   }
  },
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Oil Falls 20% From Peak In The Middle Of The Hormuz War - houseofsaud.com",
     "Three-way transfer tug-of-war! Liverpool, Real Madrid and Barcelona eye cut-price swoop for Bayern Munich star Dayot Upamecano - LiveScore",
-    "Russian Offensive Campaign Assessment, December 3, 2026 - Institute for the Study of War",
-    "\u2018We don't want this war to spread\u2019: Sikorski tells Putin to end his aggression - TVP World"
+    "Russian Offensive Campaign Assessment, December 3, 2026 - Institute for the Study of War"
    ]
   },
   "today": [
@@ -213,8 +213,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.86,
-  "gbpusd": 1.29653
+  "stop_cap_usd": 51.77,
+  "gbpusd": 1.29415
  },
  "backtest": {
   "portfolio": {
