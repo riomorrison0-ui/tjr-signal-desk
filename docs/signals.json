@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T03:35:20.294886-05:00",
+ "updated": "2026-12-04T03:40:20.267453-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3648.58,
-   "feed": "real-time gold (PAXG, matched to spot +13.35)",
-   "time": "2026-12-04T03:30:00-05:00"
+   "price": 3647.35,
+   "feed": "real-time gold (PAXG, matched to spot +14.86)",
+   "time": "2026-12-04T03:35:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Oil Falls 20% From Peak In The Middle Of The Hormuz War - houseofsaud.com",
-    "Three-way transfer tug-of-war! Liverpool, Real Madrid and Barcelona eye cut-price swoop for Bayern Munich star Dayot Upamecano - LiveScore",
-    "Russian Offensive Campaign Assessment, December 3, 2026 - Institute for the Study of War"
+    "The Missing Evidence Behind Hegseth\u2019s War College Reforms - War on the Rocks",
+    "Deadly Emergency Hits Russia\u2019s Nuclear Weapons Center\u2014Officials Insist Nuclear Materials Are Safe - UNITED24 Media",
+    "Oil Falls 20% From Peak In The Middle Of The Hormuz War - https://houseofsaud.com/"
    ]
   },
   "today": [
