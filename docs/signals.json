@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T11:25:20.323508-05:00",
+ "updated": "2026-12-04T11:30:20.339914-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3757.01,
-   "feed": "real-time gold (PAXG, matched to spot +20.37)",
-   "time": "2026-12-04T11:20:00-05:00"
+   "price": 3753.82,
+   "feed": "real-time gold (PAXG, matched to spot +21.66)",
+   "time": "2026-12-04T11:25:00-05:00"
   }
  },
  "stats": {
@@ -138,9 +138,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Ecuador\u2019s Trump-Backed Dictator Is Using a 'War on Gangs' to Fuel Militarized Crony Capitalism - Foreign Policy in Focus",
-    "Joe Rogan slams Israel over Gaza war: \u2018History is not going to look kindly on this\u2019 - Ynetnews",
-    "Frontline Update: Kazakhstan: Turning Advocacy Into Action - Institute for War & Peace Reporting - IWPR"
+    "Lockheed Martin unveils ground-launched JASSM cruise missile - Army Technology",
+    "RSF advance on Damazin prompts military troop surge, worsening seasonal diseases hit Darfur and Kordofan, Burhan tries to steady rocky economic ship, UAE\u2019s quad exit sign of escalation in war? - \u0645\u062f\u0649 \u0645\u0635\u0631",
+    "Ecuador\u2019s Trump-Backed Dictator Is Using a 'War on Gangs' to Fuel Militarized Crony Capitalism - Foreign Policy in Focus"
    ]
   },
   "today": [
