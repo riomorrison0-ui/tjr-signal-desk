@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T08:30:20.249014-05:00",
+ "updated": "2026-12-04T08:35:20.251176-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3624.66,
-   "feed": "real-time gold (PAXG, matched to spot +0.00)",
-   "time": "2026-12-04T08:25:00-05:00"
+   "price": 3699.57,
+   "feed": "real-time gold (PAXG, matched to spot +12.38)",
+   "time": "2026-12-04T08:30:00-05:00"
   }
  },
  "stats": {
@@ -170,9 +170,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "\u201cWar Until 2029\u201d: An Information and Psychological Operation Against France, Britain and Europe\u2019s Deterrence Architecture - Robert Lansing Institute",
-    "Commission disburses nearly \u20ac1.8 billion to Ukraine for drones, ammunition and air and anti-missile defence systems - defence-industry-space.ec.europa.eu",
-    "Doha Forum to debate world's crises as Iran war reshapes Middle East - Euronews.com"
+    "T\u00fcrkiye calls for return to pre-war conditions in Hormuz - TRT World",
+    "A new customer for the Polish-British anti-aircraft missile? - Defence24.com",
+    "As Russia and China expand their space weaponry, is Germany gearing up for a space war? - DW.com"
    ]
   },
   "today": [
