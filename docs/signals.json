@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T00:20:20.267231-05:00",
+ "updated": "2026-12-04T00:25:20.235316-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3666.05,
-   "feed": "real-time gold (PAXG, matched to spot +11.58)",
-   "time": "2026-12-04T00:15:00-05:00"
+   "price": 3665.99,
+   "feed": "real-time gold (PAXG, matched to spot +12.39)",
+   "time": "2026-12-04T00:20:00-05:00"
   }
  },
  "stats": {
@@ -157,11 +157,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "The Iran war is squeezing the Gulf\u2019s plans for life after oil - Asociaci\u00f3n Almendr\u00f3n",
-    "Why satellite companies have become targets in war - Follow the Money - Platform for investigative journalism",
-    "Japan's expanding missile deployments raise regional security concerns - CGTN"
+    "Iran courts its neighbors as it seeks relief from the US blockade and sanctions - Arab News",
+    "Russia wants to build a new security framework to end the war. This is why it won\u2019t work - Asociaci\u00f3n Almendr\u00f3n",
+    "War and global shocks push food beyond reach in Sudan - middle-east-online.com"
    ]
   },
   "today": [
