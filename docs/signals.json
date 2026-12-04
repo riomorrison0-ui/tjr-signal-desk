@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T21:50:20.240307-05:00",
+ "updated": "2026-12-03T21:55:20.238558-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3708.56,
-   "feed": "real-time gold (PAXG, matched to spot +14.15)",
-   "time": "2026-12-03T21:45:00-05:00"
+   "price": 3703.99,
+   "feed": "real-time gold (PAXG, matched to spot +17.54)",
+   "time": "2026-12-03T21:50:00-05:00"
   }
  },
  "stats": {
@@ -156,13 +156,9 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
-   "examples": [
-    "Oil Muted as Positive Supply Signs Vie With War Risks - WSJ",
-    "Cardi B\u2019s War With Jamaican Festival Organizer Escalates With $10 Million Lawsuit - Rolling Stone",
-    "Second Sino-Japanese War shooter Fourteen Years of Flames showcased with 12 minutes of new gameplay - TheSixthAxis"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
