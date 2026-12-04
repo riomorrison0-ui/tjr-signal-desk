@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T04:50:20.245209-05:00",
+ "updated": "2026-12-04T04:55:20.249869-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3638.68,
-   "feed": "real-time gold (PAXG, matched to spot +15.43)",
-   "time": "2026-12-04T04:45:00-05:00"
+   "price": 3639.18,
+   "feed": "real-time gold (PAXG, matched to spot +18.12)",
+   "time": "2026-12-04T04:50:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "International arbitration under unilateral sanctions - Law.asia",
-    "Estonia Warns It Will Close Baltic Sea to Russia If NATO Is Attacked\u2014and Take War Into Russia - UNITED24 Media",
-    "Norway doubles down on Middle East salmon market despite Iran war export slump - Salmon Business"
+    "Talabani Urges Calm, Dismisses Prospect of Invasion of Kurdistan - ASHARQ AL-AWSAT English",
+    "Deep Dive: The Hackers Hunting Nuclear and Missile Secrets - Inkstick Media",
+    "What Connects Islamic Terror, Invasion Of Ukraine, Russian Oligarchs? - Forbes"
    ]
   },
   "today": [
