@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T00:55:20.256055-05:00",
+ "updated": "2026-12-04T01:00:20.254558-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3645.51,
-   "feed": "real-time gold (PAXG, matched to spot +11.42)",
-   "time": "2026-12-04T00:50:00-05:00"
+   "price": 3645.49,
+   "feed": "real-time gold (PAXG, matched to spot +12.12)",
+   "time": "2026-12-04T00:55:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war - Al Jazeera",
-    "From Bohdana to Neptune: Ukraine\u2019s Homegrown Weapons in Focus on Missile Forces and Artillery Day - Visit Ukraine.Today",
-    "Russia wants to build a new security framework to end the war. This is why it won\u2019t work - Asociaci\u00f3n Almendr\u00f3n"
+    "Rising food costs pile pressure on Sudan\u2019s war-weary population - The Arab Weekly",
+    "Saudi-led coalition intercepts Houthi cruise missile over Riyadh, vows firm response - Anadolu Ajans\u0131",
+    "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war - Al Jazeera"
    ]
   },
   "today": [
