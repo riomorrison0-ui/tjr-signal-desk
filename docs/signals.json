@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T03:50:20.229678-05:00",
+ "updated": "2026-12-04T03:55:20.248248-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3637.07,
-   "feed": "real-time gold (PAXG, matched to spot +14.05)",
-   "time": "2026-12-04T03:45:00-05:00"
+   "price": 3638.74,
+   "feed": "real-time gold (PAXG, matched to spot +17.01)",
+   "time": "2026-12-04T03:50:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "The Missing Evidence Behind Hegseth\u2019s War College Reforms - War on the Rocks",
-    "Deadly Emergency Hits Russia\u2019s Nuclear Weapons Center\u2014Officials Insist Nuclear Materials Are Safe - UNITED24 Media",
-    "Oil Falls 20% From Peak In The Middle Of The Hormuz War - https://houseofsaud.com/"
+    "Greece to build first major civilian shelter since World War II - AzerNews",
+    "Ukraine-Russia war latest: UK ambassador summoned in Moscow over alleged Burnham-Macron \u2018transcript\u2019 - Newswav",
+    "Allies Discuss New Sanctions Targeting Russian Fuel Supplies - Global Banking & Finance Review"
    ]
   },
   "today": [
