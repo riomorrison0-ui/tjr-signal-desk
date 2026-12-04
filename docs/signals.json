@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T21:34:48.276571-05:00",
+ "updated": "2026-12-03T21:35:39.443397-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3716.53,
-   "feed": "real-time gold (PAXG, matched to spot +11.38)",
-   "time": "2026-12-03T21:25:00-05:00"
+   "price": 3716.45,
+   "feed": "real-time gold (PAXG, matched to spot +17.49)",
+   "time": "2026-12-03T21:30:00-05:00"
   }
  },
  "stats": {
@@ -157,11 +157,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Protests in Beirut: How the US is Pushing Lebanon to Civil War - Palestine Chronicle",
     "Oil Muted as Positive Supply Signs Vie With War Risks - WSJ",
-    "Cardi B\u2019s War With Jamaican Festival Organizer Escalates With $10 Million Lawsuit - Rolling Stone"
+    "Cardi B\u2019s War With Jamaican Festival Organizer Escalates With $10 Million Lawsuit - Rolling Stone",
+    "Second Sino-Japanese War shooter Fourteen Years of Flames showcased with 12 minutes of new gameplay - TheSixthAxis"
    ]
   },
   "today": [
@@ -213,8 +213,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.87,
-  "gbpusd": 1.29675
+  "stop_cap_usd": 51.86,
+  "gbpusd": 1.29653
  },
  "backtest": {
   "portfolio": {
