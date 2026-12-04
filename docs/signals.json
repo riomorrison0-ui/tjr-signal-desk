@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T16:25:20.333423-05:00",
+ "updated": "2026-12-04T16:30:20.382073-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3785.21,
-   "feed": "real-time gold (PAXG, matched to spot +22.46)",
-   "time": "2026-12-04T16:20:00-05:00"
+   "price": 3784.52,
+   "feed": "real-time gold (PAXG, matched to spot +22.67)",
+   "time": "2026-12-04T16:25:00-05:00"
   }
  },
  "stats": {
@@ -138,9 +138,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Russia\u2019s war has transformed Ukraine into Europe\u2019s newest middle power - Atlantic Council",
     "Poland signs air defense missile deals with Lithuania, Netherlands under EU's SAFE program - Anadolu Ajans\u0131",
-    "Russian Missile and Drone Attack on Kyiv Kills One, Injures 10, Including Teenagers - UNITED24 Media",
-    "Ethiopian army-allied forces claim 97 killed in airstrike near Eritrean border - Genocide Watch"
+    "Russian Missile and Drone Attack on Kyiv Kills One, Injures 10, Including Teenagers - UNITED24 Media"
    ]
   },
   "today": [
