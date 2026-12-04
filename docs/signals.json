@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T12:25:20.330820-05:00",
+ "updated": "2026-12-04T12:30:20.361218-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3772.2,
-   "feed": "real-time gold (PAXG, matched to spot +19.21)",
-   "time": "2026-12-04T12:20:00-05:00"
+   "price": 3769.01,
+   "feed": "real-time gold (PAXG, matched to spot +20.37)",
+   "time": "2026-12-04T12:25:00-05:00"
   }
  },
  "stats": {
@@ -138,9 +138,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "UK and France 'vehemently' deny phone call discussing prolonging Ukraine war - The National Scot",
     "How Azov uses a Cold War gun to down Russia\u2019s jet-powered drones - The Kyiv Independent",
-    "Key Oreshnik Missile Designer Reportedly Killed in Blast at Russia\u2019s Sarov Nuclear Center - UNITED24 Media",
-    "Cold War Banana Jet: Unpeeling the secrets of the Blackburn Buccaneer - Forces News"
+    "Key Oreshnik Missile Designer Reportedly Killed in Blast at Russia\u2019s Sarov Nuclear Center - UNITED24 Media"
    ]
   },
   "today": [
