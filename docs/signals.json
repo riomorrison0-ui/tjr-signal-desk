@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T05:35:20.261290-05:00",
+ "updated": "2026-12-04T05:40:20.265797-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3646.09,
-   "feed": "real-time gold (PAXG, matched to spot +17.91)",
-   "time": "2026-12-04T05:30:00-05:00"
+   "price": 3642.98,
+   "feed": "real-time gold (PAXG, matched to spot +16.40)",
+   "time": "2026-12-04T05:35:00-05:00"
   }
  },
  "stats": {
@@ -156,12 +156,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 4,
    "examples": [
+    "KLM to end flights to Belgrade over sanctions-related fuel problems - IntelliNews",
     "Ukraine War, Day 1,744: Incident at Russian Nuclear Center Kills 5 - EA WorldView",
-    "Sanctions and ransomware attacks: What should you do about ransomware payments? - TLT LLP",
-    "Middle East war: Oil unbothered by attacks on commercial vessels - https://www.engine.online/"
+    "Sanctions and ransomware attacks: What should you do about ransomware payments? - TLT LLP"
    ]
   },
   "today": [
