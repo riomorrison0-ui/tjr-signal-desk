@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T06:10:20.253365-05:00",
+ "updated": "2026-12-04T06:15:20.251622-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3649.51,
-   "feed": "real-time gold (PAXG, matched to spot +16.91)",
-   "time": "2026-12-04T06:05:00-05:00"
+   "price": 3648.89,
+   "feed": "real-time gold (PAXG, matched to spot +15.77)",
+   "time": "2026-12-04T06:10:00-05:00"
   }
  },
  "stats": {
@@ -156,12 +156,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 6,
    "examples": [
-    "Russia says no need for Ukraine negotiators seeking to prolong war until 2029 - Anadolu Ajans\u0131",
-    "KLM to end flights to Belgrade over sanctions-related fuel problems - IntelliNews",
-    "Ukraine War, Day 1,744: Incident at Russian Nuclear Center Kills 5 - EA WorldView"
+    "Peacetime Production and Wartime Needs: The Industrial Capacity Paradox - Modern War Institute -",
+    "France Vows to Propose Sanctions Targeting Fuel Supplies to Russia - REFORM.news",
+    "43 Cemeteries, Two Hours of Graves\u2014Ukraine Reveals the Scale of Russia\u2019s Hidden War Losses - UNITED24 Media"
    ]
   },
   "today": [
