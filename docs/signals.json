@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T05:20:20.229715-05:00",
+ "updated": "2026-12-04T05:25:20.241484-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3642.62,
-   "feed": "real-time gold (PAXG, matched to spot +18.33)",
-   "time": "2026-12-04T05:15:00-05:00"
+   "price": 3643.85,
+   "feed": "real-time gold (PAXG, matched to spot +17.28)",
+   "time": "2026-12-04T05:20:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "World\u2019s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns - The Guardian",
-    "They left Iraq for a better life. They died on the front lines of Russia's war - NPR",
-    "Putin Doesn\u2019t Need Russians to Believe in His War - Newsweek"
+    "Ukraine War, Day 1,744: Incident at Russian Nuclear Center Kills 5 - EA WorldView",
+    "Sanctions and ransomware attacks: What should you do about ransomware payments? - TLT LLP",
+    "Middle East war: Oil unbothered by attacks on commercial vessels - https://www.engine.online/"
    ]
   },
   "today": [
