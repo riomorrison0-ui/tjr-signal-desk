@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T20:55:20.310878-05:00",
+ "updated": "2026-12-03T21:00:20.271938-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3730.6,
-   "feed": "real-time gold (PAXG, matched to spot +17.33)",
-   "time": "2026-12-03T20:50:00-05:00"
+   "price": 3733.66,
+   "feed": "real-time gold (PAXG, matched to spot +17.26)",
+   "time": "2026-12-03T20:55:00-05:00"
   }
  },
  "stats": {
@@ -157,11 +157,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
     "Turf War (Private View invitation) (2003) by Banksy - For Sale - Artsy",
-    "Ukraine war briefing: UK and France ridicule Russia\u2019s transcript of alleged call, labelling it fake - The Guardian",
-    "Sanctions on Chinese Officials: The EU Has Stalled for Five Years, the Dutch Parliament Moved Forward - Bitter Winter"
+    "Ukraine is preparing for the toughest winter of the war, while Putin is counting on breaking its resistance \u2013 Bloomberg - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "At least 5 dead, British ambassador's residence damaged in rare daytime Russian attack, Dnipro River bridge targeted - The Kyiv Independent"
    ]
   },
   "today": [
