@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T13:10:20.381265-05:00",
+ "updated": "2026-12-04T13:15:20.341588-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3759.67,
-   "feed": "real-time gold (PAXG, matched to spot +18.36)",
-   "time": "2026-12-04T13:05:00-05:00"
+   "price": 3758.63,
+   "feed": "real-time gold (PAXG, matched to spot +20.06)",
+   "time": "2026-12-04T13:10:00-05:00"
   }
  },
  "stats": {
@@ -136,11 +136,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Preventing A Third Ethiopia\u2013Eritrea War Through Regional Diplomacy And Dialogue - The Organization for World Peace",
-    "The Lathums 'Happy Xmas (War Is Over)' Out Now: John Lennon Cover With Wigan Children's Choir For Charity - All Music Magazine UK",
-    "China Fires Satellite Weapon at Missile in Landmark Space Test - Modern Diplomacy"
+    "Secretary of War General Officer Announcements for December 4, 2026 - U.S. Department of War (.gov)",
+    "German military chief says Russian missile incursion into Poland was a 'clear signal' to the West - Reuters",
+    "Paris talks back wider sanctions on Russia\u2019s shadow fleet network - EU Perspectives"
    ]
   },
   "today": [
