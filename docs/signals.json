@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T19:55:20.275949-05:00",
+ "updated": "2026-12-03T20:00:20.269387-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3741.32,
-   "feed": "real-time gold (PAXG, matched to spot +16.43)",
-   "time": "2026-12-03T19:50:00-05:00"
+   "price": 3744.33,
+   "feed": "real-time gold (PAXG, matched to spot +18.84)",
+   "time": "2026-12-03T19:55:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "elevated",
    "count": 4,
    "examples": [
-    "Russia is sinking into debt because of the war, while debt payments will exceed spending on education and healthcare - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "Sarawak Shell sanctions Teja/Pepulut gas project offshore Malaysia - Offshore Magazine",
-    "UAE moves against UBL after US sanctions over Iran links - The Arab Weekly"
+    "Russia Is Waging \u2018Covert War\u2019 Against the West, Top Estonian Lawmakers Tell RFE/RL - Radio Free Europe/Radio Liberty",
+    "Old oil tankers left to rust under US sanctions are now in demand as the Iran war makes new ones too expensive to insure - Yahoo Finance",
+    "US lawmakers see path to avert shutdown, curb Iran war - The Arab Weekly"
    ]
   },
   "today": [
