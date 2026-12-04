@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T23:35:20.228173-05:00",
+ "updated": "2026-12-03T23:40:20.241855-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3683.76,
-   "feed": "real-time gold (PAXG, matched to spot +14.57)",
-   "time": "2026-12-03T23:30:00-05:00"
+   "price": 3685.85,
+   "feed": "real-time gold (PAXG, matched to spot +13.26)",
+   "time": "2026-12-03T23:35:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "elevated",
    "count": 4,
    "examples": [
+    "Costs of War report says $3.3 billion in U.S. security assistance exacerbated drug war in Mexico - Brown Daily Herald",
     "Iran Urges Islamic Unity to Counter Sanctions, Boost Regional Cooperation - Tasnim",
-    "Iran's apocalyptic rhetoric stirs fears of endless war - Iran International",
-    "Saudis Destroy Houthi Cruise Missile Over Riyadh - https://houseofsaud.com/"
+    "Iran's apocalyptic rhetoric stirs fears of endless war - Iran International"
    ]
   },
   "today": [
