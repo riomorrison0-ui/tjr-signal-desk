@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T12:55:20.379535-05:00",
+ "updated": "2026-12-04T13:00:20.340938-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3761.7,
-   "feed": "real-time gold (PAXG, matched to spot +19.72)",
-   "time": "2026-12-04T12:50:00-05:00"
+   "price": 3763.83,
+   "feed": "real-time gold (PAXG, matched to spot +20.34)",
+   "time": "2026-12-04T12:55:00-05:00"
   }
  },
  "stats": {
@@ -138,9 +138,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Najafi: US Sanctions Disrupted Iranian Patients\u2019 Access to Medicine - WANA News Agency",
-    "Fundamentals take over from the war premium while Iran's cur - Kpler",
-    "UK and France 'vehemently' deny phone call discussing prolonging Ukraine war - The National Scot"
+    "Preventing A Third Ethiopia\u2013Eritrea War Through Regional Diplomacy And Dialogue - The Organization for World Peace",
+    "The Lathums 'Happy Xmas (War Is Over)' Out Now: John Lennon Cover With Wigan Children's Choir For Charity - All Music Magazine UK",
+    "China Fires Satellite Weapon at Missile in Landmark Space Test - Modern Diplomacy"
    ]
   },
   "today": [
