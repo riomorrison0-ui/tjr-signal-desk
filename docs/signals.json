@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T14:00:20.364220-05:00",
+ "updated": "2026-12-04T14:05:20.333543-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3768.45,
-   "feed": "real-time gold (PAXG, matched to spot +24.13)",
-   "time": "2026-12-04T13:55:00-05:00"
+   "price": 3771.19,
+   "feed": "real-time gold (PAXG, matched to spot +22.51)",
+   "time": "2026-12-04T14:00:00-05:00"
   }
  },
  "stats": {
@@ -138,9 +138,9 @@
    "level": "elevated",
    "count": 4,
    "examples": [
-    "UK and France Reject Russian \u2018Disinformation\u2019 Claims Over Alleged War Plans - Modern Diplomacy",
-    "At least 5 dead, British ambassador's residence damaged in rare daytime Russian attack, Dnipro River bridge targeted - The Kyiv Independent",
-    "Paris talks back wider sanctions on Russia\u2019s shadow fleet network - EU Perspectives"
+    "Israeli fire kills child, wounds 3 Palestinians in Gaza despite ceasefire - Anadolu Ajans\u0131",
+    "\"New Low\": France And Britain Slam Russia For Fake Ukraine War Transcript - NDTV",
+    "Majority of Brits in favor of tougher sanctions over Gaza healthcare attacks: Poll - Anadolu Ajans\u0131"
    ]
   },
   "today": [
