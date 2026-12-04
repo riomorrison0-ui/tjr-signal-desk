@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T01:40:20.245725-05:00",
+ "updated": "2026-12-04T01:45:20.246531-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3651.14,
-   "feed": "real-time gold (PAXG, matched to spot +11.77)",
-   "time": "2026-12-04T01:35:00-05:00"
+   "price": 3649.66,
+   "feed": "real-time gold (PAXG, matched to spot +12.63)",
+   "time": "2026-12-04T01:40:00-05:00"
   }
  },
  "stats": {
@@ -156,12 +156,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "Strikes, the War on Terror and What\u2019s Next for Organized Crime - InSight Crime",
-    "NATO says US not blocking Patriot missile deliveries to Ukraine - Ukrinform",
-    "Rising food costs pile pressure on Sudan\u2019s war-weary population - The Arab Weekly"
+    "US Threatens Shipping Sanctions Over Global Carbon Tax Proposal - Marine News Magazine",
+    "Warhammer 40,000: Dawn of War 4 Review - IGN Africa",
+    "Mikhail Akinchenko Case: DHS Cites Sanctions, Not Journalism - immigration-analytics.com"
    ]
   },
   "today": [
