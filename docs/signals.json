@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T20:40:20.283816-05:00",
+ "updated": "2026-12-03T20:45:20.296930-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3734.78,
-   "feed": "real-time gold (PAXG, matched to spot +14.32)",
-   "time": "2026-12-03T20:35:00-05:00"
+   "price": 3732.16,
+   "feed": "real-time gold (PAXG, matched to spot +14.07)",
+   "time": "2026-12-03T20:40:00-05:00"
   }
  },
  "stats": {
@@ -157,11 +157,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Ukraine war briefing: UK and France ridicule Russia\u2019s transcript of alleged call, labelling it fake - AOL.co.uk",
-    "Sanctions on Chinese Officials: The EU Has Stalled for Five Years, the Dutch Parliament Moved Forward - Bitter Winter",
-    "Russians have no place on Europe's beaches while Putin is waging war \u2013 Lithuania's Interior Ministry - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
+    "Turf War (Private View invitation) (2003) by Banksy - For Sale - Artsy",
+    "Ukraine war briefing: UK and France ridicule Russia\u2019s transcript of alleged call, labelling it fake - The Guardian",
+    "Sanctions on Chinese Officials: The EU Has Stalled for Five Years, the Dutch Parliament Moved Forward - Bitter Winter"
    ]
   },
   "today": [
