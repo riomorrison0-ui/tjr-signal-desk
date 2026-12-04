@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T19:40:20.267611-05:00",
+ "updated": "2026-12-03T19:45:20.287945-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3735.2,
-   "feed": "real-time gold (PAXG, matched to spot +15.50)",
-   "time": "2026-12-03T19:35:00-05:00"
+   "price": 3735.69,
+   "feed": "real-time gold (PAXG, matched to spot +16.43)",
+   "time": "2026-12-03T19:40:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "elevated",
    "count": 4,
    "examples": [
-    "US lawmakers see path to avert shutdown, curb Iran war - The Arab Weekly",
     "Russia is sinking into debt because of the war, while debt payments will exceed spending on education and healthcare - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "Sarawak Shell sanctions Teja/Pepulut gas project offshore Malaysia - Offshore Magazine"
+    "Sarawak Shell sanctions Teja/Pepulut gas project offshore Malaysia - Offshore Magazine",
+    "UAE moves against UBL after US sanctions over Iran links - The Arab Weekly"
    ]
   },
   "today": [
