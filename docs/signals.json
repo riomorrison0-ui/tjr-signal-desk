@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T08:15:20.252983-05:00",
+ "updated": "2026-12-04T08:20:20.289933-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3634.74,
-   "feed": "real-time gold (PAXG, matched to spot +17.36)",
-   "time": "2026-12-04T08:10:00-05:00"
+   "price": 3638.28,
+   "feed": "real-time gold (PAXG, matched to spot +14.56)",
+   "time": "2026-12-04T08:15:00-05:00"
   }
  },
  "stats": {
@@ -170,7 +170,7 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "The One China Goal: Pressure Below the Threshold of War \u2013 NAOC - NATO Association",
+    "\u201cWar Until 2029\u201d: An Information and Psychological Operation Against France, Britain and Europe\u2019s Deterrence Architecture - Robert Lansing Institute",
     "Commission disburses nearly \u20ac1.8 billion to Ukraine for drones, ammunition and air and anti-missile defence systems - defence-industry-space.ec.europa.eu",
     "Doha Forum to debate world's crises as Iran war reshapes Middle East - Euronews.com"
    ]
