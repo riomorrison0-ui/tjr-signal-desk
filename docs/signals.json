@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T07:10:20.252168-05:00",
+ "updated": "2026-12-04T07:15:20.252201-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3654.64,
-   "feed": "real-time gold (PAXG, matched to spot +14.33)",
-   "time": "2026-12-04T07:05:00-05:00"
+   "price": 3652.01,
+   "feed": "real-time gold (PAXG, matched to spot +16.33)",
+   "time": "2026-12-04T07:10:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Yoo Doo Right: Interview Louder Than War - Louder Than War",
-    "Commissioner Lahbib to reaffirm EU commitment to international humanitarian law at Humanity in War Conference in Jordan - European Civil Protection and Humanitarian Aid Operations",
-    "Senators subpoena Nvidia's board. And, the Gulf war could expand after recent strikes - NPR"
+    "JASSM ACE GL: Lockheed Pitches a Half-Price Cruise Missile to Europe - MiGFlug",
+    "Strait of Hormuz traffic remains at a third of pre-war levels as shipping costs rise - safety4sea",
+    "Danish pension funds\u2019 Naturgy holdings help finance Russia\u2019s war, critic says - AMWatch"
    ]
   },
   "today": [
