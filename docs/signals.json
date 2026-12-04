@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T20:10:20.306931-05:00",
+ "updated": "2026-12-03T20:15:20.266907-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3751.43,
-   "feed": "real-time gold (PAXG, matched to spot +16.34)",
-   "time": "2026-12-03T20:05:00-05:00"
+   "price": 3734.07,
+   "feed": "real-time gold (PAXG, matched to spot +8.47)",
+   "time": "2026-12-03T20:10:00-05:00"
   }
  },
  "stats": {
@@ -156,12 +156,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Russia Is Waging \u2018Covert War\u2019 Against the West, Top Estonian Lawmakers Tell RFE/RL - Radio Free Europe/Radio Liberty",
-    "Old oil tankers left to rust under US sanctions are now in demand as the Iran war makes new ones too expensive to insure - Yahoo Finance",
-    "US lawmakers see path to avert shutdown, curb Iran war - The Arab Weekly"
+    "Ukraine war briefing: UK and France ridicule Russia\u2019s transcript of alleged call, labelling it fake - The Guardian",
+    "Sanctions on Chinese Officials: The EU Has Stalled for Five Years, the Dutch Parliament Moved Forward - Bitter Winter",
+    "Russians have no place on Europe's beaches while Putin is waging war \u2013 Lithuania's Interior Ministry - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
    ]
   },
   "today": [
