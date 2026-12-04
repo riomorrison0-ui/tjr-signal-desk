@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T10:50:20.327545-05:00",
+ "updated": "2026-12-04T10:55:20.397338-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3737.97,
-   "feed": "real-time gold (PAXG, matched to spot +17.64)",
-   "time": "2026-12-04T10:45:00-05:00"
+   "price": 3738.18,
+   "feed": "real-time gold (PAXG, matched to spot +20.79)",
+   "time": "2026-12-04T10:50:00-05:00"
   }
  },
  "stats": {
@@ -138,9 +138,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "A field in Walton-on-Thames that once housed an World War Two aircraft hangar could be turned into dozens of new homes.\n \nMore here: https://bbc.in/4jAhl0o - Facebook",
-    "Ministerial Conference on Combatting the Shadow Fleet and the Circumvention of Sanctions - GOV.UK",
-    "Islands of peace in a war-torn world - Anabaptist World"
+    "Frontline Update: Kazakhstan: Turning Advocacy Into Action - Institute for War & Peace Reporting - IWPR",
+    "Majority of Britons back sanctions on those attacking Gaza\u2019s hospitals and blocking aid, poll finds - Middle East Monitor",
+    "Bid to have names of two servicemen added to local war memorial rejected - The Herald"
    ]
   },
   "today": [
