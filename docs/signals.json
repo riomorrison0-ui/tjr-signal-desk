@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T03:00:20.258342-05:00",
+ "updated": "2026-12-04T03:05:20.241606-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3634.4,
-   "feed": "real-time gold (PAXG, matched to spot +18.39)",
-   "time": "2026-12-04T02:55:00-05:00"
+   "price": 3638.61,
+   "feed": "real-time gold (PAXG, matched to spot +18.19)",
+   "time": "2026-12-04T03:00:00-05:00"
   }
  },
  "stats": {
@@ -159,9 +159,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Will UAE diplomat Lana Nusseibeh, accused of denying war crimes, be UN's next boss? - DW.com",
-    "Syria rejects Iran\u2019s war debts, raises prospect of compensation - The Arab Weekly",
-    "Daily Update: Russia Loses 2,451 Troops, 67 Artillery Systems and Nearly 1,300 Drones in One Day - UNITED24 Media"
+    "Defensive deal sparks war between Real Madrid, Barcelona and Liverpool - Goal.com",
+    "Tales of War - IGN Africa",
+    "Will UAE diplomat Lana Nusseibeh, accused of denying war crimes, be UN's next boss? - DW.com"
    ]
   },
   "today": [
