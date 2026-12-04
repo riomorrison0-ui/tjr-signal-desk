@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T00:35:20.255888-05:00",
+ "updated": "2026-12-04T00:40:20.271518-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3655.96,
-   "feed": "real-time gold (PAXG, matched to spot +11.96)",
-   "time": "2026-12-04T00:30:00-05:00"
+   "price": 3649.26,
+   "feed": "real-time gold (PAXG, matched to spot +6.63)",
+   "time": "2026-12-04T00:35:00-05:00"
   }
  },
  "stats": {
@@ -157,11 +157,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Iran courts its neighbors as it seeks relief from the US blockade and sanctions - Arab News",
-    "Russia wants to build a new security framework to end the war. This is why it won\u2019t work - Asociaci\u00f3n Almendr\u00f3n",
-    "War and global shocks push food beyond reach in Sudan - middle-east-online.com"
+    "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war - Al Jazeera",
+    "From Bohdana to Neptune: Ukraine\u2019s Homegrown Weapons in Focus on Missile Forces and Artillery Day - Visit Ukraine.Today",
+    "Russia wants to build a new security framework to end the war. This is why it won\u2019t work - Asociaci\u00f3n Almendr\u00f3n"
    ]
   },
   "today": [
