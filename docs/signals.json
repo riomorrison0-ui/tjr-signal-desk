@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T04:05:20.237063-05:00",
+ "updated": "2026-12-04T04:10:20.239088-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3642.44,
-   "feed": "real-time gold (PAXG, matched to spot +17.77)",
-   "time": "2026-12-04T04:00:00-05:00"
+   "price": 3638.22,
+   "feed": "real-time gold (PAXG, matched to spot +17.89)",
+   "time": "2026-12-04T04:05:00-05:00"
   }
  },
  "stats": {
@@ -157,11 +157,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Greece to build first major civilian shelter since World War II - AzerNews",
-    "Ukraine-Russia war latest: UK ambassador summoned in Moscow over alleged Burnham-Macron \u2018transcript\u2019 - Newswav",
-    "Allies Discuss New Sanctions Targeting Russian Fuel Supplies - Global Banking & Finance Review"
+    "International arbitration under unilateral sanctions - Law.asia",
+    "Estonia Warns It Will Close Baltic Sea to Russia If NATO Is Attacked\u2014and Take War Into Russia - UNITED24 Media",
+    "Norway doubles down on Middle East salmon market despite Iran war export slump - Salmon Business"
    ]
   },
   "today": [
