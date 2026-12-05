@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T08:10:20.299881-05:00",
+ "updated": "2026-12-05T13:56:25.477882-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3794.91,
-   "feed": "real-time gold (PAXG, matched to spot +43.04)",
-   "time": "2026-12-05T08:05:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +42.67)",
+   "time": "2026-12-05T13:50:00-05:00"
   }
  },
  "stats": {
@@ -138,9 +138,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Saudi-led coalition says downed missile, drone headed for Riyadh - Macau Business",
-    "UN finding of likely Israeli war crimes in Lebanon may be non-binding \u2013 but that doesn\u2019t mean it isn\u2019t important - The Conversation",
-    "IDF on high alert for Iranian attack amid missile threat - The Jerusalem Post"
+    "Gig Review: 1914 / Ruadh \u2013 The War That Never Ends Tour and Slava Ukraine Metal Fundraiser \u2013 Ivory Blacks, Glasgow (4th December, 2026) - The Moshville Times",
+    "The battle for truth in the Ukraine mis-information war - EU Reporter",
+    "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, British spy chief says - Los Angeles Times"
    ]
   },
   "today": [],
