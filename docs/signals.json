@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T02:24:47.579468-05:00",
+ "updated": "2026-12-05T08:10:20.299881-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3794.91,
-   "feed": "real-time gold (PAXG, matched to spot +37.93)",
-   "time": "2026-12-05T02:15:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +43.04)",
+   "time": "2026-12-05T08:05:00-05:00"
   }
  },
  "stats": {
@@ -138,9 +138,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "How football brought sense of normality back after the Second World War - Yorkshire Post",
-    "'Rousing' World War Two film with unexpected starring actor on Netflix now - Wales Online",
-    "Did China shoot down a missile from space? It tried, Reuters reports, but nobody has said if it hit - Nacionale"
+    "Saudi-led coalition says downed missile, drone headed for Riyadh - Macau Business",
+    "UN finding of likely Israeli war crimes in Lebanon may be non-binding \u2013 but that doesn\u2019t mean it isn\u2019t important - The Conversation",
+    "IDF on high alert for Iranian attack amid missile threat - The Jerusalem Post"
    ]
   },
   "today": [],
