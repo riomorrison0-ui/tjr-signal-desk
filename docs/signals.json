@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04T16:55:20.326012-05:00",
+ "updated": "2026-12-04T20:38:41.148874-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3794.91,
-   "feed": "real-time gold (PAXG, matched to spot +20.91)",
-   "time": "2026-12-04T16:50:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +30.21)",
+   "time": "2026-12-04T20:30:00-05:00"
   }
  },
  "stats": {
@@ -136,55 +136,14 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Russia\u2019s war has transformed Ukraine into Europe\u2019s newest middle power - Atlantic Council",
-    "Poland signs air defense missile deals with Lithuania, Netherlands under EU's SAFE program - Anadolu Ajans\u0131",
-    "Russian Missile and Drone Attack on Kyiv Kills One, Injures 10, Including Teenagers - UNITED24 Media"
+    "War Thunder Will Get the F-35 Lightning II - Simulation Daily",
+    "T\u00fcrkiye agrees to give up Russian S-400s as Ankara deepens war alliance with Washington - World Socialist Web Site",
+    "Iran crypto evasion networks test US sanctions after 100-day Treasury drive - The Jerusalem Post"
    ]
   },
-  "today": [
-   {
-    "title": "Average Hourly Earnings m/m",
-    "country": "USD",
-    "impact": "High",
-    "time": "2026-12-04T13:30:00+00:00",
-    "forecast": "0.3%",
-    "previous": "0.4%"
-   },
-   {
-    "title": "Non-Farm Employment Change",
-    "country": "USD",
-    "impact": "High",
-    "time": "2026-12-04T13:30:00+00:00",
-    "forecast": "92K",
-    "previous": "165K"
-   },
-   {
-    "title": "Unemployment Rate",
-    "country": "USD",
-    "impact": "High",
-    "time": "2026-12-04T13:30:00+00:00",
-    "forecast": "4.1%",
-    "previous": "4.1%"
-   },
-   {
-    "title": "Prelim UoM Consumer Sentiment",
-    "country": "USD",
-    "impact": "Medium",
-    "time": "2026-12-04T15:00:00+00:00",
-    "forecast": "53.4",
-    "previous": "51.0"
-   },
-   {
-    "title": "Prelim UoM Inflation Expectations",
-    "country": "USD",
-    "impact": "Medium",
-    "time": "2026-12-04T15:00:00+00:00",
-    "forecast": "",
-    "previous": "4.3%"
-   }
-  ],
+  "today": [],
   "ok_calendar": true,
   "ok_headlines": true
  },
