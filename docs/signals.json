@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T01:28:43.582682-05:00",
+ "updated": "2026-12-06T07:14:47.791198-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3794.91,
-   "feed": "real-time gold (PAXG, matched to spot +39.77)",
-   "time": "2026-12-06T01:20:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +37.21)",
+   "time": "2026-12-06T07:05:00-05:00"
   }
  },
  "stats": {
@@ -160,9 +160,13 @@
    }
   ],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 6,
+   "examples": [
+    "Doha Forum lays bare uncertainty over how to end US-Iran war - The Arab Weekly",
+    "Russian companies purchased more than \u20ac100 million worth of Nvidia components in circumvention of sanctions \u2013 Yle - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "The forgotten Essex site built to defend Britain from atomic attack - Maldon & Burnham Standard"
+   ]
   },
   "today": [],
   "ok_calendar": true,
