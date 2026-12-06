@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T18:20:20.288437-05:00",
+ "updated": "2026-12-06T18:25:20.359951-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3808.03,
-   "feed": "real-time gold (PAXG, matched to spot +21.42)",
-   "time": "2026-12-06T18:15:00-05:00"
+   "price": 3803.55,
+   "feed": "real-time gold (PAXG, matched to spot +24.20)",
+   "time": "2026-12-06T18:20:00-05:00"
   }
  },
  "stats": {
@@ -160,12 +160,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Destroying Russian ballistic missile launchers, disabling oil refineries \u2014 Ukraine's top commander details wins on Armed Forces Day - The Kyiv Independent",
-    "NATO-Russia War Game Exposes Gaps in Grynkewich\u2019s Theory of Victory - The Baltic Sentinel",
-    "Araghchi Says Iran Ready for Talks or War, Outlines Two-Day Plan to Reopen Strait of Hormuz - WANA News Agency"
+    "Warburg Pincus pulls $1.5 billion bid for Australia's Ingenia, ending bidding war with AVID - TradingView",
+    "US Frustrates Japanese Push to Expand Patriot Missile Production - Bloomberg",
+    "Israel says it killed Hamas commander in Gaza strike - The Hill"
    ]
   },
   "today": [],
