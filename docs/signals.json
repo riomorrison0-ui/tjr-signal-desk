@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T19:42:35.932304-05:00",
+ "updated": "2026-12-06T01:28:43.582682-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3794.91,
-   "feed": "real-time gold (PAXG, matched to spot +40.96)",
-   "time": "2026-12-05T19:35:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +39.77)",
+   "time": "2026-12-06T01:20:00-05:00"
   }
  },
  "stats": {
@@ -133,15 +133,36 @@
  },
  "news": {
   "blackout": null,
-  "next": [],
+  "next": [
+   {
+    "title": "Federal Funds Rate",
+    "country": "USD",
+    "impact": "High",
+    "time": "2026-12-09T19:00:00+00:00",
+    "forecast": "4.25%",
+    "previous": "4.00%"
+   },
+   {
+    "title": "FOMC Economic Projections",
+    "country": "USD",
+    "impact": "High",
+    "time": "2026-12-09T19:00:00+00:00",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "title": "FOMC Statement",
+    "country": "USD",
+    "impact": "High",
+    "time": "2026-12-09T19:00:00+00:00",
+    "forecast": "",
+    "previous": ""
+   }
+  ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
-   "examples": [
-    "Ukraine war briefing: UK defence secretary backs calls for Nato help to protect Ukraine neighbours - The Guardian",
-    "T\u00fcrkiye remains committed to peaceful solution to end Iran war: President Erdogan - TRT World",
-    "US defense chief urges Congress to pass defense budget amid Iran war criticism, Israel integration debate - Anadolu Ajans\u0131"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [],
   "ok_calendar": true,
