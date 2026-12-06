@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T13:00:20.345776-05:00",
+ "updated": "2026-12-06T18:00:20.370344-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3794.91,
-   "feed": "real-time gold (PAXG, matched to spot +23.03)",
-   "time": "2026-12-06T12:55:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +22.96)",
+   "time": "2026-12-06T17:55:00-05:00"
   }
  },
  "stats": {
@@ -160,12 +160,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "Ukraine war latest: Ukraine strikes key Russian explosives factory, military arsenal in Nizhny Novgorod - The Kyiv Independent",
-    "Navy aircraft carriers are stretched thin as the Iran war drags on - MS NOW",
-    "Conflict In Lebanon And Syria Forms Backdrop To 'Birds Of War' - Deadline"
+    "Destroying Russian ballistic missile launchers, disabling oil refineries \u2014 Ukraine's top commander details wins on Armed Forces Day - The Kyiv Independent",
+    "NATO-Russia War Game Exposes Gaps in Grynkewich\u2019s Theory of Victory - The Baltic Sentinel",
+    "Araghchi Says Iran Ready for Talks or War, Outlines Two-Day Plan to Reopen Strait of Hormuz - WANA News Agency"
    ]
   },
   "today": [],
