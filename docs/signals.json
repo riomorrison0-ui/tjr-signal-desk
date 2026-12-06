@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-06T18:46:28.835058-05:00",
+ "updated": "2026-12-06T18:48:03.796902-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3810.74,
-   "feed": "real-time gold (PAXG, matched to spot +32.20)",
+   "price": 3810.57,
+   "feed": "real-time gold (PAXG, matched to spot +32.03)",
    "time": "2026-12-06T18:40:00-05:00"
   }
  },
@@ -160,8 +160,8 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
     "Warburg Pincus pulls $1.5 billion bid for Australia's Ingenia, ending bidding war with AVID - TradingView",
     "US Frustrates Japanese Push to Expand Patriot Missile Production - Bloomberg",
