@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T10:25:20.354221-05:00",
+ "updated": "2026-12-07T10:30:20.336480-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3773.93,
-   "feed": "real-time gold (PAXG, matched to spot +26.30)",
-   "time": "2026-12-07T10:20:00-05:00"
+   "price": 3772.7,
+   "feed": "real-time gold (PAXG, matched to spot +27.97)",
+   "time": "2026-12-07T10:25:00-05:00"
   }
  },
  "stats": {
@@ -167,9 +167,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Port Call Trends: Mapping Sanctions Impact & BRI Activity - Kpler",
-    "CIA Warns Ukraine War Will Drag On Through Winter - Crude Oil Prices Today | OilPrice.com",
-    "Taliban emir consolidates power as Afghanistan\u2019s economic challenges mount - The Long War Journal"
+    "GPs told to halt role in neighbourhood plans in collective action escalation - Healthcare Leader News",
+    "The mine that helped plunge Bougainville into war could now fund its self-governance - news - Mongabay",
+    "Port Call Trends: Mapping Sanctions Impact & BRI Activity - Kpler"
    ]
   },
   "today": [
