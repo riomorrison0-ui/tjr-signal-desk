@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T09:40:20.348536-05:00",
+ "updated": "2026-12-07T09:45:20.354215-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3764.14,
-   "feed": "real-time gold (PAXG, matched to spot +29.04)",
-   "time": "2026-12-07T09:35:00-05:00"
+   "price": 3769.78,
+   "feed": "real-time gold (PAXG, matched to spot +28.76)",
+   "time": "2026-12-07T09:40:00-05:00"
   }
  },
  "stats": {
@@ -165,11 +165,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "HRW says UAE trained Colombian fighters in Sudan war - Macau Business",
-    "Russia Prepares for Another Test of the Sarmat Intercontinental Missile - \u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439",
-    "\u2018The Dreamed Adventure\u2019 Trailer: A Woman at War With the Bulgarian Mob (Exclusive) - The Hollywood Reporter"
+    "ICC states adopt resolution trying to mitigate or delay US sanctions - The Times of Israel",
+    "KONGSBERG Lands First Domestic Missile Production Order For Australian Factory - Ocean News & Technology",
+    "ICC states adopt resolution for trying to mitigate or delay US sanctions - Reuters"
    ]
   },
   "today": [
