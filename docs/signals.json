@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T10:40:20.362111-05:00",
+ "updated": "2026-12-07T10:45:20.444383-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3768.53,
-   "feed": "real-time gold (PAXG, matched to spot +24.18)",
-   "time": "2026-12-07T10:35:00-05:00"
+   "price": 3761.97,
+   "feed": "real-time gold (PAXG, matched to spot +24.64)",
+   "time": "2026-12-07T10:40:00-05:00"
   }
  },
  "stats": {
@@ -164,12 +164,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 3,
    "examples": [
+    "More promises will not protect us in war with Russia - www.lbc.co.uk",
     "GPs told to halt role in neighbourhood plans in collective action escalation - Healthcare Leader News",
-    "The mine that helped plunge Bougainville into war could now fund its self-governance - news - Mongabay",
-    "Port Call Trends: Mapping Sanctions Impact & BRI Activity - Kpler"
+    "The mine that helped plunge Bougainville into war could now fund its self-governance - news - Mongabay"
    ]
   },
   "today": [
