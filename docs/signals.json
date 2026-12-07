@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T13:50:20.517712-05:00",
+ "updated": "2026-12-07T13:55:20.533317-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3762.96,
-   "feed": "real-time gold (PAXG, matched to spot +23.83)",
-   "time": "2026-12-07T13:45:00-05:00"
+   "price": 3758.66,
+   "feed": "real-time gold (PAXG, matched to spot +22.50)",
+   "time": "2026-12-07T13:50:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Iran war needs independent probe similar to 9/11 Commission, Senate Democrats say - The Washington Post",
-    "Risk of wider war in Europe if Putin not stopped, UK warned - The i Paper",
-    "UK announces new Russia sanctions and aid for Ukraine - ITN"
+    "EU denies easing sanctions against Russia for peace talks - UkrMedia News",
+    "Erdogan defends Turkey\u2019s acquisition of Russian S-400 missile systems - eKathimerini.com",
+    "Jordan: Leaders gathered reaffirm commitment to making respect for rules of war a priority - https://www.icrcnewsroom.org/"
    ]
   },
   "today": [
