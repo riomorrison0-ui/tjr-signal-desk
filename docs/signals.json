@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T05:10:20.315816-05:00",
+ "updated": "2026-12-07T05:15:20.326068-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3779.3,
-   "feed": "real-time gold (PAXG, matched to spot +29.24)",
-   "time": "2026-12-07T05:05:00-05:00"
+   "price": 3782.1,
+   "feed": "real-time gold (PAXG, matched to spot +29.61)",
+   "time": "2026-12-07T05:10:00-05:00"
   }
  },
  "stats": {
@@ -161,11 +161,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Sources to Asharq Al-Awsat: Qassam Commander Survives Israeli Airstrike in Northern Gaza - ASHARQ AL-AWSAT English",
-    "In Poland, the Ukraine War Feels Closer Than Ever Before - WSJ",
-    "EU disburses nearly \u20ac1.8 billion to Ukraine for drones, ammunition and air and anti-missile defence systems - EU NEIGHBOURS east"
+    "Germany calls on China to use influence over Russia to end Ukraine war - Anadolu Ajans\u0131",
+    "Kenilworth War Memorial hit by car prompting calls for lower speed limit - Kenilworth Nub News",
+    "UK Startup Reveals New Satellite Images as Iran War Boosts Need - Bloomberg.com"
    ]
   },
   "today": [
