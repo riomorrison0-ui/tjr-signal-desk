@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T07:35:20.329320-05:00",
+ "updated": "2026-12-07T07:40:20.345338-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3764.12,
-   "feed": "real-time gold (PAXG, matched to spot +29.29)",
-   "time": "2026-12-07T07:30:00-05:00"
+   "price": 3763.82,
+   "feed": "real-time gold (PAXG, matched to spot +28.71)",
+   "time": "2026-12-07T07:35:00-05:00"
   }
  },
  "stats": {
@@ -161,11 +161,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "PM calls for end to 'brutal' Ukraine war ahead of meeting Zelensky in London - BBC",
-    "My Death By Audio Mini Fuzz War has landed - and yes it's exactly that same mighty Big Muff on steroids sound we all known and love - just in a tiny package! - Guitar Pedal X",
-    "Tanker attack exposes Dubai shipmanager\u2019s fight to overturn US sanctions - TradeWinds News"
+    "Amid the Iran war and a changing region, Iraq is renegotiating its political order - Wired-Gov",
+    "Hurt by the Iran war, Bangladesh's colossal clothing industry pushes for solar energy - Trending Now Sustainable Construction",
+    "Can Azerbaijan maintain ties with Israel while avoiding Iran war? - Middle East Eye"
    ]
   },
   "today": [
