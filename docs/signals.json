@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T01:00:20.306520-05:00",
+ "updated": "2026-12-07T01:05:20.316047-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3755.16,
-   "feed": "real-time gold (PAXG, matched to spot +27.20)",
-   "time": "2026-12-07T00:55:00-05:00"
+   "price": 3760.14,
+   "feed": "real-time gold (PAXG, matched to spot +26.79)",
+   "time": "2026-12-07T01:00:00-05:00"
   }
  },
  "stats": {
@@ -161,7 +161,7 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
     "Sudan\u2019s War Goes International as UAE Faces Fresh Allegations Over RSF Support - Modern Diplomacy",
     "China strikes missile launched from Earth from space for the first time - TodayPress.tv",
