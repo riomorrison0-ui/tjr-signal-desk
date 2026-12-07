@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T18:50:20.275012-05:00",
+ "updated": "2026-12-07T18:55:20.285534-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3777.88,
-   "feed": "real-time gold (PAXG, matched to spot +18.88)",
-   "time": "2026-12-07T18:45:00-05:00"
+   "price": 3781.16,
+   "feed": "real-time gold (PAXG, matched to spot +20.76)",
+   "time": "2026-12-07T18:50:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "US Congress Enters Showdown Over Iran War Funding - Energy Intelligence",
+    "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping - Arab News",
     "More than 100 states pledge to uphold rules of war at Jordan conference - Al Jazeera",
-    "Navy Reports 14 Suicide Deaths and 124 Attempts Since Iran War Began - NOTUS"
+    "US Congress Enters Showdown Over Iran War Funding - Energy Intelligence"
    ]
   },
   "today": [
