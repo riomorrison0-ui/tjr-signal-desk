@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T01:45:20.322139-05:00",
+ "updated": "2026-12-07T01:50:20.321720-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3767.86,
-   "feed": "real-time gold (PAXG, matched to spot +27.00)",
-   "time": "2026-12-07T01:40:00-05:00"
+   "price": 3765.34,
+   "feed": "real-time gold (PAXG, matched to spot +26.77)",
+   "time": "2026-12-07T01:45:00-05:00"
   }
  },
  "stats": {
@@ -163,9 +163,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Pompeo blasts Nvidia CEO and backs war in Iran at Buckley conference - Yale Daily News",
     "Fujairah becomes new flashpoint in Gulf tanker war - Splash247",
-    "Malaysia sends migrants back to war-torn Myanmar - Al Jazeera",
-    "Iraq proposes regional initiative to end war through Tehran, Washington visits - The New Region"
+    "Malaysia sends migrants back to war-torn Myanmar - Al Jazeera"
    ]
   },
   "today": [
