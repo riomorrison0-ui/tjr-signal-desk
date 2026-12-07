@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T20:05:20.485213-05:00",
+ "updated": "2026-12-06T20:10:20.478691-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3797.49,
-   "feed": "real-time gold (PAXG, matched to spot +29.34)",
-   "time": "2026-12-06T20:00:00-05:00"
+   "price": 3784.52,
+   "feed": "real-time gold (PAXG, matched to spot +25.35)",
+   "time": "2026-12-06T20:05:00-05:00"
   }
  },
  "stats": {
@@ -163,9 +163,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "The War With Iran Could Resume on December 9 - The Times of Israel",
-    "Europe is sleepwalking into war with Russia Its self-belief is suicidal - UnHerd",
-    "Ukraine\u2019s army chief says ceasefire with Russia on current terms would leave Kyiv in a \u2018weak position\u2019 - Anadolu Ajans\u0131"
+    "Ukraine war briefing: Kyiv and Moscow in \u2018strategic stalemate\u2019 but Putin poised to fight through winter, says CIA chief - The Guardian",
+    "JEFF PRESTRIDGE: Labour's ham-fisted landlords class war is backfiring - This is Money",
+    "The War With Iran Could Resume on December 9 - The Times of Israel"
    ]
   },
   "today": [
