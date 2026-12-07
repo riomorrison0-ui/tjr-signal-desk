@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T11:25:20.419146-05:00",
+ "updated": "2026-12-07T11:30:20.321641-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3761.37,
-   "feed": "real-time gold (PAXG, matched to spot +24.05)",
-   "time": "2026-12-07T11:20:00-05:00"
+   "price": 3758.55,
+   "feed": "real-time gold (PAXG, matched to spot +22.86)",
+   "time": "2026-12-07T11:25:00-05:00"
   }
  },
  "stats": {
@@ -165,11 +165,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 5,
    "examples": [
-    "Diary | President Connolly Attends High Level Conference On Humanity In War - President.ie",
-    "Qatar advances on 400-unit AIM-9X Sidewinder missile purchase - FlightGlobal",
-    "US Removes Nine Iran-Linked Oil Tankers from Sanctions List - - WANA News Agency"
+    "Ukraine's biggest retailers grow sales but struggle to stay profitable amid war - The Kyiv Independent",
+    "A missile designed to be cheap and aimed at jet-powered Geran drones has been tested, Ukraine's top commander says - Euromaidan Press",
+    "Kursk Governor Proposes Turning Ukraine War Battlegrounds Into Tourist Sites - The Moscow Times"
    ]
   },
   "today": [
