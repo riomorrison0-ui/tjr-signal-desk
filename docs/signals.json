@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T12:20:20.512050-05:00",
+ "updated": "2026-12-07T12:25:20.496657-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3760.1,
-   "feed": "real-time gold (PAXG, matched to spot +22.57)",
-   "time": "2026-12-07T12:15:00-05:00"
+   "price": 3756.95,
+   "feed": "real-time gold (PAXG, matched to spot +23.76)",
+   "time": "2026-12-07T12:20:00-05:00"
   }
  },
  "stats": {
@@ -165,11 +165,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "ICC is willing to talk to the US about sanctions but will not concede independence - The Washington Post",
-    "Could France's Presidential election determine the future of the War in Ukraine? - Sky News",
-    "France seeks sanctions on vessels delivering fuel to Russia - energynews.pro"
+    "SABCS 2026 Trials to Watch: De-Escalation in Surgery, Radiation, and Therapy - CancerNetwork",
+    "Gears of War: E-Day Composer Used DPA 4099 Microphones to Capture Instrument Detail - Sports Video Group",
+    "Sudan's Other War: The International Battle to Control the Narrative - www.lvivherald.com"
    ]
   },
   "today": [
