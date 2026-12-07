@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T00:10:20.501506-05:00",
+ "updated": "2026-12-07T00:15:20.469565-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3768.76,
-   "feed": "real-time gold (PAXG, matched to spot +27.75)",
-   "time": "2026-12-07T00:05:00-05:00"
+   "price": 3764.2,
+   "feed": "real-time gold (PAXG, matched to spot +26.40)",
+   "time": "2026-12-07T00:10:00-05:00"
   }
  },
  "stats": {
@@ -163,9 +163,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Seoul recovers 214 sets of Korean War remains without North Korean participation - NK News",
-    "21 Years Later, This War Drama Is a Forgotten Christmas Masterpiece - Collider",
-    "Malaysia begins second round of migrant repatriations to war-torn Myanmar - France 24"
+    "War Criminal Netanyahu\u2019s Threats and the Agenda behind \u2018Terror Tracker\u2019 Targeting South Africans - Palestine Chronicle",
+    "This WEEK: Diplomats seek EU-budget and Russia-sanctions deals, as far-right leaders flex power in Rome and Magdeburg - EUobserver",
+    "67% of Czechs Back Ending War Even if Ukraine Loses Land - Prague Daily News"
    ]
   },
   "today": [
