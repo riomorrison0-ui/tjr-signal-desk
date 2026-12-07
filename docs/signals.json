@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T23:55:20.464593-05:00",
+ "updated": "2026-12-07T00:00:20.481179-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3765.38,
-   "feed": "real-time gold (PAXG, matched to spot +26.28)",
-   "time": "2026-12-06T23:50:00-05:00"
+   "price": 3765.55,
+   "feed": "real-time gold (PAXG, matched to spot +26.18)",
+   "time": "2026-12-06T23:55:00-05:00"
   }
  },
  "stats": {
@@ -163,9 +163,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Seoul recovers 214 sets of Korean War remains without North Korean participation - NK News",
     "21 Years Later, This War Drama Is a Forgotten Christmas Masterpiece - Collider",
-    "Malaysia begins second round of migrant repatriations to war-torn Myanmar - France 24",
-    "Malaysia begins second round of migrant repatriations to war-torn Myanmar - AOL.co.uk"
+    "Malaysia begins second round of migrant repatriations to war-torn Myanmar - France 24"
    ]
   },
   "today": [
