@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T02:50:20.324034-05:00",
+ "updated": "2026-12-07T02:55:20.323167-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3769.08,
-   "feed": "real-time gold (PAXG, matched to spot +28.30)",
-   "time": "2026-12-07T02:45:00-05:00"
+   "price": 3769.27,
+   "feed": "real-time gold (PAXG, matched to spot +28.85)",
+   "time": "2026-12-07T02:50:00-05:00"
   }
  },
  "stats": {
@@ -161,11 +161,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Tokayev Meets UN Secretary-General, King of Jordan Ahead of Humanity in War Conference - The Astana Times",
-    "Ukrainian Strikes Target Russia\u2019s Redkino Chemical Plant - Oj - Odessa Journal",
-    "Iran's Public Mood Darkens Amid War and Unrest - Gallup News"
+    "Israeli airstrike kills 2 Palestinians in latest Gaza ceasefire violation - Anadolu Ajans\u0131",
+    "Daily Update: Russia Loses 2,667 Troops, Over 1,600 Drones and Nearly 700 Vehicles in One Day - UNITED24 Media",
+    "U.S. denies Japan call for approval to boost Patriot missile output: report - Japan Today"
    ]
   },
   "today": [
