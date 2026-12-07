@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T21:50:20.458894-05:00",
+ "updated": "2026-12-06T21:55:20.477886-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3770.95,
-   "feed": "real-time gold (PAXG, matched to spot +27.39)",
-   "time": "2026-12-06T21:45:00-05:00"
+   "price": 3769.64,
+   "feed": "real-time gold (PAXG, matched to spot +26.56)",
+   "time": "2026-12-06T21:50:00-05:00"
   }
  },
  "stats": {
@@ -163,9 +163,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Analysis \u2022 Lebanon fears civil war once again, but Hezbollah's fate will be decided in Iran - Haaretz",
     "China\u2019s electric car price war is coming to UK, says Geely boss - PressReader",
-    "Arab League chief fears Iran war will get \u2018more violent\u2019 before peace is reached - www.thenationalnews.com",
-    "Houthis strike Riyadh\u2019s Al Faisaliah Tower and power plant on Saudi resort island - The Guardian"
+    "Arab League chief fears Iran war will get \u2018more violent\u2019 before peace is reached - www.thenationalnews.com"
    ]
   },
   "today": [
