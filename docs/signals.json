@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T04:50:20.360315-05:00",
+ "updated": "2026-12-07T04:55:20.331060-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3777.43,
-   "feed": "real-time gold (PAXG, matched to spot +28.94)",
-   "time": "2026-12-07T04:45:00-05:00"
+   "price": 3772.68,
+   "feed": "real-time gold (PAXG, matched to spot +28.65)",
+   "time": "2026-12-07T04:50:00-05:00"
   }
  },
  "stats": {
@@ -163,9 +163,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Sources to Asharq Al-Awsat: Qassam Commander Survives Israeli Airstrike in Northern Gaza - ASHARQ AL-AWSAT English",
     "In Poland, the Ukraine War Feels Closer Than Ever Before - WSJ",
-    "EU disburses nearly \u20ac1.8 billion to Ukraine for drones, ammunition and air and anti-missile defence systems - EU NEIGHBOURS east",
-    "Iraq says Middle East de-escalation serves regional and global interests - \u0633\u0627\u0646\u0627"
+    "EU disburses nearly \u20ac1.8 billion to Ukraine for drones, ammunition and air and anti-missile defence systems - EU NEIGHBOURS east"
    ]
   },
   "today": [
