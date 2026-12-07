@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T05:25:20.345507-05:00",
+ "updated": "2026-12-07T05:30:20.336102-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3782.39,
-   "feed": "real-time gold (PAXG, matched to spot +28.25)",
-   "time": "2026-12-07T05:20:00-05:00"
+   "price": 3779.68,
+   "feed": "real-time gold (PAXG, matched to spot +28.44)",
+   "time": "2026-12-07T05:25:00-05:00"
   }
  },
  "stats": {
@@ -161,11 +161,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Germany calls on China to use influence over Russia to end Ukraine war - Anadolu Ajans\u0131",
-    "Kenilworth War Memorial hit by car prompting calls for lower speed limit - Kenilworth Nub News",
-    "UK Startup Reveals New Satellite Images as Iran War Boosts Need - Bloomberg.com"
+    "How Eisenkot could change the dynamics of the Iran war \u2014 and help Trump defend a deal - Trita Parsi | Substack",
+    "Satellite jamming and spoofing raise new questions over war exclusions - Insurance Business",
+    "Cheap drones, costly warships: maritime drones redefining naval war - Asia Times"
    ]
   },
   "today": [
