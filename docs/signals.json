@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T23:10:20.459128-05:00",
+ "updated": "2026-12-06T23:15:20.453681-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3769.59,
-   "feed": "real-time gold (PAXG, matched to spot +27.76)",
-   "time": "2026-12-06T23:05:00-05:00"
+   "price": 3767.2,
+   "feed": "real-time gold (PAXG, matched to spot +29.60)",
+   "time": "2026-12-06T23:10:00-05:00"
   }
  },
  "stats": {
@@ -160,13 +160,9 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
-   "examples": [
-    "US rejects Japan\u2019s bid to expand Patriot missile production on Japanese soil: Report - Anadolu Ajans\u0131",
-    "Lockheed Martin Introduces JASSM ACE GL cruise missile - Australian Defence Magazine",
-    "Arab League chief fears Iran war will get \u2018more violent\u2019 before peace is reached - The National"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
