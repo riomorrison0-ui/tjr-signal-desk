@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T11:40:20.330171-05:00",
+ "updated": "2026-12-07T11:45:20.428900-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3760.21,
-   "feed": "real-time gold (PAXG, matched to spot +23.54)",
-   "time": "2026-12-07T11:35:00-05:00"
+   "price": 3759.86,
+   "feed": "real-time gold (PAXG, matched to spot +21.95)",
+   "time": "2026-12-07T11:40:00-05:00"
   }
  },
  "stats": {
@@ -167,9 +167,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Ukraine's biggest retailers grow sales but struggle to stay profitable amid war - The Kyiv Independent",
-    "A missile designed to be cheap and aimed at jet-powered Geran drones has been tested, Ukraine's top commander says - Euromaidan Press",
-    "Kursk Governor Proposes Turning Ukraine War Battlegrounds Into Tourist Sites - The Moscow Times"
+    "The Sound of Survival in \"Gears of War: E-Day\" Starts With Capturing the Smallest Details - Mixonline",
+    "Nepal ended its civil war - but failed to tackle the inequalities that caused it - The University of Manchester",
+    "Russia pushes oil-for-gold barter scheme in Africa to bypass sanctions - UkrMedia News"
    ]
   },
   "today": [
@@ -178,7 +178,7 @@
     "country": "USD",
     "impact": "Low",
     "time": "2026-12-07T20:00:00+00:00",
-    "forecast": "14.2B",
+    "forecast": "13.3B",
     "previous": "27.8B"
    }
   ],
