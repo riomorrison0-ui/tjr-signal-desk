@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T03:50:20.344515-05:00",
+ "updated": "2026-12-07T03:55:20.306569-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3797.34,
-   "feed": "real-time gold (PAXG, matched to spot +28.62)",
-   "time": "2026-12-07T03:45:00-05:00"
+   "price": 3792.36,
+   "feed": "real-time gold (PAXG, matched to spot +28.80)",
+   "time": "2026-12-07T03:50:00-05:00"
   }
  },
  "stats": {
@@ -160,11 +160,11 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
+    "US Blocks Japan\u2019s Patriot Expansion As Missile Stockpiles Come under Strain - Tasnim",
     "Commissioner Lahbib to reaffirm EU commitment to international humanitarian law at Humanity in War Conference in Jordan - EU Reporter",
-    "PREM clubs in tug-of-war over Kyle Sinckler signature - Rugbypass.com",
     "How Russia\u2019s war machine traps Asian workers - The Japan Times"
    ]
   },
