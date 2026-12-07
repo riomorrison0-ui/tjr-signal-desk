@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T20:50:20.470327-05:00",
+ "updated": "2026-12-06T20:55:20.476543-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3760.12,
-   "feed": "real-time gold (PAXG, matched to spot +29.15)",
-   "time": "2026-12-06T20:45:00-05:00"
+   "price": 3761.12,
+   "feed": "real-time gold (PAXG, matched to spot +29.58)",
+   "time": "2026-12-06T20:50:00-05:00"
   }
  },
  "stats": {
@@ -160,9 +160,13 @@
    }
   ],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "elevated",
+   "count": 4,
+   "examples": [
+    "Ukraine War, Day 1,747: Kyiv\u2019s Casualties Down 25% Since July \u2014 Commander-in-Chief - EA WorldView",
+    "Israeli airstrike on Gaza home kills 2 Palestinians, wounds several others - TRT World",
+    "NAZA: Film on Israel's genocidal war in Gaza becomes available online for free - Middle East Eye"
+   ]
   },
   "today": [
    {
