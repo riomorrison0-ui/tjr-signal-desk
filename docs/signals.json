@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T03:05:20.312446-05:00",
+ "updated": "2026-12-07T03:10:20.363353-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3777.05,
-   "feed": "real-time gold (PAXG, matched to spot +29.62)",
-   "time": "2026-12-07T03:00:00-05:00"
+   "price": 3784.47,
+   "feed": "real-time gold (PAXG, matched to spot +29.10)",
+   "time": "2026-12-07T03:05:00-05:00"
   }
  },
  "stats": {
@@ -163,9 +163,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "New US amphibious group enters CENTCOM region as Iran war continues - Yeni \u015eafak English",
     "Israeli airstrike kills 2 Palestinians in latest Gaza ceasefire violation - Anadolu Ajans\u0131",
-    "Daily Update: Russia Loses 2,667 Troops, Over 1,600 Drones and Nearly 700 Vehicles in One Day - UNITED24 Media",
-    "U.S. denies Japan call for approval to boost Patriot missile output: report - Japan Today"
+    "Daily Update: Russia Loses 2,667 Troops, Over 1,600 Drones and Nearly 700 Vehicles in One Day - UNITED24 Media"
    ]
   },
   "today": [
