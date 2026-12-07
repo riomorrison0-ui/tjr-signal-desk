@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T18:35:20.279317-05:00",
+ "updated": "2026-12-07T18:40:20.279551-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3786.77,
-   "feed": "real-time gold (PAXG, matched to spot +16.57)",
-   "time": "2026-12-07T18:30:00-05:00"
+   "price": 3779.39,
+   "feed": "real-time gold (PAXG, matched to spot +17.73)",
+   "time": "2026-12-07T18:35:00-05:00"
   }
  },
  "stats": {
@@ -168,12 +168,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "LNG markets and the Iran war - Institute for Energy Economics and Financial Analysis (IEEFA)",
-    "Jordan secures backing from 133 states for rules of war declaration - The Arab Weekly",
-    "Iran Expert: War\u2019s Absence From Headlines Doesn\u2019t Mean It Stopped - The Media Line"
+    "US Congress Enters Showdown Over Iran War Funding - Energy Intelligence",
+    "More than 100 states pledge to uphold rules of war at Jordan conference - Al Jazeera",
+    "Navy Reports 14 Suicide Deaths and 124 Attempts Since Iran War Began - NOTUS"
    ]
   },
   "today": [
