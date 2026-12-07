@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T15:25:20.551897-05:00",
+ "updated": "2026-12-07T15:30:20.545365-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3775.86,
-   "feed": "real-time gold (PAXG, matched to spot +22.53)",
-   "time": "2026-12-07T15:20:00-05:00"
+   "price": 3776.55,
+   "feed": "real-time gold (PAXG, matched to spot +22.58)",
+   "time": "2026-12-07T15:25:00-05:00"
   }
  },
  "stats": {
@@ -169,11 +169,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "You Can\u2019t Solve Russia\u2019s War With Fantasy Facts - StopFake",
     "Escalation, Transplant Planning, and Targeted Therapy Selection - Targeted Oncology",
-    "ICC open to talks with US over Trump sanctions but vows to protect independence - The Hill",
-    "Students investigated on suspicion of selling sex to fund class war - The Times"
+    "ICC open to talks with US over Trump sanctions but vows to protect independence - The Hill"
    ]
   },
   "today": [
