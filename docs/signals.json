@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T13:35:20.649528-05:00",
+ "updated": "2026-12-07T13:40:20.505012-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3764.82,
-   "feed": "real-time gold (PAXG, matched to spot +22.27)",
-   "time": "2026-12-07T13:30:00-05:00"
+   "price": 3765.53,
+   "feed": "real-time gold (PAXG, matched to spot +23.56)",
+   "time": "2026-12-07T13:35:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Theater of War Productions Brings AI Conversations to Campus - Columbia University",
-    "Iranians turn on their leaders as war and blockade sink public mood to record lows, survey finds - Arab News",
-    "Belgian king calls for accountability for war crimes in Gaza, Lebanon - Anadolu Ajans\u0131"
+    "Iran war needs independent probe similar to 9/11 Commission, Senate Democrats say - The Washington Post",
+    "Risk of wider war in Europe if Putin not stopped, UK warned - The i Paper",
+    "UK announces new Russia sanctions and aid for Ukraine - ITN"
    ]
   },
   "today": [
