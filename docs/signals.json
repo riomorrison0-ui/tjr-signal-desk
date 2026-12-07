@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T10:55:20.358343-05:00",
+ "updated": "2026-12-07T11:00:20.344799-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3763.95,
-   "feed": "real-time gold (PAXG, matched to spot +25.07)",
-   "time": "2026-12-07T10:50:00-05:00"
+   "price": 3757.48,
+   "feed": "real-time gold (PAXG, matched to spot +23.91)",
+   "time": "2026-12-07T10:55:00-05:00"
   }
  },
  "stats": {
@@ -165,11 +165,11 @@
   ],
   "risk": {
    "level": "elevated",
-   "count": 3,
+   "count": 4,
    "examples": [
-    "More promises will not protect us in war with Russia - www.lbc.co.uk",
-    "GPs told to halt role in neighbourhood plans in collective action escalation - Healthcare Leader News",
-    "The mine that helped plunge Bougainville into war could now fund its self-governance - news - Mongabay"
+    "Iranian Former Minister Warns of Post-War Power Centers in Iran - IranWire",
+    "France wants breaking the rules of war to carry a political cost, says foreign ministry spokesperson - Arab News",
+    "Dave Packham Finds an Anti-War Folk Song in an Old Pub Photograph - famemagazine.co.uk"
    ]
   },
   "today": [
