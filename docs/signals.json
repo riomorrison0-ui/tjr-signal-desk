@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T00:25:20.502149-05:00",
+ "updated": "2026-12-07T00:30:20.474202-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3764.48,
-   "feed": "real-time gold (PAXG, matched to spot +26.85)",
-   "time": "2026-12-07T00:20:00-05:00"
+   "price": 3762.91,
+   "feed": "real-time gold (PAXG, matched to spot +27.32)",
+   "time": "2026-12-07T00:25:00-05:00"
   }
  },
  "stats": {
@@ -163,9 +163,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "War Criminal Netanyahu\u2019s Threats and the Agenda behind \u2018Terror Tracker\u2019 Targeting South Africans - Palestine Chronicle",
-    "This WEEK: Diplomats seek EU-budget and Russia-sanctions deals, as far-right leaders flex power in Rome and Magdeburg - EUobserver",
-    "67% of Czechs Back Ending War Even if Ukraine Loses Land - Prague Daily News"
+    "Israel says Hamas military leader killed in Gaza airstrike - The Copenhagen Post",
+    "Pope Leo urges end to Ukraine war, demands urgent Gaza aid - Middle East Online",
+    "Russian Offensive Campaign Assessment, December 6, 2026 - Institute for the Study of War"
    ]
   },
   "today": [
