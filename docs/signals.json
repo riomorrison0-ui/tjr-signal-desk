@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T10:10:20.371127-05:00",
+ "updated": "2026-12-07T10:15:20.391472-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3784.39,
-   "feed": "real-time gold (PAXG, matched to spot +24.71)",
-   "time": "2026-12-07T10:05:00-05:00"
+   "price": 3780.26,
+   "feed": "real-time gold (PAXG, matched to spot +25.14)",
+   "time": "2026-12-07T10:10:00-05:00"
   }
  },
  "stats": {
@@ -165,11 +165,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "USA Blocks Japan\u2019s Request to Increase Patriot Missile Production - \u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439",
-    "ICC states adopt resolution trying to mitigate or delay US sanctions - The Times of Israel",
-    "KONGSBERG Lands First Domestic Missile Production Order For Australian Factory - Ocean News & Technology"
+    "Port Call Trends: Mapping Sanctions Impact & BRI Activity - Kpler",
+    "CIA Warns Ukraine War Will Drag On Through Winter - Crude Oil Prices Today | OilPrice.com",
+    "Taliban emir consolidates power as Afghanistan\u2019s economic challenges mount - The Long War Journal"
    ]
   },
   "today": [
