@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T14:20:20.498385-05:00",
+ "updated": "2026-12-07T14:25:20.477015-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3763.0,
-   "feed": "real-time gold (PAXG, matched to spot +23.93)",
-   "time": "2026-12-07T14:15:00-05:00"
+   "price": 3763.39,
+   "feed": "real-time gold (PAXG, matched to spot +24.95)",
+   "time": "2026-12-07T14:20:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Ukraine war latest: UK to supply Ukraine with new Storm Shadow missiles from January, Burnham says - The Kyiv Independent",
     "Erdogan defends Turkey\u2019s acquisition of Russian S-400 missile systems - eKathimerini.com",
-    "Treasury removes 63 individuals, entities, vessels from US sanctions list - Anadolu Ajans\u0131",
-    "Minister Lamolad escribes High-Level Conference on Humanity in War as a success, calls for concrete action to ensure humanitarian access - The Presidency"
+    "Treasury removes 63 individuals, entities, vessels from US sanctions list - Anadolu Ajans\u0131"
    ]
   },
   "today": [
