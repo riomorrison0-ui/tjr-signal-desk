@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T04:05:20.345395-05:00",
+ "updated": "2026-12-07T04:10:20.396905-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3792.03,
-   "feed": "real-time gold (PAXG, matched to spot +29.30)",
-   "time": "2026-12-07T04:00:00-05:00"
+   "price": 3789.31,
+   "feed": "real-time gold (PAXG, matched to spot +28.14)",
+   "time": "2026-12-07T04:05:00-05:00"
   }
  },
  "stats": {
@@ -160,12 +160,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "US Blocks Japan\u2019s Patriot Expansion As Missile Stockpiles Come under Strain - Tasnim",
-    "Commissioner Lahbib to reaffirm EU commitment to international humanitarian law at Humanity in War Conference in Jordan - EU Reporter",
-    "How Russia\u2019s war machine traps Asian workers - The Japan Times"
+    "Jordan: Humanity in War Conference hosted by His Majesty King Abdullah II - www.icrcnewsroom.org",
+    "RA's Dig Deep Paris event raises \u20ac4,733 for War Child and Droit27 \u00b7 News \u27cb RA - Resident Advisor",
+    "In Poland, the Ukraine War Feels Closer Than Ever Before - WSJ"
    ]
   },
   "today": [
