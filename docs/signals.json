@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T17:15:20.485194-05:00",
+ "updated": "2026-12-07T17:20:20.506498-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3778.93,
-   "feed": "real-time gold (PAXG, matched to spot +20.87)",
-   "time": "2026-12-07T17:10:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +20.88)",
+   "time": "2026-12-07T17:15:00-05:00"
   }
  },
  "stats": {
@@ -168,9 +168,13 @@
    }
   ],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 6,
+   "examples": [
+    "Man City charges: Enzo Maresca has no exit clause in event of sanctions - Paper Talk - Sky Sports",
+    "Navy Records Reveal Extent of Suicide Problem During Iran War - The New Republic",
+    "DPAA Hosts Disinterment Ceremony at Pearl Harbor - U.S. Department of War (.gov)"
+   ]
   },
   "today": [
    {
