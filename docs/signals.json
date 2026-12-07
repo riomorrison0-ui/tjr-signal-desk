@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T01:15:20.345828-05:00",
+ "updated": "2026-12-07T01:20:20.332278-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3771.22,
-   "feed": "real-time gold (PAXG, matched to spot +26.80)",
-   "time": "2026-12-07T01:10:00-05:00"
+   "price": 3770.76,
+   "feed": "real-time gold (PAXG, matched to spot +26.42)",
+   "time": "2026-12-07T01:15:00-05:00"
   }
  },
  "stats": {
@@ -161,11 +161,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Sudan\u2019s War Goes International as UAE Faces Fresh Allegations Over RSF Support - Modern Diplomacy",
-    "China strikes missile launched from Earth from space for the first time - TodayPress.tv",
-    "British ambassador warns North Korean intervention in Ukraine war raises peninsula security risks - Korea JoongAng Daily"
+    "South Korea's Mokdong Redevelopment Bidding War Shifts as Lotte, GS Set for Head-to-Head Duel in Complex 2 - BigGo Finance",
+    "Russian Offensive Campaign Assessment, December 6, 2026 - Institute for the Study of War",
+    "Gaza office reported 6,600 Israeli ceasefire violations over 422 days - ABNA English"
    ]
   },
   "today": [
