@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T19:00:20.476248-05:00",
+ "updated": "2026-12-06T19:05:20.505879-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3809.42,
-   "feed": "real-time gold (PAXG, matched to spot +27.09)",
-   "time": "2026-12-06T18:55:00-05:00"
+   "price": 3817.38,
+   "feed": "real-time gold (PAXG, matched to spot +28.22)",
+   "time": "2026-12-06T19:00:00-05:00"
   }
  },
  "stats": {
@@ -160,15 +160,24 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Warburg Pincus pulls $1.5 billion bid for Australia's Ingenia, ending bidding war with AVID - TradingView",
-    "US Frustrates Japanese Push to Expand Patriot Missile Production - Bloomberg",
-    "Israel says it killed Hamas commander in Gaza strike - The Hill"
+    "Israeli airstrike on Gaza City home kills 2 Palestinians, injures several others - Anadolu Ajans\u0131",
+    "In Poland, the Ukraine War Feels Closer Than Ever Before - WSJ",
+    "Warburg Pincus pulls $1.5 billion bid for Australia's Ingenia, ending bidding war with AVID - TradingView"
    ]
   },
-  "today": [],
+  "today": [
+   {
+    "title": "Consumer Credit m/m",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-07T20:00:00+00:00",
+    "forecast": "14.2B",
+    "previous": "27.8B"
+   }
+  ],
   "ok_calendar": true,
   "ok_headlines": true
  },
