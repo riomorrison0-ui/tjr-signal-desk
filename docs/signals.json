@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T06:50:20.303258-05:00",
+ "updated": "2026-12-07T06:55:20.339511-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3765.74,
-   "feed": "real-time gold (PAXG, matched to spot +27.58)",
-   "time": "2026-12-07T06:45:00-05:00"
+   "price": 3765.22,
+   "feed": "real-time gold (PAXG, matched to spot +29.41)",
+   "time": "2026-12-07T06:50:00-05:00"
   }
  },
  "stats": {
@@ -160,12 +160,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 3,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Poll reveals Ukrainian views on Donbas cessions and war - UkrMedia News",
-    "Does the US have an exit strategy for the Iran war? - Al Jazeera",
-    "Zelensky pins hopes on US stiffening sanctions against Putin - Yahoo News UK"
+    "One of last surviving second world war Navajo code talkers dies aged (about) 101 - The Guardian",
+    "Sen. Tammy Duckworth on budget talks and funding for the Iran war - NPR",
+    "Kremlin questions CIA chief\u2019s Ukraine war picture after stalemate claim - The Independent"
    ]
   },
   "today": [
