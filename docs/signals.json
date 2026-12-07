@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T19:30:20.458910-05:00",
+ "updated": "2026-12-06T19:35:20.468121-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3820.85,
-   "feed": "real-time gold (PAXG, matched to spot +28.85)",
-   "time": "2026-12-06T19:25:00-05:00"
+   "price": 3820.07,
+   "feed": "real-time gold (PAXG, matched to spot +29.77)",
+   "time": "2026-12-06T19:30:00-05:00"
   }
  },
  "stats": {
@@ -163,9 +163,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine\u2019s army chief says ceasefire with Russia on current terms would leave Kyiv in a \u2018weak position\u2019 - Anadolu Ajans\u0131",
-    "The war over German Christmas markets Terrorism has tainted the festive tradition - UnHerd",
-    "IAEA Negotiates Local Ceasefire to Repair Zaporizhzhia's External Power Line - energynews.pro"
+    "The War With Iran Could Resume on December 9 - The Times of Israel",
+    "Europe is sleepwalking into war with Russia Its self-belief is suicidal - UnHerd",
+    "Ukraine\u2019s army chief says ceasefire with Russia on current terms would leave Kyiv in a \u2018weak position\u2019 - Anadolu Ajans\u0131"
    ]
   },
   "today": [
