@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T06:10:20.347985-05:00",
+ "updated": "2026-12-07T06:15:20.337820-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3767.39,
-   "feed": "real-time gold (PAXG, matched to spot +28.11)",
-   "time": "2026-12-07T06:05:00-05:00"
+   "price": 3768.08,
+   "feed": "real-time gold (PAXG, matched to spot +28.05)",
+   "time": "2026-12-07T06:10:00-05:00"
   }
  },
  "stats": {
@@ -163,9 +163,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "House prices drop by \u00a34,000 since start of Iran war - The Telegraph",
-    "Ukraine\u2019s New Campaign Targets Russia\u2019s Missile Arsenal\u2014From Factories to 13 Ballistic Missile Launchers - UNITED24 Media",
-    "Beyond Ukraine: What the US Army Can Learn from the War in Yemen - Modern War Institute -"
+    "Iran Says US Sanctions Won\u2019t Raise Diplomatic Leverage - ASHARQ AL-AWSAT English",
+    "Germany returns prehistoric cave artefacts looted from Greece during Second World War - The Art Newspaper",
+    "House prices drop by \u00a34,000 since start of Iran war - The Telegraph"
    ]
   },
   "today": [
