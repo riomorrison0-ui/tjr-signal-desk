@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T16:10:20.528600-05:00",
+ "updated": "2026-12-07T16:15:20.496266-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3779.2,
-   "feed": "real-time gold (PAXG, matched to spot +22.36)",
-   "time": "2026-12-07T16:05:00-05:00"
+   "price": 3779.26,
+   "feed": "real-time gold (PAXG, matched to spot +23.04)",
+   "time": "2026-12-07T16:10:00-05:00"
   }
  },
  "stats": {
@@ -169,11 +169,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "As the space arms race speeds up, UN talks on preventing war in the heavens stall - Breaking Defense",
-    "Is the \u2018metastisizing\u2019 war in Ukraine about to spin out of control? - The Week",
-    "Reading Simone Weil in a Time of War - America Magazine"
+    "Saudi-led coalition says it intercepted Houthi missile targeting Riyadh region - Anadolu Ajans\u0131",
+    "Saudi-led coalition says it intercepted Houthi missile targeting Riyadh - Middle East Eye",
+    "As the space arms race speeds up, UN talks on preventing war in the heavens stall - Breaking Defense"
    ]
   },
   "today": [
