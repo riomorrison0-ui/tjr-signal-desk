@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T02:20:20.349848-05:00",
+ "updated": "2026-12-07T02:25:20.347517-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3766.05,
-   "feed": "real-time gold (PAXG, matched to spot +31.91)",
-   "time": "2026-12-07T02:15:00-05:00"
+   "price": 3766.65,
+   "feed": "real-time gold (PAXG, matched to spot +31.07)",
+   "time": "2026-12-07T02:20:00-05:00"
   }
  },
  "stats": {
@@ -163,9 +163,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Hamas confirms killing of military commanders in Israeli airstrike - Xinhua",
-    "Ratcliffe: Putin unlikely to pursue diplomacy to end war until spring - upi",
-    "Pompeo blasts Nvidia CEO and backs war in Iran at Buckley conference - Yale Daily News"
+    "Iran's Public Mood Darkens Amid War and Unrest - Gallup News",
+    "The war over German Christmas markets Terrorism has tainted the festive tradition - UnHerd",
+    "Ukraine army chief warns war freeze leaves Kyiv weak | Europe News - Yeni \u015eafak English"
    ]
   },
   "today": [
