@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T05:40:20.345607-05:00",
+ "updated": "2026-12-07T05:45:20.325890-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3771.32,
-   "feed": "real-time gold (PAXG, matched to spot +28.89)",
-   "time": "2026-12-07T05:35:00-05:00"
+   "price": 3767.91,
+   "feed": "real-time gold (PAXG, matched to spot +27.00)",
+   "time": "2026-12-07T05:40:00-05:00"
   }
  },
  "stats": {
@@ -161,11 +161,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "How Eisenkot could change the dynamics of the Iran war \u2014 and help Trump defend a deal - Trita Parsi | Substack",
-    "Satellite jamming and spoofing raise new questions over war exclusions - Insurance Business",
-    "Cheap drones, costly warships: maritime drones redefining naval war - Asia Times"
+    "Beyond Ukraine: What the US Army Can Learn from the War in Yemen - Modern War Institute -",
+    "Zelensky endorses extending UK's nuclear deterrent to Ukraine as post-war guarantee - The Kyiv Independent",
+    "How Eisenkot could change the dynamics of the Iran war \u2014 and help Trump defend a deal - Trita Parsi | Substack"
    ]
   },
   "today": [
