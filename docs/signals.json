@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-07T08:50:20.394938-05:00",
+ "updated": "2026-12-07T08:55:20.339010-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3769.32,
-   "feed": "real-time gold (PAXG, matched to spot +27.49)",
-   "time": "2026-12-07T08:45:00-05:00"
+   "price": 3758.58,
+   "feed": "real-time gold (PAXG, matched to spot +26.15)",
+   "time": "2026-12-07T08:50:00-05:00"
   }
  },
  "stats": {
-  "trades": 28,
+  "trades": 29,
   "wins": 17,
-  "win_rate": 60.7,
-  "total_r": 1.97,
-  "avg_r": 0.07,
-  "balance": 2074.51,
+  "win_rate": 58.6,
+  "total_r": 0.97,
+  "avg_r": 0.033,
+  "balance": 2051.14,
   "start_balance": 2000.0,
   "curve": [
    {
@@ -128,6 +128,10 @@
    {
     "t": "2026-12-04T07:35:00-05:00",
     "balance": 2074.51
+   },
+   {
+    "t": "2026-12-07T08:35:00-05:00",
+    "balance": 2051.14
    }
   ]
  },
@@ -163,9 +167,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Israel\u2019s war and economic crisis worsen food insecurity in Lebanon - Al Jazeera",
-    "Students\u2019 Day reminds Iranians of the cost of US sanctions on education - Al Jazeera",
-    "Iran dismisses tightened US sanctions as \u2018desperate\u2019 move - Middle East Online"
+    "Europe Weighs Conditional Sanctions Relief for Russia as Peace Negotiations Take Shape - EU Today",
+    "Ukraine\u2019s war bill set to double to \u20ac150bn next year - IntelliNews",
+    "Would Japan Fight in a Taiwan Strait War? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
    ]
   },
   "today": [
@@ -6831,12 +6835,14 @@
    "bias": "",
    "killzone": "",
    "valid_until": "2026-12-07T05:00:00-05:00",
-   "status": "open",
+   "status": "loss",
    "fill_time": "2026-12-07T05:00:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
+   "exit_time": "2026-12-07T08:35:00-05:00",
+   "exit_price": 3748.69,
+   "r": -1.0,
+   "notes": [
+    "legs: TP2 sl"
+   ],
    "strategy": "rsi2",
    "entry_type": "market",
    "hold_until": "2026-12-17T05:00:00-05:00",
@@ -6854,7 +6860,10 @@
      "tp": 3808.79,
      "r_mult": 1.0,
      "lots": 0.01,
-     "status": "open"
+     "status": "sl",
+     "exit_price": 3748.69,
+     "exit_time": "2026-12-07T08:35:00-05:00",
+     "r": -1.01
     }
    ],
    "news": {
@@ -6867,7 +6876,8 @@
      "forecast": "4.25%",
      "previous": "4.00%"
     }
-   }
+   },
+   "pnl_gbp": -23.37
   },
   {
    "id": "XAUUSD-rsi2-20261204-0555-SELL",
