@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T23:40:20.454780-05:00",
+ "updated": "2026-12-06T23:45:20.457344-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3769.1,
-   "feed": "real-time gold (PAXG, matched to spot +28.43)",
-   "time": "2026-12-06T23:35:00-05:00"
+   "price": 3765.64,
+   "feed": "real-time gold (PAXG, matched to spot +27.74)",
+   "time": "2026-12-06T23:40:00-05:00"
   }
  },
  "stats": {
@@ -165,7 +165,7 @@
    "examples": [
     "21 Years Later, This War Drama Is a Forgotten Christmas Masterpiece - Collider",
     "Malaysia begins second round of migrant repatriations to war-torn Myanmar - France 24",
-    "Russian engines could someday put the US in Iran\u2019s missile range - Asia Times"
+    "Malaysia begins second round of migrant repatriations to war-torn Myanmar - AOL.co.uk"
    ]
   },
   "today": [
