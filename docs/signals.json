@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T15:10:20.485219-05:00",
+ "updated": "2026-12-07T15:15:20.504316-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3774.89,
-   "feed": "real-time gold (PAXG, matched to spot +23.42)",
-   "time": "2026-12-07T15:05:00-05:00"
+   "price": 3775.76,
+   "feed": "real-time gold (PAXG, matched to spot +22.23)",
+   "time": "2026-12-07T15:10:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Students investigated on suspicion of selling sex to fund class war - The Times",
-    "Hemp, Iran War, food stamps: what is in play as Congress weighs 'mega bill' to avert shutdown - Reuters",
-    "FinCEN Extends Sanctions Deadline for MEXC Global Over Russian Illicit Finance Concerns - FF News"
+    "Escalation, Transplant Planning, and Targeted Therapy Selection - Targeted Oncology",
+    "ICC open to talks with US over Trump sanctions but vows to protect independence - The Hill",
+    "Students investigated on suspicion of selling sex to fund class war - The Times"
    ]
   },
   "today": [
