@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T12:35:20.514178-05:00",
+ "updated": "2026-12-07T12:40:20.525237-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3750.28,
-   "feed": "real-time gold (PAXG, matched to spot +25.17)",
-   "time": "2026-12-07T12:30:00-05:00"
+   "price": 3751.16,
+   "feed": "real-time gold (PAXG, matched to spot +24.39)",
+   "time": "2026-12-07T12:35:00-05:00"
   }
  },
  "stats": {
@@ -165,11 +165,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "SABCS 2026 Trials to Watch: De-Escalation in Surgery, Radiation, and Therapy - CancerNetwork",
-    "Gears of War: E-Day Composer Used DPA 4099 Microphones to Capture Instrument Detail - Sports Video Group",
-    "Sudan's Other War: The International Battle to Control the Narrative - www.lvivherald.com"
+    "Kongsberg Lands First Order For Australian Missile Site - Aviation Week",
+    "ICC is willing to talk to the US about sanctions but will not concede independence - The Washington Post",
+    "SABCS 2026 Trials to Watch: De-Escalation in Surgery, Radiation, and Therapy - CancerNetwork"
    ]
   },
   "today": [
