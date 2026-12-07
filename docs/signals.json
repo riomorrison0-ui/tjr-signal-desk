@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T02:35:20.324215-05:00",
+ "updated": "2026-12-07T02:40:20.330419-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3772.18,
-   "feed": "real-time gold (PAXG, matched to spot +29.21)",
-   "time": "2026-12-07T02:30:00-05:00"
+   "price": 3770.79,
+   "feed": "real-time gold (PAXG, matched to spot +29.56)",
+   "time": "2026-12-07T02:35:00-05:00"
   }
  },
  "stats": {
@@ -163,9 +163,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Iran's Public Mood Darkens Amid War and Unrest - Gallup News",
-    "The war over German Christmas markets Terrorism has tainted the festive tradition - UnHerd",
-    "Ukraine army chief warns war freeze leaves Kyiv weak | Europe News - Yeni \u015eafak English"
+    "Tokayev Meets UN Secretary-General, King of Jordan Ahead of Humanity in War Conference - The Astana Times",
+    "Ukrainian Strikes Target Russia\u2019s Redkino Chemical Plant - Oj - Odessa Journal",
+    "Iran's Public Mood Darkens Amid War and Unrest - Gallup News"
    ]
   },
   "today": [
