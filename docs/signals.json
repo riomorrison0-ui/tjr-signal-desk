@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T04:20:20.338706-05:00",
+ "updated": "2026-12-07T04:25:20.337118-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3791.55,
-   "feed": "real-time gold (PAXG, matched to spot +29.08)",
-   "time": "2026-12-07T04:15:00-05:00"
+   "price": 3789.02,
+   "feed": "real-time gold (PAXG, matched to spot +28.49)",
+   "time": "2026-12-07T04:20:00-05:00"
   }
  },
  "stats": {
@@ -163,9 +163,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Jordan: Humanity in War Conference hosted by His Majesty King Abdullah II - www.icrcnewsroom.org",
-    "RA's Dig Deep Paris event raises \u20ac4,733 for War Child and Droit27 \u00b7 News \u27cb RA - Resident Advisor",
-    "In Poland, the Ukraine War Feels Closer Than Ever Before - WSJ"
+    "Iraq says Middle East de-escalation serves regional and global interests - \u0633\u0627\u0646\u0627",
+    "Israel-backed militias in Gaza grow in size and arms during ceasefire, investigation finds - Centre for Information Resilience",
+    "Dispatch from El Obeid, the Front Line of Sudan\u2019s Drone War - Inkstick Media"
    ]
   },
   "today": [
