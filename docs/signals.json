@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T12:04:49.900790-05:00",
+ "updated": "2026-12-07T12:05:44.349769-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3757.95,
-   "feed": "real-time gold (PAXG, matched to spot +23.67)",
-   "time": "2026-12-07T11:55:00-05:00"
+   "price": 3757.66,
+   "feed": "real-time gold (PAXG, matched to spot +23.51)",
+   "time": "2026-12-07T12:00:00-05:00"
   }
  },
  "stats": {
@@ -167,9 +167,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Bank of Israel chief urges next govt to prevent further sanctions, curb debt - middle-east-online.com",
-    "Weapons makers\u2019 revenue hits record high, fueled by war and military AI - Los Angeles Times",
-    "From Missile Strikes to Wartime Concerts: Ukrainian Photographers Win Nine Awards in Tokyo - UNITED24 Media"
+    "ICC is willing to talk to the US about sanctions but will not concede independence - The Washington Post",
+    "Could France's Presidential election determine the future of the War in Ukraine? - Sky News",
+    "France seeks sanctions on vessels delivering fuel to Russia - energynews.pro"
    ]
   },
   "today": [
@@ -189,8 +189,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 52.03,
-  "gbpusd": 1.30081
+  "stop_cap_usd": 52.01,
+  "gbpusd": 1.30014
  },
  "backtest": {
   "portfolio": {
