@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T17:00:20.513898-05:00",
+ "updated": "2026-12-07T17:05:20.513085-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3778.93,
-   "feed": "real-time gold (PAXG, matched to spot +19.06)",
-   "time": "2026-12-07T16:55:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +21.05)",
+   "time": "2026-12-07T17:00:00-05:00"
   }
  },
  "stats": {
@@ -168,13 +168,9 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
-   "examples": [
-    "Saudi-led coalition intercepts Houthi missile fired at Riyadh - The Times of Israel",
-    "At Reagan National Defense Forum, Gallego Highlights How Iran War Has Hurt Readiness, Urges Stronger Export Controls to Safeguard America\u2019s National Security in Wake of Nvidia Scandal - U.S. Senate (.gov)",
-    "Pope Leo: War, civilian harm can never be normalized - OSV News"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
