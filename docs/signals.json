@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T22:50:20.471899-05:00",
+ "updated": "2026-12-06T22:55:20.489071-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3768.64,
-   "feed": "real-time gold (PAXG, matched to spot +27.08)",
-   "time": "2026-12-06T22:45:00-05:00"
+   "price": 3766.13,
+   "feed": "real-time gold (PAXG, matched to spot +29.23)",
+   "time": "2026-12-06T22:50:00-05:00"
   }
  },
  "stats": {
@@ -161,11 +161,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Arab League chief fears Iran war will get \u2018more violent\u2019 before peace is reached - The National",
-    "Analysis \u2022 Lebanon fears civil war once again, but Hezbollah's fate will be decided in Iran - Haaretz",
-    "Democrats eye leverage on Iran war, possible government shutdown looms - 1News"
+    "US rejects Japan\u2019s bid to expand Patriot missile production on Japanese soil: Report - Anadolu Ajans\u0131",
+    "Lockheed Martin Introduces JASSM ACE GL cruise missile - Australian Defence Magazine",
+    "Arab League chief fears Iran war will get \u2018more violent\u2019 before peace is reached - The National"
    ]
   },
   "today": [
