@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T13:05:20.538960-05:00",
+ "updated": "2026-12-07T13:10:20.526435-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3753.8,
-   "feed": "real-time gold (PAXG, matched to spot +23.51)",
-   "time": "2026-12-07T13:00:00-05:00"
+   "price": 3753.46,
+   "feed": "real-time gold (PAXG, matched to spot +22.73)",
+   "time": "2026-12-07T13:05:00-05:00"
   }
  },
  "stats": {
@@ -167,9 +167,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "The Unintended Climate Benefits of the Iran War - Earth Island Institute",
-    "Kongsberg Lands First Order For Australian Missile Site - Aviation Week",
-    "Bank of Israel chief urges next govt to prevent further sanctions, curb debt - Middle East Online"
+    "Theater of War Productions Brings AI Conversations to Campus - Columbia University",
+    "Iranians turn on their leaders as war and blockade sink public mood to record lows, survey finds - Arab News",
+    "Belgian king calls for accountability for war crimes in Gaza, Lebanon - Anadolu Ajans\u0131"
    ]
   },
   "today": [
