@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T06:30:20.329835-05:00",
+ "updated": "2026-12-07T06:35:20.341655-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3771.4,
-   "feed": "real-time gold (PAXG, matched to spot +28.19)",
-   "time": "2026-12-07T06:25:00-05:00"
+   "price": 3771.85,
+   "feed": "real-time gold (PAXG, matched to spot +27.86)",
+   "time": "2026-12-07T06:30:00-05:00"
   }
  },
  "stats": {
@@ -160,12 +160,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 3,
    "examples": [
-    "Iran Says US Sanctions Won\u2019t Raise Diplomatic Leverage - ASHARQ AL-AWSAT English",
-    "Germany returns prehistoric cave artefacts looted from Greece during Second World War - The Art Newspaper",
-    "House prices drop by \u00a34,000 since start of Iran war - The Telegraph"
+    "Poll reveals Ukrainian views on Donbas cessions and war - UkrMedia News",
+    "Does the US have an exit strategy for the Iran war? - Al Jazeera",
+    "Zelensky pins hopes on US stiffening sanctions against Putin - Yahoo News UK"
    ]
   },
   "today": [
