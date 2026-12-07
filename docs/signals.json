@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T18:05:20.288816-05:00",
+ "updated": "2026-12-07T18:10:20.272069-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3782.9,
-   "feed": "real-time gold (PAXG, matched to spot +19.69)",
-   "time": "2026-12-07T18:00:00-05:00"
+   "price": 3786.57,
+   "feed": "real-time gold (PAXG, matched to spot +23.21)",
+   "time": "2026-12-07T18:05:00-05:00"
   }
  },
  "stats": {
@@ -169,11 +169,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Jordan secures backing from 133 states for rules of war declaration - The Arab Weekly",
     "Iran Expert: War\u2019s Absence From Headlines Doesn\u2019t Mean It Stopped - The Media Line",
-    "Would Eisenkot take Israel back to war with Iran? - Iran International",
-    "Contracts for Dec. 7, 2026 - U.S. Department of War (.gov)"
+    "Would Eisenkot take Israel back to war with Iran? - Iran International"
    ]
   },
   "today": [
