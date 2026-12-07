@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T20:20:20.474839-05:00",
+ "updated": "2026-12-06T20:25:20.509823-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3776.22,
-   "feed": "real-time gold (PAXG, matched to spot +29.41)",
-   "time": "2026-12-06T20:15:00-05:00"
+   "price": 3774.05,
+   "feed": "real-time gold (PAXG, matched to spot +31.37)",
+   "time": "2026-12-06T20:20:00-05:00"
   }
  },
  "stats": {
@@ -161,11 +161,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "U.S. Stealthy Anti-Ship Missile Program Delivers 500th LRASM - Naval News",
     "Ukraine war briefing: Kyiv and Moscow in \u2018strategic stalemate\u2019 but Putin poised to fight through winter, says CIA chief - The Guardian",
-    "JEFF PRESTRIDGE: Labour's ham-fisted landlords class war is backfiring - This is Money",
-    "The War With Iran Could Resume on December 9 - The Times of Israel"
+    "JEFF PRESTRIDGE: Labour's ham-fisted landlords class war is backfiring - This is Money"
    ]
   },
   "today": [
