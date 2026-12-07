@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T21:05:20.470839-05:00",
+ "updated": "2026-12-06T21:10:20.499160-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3769.82,
-   "feed": "real-time gold (PAXG, matched to spot +27.35)",
-   "time": "2026-12-06T21:00:00-05:00"
+   "price": 3768.83,
+   "feed": "real-time gold (PAXG, matched to spot +28.18)",
+   "time": "2026-12-06T21:05:00-05:00"
   }
  },
  "stats": {
@@ -160,12 +160,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
+    "Europe outlines framework for Russia peace talks, develops sanctions 'snapback' mechanism, Politico reports - The Kyiv Independent",
     "Ukraine War, Day 1,747: Kyiv\u2019s Casualties Down 25% Since July \u2014 Commander-in-Chief - EA WorldView",
-    "Israeli airstrike on Gaza home kills 2 Palestinians, wounds several others - TRT World",
-    "NAZA: Film on Israel's genocidal war in Gaza becomes available online for free - Middle East Eye"
+    "U.S. frustrates Japanese push to expand Patriot missile production - The Japan Times"
    ]
   },
   "today": [
