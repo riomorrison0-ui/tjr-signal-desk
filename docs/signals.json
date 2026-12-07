@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T07:50:20.316681-05:00",
+ "updated": "2026-12-07T07:55:20.386377-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3757.88,
-   "feed": "real-time gold (PAXG, matched to spot +28.60)",
-   "time": "2026-12-07T07:45:00-05:00"
+   "price": 3760.61,
+   "feed": "real-time gold (PAXG, matched to spot +29.57)",
+   "time": "2026-12-07T07:50:00-05:00"
   }
  },
  "stats": {
@@ -163,9 +163,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Tanker attack exposes Dubai ship manager\u2019s fight to overturn US sanctions - TradeWinds News",
     "Amid the Iran war and a changing region, Iraq is renegotiating its political order - Wired-Gov",
-    "Hurt by the Iran war, Bangladesh's colossal clothing industry pushes for solar energy - Trending Now Sustainable Construction",
-    "Can Azerbaijan maintain ties with Israel while avoiding Iran war? - Middle East Eye"
+    "The War by the Numbers: Ukraine\u2019s Commander-in-Chief on Losses, Strategy and Technology - UNITED24 Media"
    ]
   },
   "today": [
