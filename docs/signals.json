@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T08:35:20.348784-05:00",
+ "updated": "2026-12-07T08:40:20.354842-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3752.36,
-   "feed": "real-time gold (PAXG, matched to spot +27.67)",
-   "time": "2026-12-07T08:30:00-05:00"
+   "price": 3758.66,
+   "feed": "real-time gold (PAXG, matched to spot +30.95)",
+   "time": "2026-12-07T08:35:00-05:00"
   }
  },
  "stats": {
@@ -163,9 +163,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "One of last surviving second world war Navajo code talkers dies aged (about) 101 - The Guardian",
-    "Italian president calls for sanctions over violations of international humanitarian law - Anadolu Ajans\u0131",
-    "Tanker attack exposes Dubai ship manager\u2019s fight to overturn US sanctions - TradeWinds News"
+    "Israel\u2019s war and economic crisis worsen food insecurity in Lebanon - Al Jazeera",
+    "Students\u2019 Day reminds Iranians of the cost of US sanctions on education - Al Jazeera",
+    "Iran dismisses tightened US sanctions as \u2018desperate\u2019 move - Middle East Online"
    ]
   },
   "today": [
