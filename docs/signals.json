@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T14:50:20.516295-05:00",
+ "updated": "2026-12-07T14:55:20.553647-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3768.18,
-   "feed": "real-time gold (PAXG, matched to spot +23.11)",
-   "time": "2026-12-07T14:45:00-05:00"
+   "price": 3767.82,
+   "feed": "real-time gold (PAXG, matched to spot +20.36)",
+   "time": "2026-12-07T14:50:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "FinCEN Extends Sanctions Deadline for MEXC Global Over Russian Illicit Finance Concerns - FF News",
-    "Moody's economist puts Iran war cost to U.S. households at $2,340 - Quartz",
-    "133 countries pledge to review support for warring parties based on compliance with laws of war - Anadolu Ajans\u0131"
+    "Students investigated on suspicion of selling sex to fund class war - The Times",
+    "Hemp, Iran War, food stamps: what is in play as Congress weighs 'mega bill' to avert shutdown - Reuters",
+    "FinCEN Extends Sanctions Deadline for MEXC Global Over Russian Illicit Finance Concerns - FF News"
    ]
   },
   "today": [
