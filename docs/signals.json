@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T07:05:20.328987-05:00",
+ "updated": "2026-12-07T07:10:20.366001-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3759.65,
-   "feed": "real-time gold (PAXG, matched to spot +30.42)",
-   "time": "2026-12-07T07:00:00-05:00"
+   "price": 3762.09,
+   "feed": "real-time gold (PAXG, matched to spot +28.65)",
+   "time": "2026-12-07T07:05:00-05:00"
   }
  },
  "stats": {
@@ -163,9 +163,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "One of last surviving second world war Navajo code talkers dies aged (about) 101 - The Guardian",
-    "Sen. Tammy Duckworth on budget talks and funding for the Iran war - NPR",
-    "Kremlin questions CIA chief\u2019s Ukraine war picture after stalemate claim - The Independent"
+    "My Death By Audio Mini Fuzz War has landed - and yes it's exactly that same mighty Big Muff on steroids sound we all known and love - just in a tiny package! - Guitar Pedal X",
+    "Tanker attack exposes Dubai shipmanager\u2019s fight to overturn US sanctions - TradeWinds News",
+    "One of last surviving second world war Navajo code talkers dies aged (about) 101 - The Guardian"
    ]
   },
   "today": [
