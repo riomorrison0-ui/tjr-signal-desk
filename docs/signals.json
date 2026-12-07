@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T11:10:20.367666-05:00",
+ "updated": "2026-12-07T11:15:20.354494-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3756.06,
-   "feed": "real-time gold (PAXG, matched to spot +20.96)",
-   "time": "2026-12-07T11:05:00-05:00"
+   "price": 3758.86,
+   "feed": "real-time gold (PAXG, matched to spot +25.81)",
+   "time": "2026-12-07T11:10:00-05:00"
   }
  },
  "stats": {
@@ -164,12 +164,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 7,
    "examples": [
-    "Iranian Former Minister Warns of Post-War Power Centers in Iran - IranWire",
-    "France wants breaking the rules of war to carry a political cost, says foreign ministry spokesperson - Arab News",
-    "Dave Packham Finds an Anti-War Folk Song in an Old Pub Photograph - famemagazine.co.uk"
+    "Diary | President Connolly Attends High Level Conference On Humanity In War - President.ie",
+    "Qatar advances on 400-unit AIM-9X Sidewinder missile purchase - FlightGlobal",
+    "US Removes Nine Iran-Linked Oil Tankers from Sanctions List - - WANA News Agency"
    ]
   },
   "today": [
