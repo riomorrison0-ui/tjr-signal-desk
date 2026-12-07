@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T08:05:20.331045-05:00",
+ "updated": "2026-12-07T08:10:20.331690-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3759.72,
-   "feed": "real-time gold (PAXG, matched to spot +30.98)",
-   "time": "2026-12-07T08:00:00-05:00"
+   "price": 3761.38,
+   "feed": "real-time gold (PAXG, matched to spot +28.49)",
+   "time": "2026-12-07T08:05:00-05:00"
   }
  },
  "stats": {
@@ -161,11 +161,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Italian president calls for sanctions over violations of international humanitarian law - Anadolu Ajans\u0131",
     "Tanker attack exposes Dubai ship manager\u2019s fight to overturn US sanctions - TradeWinds News",
-    "Amid the Iran war and a changing region, Iraq is renegotiating its political order - Wired-Gov",
-    "The War by the Numbers: Ukraine\u2019s Commander-in-Chief on Losses, Strategy and Technology - UNITED24 Media"
+    "Amid the Iran war and a changing region, Iraq is renegotiating its political order - Wired-Gov"
    ]
   },
   "today": [
