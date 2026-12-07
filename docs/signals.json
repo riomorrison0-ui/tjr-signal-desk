@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T05:55:20.377578-05:00",
+ "updated": "2026-12-07T06:00:20.364858-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3769.1,
-   "feed": "real-time gold (PAXG, matched to spot +27.99)",
-   "time": "2026-12-07T05:50:00-05:00"
+   "price": 3771.09,
+   "feed": "real-time gold (PAXG, matched to spot +27.47)",
+   "time": "2026-12-07T05:55:00-05:00"
   }
  },
  "stats": {
@@ -163,9 +163,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Beyond Ukraine: What the US Army Can Learn from the War in Yemen - Modern War Institute -",
-    "Zelensky endorses extending UK's nuclear deterrent to Ukraine as post-war guarantee - The Kyiv Independent",
-    "How Eisenkot could change the dynamics of the Iran war \u2014 and help Trump defend a deal - Trita Parsi | Substack"
+    "House prices drop by \u00a34,000 since start of Iran war - The Telegraph",
+    "Ukraine\u2019s New Campaign Targets Russia\u2019s Missile Arsenal\u2014From Factories to 13 Ballistic Missile Launchers - UNITED24 Media",
+    "Beyond Ukraine: What the US Army Can Learn from the War in Yemen - Modern War Institute -"
    ]
   },
   "today": [
