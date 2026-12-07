@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T14:35:20.489535-05:00",
+ "updated": "2026-12-07T14:40:20.478523-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3764.71,
-   "feed": "real-time gold (PAXG, matched to spot +22.94)",
-   "time": "2026-12-07T14:30:00-05:00"
+   "price": 3763.07,
+   "feed": "real-time gold (PAXG, matched to spot +21.67)",
+   "time": "2026-12-07T14:35:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine war latest: UK to supply Ukraine with new Storm Shadow missiles from January, Burnham says - The Kyiv Independent",
-    "Erdogan defends Turkey\u2019s acquisition of Russian S-400 missile systems - eKathimerini.com",
-    "Treasury removes 63 individuals, entities, vessels from US sanctions list - Anadolu Ajans\u0131"
+    "FinCEN Extends Sanctions Deadline for MEXC Global Over Russian Illicit Finance Concerns - FF News",
+    "Moody's economist puts Iran war cost to U.S. households at $2,340 - Quartz",
+    "133 countries pledge to review support for warring parties based on compliance with laws of war - Anadolu Ajans\u0131"
    ]
   },
   "today": [
