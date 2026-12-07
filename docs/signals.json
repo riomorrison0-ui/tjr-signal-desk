@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T03:35:20.350988-05:00",
+ "updated": "2026-12-07T03:40:20.318736-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3788.64,
-   "feed": "real-time gold (PAXG, matched to spot +28.43)",
-   "time": "2026-12-07T03:30:00-05:00"
+   "price": 3788.03,
+   "feed": "real-time gold (PAXG, matched to spot +26.84)",
+   "time": "2026-12-07T03:35:00-05:00"
   }
  },
  "stats": {
@@ -163,9 +163,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "How Russia\u2019s war machine traps Asian workers - The Japan Times",
-    "New US amphibious group enters CENTCOM region as Iran war continues - Yeni \u015eafak English",
-    "Hezbollah supporters renew protests in Beirut as President Aoun warns against escalation - Middle East Monitor"
+    "Commissioner Lahbib to reaffirm EU commitment to international humanitarian law at Humanity in War Conference in Jordan - EU Reporter",
+    "PREM clubs in tug-of-war over Kyle Sinckler signature - Rugbypass.com",
+    "How Russia\u2019s war machine traps Asian workers - The Japan Times"
    ]
   },
   "today": [
