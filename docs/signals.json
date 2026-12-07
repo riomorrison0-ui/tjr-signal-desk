@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T00:32:34.668341-05:00",
+ "updated": "2026-12-07T00:34:03.053250-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3765.28,
-   "feed": "real-time gold (PAXG, matched to spot +29.69)",
+   "price": 3765.95,
+   "feed": "real-time gold (PAXG, matched to spot +30.36)",
    "time": "2026-12-07T00:25:00-05:00"
   }
  },
@@ -163,9 +163,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "US Democrat Calls for End to Iran War Funding - 8AM Media",
     "Israel says Hamas military leader killed in Gaza airstrike - The Copenhagen Post",
-    "Pope Leo urges end to Ukraine war, demands urgent Gaza aid - Middle East Online",
-    "Russian Offensive Campaign Assessment, December 6, 2026 - Institute for the Study of War"
+    "Pope Leo urges end to Ukraine war, demands urgent Gaza aid - Middle East Online"
    ]
   },
   "today": [
@@ -186,7 +186,7 @@
   "max_risk_pct": 2.0,
   "lot": 0.01,
   "stop_cap_usd": 51.95,
-  "gbpusd": 1.29884
+  "gbpusd": 1.29882
  },
  "backtest": {
   "portfolio": {
