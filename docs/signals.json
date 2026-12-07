@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T18:20:20.286047-05:00",
+ "updated": "2026-12-07T18:25:20.295030-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3790.91,
-   "feed": "real-time gold (PAXG, matched to spot +20.91)",
-   "time": "2026-12-07T18:15:00-05:00"
+   "price": 3793.99,
+   "feed": "real-time gold (PAXG, matched to spot +21.51)",
+   "time": "2026-12-07T18:20:00-05:00"
   }
  },
  "stats": {
@@ -168,12 +168,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
+    "LNG markets and the Iran war - Institute for Energy Economics and Financial Analysis (IEEFA)",
     "Jordan secures backing from 133 states for rules of war declaration - The Arab Weekly",
-    "Iran Expert: War\u2019s Absence From Headlines Doesn\u2019t Mean It Stopped - The Media Line",
-    "Would Eisenkot take Israel back to war with Iran? - Iran International"
+    "Iran Expert: War\u2019s Absence From Headlines Doesn\u2019t Mean It Stopped - The Media Line"
    ]
   },
   "today": [
