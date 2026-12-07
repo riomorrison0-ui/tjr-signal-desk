@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T12:00:20.368247-05:00",
+ "updated": "2026-12-07T12:04:49.900790-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3758.03,
-   "feed": "real-time gold (PAXG, matched to spot +23.75)",
+   "price": 3757.95,
+   "feed": "real-time gold (PAXG, matched to spot +23.67)",
    "time": "2026-12-07T11:55:00-05:00"
   }
  },
@@ -165,11 +165,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "The Sound of Survival in \"Gears of War: E-Day\" Starts With Capturing the Smallest Details - Mixonline",
-    "Nepal ended its civil war - but failed to tackle the inequalities that caused it - The University of Manchester",
-    "Russia pushes oil-for-gold barter scheme in Africa to bypass sanctions - UkrMedia News"
+    "Bank of Israel chief urges next govt to prevent further sanctions, curb debt - middle-east-online.com",
+    "Weapons makers\u2019 revenue hits record high, fueled by war and military AI - Los Angeles Times",
+    "From Missile Strikes to Wartime Concerts: Ukrainian Photographers Win Nine Awards in Tokyo - UNITED24 Media"
    ]
   },
   "today": [
