@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T15:55:20.490480-05:00",
+ "updated": "2026-12-07T16:00:20.539708-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3777.89,
-   "feed": "real-time gold (PAXG, matched to spot +21.13)",
-   "time": "2026-12-07T15:50:00-05:00"
+   "price": 3780.65,
+   "feed": "real-time gold (PAXG, matched to spot +21.65)",
+   "time": "2026-12-07T15:55:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Senate Democrats call for independent Iran war investigation - The Hill",
-    "You Can\u2019t Solve Russia\u2019s War With Fantasy Facts - StopFake",
-    "Escalation, Transplant Planning, and Targeted Therapy Selection - Targeted Oncology"
+    "As the space arms race speeds up, UN talks on preventing war in the heavens stall - Breaking Defense",
+    "Is the \u2018metastisizing\u2019 war in Ukraine about to spin out of control? - The Week",
+    "Reading Simone Weil in a Time of War - America Magazine"
    ]
   },
   "today": [
