@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T17:45:20.490903-05:00",
+ "updated": "2026-12-07T17:50:20.480022-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3778.93,
-   "feed": "real-time gold (PAXG, matched to spot +19.54)",
-   "time": "2026-12-07T17:40:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +18.80)",
+   "time": "2026-12-07T17:45:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Contracts for Dec. 7, 2026 - U.S. Department of War (.gov)",
-    "Man City charges: Enzo Maresca has no exit clause in event of sanctions - Paper Talk - Sky Sports",
-    "Navy Records Reveal Extent of Suicide Problem During Iran War - The New Republic"
+    "Iran Expert: War\u2019s Absence From Headlines Doesn\u2019t Mean It Stopped - The Media Line",
+    "Would Eisenkot take Israel back to war with Iran? - Iran International",
+    "Contracts for Dec. 7, 2026 - U.S. Department of War (.gov)"
    ]
   },
   "today": [
