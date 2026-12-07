@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T09:55:20.381075-05:00",
+ "updated": "2026-12-07T10:00:20.374485-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3782.56,
-   "feed": "real-time gold (PAXG, matched to spot +27.61)",
-   "time": "2026-12-07T09:50:00-05:00"
+   "price": 3784.83,
+   "feed": "real-time gold (PAXG, matched to spot +27.02)",
+   "time": "2026-12-07T09:55:00-05:00"
   }
  },
  "stats": {
@@ -165,11 +165,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
+    "USA Blocks Japan\u2019s Request to Increase Patriot Missile Production - \u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439",
     "ICC states adopt resolution trying to mitigate or delay US sanctions - The Times of Israel",
-    "KONGSBERG Lands First Domestic Missile Production Order For Australian Factory - Ocean News & Technology",
-    "ICC states adopt resolution for trying to mitigate or delay US sanctions - Reuters"
+    "KONGSBERG Lands First Domestic Missile Production Order For Australian Factory - Ocean News & Technology"
    ]
   },
   "today": [
