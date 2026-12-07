@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-06T19:15:20.482221-05:00",
+ "updated": "2026-12-06T19:20:20.469105-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3817.59,
-   "feed": "real-time gold (PAXG, matched to spot +29.67)",
-   "time": "2026-12-06T19:10:00-05:00"
+   "price": 3816.3,
+   "feed": "real-time gold (PAXG, matched to spot +30.03)",
+   "time": "2026-12-06T19:15:00-05:00"
   }
  },
  "stats": {
@@ -161,11 +161,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Israeli airstrike on Gaza City home kills 2 Palestinians, injures several others - Anadolu Ajans\u0131",
-    "In Poland, the Ukraine War Feels Closer Than Ever Before - WSJ",
-    "Warburg Pincus pulls $1.5 billion bid for Australia's Ingenia, ending bidding war with AVID - TradingView"
+    "Ukraine\u2019s army chief says ceasefire with Russia on current terms would leave Kyiv in a \u2018weak position\u2019 - Anadolu Ajans\u0131",
+    "The war over German Christmas markets Terrorism has tainted the festive tradition - UnHerd",
+    "IAEA Negotiates Local Ceasefire to Repair Zaporizhzhia's External Power Line - energynews.pro"
    ]
   },
   "today": [
