@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T07:20:20.363214-05:00",
+ "updated": "2026-12-07T07:25:20.337696-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3757.93,
-   "feed": "real-time gold (PAXG, matched to spot +28.38)",
-   "time": "2026-12-07T07:15:00-05:00"
+   "price": 3757.11,
+   "feed": "real-time gold (PAXG, matched to spot +29.24)",
+   "time": "2026-12-07T07:20:00-05:00"
   }
  },
  "stats": {
@@ -163,9 +163,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "PM calls for end to 'brutal' Ukraine war ahead of meeting Zelensky in London - BBC",
     "My Death By Audio Mini Fuzz War has landed - and yes it's exactly that same mighty Big Muff on steroids sound we all known and love - just in a tiny package! - Guitar Pedal X",
-    "Tanker attack exposes Dubai shipmanager\u2019s fight to overturn US sanctions - TradeWinds News",
-    "One of last surviving second world war Navajo code talkers dies aged (about) 101 - The Guardian"
+    "Tanker attack exposes Dubai shipmanager\u2019s fight to overturn US sanctions - TradeWinds News"
    ]
   },
   "today": [
