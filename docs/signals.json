@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T09:05:20.407670-05:00",
+ "updated": "2026-12-07T09:10:20.350535-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3756.64,
-   "feed": "real-time gold (PAXG, matched to spot +27.61)",
-   "time": "2026-12-07T09:00:00-05:00"
+   "price": 3755.95,
+   "feed": "real-time gold (PAXG, matched to spot +28.72)",
+   "time": "2026-12-07T09:05:00-05:00"
   }
  },
  "stats": {
@@ -167,9 +167,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Europe Weighs Conditional Sanctions Relief for Russia as Peace Negotiations Take Shape - EU Today",
-    "Ukraine\u2019s war bill set to double to \u20ac150bn next year - IntelliNews",
-    "Would Japan Fight in a Taiwan Strait War? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+    "Fraudsters are posing as the Institute for the Study of War and attempting to obtain data on the consequences of Russian strikes - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "Russia Will Lose the War, Ukraine\u2019s Top General Says. Here Are the Numbers - UNITED24 Media",
+    "Europe Weighs Conditional Sanctions Relief for Russia as Peace Negotiations Take Shape - EU Today"
    ]
   },
   "today": [
