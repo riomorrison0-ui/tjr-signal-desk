@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T09:20:20.336636-05:00",
+ "updated": "2026-12-07T09:25:20.442098-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3758.89,
-   "feed": "real-time gold (PAXG, matched to spot +28.07)",
-   "time": "2026-12-07T09:15:00-05:00"
+   "price": 3761.93,
+   "feed": "real-time gold (PAXG, matched to spot +29.40)",
+   "time": "2026-12-07T09:20:00-05:00"
   }
  },
  "stats": {
@@ -167,9 +167,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Fraudsters are posing as the Institute for the Study of War and attempting to obtain data on the consequences of Russian strikes - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "Russia Will Lose the War, Ukraine\u2019s Top General Says. Here Are the Numbers - UNITED24 Media",
-    "Europe Weighs Conditional Sanctions Relief for Russia as Peace Negotiations Take Shape - EU Today"
+    "HRW says UAE trained Colombian fighters in Sudan war - Macau Business",
+    "Russia Prepares for Another Test of the Sarmat Intercontinental Missile - \u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439",
+    "\u2018The Dreamed Adventure\u2019 Trailer: A Woman at War With the Bulgarian Mob (Exclusive) - The Hollywood Reporter"
    ]
   },
   "today": [
