@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T14:05:20.515094-05:00",
+ "updated": "2026-12-07T14:10:20.521059-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3761.2,
-   "feed": "real-time gold (PAXG, matched to spot +24.36)",
-   "time": "2026-12-07T14:00:00-05:00"
+   "price": 3763.03,
+   "feed": "real-time gold (PAXG, matched to spot +24.27)",
+   "time": "2026-12-07T14:05:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "EU denies easing sanctions against Russia for peace talks - UkrMedia News",
     "Erdogan defends Turkey\u2019s acquisition of Russian S-400 missile systems - eKathimerini.com",
-    "Jordan: Leaders gathered reaffirm commitment to making respect for rules of war a priority - https://www.icrcnewsroom.org/"
+    "Treasury removes 63 individuals, entities, vessels from US sanctions list - Anadolu Ajans\u0131",
+    "Minister Lamolad escribes High-Level Conference on Humanity in War as a success, calls for concrete action to ensure humanitarian access - The Presidency"
    ]
   },
   "today": [
