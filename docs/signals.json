@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T00:45:20.342705-05:00",
+ "updated": "2026-12-07T00:50:20.312751-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3755.32,
-   "feed": "real-time gold (PAXG, matched to spot +27.20)",
-   "time": "2026-12-07T00:40:00-05:00"
+   "price": 3759.31,
+   "feed": "real-time gold (PAXG, matched to spot +28.06)",
+   "time": "2026-12-07T00:45:00-05:00"
   }
  },
  "stats": {
@@ -163,9 +163,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "US Democrat Calls for End to Iran War Funding - 8AM Media",
-    "Israel says Hamas military leader killed in Gaza airstrike - The Copenhagen Post",
-    "Pope Leo urges end to Ukraine war, demands urgent Gaza aid - Middle East Online"
+    "Sudan\u2019s War Goes International as UAE Faces Fresh Allegations Over RSF Support - Modern Diplomacy",
+    "China strikes missile launched from Earth from space for the first time - TodayPress.tv",
+    "British ambassador warns North Korean intervention in Ukraine war raises peninsula security risks - Korea JoongAng Daily"
    ]
   },
   "today": [
