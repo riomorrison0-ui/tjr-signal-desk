@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T12:10:20.268672-05:00",
+ "updated": "2026-12-08T12:15:20.322220-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3771.67,
-   "feed": "real-time gold (PAXG, matched to spot +16.99)",
-   "time": "2026-12-08T12:05:00-05:00"
+   "price": 3775.05,
+   "feed": "real-time gold (PAXG, matched to spot +19.24)",
+   "time": "2026-12-08T12:10:00-05:00"
   }
  },
  "stats": {
@@ -179,9 +179,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Private school trust fined for breaching sanctions on Russia - independentschoolmanagement.co.uk",
-    "Bessent says Iran's economy is collapsing as more sanctions target oil transport - Al-Monitor",
-    "AfD to lead Germany's first far-right state government since World War Two - Reuters"
+    "Poland Urges China to Use Its Influence on Russia to Push for Ukraine Ceasefire - UNITED24 Media",
+    "Disc Dispatch: OH! WHAT A LOVELY WAR from Eureka! - Moviejawn",
+    "Private school trust fined for breaching sanctions on Russia - independentschoolmanagement.co.uk"
    ]
   },
   "today": [
