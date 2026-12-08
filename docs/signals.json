@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T19:05:20.293239-05:00",
+ "updated": "2026-12-07T19:10:20.309367-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3782.6,
-   "feed": "real-time gold (PAXG, matched to spot +22.18)",
-   "time": "2026-12-07T19:00:00-05:00"
+   "price": 3780.57,
+   "feed": "real-time gold (PAXG, matched to spot +20.43)",
+   "time": "2026-12-07T19:05:00-05:00"
   }
  },
  "stats": {
@@ -171,19 +171,75 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping - Arab News",
-    "More than 100 states pledge to uphold rules of war at Jordan conference - Al Jazeera",
-    "US Congress Enters Showdown Over Iran War Funding - Energy Intelligence"
+    "The western businesses making billions in Russia during Ukraine war - The Times",
+    "14 Sailors Died By Suicide Since Start Of Iran War, Navy Says - Yahoo News Singapore",
+    "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping - Arab News"
    ]
   },
   "today": [
    {
-    "title": "Consumer Credit m/m",
+    "title": "NFIB Small Business Index",
     "country": "USD",
     "impact": "Low",
-    "time": "2026-12-07T20:00:00+00:00",
-    "forecast": "12.6B",
-    "previous": "27.8B"
+    "time": "2026-12-08T11:00:00+00:00",
+    "forecast": "98.0",
+    "previous": "97.8"
+   },
+   {
+    "title": "ADP Weekly Employment Change",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-08T13:15:00+00:00",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "title": "ADP Weekly Employment Change",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-08T13:16:00+00:00",
+    "forecast": "",
+    "previous": "21.0K"
+   },
+   {
+    "title": "Revised Nonfarm Productivity q/q",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-08T13:30:00+00:00",
+    "forecast": "4.5%",
+    "previous": "3.6%"
+   },
+   {
+    "title": "Revised Unit Labor Costs q/q",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-08T13:30:00+00:00",
+    "forecast": "-1.4%",
+    "previous": "-0.7%"
+   },
+   {
+    "title": "Trade Balance",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-08T13:30:00+00:00",
+    "forecast": "-119.3B",
+    "previous": "-105.0B"
+   },
+   {
+    "title": "10-y Bond Auction",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-08T18:01:00+00:00",
+    "forecast": "",
+    "previous": "5.02|2.5"
+   },
+   {
+    "title": "API Weekly Statistical Bulletin",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-08T21:30:00+00:00",
+    "forecast": "",
+    "previous": ""
    }
   ],
   "ok_calendar": true,
