@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T01:10:20.431804-05:00",
+ "updated": "2026-12-08T01:15:20.441732-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3781.55,
-   "feed": "real-time gold (PAXG, matched to spot +18.39)",
-   "time": "2026-12-08T01:05:00-05:00"
+   "price": 3783.3,
+   "feed": "real-time gold (PAXG, matched to spot +18.52)",
+   "time": "2026-12-08T01:10:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Israeli Navy prepares for the next war: Submarines, missile ships and C-Dome air defense - Ynetnews",
-    "Man City charges: Enzo Maresca has no exit clause in event of sanctions - Paper Talk | Football News - Sky Sports",
-    "In a war, China\u2013Russia cooperation could stretch Japan\u2019s defences - The Strategist | ASPI's analysis and commentary site"
+    "A New African Front in the Russo-Ukrainian War - Bloomsbury Intelligence and Security Institute (BISI)",
+    "ICC forms contact group to counter US sanctions - UkrMedia News",
+    "Sudan\u2019s Al-Burhan: War Will End with the Defeat of the Rebellion - ASHARQ AL-AWSAT English"
    ]
   },
   "today": [
