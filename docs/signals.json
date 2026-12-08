@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T04:00:20.440265-05:00",
+ "updated": "2026-12-08T04:05:20.455724-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3775.93,
-   "feed": "real-time gold (PAXG, matched to spot +19.16)",
-   "time": "2026-12-08T03:55:00-05:00"
+   "price": 3775.12,
+   "feed": "real-time gold (PAXG, matched to spot +18.89)",
+   "time": "2026-12-08T04:00:00-05:00"
   }
  },
  "stats": {
@@ -169,11 +169,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
-    "Trump tells Zelenskyy it\u2019s his war to end \u2014 and snubs him for the G20 - POLITICO.eu",
-    "Five Ukraine-Russia war updates as US threatens to withdraw support - The Independent",
-    "War affects economy for Iranian civilians - CNN"
+    "Top US commander seeks to define 'victory' in Iran war nearly 10 months into conflict: Report - TRT World",
+    "UK Says Falling Debris Is The Greatest Risk In Saudi Missile Attacks - https://houseofsaud.com/",
+    "PRESS RELEASE: WUC Welcomes Dutch Motion Calling for EU Sanctions Against Chinese Officials Responsible for Atrocities in East Turkistan - World Uyghur Congress"
    ]
   },
   "today": [
