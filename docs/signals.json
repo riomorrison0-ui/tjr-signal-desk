@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T00:50:20.516836-05:00",
+ "updated": "2026-12-08T00:55:20.534297-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3783.13,
-   "feed": "real-time gold (PAXG, matched to spot +21.74)",
-   "time": "2026-12-08T00:45:00-05:00"
+   "price": 3783.32,
+   "feed": "real-time gold (PAXG, matched to spot +21.16)",
+   "time": "2026-12-08T00:50:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine-Russia war latest: UK to supply Kyiv with Storm Shadow missiles as Streeting warns of \u2018critical\u2019 weeks - Yahoo News UK",
-    "Dora 2027: Nicholas Shaw - \"War\" - Eurovisionworld",
-    "How can Britain prepare for war when millions can't afford to eat? - The National Scot"
+    "Israeli Navy prepares for the next war: Submarines, missile ships and C-Dome air defense - Ynetnews",
+    "Man City charges: Enzo Maresca has no exit clause in event of sanctions - Paper Talk | Football News - Sky Sports",
+    "In a war, China\u2013Russia cooperation could stretch Japan\u2019s defences - The Strategist | ASPI's analysis and commentary site"
    ]
   },
   "today": [
