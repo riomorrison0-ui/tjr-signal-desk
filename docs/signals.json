@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T23:30:20.273252-05:00",
+ "updated": "2026-12-07T23:35:20.271136-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3772.68,
-   "feed": "real-time gold (PAXG, matched to spot +19.19)",
-   "time": "2026-12-07T23:25:00-05:00"
+   "price": 3779.4,
+   "feed": "real-time gold (PAXG, matched to spot +20.51)",
+   "time": "2026-12-07T23:30:00-05:00"
   }
  },
  "stats": {
@@ -169,11 +169,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
+    "Man City charges: Enzo Maresca has no exit clause in event of sanctions - Paper Talk | Football News - Sky Sports",
     "Navy discloses 14 suicides across carrier strike groups since Iran War began - Stars and Stripes",
-    "War and Khamenei's death test Iran's nuclear taboo - Iran International",
-    "Trump says Zelenskyy will be 'first one' invited to G20 if he ends war - Anadolu Ajans\u0131"
+    "War and Khamenei's death test Iran's nuclear taboo - Iran International"
    ]
   },
   "today": [
