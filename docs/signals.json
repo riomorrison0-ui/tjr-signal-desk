@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T14:30:20.241074-05:00",
+ "updated": "2026-12-08T14:35:20.287198-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3767.53,
-   "feed": "real-time gold (PAXG, matched to spot +20.34)",
-   "time": "2026-12-08T14:25:00-05:00"
+   "price": 3768.4,
+   "feed": "real-time gold (PAXG, matched to spot +20.13)",
+   "time": "2026-12-08T14:30:00-05:00"
   }
  },
  "stats": {
@@ -177,11 +177,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Inside the Russia-Ukraine Shadow War Being Fought in Africa - BBC",
-    "Ukraine\u2019s new army chief helps stem the tide of Russia\u2019s invasion - Atlantic Council",
-    "Ukraine war latest: Ukraine says AI-guided interceptor drone downed Russian jet-powered Geran-5 in head-on strike - The Kyiv Independent"
+    "Army Showcases Self-Navigating Black Hawk Helicopter - U.S. Department of War (.gov)",
+    "New Leamington Stop the War group gets its message out in town - WarwickshireWorld",
+    "Inside the Russia-Ukraine Shadow War Being Fought in Africa - BBC"
    ]
   },
   "today": [
