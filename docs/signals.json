@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T15:15:20.320780-05:00",
+ "updated": "2026-12-08T15:20:20.279506-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3765.38,
-   "feed": "real-time gold (PAXG, matched to spot +19.84)",
-   "time": "2026-12-08T15:10:00-05:00"
+   "price": 3764.8,
+   "feed": "real-time gold (PAXG, matched to spot +19.34)",
+   "time": "2026-12-08T15:15:00-05:00"
   }
  },
  "stats": {
@@ -179,9 +179,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Saudi Arabia Toughens Its War Warnings 10 Times And Keeps Talking To Iran - houseofsaud.com",
-    "U.K. Finds Private School Violated Sanctions by Taking Tuition Fees for a Putin Ally\u2019s Kids - Kharon",
-    "EU votes Wednesday on sanctions against Iran over French fridge hacks - CyberScoop"
+    "\u2018There are still some loopholes being utilised by Russia\u2019 \u2013 Ukraine Sanctions Commissioner on JCB diggers reaching Russia despite sanctions - Channel 4",
+    "Saudi Arabia Toughens Its War Warnings 10 Times And Keeps Talking To Iran - https://houseofsaud.com/",
+    "EU tariffs fail to stop Russian fertilisers, new study shows - Euronews.com"
    ]
   },
   "today": [
