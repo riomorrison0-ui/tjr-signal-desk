@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T09:40:20.498244-05:00",
+ "updated": "2026-12-08T09:45:20.498071-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3785.92,
+   "price": 3778.52,
    "feed": "real-time gold (PAXG, matched to spot +19.97)",
-   "time": "2026-12-08T09:35:00-05:00"
+   "time": "2026-12-08T09:40:00-05:00"
   }
  },
  "stats": {
@@ -179,9 +179,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Austria's FMA Prohibits KuCoin EU Operations Over \u201cSanctions Compliance\u201d - Finance Magnates",
-    "Far right takes power in a German state for first time since World War II - NBC News",
-    "Dozens of individuals, entities added to US list of Iran-related sanctions - The Jerusalem Post"
+    "Oil and gas markets show signs of normalizing despite war - Semafor",
+    "Iran reaffirms nuclear red lines amid calls for diplomacy - Al Jazeera",
+    "Update from Amgad Al-Mahalawi: \"The ceasefire in Gaza has been very partial\" - Anabaptist World"
    ]
   },
   "today": [
@@ -232,6 +232,14 @@
     "time": "2026-12-08T13:30:00+00:00",
     "forecast": "-119.3B",
     "previous": "-105.0B"
+   },
+   {
+    "title": "Treasury Sec Bessent Speaks",
+    "country": "USD",
+    "impact": "Medium",
+    "time": "2026-12-08T14:30:00+00:00",
+    "forecast": "",
+    "previous": ""
    },
    {
     "title": "10-y Bond Auction",
