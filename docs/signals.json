@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T09:10:20.495239-05:00",
+ "updated": "2026-12-08T09:15:20.537467-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3772.95,
-   "feed": "real-time gold (PAXG, matched to spot +21.32)",
-   "time": "2026-12-08T09:05:00-05:00"
+   "price": 3774.97,
+   "feed": "real-time gold (PAXG, matched to spot +22.64)",
+   "time": "2026-12-08T09:10:00-05:00"
   }
  },
  "stats": {
@@ -175,9 +175,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "EU proposes KuCoin transaction ban amid Russia sanctions, report - Protos | Informed crypto news",
-    "Saudi-Led Coalition Says It Downed Houthi Ballistic Missile Fired at Riyadh - The Defense Post",
-    "AfD to lead Germany's first far-right state government since World War Two - Reuters"
+    "UK receives first gas tanker loaded since Iran war - Sky News",
+    "Anthony Joshua promises 'war' against Tyson Fury in biggest dight of his career - DAZN",
+    "Tigray\u2019s war drove families into caves and forests \u2013 how they lived off nature - The Conversation"
    ]
   },
   "today": [
