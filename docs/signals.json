@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T05:22:35.477467-05:00",
+ "updated": "2026-12-08T05:24:07.483787-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3782.23,
-   "feed": "real-time gold (PAXG, matched to spot +22.34)",
+   "price": 3784.05,
+   "feed": "real-time gold (PAXG, matched to spot +24.16)",
    "time": "2026-12-08T05:15:00-05:00"
   }
  },
@@ -176,8 +176,8 @@
    "count": 6,
    "examples": [
     "Germany\u2019s AfD bids for first far-right state government since World War Two - The Independent",
-    "Trump says Zelenskyy will get G20 invitation 'if he ends the war' - Euronews.com",
-    "GCC Leaders Meet In Riyadh For First Annual Summit Since Iran War - houseofsaud.com"
+    "Iran war fallout sends airline profits into sharp decline - Middle East Online",
+    "Trump says Zelenskyy will get G20 invitation 'if he ends the war' - Euronews.com"
    ]
   },
   "today": [
@@ -253,8 +253,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.95,
-  "gbpusd": 1.29867
+  "stop_cap_usd": 52.01,
+  "gbpusd": 1.30024
  },
  "backtest": {
   "portfolio": {
