@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T09:55:20.525322-05:00",
+ "updated": "2026-12-08T10:00:20.498840-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3785.61,
-   "feed": "real-time gold (PAXG, matched to spot +22.72)",
-   "time": "2026-12-08T09:50:00-05:00"
+   "price": 3786.76,
+   "feed": "real-time gold (PAXG, matched to spot +19.70)",
+   "time": "2026-12-08T09:55:00-05:00"
   }
  },
  "stats": {
@@ -179,9 +179,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Oil and gas markets show signs of normalizing despite war - Semafor",
-    "Iran reaffirms nuclear red lines amid calls for diplomacy - Al Jazeera",
-    "Update from Amgad Al-Mahalawi: \"The ceasefire in Gaza has been very partial\" - Anabaptist World"
+    "US sanctions \u2018major\u2019 Iranian oil export network - Arab News",
+    "Private school trust fined \u00a3140k for breaching Russian sanctions - The Telegraph",
+    "US Sanctions 11 Individuals, 22 Entities and Two Vessels Linked to Iran - WANA News Agency"
    ]
   },
   "today": [
