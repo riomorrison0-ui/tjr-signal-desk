@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T08:40:20.519121-05:00",
+ "updated": "2026-12-08T08:45:20.513872-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3766.76,
-   "feed": "real-time gold (PAXG, matched to spot +22.39)",
-   "time": "2026-12-08T08:35:00-05:00"
+   "price": 3763.89,
+   "feed": "real-time gold (PAXG, matched to spot +18.80)",
+   "time": "2026-12-08T08:40:00-05:00"
   }
  },
  "stats": {
@@ -175,9 +175,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Japan to Start Building Long-Range Missile Submarines by 2031: Report - The Defense Post",
     "Sanctions against Russia's shadow fleet are working - Phys.org",
-    "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions - CoinDesk",
-    "Neither Peace nor War: Why the Iran War Won\u2019t End Without a Treaty - Geopolitical Monitor"
+    "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions - CoinDesk"
    ]
   },
   "today": [
@@ -193,17 +193,17 @@
     "title": "ADP Weekly Employment Change",
     "country": "USD",
     "impact": "Low",
-    "time": "2026-12-08T13:15:00+00:00",
+    "time": "2026-12-08T13:14:00+00:00",
     "forecast": "",
-    "previous": ""
+    "previous": "21.0K"
    },
    {
     "title": "ADP Weekly Employment Change",
     "country": "USD",
     "impact": "Low",
-    "time": "2026-12-08T13:16:00+00:00",
+    "time": "2026-12-08T13:15:00+00:00",
     "forecast": "",
-    "previous": "21.0K"
+    "previous": "16.5K"
    },
    {
     "title": "Revised Nonfarm Productivity q/q",
