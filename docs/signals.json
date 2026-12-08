@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T03:45:20.471832-05:00",
+ "updated": "2026-12-08T03:50:20.452623-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3780.11,
-   "feed": "real-time gold (PAXG, matched to spot +18.09)",
-   "time": "2026-12-08T03:40:00-05:00"
+   "price": 3777.47,
+   "feed": "real-time gold (PAXG, matched to spot +19.13)",
+   "time": "2026-12-08T03:45:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "US removes Iran-linked tankers from sanctions list - The National",
-    "Anti-suit Injunctions In Russian Sanctions Disputes - Legal 500",
-    "Jail Terms Of 6 And 7 Years For Sanctions Offences - Legal 500"
+    "Trump tells Zelenskyy it\u2019s his war to end \u2014 and snubs him for the G20 - POLITICO.eu",
+    "Five Ukraine-Russia war updates as US threatens to withdraw support - The Independent",
+    "War affects economy for Iranian civilians - CNN"
    ]
   },
   "today": [
