@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T09:25:20.510741-05:00",
+ "updated": "2026-12-08T09:30:20.497522-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3779.45,
-   "feed": "real-time gold (PAXG, matched to spot +24.18)",
-   "time": "2026-12-08T09:20:00-05:00"
+   "price": 3785.12,
+   "feed": "real-time gold (PAXG, matched to spot +24.34)",
+   "time": "2026-12-08T09:25:00-05:00"
   }
  },
  "stats": {
@@ -175,9 +175,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "UK receives first gas tanker loaded since Iran war - Sky News",
-    "Anthony Joshua promises 'war' against Tyson Fury in biggest dight of his career - DAZN",
-    "Tigray\u2019s war drove families into caves and forests \u2013 how they lived off nature - The Conversation"
+    "Austria's FMA Prohibits KuCoin EU Operations Over \u201cSanctions Compliance\u201d - Finance Magnates",
+    "Far right takes power in a German state for first time since World War II - NBC News",
+    "Dozens of individuals, entities added to US list of Iran-related sanctions - The Jerusalem Post"
    ]
   },
   "today": [
@@ -6907,7 +6907,7 @@
    "notes": [],
    "strategy": "rsi2",
    "entry_type": "market",
-   "hold_until": "2026-12-18T07:30:00-05:00",
+   "hold_until": "2026-12-08T09:30:00-05:00",
    "why": "Sharp dip (RSI(2) 10) against the 30min trend: fade it back to the 5-bar average",
    "sent_at": "2026-12-08T07:30:20.514839-05:00",
    "initial_status": "open",
@@ -6922,7 +6922,10 @@
      "tp": 3784.14,
      "r_mult": 0.5,
      "lots": 0.01,
-     "status": "open"
+     "status": "tp",
+     "exit_price": 3784.14,
+     "exit_time": "2026-12-08T09:30:00-05:00",
+     "r": 0.487
     },
     {
      "n": 3,
