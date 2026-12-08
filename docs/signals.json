@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T02:25:20.413942-05:00",
+ "updated": "2026-12-08T02:30:20.418172-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3785.53,
-   "feed": "real-time gold (PAXG, matched to spot +17.67)",
-   "time": "2026-12-08T02:20:00-05:00"
+   "price": 3783.36,
+   "feed": "real-time gold (PAXG, matched to spot +19.54)",
+   "time": "2026-12-08T02:25:00-05:00"
   }
  },
  "stats": {
@@ -169,11 +169,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "EXCLUSIVE: Russia readies ground for central bank chief to stay on and handle Ukraine war fallout - Reuters",
-    "More than 100 states sign declaration to uphold rules of war amid rising global violations - CNBC Africa",
-    "UN Finding of Likely Israeli War Crimes in Lebanon May be Non\u2011Binding, But That Doesn\u2019t Mean It's Not Important - CounterPunch.org"
+    "Could New Israeli Leadership Reduce the Risk of Another War With Iran? - Modern Diplomacy",
+    "Man City charges: Enzo Maresca has no exit clause in event of sanctions - Paper Talk | Football News - Sky Sports",
+    "Sudan\u2019s Al-Burhan: War will end with the defeat of the rebellion - Arab News"
    ]
   },
   "today": [
