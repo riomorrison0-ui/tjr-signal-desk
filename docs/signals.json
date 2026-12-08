@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T22:10:20.306995-05:00",
+ "updated": "2026-12-07T22:15:20.312256-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3779.65,
-   "feed": "real-time gold (PAXG, matched to spot +20.47)",
-   "time": "2026-12-07T22:05:00-05:00"
+   "price": 3782.7,
+   "feed": "real-time gold (PAXG, matched to spot +21.79)",
+   "time": "2026-12-07T22:10:00-05:00"
   }
  },
  "stats": {
@@ -169,11 +169,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "How the Iran War Is Pushing \u2018Shadow Tankers\u2019 to Go Legit - WSJ",
     "Man City charges: Enzo Maresca has no exit clause in event of sanctions - Paper Talk | Football News - Sky Sports",
-    "UN adopts resolution to protect hospitals in war zones, with US and Russia abstaining - The National",
-    "US military halted major Iran operation as doubts grow over Trump's war strategy and what is victory - Ynetnews"
+    "UN adopts resolution to protect hospitals in war zones, with US and Russia abstaining - The National"
    ]
   },
   "today": [
