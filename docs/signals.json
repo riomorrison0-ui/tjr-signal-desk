@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T07:25:20.526516-05:00",
+ "updated": "2026-12-08T07:30:20.514839-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3773.76,
-   "feed": "real-time gold (PAXG, matched to spot +21.50)",
-   "time": "2026-12-08T07:20:00-05:00"
+   "price": 3772.7,
+   "feed": "real-time gold (PAXG, matched to spot +19.60)",
+   "time": "2026-12-08T07:25:00-05:00"
   }
  },
  "stats": {
@@ -175,9 +175,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "The War of Attrition in the Persian Gulf - Drezner\u2019s World",
-    "Coleford honours war hero Angus Buchanan with new bronze sculpture - The Forester",
-    "Will it solve supply problems? Tests of a cheaper Patriot missile coming soon - Defence24.com"
+    "Syria and Iran in war of words over billions in Assad debt - The National",
+    "For the first time since World War II, the government of one of Germany\u2019s federal states will be headed by a far-right politician - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "Qalibaf: Iran Has Emerged Victorious in US-Israeli War of Aggression - Tasnim"
    ]
   },
   "today": [
@@ -6884,6 +6884,66 @@
   "runtime_s": 5115
  },
  "signals": [
+  {
+   "id": "XAUUSD-rsi2-20261208-0725-BUY",
+   "instrument": "XAUUSD",
+   "side": "BUY",
+   "level_name": "rsi2",
+   "level": 3772.7,
+   "sweep_time": "2026-12-08T07:30:00-05:00",
+   "confirm_time": "2026-12-08T07:30:00-05:00",
+   "entry": 3772.7,
+   "stop": 3749.82,
+   "target": 3807.02,
+   "rr": 1.0,
+   "bias": "",
+   "killzone": "",
+   "valid_until": "2026-12-08T07:30:00-05:00",
+   "status": "open",
+   "fill_time": "2026-12-08T07:30:00-05:00",
+   "exit_time": null,
+   "exit_price": null,
+   "r": null,
+   "notes": [],
+   "strategy": "rsi2",
+   "entry_type": "market",
+   "hold_until": "2026-12-18T07:30:00-05:00",
+   "why": "Sharp dip (RSI(2) 10) against the 30min trend: fade it back to the 5-bar average",
+   "sent_at": "2026-12-08T07:30:20.514839-05:00",
+   "initial_status": "open",
+   "feed": "real-time gold (PAXG, matched to spot +19.60)",
+   "gbpusd": 1.30024,
+   "account_gbp": 2063.8,
+   "lots": 0.02,
+   "risk_pct": 2.0,
+   "legs": [
+    {
+     "n": 1,
+     "tp": 3784.14,
+     "r_mult": 0.5,
+     "lots": 0.01,
+     "status": "open"
+    },
+    {
+     "n": 3,
+     "tp": 3807.02,
+     "r_mult": 1.5,
+     "lots": 0.01,
+     "status": "open"
+    }
+   ],
+   "news": {
+    "risk": "high",
+    "next": {
+     "title": "Federal Funds Rate",
+     "country": "USD",
+     "impact": "High",
+     "time": "2026-12-09T19:00:00+00:00",
+     "forecast": "4.25%",
+     "previous": "4.00%"
+    }
+   }
+  },
   {
    "id": "XAUUSD-rsi2-20261208-0325-BUY",
    "instrument": "XAUUSD",
