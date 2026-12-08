@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T04:15:20.575970-05:00",
+ "updated": "2026-12-08T04:20:20.537404-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3776.82,
-   "feed": "real-time gold (PAXG, matched to spot +23.36)",
-   "time": "2026-12-08T04:10:00-05:00"
+   "price": 3780.39,
+   "feed": "real-time gold (PAXG, matched to spot +20.08)",
+   "time": "2026-12-08T04:15:00-05:00"
   }
  },
  "stats": {
@@ -169,11 +169,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
-    "Top US commander seeks to define 'victory' in Iran war nearly 10 months into conflict: Report - TRT World",
-    "UK Says Falling Debris Is The Greatest Risk In Saudi Missile Attacks - https://houseofsaud.com/",
-    "PRESS RELEASE: WUC Welcomes Dutch Motion Calling for EU Sanctions Against Chinese Officials Responsible for Atrocities in East Turkistan - World Uyghur Congress"
+    "Seoul\u2019s foreign minister nominee voices support for UN sanctions on North Korea - NK News",
+    "Germany's AfD bids for first far-right state government since World War Two - Reuters",
+    "Qatar calls attack on LNG carrier Umm Slal a \u2018dangerous escalation\u2019 - Seatrade Maritime News"
    ]
   },
   "today": [
