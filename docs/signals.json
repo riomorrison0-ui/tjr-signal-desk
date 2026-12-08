@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T11:40:20.271878-05:00",
+ "updated": "2026-12-08T11:45:20.342974-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3776.03,
-   "feed": "real-time gold (PAXG, matched to spot +16.32)",
-   "time": "2026-12-08T11:35:00-05:00"
+   "price": 3771.21,
+   "feed": "real-time gold (PAXG, matched to spot +15.28)",
+   "time": "2026-12-08T11:40:00-05:00"
   }
  },
  "stats": {
@@ -176,12 +176,10 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 7,
+   "level": "normal",
+   "count": 1,
    "examples": [
-    "US sanctions Greek shipping company, four Greeks over Iranian oil shipments - eKathimerini.com",
-    "EU tariffs fail to stop Russian fertilisers, new study shows - Euronews.com",
-    "Russia protests Japan\u2019s planned deployment of hypersonic missile systems on Hokkaido - Anadolu Ajans\u0131"
+    "Gold Futures Eye Breakdown Below $3,783.14 as US Exit Plan for Iran War Stays Unclear - PrimeXBT"
    ]
   },
   "today": [
