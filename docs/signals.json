@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T03:15:20.473959-05:00",
+ "updated": "2026-12-08T03:20:20.419344-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3782.45,
-   "feed": "real-time gold (PAXG, matched to spot +20.79)",
-   "time": "2026-12-08T03:10:00-05:00"
+   "price": 3781.93,
+   "feed": "real-time gold (PAXG, matched to spot +20.05)",
+   "time": "2026-12-08T03:15:00-05:00"
   }
  },
  "stats": {
@@ -169,11 +169,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 7,
    "examples": [
-    "Ukraine War, Day 1,748: Zelensky \u2014 Russia at \u201cIts Weakest on the Battlefield in Years\u201d - EA WorldView",
-    "Afghan Authorities Say Pakistani Airstrike Kills 3 Security Personnel - ASHARQ AL-AWSAT English",
-    "US Lifts Sanctions on Eight Tankers Amid Shadow Fleet Review - Egypt Oil & Gas"
+    "New Israeli leadership may temper Iran war, not its path - The Arab Weekly",
+    "Pope Leo XIV: We should never get used to war - EWTN Vatican",
+    "The Gambia v. Myanmar: The \u2018Genocide or War\u2019 Debate - EJIL: Talk!"
    ]
   },
   "today": [
