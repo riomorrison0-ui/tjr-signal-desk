@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T12:55:20.325976-05:00",
+ "updated": "2026-12-08T13:00:20.283053-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3770.72,
-   "feed": "real-time gold (PAXG, matched to spot +16.30)",
-   "time": "2026-12-08T12:50:00-05:00"
+   "price": 3769.3,
+   "feed": "real-time gold (PAXG, matched to spot +18.41)",
+   "time": "2026-12-08T12:55:00-05:00"
   }
  },
  "stats": {
@@ -177,11 +177,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "World Athletics president Sebastian Coe calls for tougher safeguarding sanctions after death of Ethiopian steeplechaser - Sport Resolutions",
-    "War-torn Sudan Grapples With Drug Addiction - Africa Defense Forum",
-    "The Eighteen-Year Global War - Keen On America"
+    "Key measures in European Commission's proposed 22nd Russia sanctions package - Reuters",
+    "Navy Successfully Tests Adaptable Deck Launcher - U.S. Department of War (.gov)",
+    "Nato digs in as Estonia warns war with Russia could come by 2028 - The Times"
    ]
   },
   "today": [
