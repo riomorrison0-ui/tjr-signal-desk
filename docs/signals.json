@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T06:55:20.497826-05:00",
+ "updated": "2026-12-08T07:00:20.513409-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3783.4,
-   "feed": "real-time gold (PAXG, matched to spot +21.58)",
-   "time": "2026-12-08T06:50:00-05:00"
+   "price": 3783.55,
+   "feed": "real-time gold (PAXG, matched to spot +22.00)",
+   "time": "2026-12-08T06:55:00-05:00"
   }
  },
  "stats": {
@@ -175,9 +175,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russia Plans to Add 50,000 North Korean Troops to Its War Effort, Zelenskyy Says - UNITED24 Media",
-    "UK to Send Ukraine New Storm Shadow Missile Package From January - The Defense Post",
-    "Media: the European Commission Has Proposed Imposing Sanctions on the KuCoin Crypto Exchange - Incrypted"
+    "Ukraine Has Received No US Patriot Interceptors Since September Amid Russian Strikes, Zelenskyy Says - UNITED24 Media",
+    "EU eyes KuCoin ban under new Russia sanctions as Austria halts operations - Crypto News",
+    "Germany\u2019s AfD party forms first far-right state government since World War Two - Yahoo News UK"
    ]
   },
   "today": [
