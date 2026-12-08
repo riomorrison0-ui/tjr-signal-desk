@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T19:55:20.275476-05:00",
+ "updated": "2026-12-07T20:00:20.304607-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3761.83,
-   "feed": "real-time gold (PAXG, matched to spot +20.53)",
-   "time": "2026-12-07T19:50:00-05:00"
+   "price": 3767.2,
+   "feed": "real-time gold (PAXG, matched to spot +26.41)",
+   "time": "2026-12-07T19:55:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "#AvengersDoomsday star Paul Rudd recalls \u201cwild\u201d experience of watching \u2018Infinity War\u2019 for the first time at the premiere: \u201cIt reminded me of when I went to go see \u2018Les Mis\u2019 for the first time.\u201d - Facebook",
     "Nepal ended its civil war\u2014but failed to tackle the inequalities that caused it - Phys.org",
-    "ICC member states leave door open to dialogue with US over sanctions - Anadolu Ajans\u0131",
-    "Netflix's New 4-Part Josh Brolin World War II Series Is Already a Global Streaming Hit - IMDb"
+    "ICC member states leave door open to dialogue with US over sanctions - Anadolu Ajans\u0131"
    ]
   },
   "today": [
