@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T19:40:20.271214-05:00",
+ "updated": "2026-12-07T19:45:20.279904-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3769.85,
-   "feed": "real-time gold (PAXG, matched to spot +20.30)",
-   "time": "2026-12-07T19:35:00-05:00"
+   "price": 3768.73,
+   "feed": "real-time gold (PAXG, matched to spot +21.08)",
+   "time": "2026-12-07T19:40:00-05:00"
   }
  },
  "stats": {
@@ -169,11 +169,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Zelenskyy announced \u20ac350 million from the Netherlands for ballistic missile defense and billion-dollar aid from Norway - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "Lithuania \u2013 Bank Of Lithuania Investigating Possible Sanctions Breaches At Online Bank - Legal 500",
-    "The western businesses making billions in Russia during Ukraine war - The Times"
+    "Nepal ended its civil war\u2014but failed to tackle the inequalities that caused it - Phys.org",
+    "ICC member states leave door open to dialogue with US over sanctions - Anadolu Ajans\u0131",
+    "Netflix's New 4-Part Josh Brolin World War II Series Is Already a Global Streaming Hit - IMDb"
    ]
   },
   "today": [
