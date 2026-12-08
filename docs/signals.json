@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T20:10:20.279159-05:00",
+ "updated": "2026-12-07T20:15:20.327877-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3770.34,
-   "feed": "real-time gold (PAXG, matched to spot +19.46)",
-   "time": "2026-12-07T20:05:00-05:00"
+   "price": 3779.97,
+   "feed": "real-time gold (PAXG, matched to spot +26.74)",
+   "time": "2026-12-07T20:10:00-05:00"
   }
  },
  "stats": {
@@ -169,11 +169,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "#AvengersDoomsday star Paul Rudd recalls \u201cwild\u201d experience of watching \u2018Infinity War\u2019 for the first time at the premiere: \u201cIt reminded me of when I went to go see \u2018Les Mis\u2019 for the first time.\u201d - Facebook",
-    "Nepal ended its civil war\u2014but failed to tackle the inequalities that caused it - Phys.org",
-    "ICC member states leave door open to dialogue with US over sanctions - Anadolu Ajans\u0131"
+    "One year after renewed Cambodia-Thailand fighting, questions remain over ceasefire - Asia News Network",
+    "Ukraine war briefing: Zelenskyy claims \u2018Russia now at its weakest on battlefield in years\u2019 - The Guardian",
+    "russia Has More Than 160 Iskander Missile Launchers, but Only 70 Are Used Against Ukraine. What Problems Are They Facing? - Defense Express"
    ]
   },
   "today": [
