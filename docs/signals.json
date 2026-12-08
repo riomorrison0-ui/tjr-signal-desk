@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T11:08:40.418196-05:00",
+ "updated": "2026-12-08T11:11:18.660434-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3773.57,
-   "feed": "real-time gold (PAXG, matched to spot +18.81)",
-   "time": "2026-12-08T11:00:00-05:00"
+   "price": 3774.51,
+   "feed": "real-time gold (PAXG, matched to spot +18.38)",
+   "time": "2026-12-08T11:05:00-05:00"
   }
  },
  "stats": {
@@ -179,8 +179,8 @@
    "level": "high",
    "count": 7,
    "examples": [
+    "Chess.com Fog of War Championship Returns December 17-18 - Chess.com",
     "Why is the US lifting sanctions on some of Iran\u2019s \u2018shadow\u2019 fleet? - Al Jazeera",
-    "PQAI #2: Cryptographic War Mode - ethereum.org",
     "Beware a Frozen Water War - Foreign Policy"
    ]
   },
@@ -265,8 +265,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 52.01,
-  "gbpusd": 1.30024
+  "stop_cap_usd": 52.02,
+  "gbpusd": 1.30054
  },
  "backtest": {
   "portfolio": {
