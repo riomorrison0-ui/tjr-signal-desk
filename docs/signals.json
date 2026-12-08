@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T08:55:20.524642-05:00",
+ "updated": "2026-12-08T09:00:20.545229-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3771.89,
-   "feed": "real-time gold (PAXG, matched to spot +20.02)",
-   "time": "2026-12-08T08:50:00-05:00"
+   "price": 3768.43,
+   "feed": "real-time gold (PAXG, matched to spot +18.79)",
+   "time": "2026-12-08T08:55:00-05:00"
   }
  },
  "stats": {
@@ -173,11 +173,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Japan to Start Building Long-Range Missile Submarines by 2031: Report - The Defense Post",
-    "Sanctions against Russia's shadow fleet are working - Phys.org",
-    "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions - CoinDesk"
+    "EU proposes KuCoin transaction ban amid Russia sanctions, report - Protos | Informed crypto news",
+    "Saudi-Led Coalition Says It Downed Houthi Ballistic Missile Fired at Riyadh - The Defense Post",
+    "AfD to lead Germany's first far-right state government since World War Two - Reuters"
    ]
   },
   "today": [
