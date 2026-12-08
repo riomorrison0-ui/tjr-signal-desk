@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T14:00:20.282089-05:00",
+ "updated": "2026-12-08T14:05:20.327351-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3767.24,
-   "feed": "real-time gold (PAXG, matched to spot +19.00)",
-   "time": "2026-12-08T13:55:00-05:00"
+   "price": 3768.53,
+   "feed": "real-time gold (PAXG, matched to spot +20.31)",
+   "time": "2026-12-08T14:00:00-05:00"
   }
  },
  "stats": {
@@ -176,13 +176,9 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
-   "examples": [
-    "Breach of Russian sanctions leads to \u00a3140k fine for London school - BBC",
-    "Between Putin and Trump: How the Ukraine War Rewrote Belarus\u2019s Balancing Act - International Relations Review",
-    "Zelensky proves popular among Europeans as more than half think they're at war with Russia, survey finds - The Kyiv Independent"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
