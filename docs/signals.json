@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T11:00:20.524994-05:00",
+ "updated": "2026-12-08T11:05:20.497252-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3776.47,
-   "feed": "real-time gold (PAXG, matched to spot +20.41)",
-   "time": "2026-12-08T10:55:00-05:00"
+   "price": 3775.93,
+   "feed": "real-time gold (PAXG, matched to spot +21.17)",
+   "time": "2026-12-08T11:00:00-05:00"
   }
  },
  "stats": {
@@ -177,11 +177,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
-    "Iran war exacerbating food crises in six countries, aid group warns - The National",
-    "WATCH: Bessent and Clayton announce new sanctions against 'illicit shipping facilitators' helping Iran - PBS",
-    "Rapid-response: building a sanctions risk model - Financier Worldwide"
+    "Why is the US lifting sanctions on some of Iran\u2019s \u2018shadow\u2019 fleet? - Al Jazeera",
+    "PQAI #2: Cryptographic War Mode - ethereum.org",
+    "Beware a Frozen Water War - Foreign Policy"
    ]
   },
   "today": [
