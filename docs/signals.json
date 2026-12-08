@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T05:00:20.490366-05:00",
+ "updated": "2026-12-08T05:05:20.427535-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3780.2,
-   "feed": "real-time gold (PAXG, matched to spot +23.84)",
-   "time": "2026-12-08T04:55:00-05:00"
+   "price": 3783.19,
+   "feed": "real-time gold (PAXG, matched to spot +23.19)",
+   "time": "2026-12-08T05:00:00-05:00"
   }
  },
  "stats": {
@@ -175,9 +175,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Egypt steps up diplomacy to contain Sudan war\u2019s regional reach - The Arab Weekly",
-    "Mongolia Brings Home 8 Citizens Lured Into Russia's War - Stop Russian Recruiters",
-    "EU Proposes Transaction Ban on KuCoin in New Russia Sanctions Package - Global Banking & Finance Review"
+    "\u2018A place of joy became a place of war\u2019: can the Abbasiyyin Stadium in Damascus be rebuilt? - The Guardian",
+    "Ukraine and Russia shift their covert war to Libya following the sinking of the Mercury in Benghazi - Atalayar",
+    "Pakistan Says More Than 36 Killed in Airstrike on Militant Complex in Afghanistan - thekabultribune.com"
    ]
   },
   "today": [
