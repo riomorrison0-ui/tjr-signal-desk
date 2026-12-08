@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T06:35:20.497537-05:00",
+ "updated": "2026-12-08T06:40:20.513892-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3782.02,
-   "feed": "real-time gold (PAXG, matched to spot +21.13)",
-   "time": "2026-12-08T06:30:00-05:00"
+   "price": 3779.64,
+   "feed": "real-time gold (PAXG, matched to spot +21.51)",
+   "time": "2026-12-08T06:35:00-05:00"
   }
  },
  "stats": {
@@ -175,9 +175,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "US Sanctions Are Accelerating Iran\u2019s 40-Year Push to End Oil Dependence - WANA News Agency",
-    "Germany Urges China to Tell Putin War \u201cWill Not Succeed\u201d During High-Level Talks in Beijing - UNITED24 Media",
-    "The War Room newsletter: Encode the laws of war into killer robots - The Economist"
+    "Russia Plans to Add 50,000 North Korean Troops to Its War Effort, Zelenskyy Says - UNITED24 Media",
+    "UK to Send Ukraine New Storm Shadow Missile Package From January - The Defense Post",
+    "Media: the European Commission Has Proposed Imposing Sanctions on the KuCoin Crypto Exchange - Incrypted"
    ]
   },
   "today": [
