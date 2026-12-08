@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T19:25:20.291196-05:00",
+ "updated": "2026-12-07T19:30:20.316935-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3776.88,
-   "feed": "real-time gold (PAXG, matched to spot +20.03)",
-   "time": "2026-12-07T19:20:00-05:00"
+   "price": 3778.97,
+   "feed": "real-time gold (PAXG, matched to spot +20.32)",
+   "time": "2026-12-07T19:25:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "The western businesses making billions in Russia during Ukraine war - The Times",
-    "14 Sailors Died By Suicide Since Start Of Iran War, Navy Says - Yahoo News Singapore",
-    "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping - Arab News"
+    "Zelenskyy announced \u20ac350 million from the Netherlands for ballistic missile defense and billion-dollar aid from Norway - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "Lithuania \u2013 Bank Of Lithuania Investigating Possible Sanctions Breaches At Online Bank - Legal 500",
+    "The western businesses making billions in Russia during Ukraine war - The Times"
    ]
   },
   "today": [
