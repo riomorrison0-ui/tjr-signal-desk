@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T13:25:20.274519-05:00",
+ "updated": "2026-12-08T13:30:20.345580-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3773.47,
-   "feed": "real-time gold (PAXG, matched to spot +19.50)",
-   "time": "2026-12-08T13:20:00-05:00"
+   "price": 3771.53,
+   "feed": "real-time gold (PAXG, matched to spot +18.17)",
+   "time": "2026-12-08T13:25:00-05:00"
   }
  },
  "stats": {
@@ -179,9 +179,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Chinese space weapon is an air and missile defence platform, says top US Pacific commander - FlightGlobal",
-    "Key measures in European Commission's proposed 22nd Russia sanctions package - Reuters",
-    "Navy Successfully Tests Adaptable Deck Launcher - U.S. Department of War (.gov)"
+    "Shafaq News..US Treasury sanctions global network shipping Iranian oil - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
+    "Between Putin and Trump: How the Ukraine War Rewrote Belarus\u2019s Balancing Act - International Relations Review",
+    "Germany\u2019s AfD to lead first far-right state government since World War II - Al Jazeera"
    ]
   },
   "today": [
