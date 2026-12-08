@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T10:30:20.542366-05:00",
+ "updated": "2026-12-08T10:35:20.502411-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3774.15,
-   "feed": "real-time gold (PAXG, matched to spot +17.46)",
-   "time": "2026-12-08T10:25:00-05:00"
+   "price": 3773.36,
+   "feed": "real-time gold (PAXG, matched to spot +18.14)",
+   "time": "2026-12-08T10:30:00-05:00"
   }
  },
  "stats": {
@@ -176,13 +176,9 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
-   "examples": [
-    "Treasury sanctions Ukrainian-turned-Russian national and companies that helped transport Iranian oil - Los Angeles Times",
-    "UN Security Council demands end to attacks on hospitals in war - Al Jazeera",
-    "US Sanctions Shipping Network Moving Iranian Oil - Kurdistan24"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
