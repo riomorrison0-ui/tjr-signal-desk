@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T05:35:20.525178-05:00",
+ "updated": "2026-12-08T05:40:20.493292-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3783.39,
-   "feed": "real-time gold (PAXG, matched to spot +23.01)",
-   "time": "2026-12-08T05:30:00-05:00"
+   "price": 3778.52,
+   "feed": "real-time gold (PAXG, matched to spot +20.14)",
+   "time": "2026-12-08T05:35:00-05:00"
   }
  },
  "stats": {
@@ -175,9 +175,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Germany\u2019s AfD bids for first far-right state government since World War Two - The Independent",
-    "Iran war fallout sends airline profits into sharp decline - Middle East Online",
-    "Trump says Zelenskyy will get G20 invitation 'if he ends the war' - Euronews.com"
+    "Netanyahu, Katz seeking Iran war to remain in office: Report - Anadolu Ajans\u0131",
+    "Erosion of respect for war law is biggest obstacle to protecting civilians, says ICRC president - Arab News",
+    "Crude oil falls on renewed de-escalation hopes, but persistent Hormuz tensions keep the downside limited - investingLive"
    ]
   },
   "today": [
