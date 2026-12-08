@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T02:10:20.410748-05:00",
+ "updated": "2026-12-08T02:15:20.421497-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3785.21,
-   "feed": "real-time gold (PAXG, matched to spot +19.09)",
-   "time": "2026-12-08T02:05:00-05:00"
+   "price": 3785.78,
+   "feed": "real-time gold (PAXG, matched to spot +19.18)",
+   "time": "2026-12-08T02:10:00-05:00"
   }
  },
  "stats": {
@@ -169,11 +169,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "UN Finding of Likely Israeli War Crimes in Lebanon May be Non\u2011Binding, But That Doesn\u2019t Mean It's Not Important - CounterPunch.org",
-    "Would Russia overrun the Baltic states in days? Two war games give opposite answers - IntelliNews",
-    "Column: Beneath the painted skin of Japan's Yasukuni war shrine - Xinhua"
+    "EXCLUSIVE: Russia readies ground for central bank chief to stay on and handle Ukraine war fallout - Reuters",
+    "More than 100 states sign declaration to uphold rules of war amid rising global violations - CNBC Africa",
+    "UN Finding of Likely Israeli War Crimes in Lebanon May be Non\u2011Binding, But That Doesn\u2019t Mean It's Not Important - CounterPunch.org"
    ]
   },
   "today": [
