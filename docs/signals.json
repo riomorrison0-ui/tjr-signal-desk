@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T16:00:20.300734-05:00",
+ "updated": "2026-12-08T16:05:20.286192-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3760.97,
-   "feed": "real-time gold (PAXG, matched to spot +17.40)",
-   "time": "2026-12-08T15:55:00-05:00"
+   "price": 3759.61,
+   "feed": "real-time gold (PAXG, matched to spot +18.43)",
+   "time": "2026-12-08T16:00:00-05:00"
   }
  },
  "stats": {
@@ -179,9 +179,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "US sanctions four Greek brokers \u2018linked to Iranian oil network\u2019 - TradeWinds News",
     "\u2018There are still some loopholes being utilised by Russia\u2019 \u2013 Ukraine Sanctions Commissioner on JCB diggers reaching Russia despite sanctions - Channel 4",
-    "Warhammer 40,000: Dawn of War IV marks an excellent return to form for the series - The AU Review",
-    "Paul claims Trump administration is \u2018acting in an unconstitutional fashion\u2019 on Iran war - The Hill"
+    "Warhammer 40,000: Dawn of War IV marks an excellent return to form for the series - The AU Review"
    ]
   },
   "today": [
