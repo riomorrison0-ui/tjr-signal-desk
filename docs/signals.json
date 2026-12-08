@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T01:55:20.491710-05:00",
+ "updated": "2026-12-08T02:00:20.436607-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3786.63,
-   "feed": "real-time gold (PAXG, matched to spot +18.61)",
-   "time": "2026-12-08T01:50:00-05:00"
+   "price": 3787.15,
+   "feed": "real-time gold (PAXG, matched to spot +20.23)",
+   "time": "2026-12-08T01:55:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began - CNBC",
-    "As War Looms, Is Iran up for Round Two? - Small Wars Journal",
-    "Winning the Battle but Losing the War: Why America Needs a New Theory of Victory - Small Wars Journal"
+    "UN Finding of Likely Israeli War Crimes in Lebanon May be Non\u2011Binding, But That Doesn\u2019t Mean It's Not Important - CounterPunch.org",
+    "Would Russia overrun the Baltic states in days? Two war games give opposite answers - IntelliNews",
+    "Column: Beneath the painted skin of Japan's Yasukuni war shrine - Xinhua"
    ]
   },
   "today": [
