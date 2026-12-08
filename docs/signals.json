@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T00:05:20.368241-05:00",
+ "updated": "2026-12-08T00:10:20.379580-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3779.57,
-   "feed": "real-time gold (PAXG, matched to spot +19.44)",
-   "time": "2026-12-08T00:00:00-05:00"
+   "price": 3774.53,
+   "feed": "real-time gold (PAXG, matched to spot +19.50)",
+   "time": "2026-12-08T00:05:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll - CNBC",
-    "Man City charges: Enzo Maresca has no exit clause in event of sanctions - Paper Talk | Football News - Sky Sports",
-    "Resident injured in violent Hollywood Hills home invasion, one of three L.A. break-ins in 24 hours - Los Angeles Times"
+    "Dora 2027: Nicholas Shaw - \"War\" - Eurovisionworld",
+    "How can Britain prepare for war when millions can't afford to eat? - The National Scot",
+    "Amid the Iran war and a changing region, Iraq is renegotiating its political order - Asociaci\u00f3n Almendr\u00f3n"
    ]
   },
   "today": [
