@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T17:10:20.245307-05:00",
+ "updated": "2026-12-08T17:15:20.265314-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3759.08,
-   "feed": "real-time gold (PAXG, matched to spot +18.88)",
-   "time": "2026-12-08T17:05:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +18.84)",
+   "time": "2026-12-08T17:10:00-05:00"
   }
  },
  "stats": {
@@ -179,9 +179,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "A Mental Health Crisis Beyond the Iran War Zone - MindSite News",
-    "Fourteen sailors took their lives during Iran war, raising questions about war management - The Guardian",
-    "Paris were smarter: why don't PSG face the same sanctions as Manchester City? - Goal.com"
+    "Humanitarian Access and the Human Cost of Sanctions with Austin Headrick and Obaidullah Baheer - Charity & Security Network",
+    "Deputy Secretary of War Stephen A. Feinberg Releases Economic Analysis Report on President - U.S. Department of War (.gov)",
+    "A Mental Health Crisis Beyond the Iran War Zone - MindSite News"
    ]
   },
   "today": [
