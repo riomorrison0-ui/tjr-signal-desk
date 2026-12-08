@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T18:40:20.218701-05:00",
+ "updated": "2026-12-08T18:45:20.196167-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3753.35,
-   "feed": "real-time gold (PAXG, matched to spot +19.33)",
-   "time": "2026-12-08T18:35:00-05:00"
+   "price": 3758.51,
+   "feed": "real-time gold (PAXG, matched to spot +23.05)",
+   "time": "2026-12-08T18:40:00-05:00"
   }
  },
  "stats": {
@@ -179,9 +179,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Missile hits central Riyadh after Houthis threaten to attack tower, Reuters witness says - Reuters",
     "Dems Could Block Money for Iran War. GOP Might Use This Trick to Fund It Anyway. - The Intercept",
-    "Democrats say they\u2019re close to deal with White House to stop funding Iran war - The Washington Post",
-    "Learning From \u201cThe Soul\u2019s Aggressions\u201d: A New Science of Nuclear War Avoidance - Modern Diplomacy"
+    "Democrats say they\u2019re close to deal with White House to stop funding Iran war - The Washington Post"
    ]
   },
   "today": [
