@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T05:15:20.492316-05:00",
+ "updated": "2026-12-08T05:20:20.478504-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3782.35,
-   "feed": "real-time gold (PAXG, matched to spot +22.80)",
-   "time": "2026-12-08T05:10:00-05:00"
+   "price": 3781.69,
+   "feed": "real-time gold (PAXG, matched to spot +21.80)",
+   "time": "2026-12-08T05:15:00-05:00"
   }
  },
  "stats": {
@@ -175,9 +175,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "\u2018A place of joy became a place of war\u2019: can the Abbasiyyin Stadium in Damascus be rebuilt? - The Guardian",
-    "Ukraine and Russia shift their covert war to Libya following the sinking of the Mercury in Benghazi - Atalayar",
-    "Pakistan Says More Than 36 Killed in Airstrike on Militant Complex in Afghanistan - thekabultribune.com"
+    "Germany\u2019s AfD bids for first far-right state government since World War Two - The Independent",
+    "Trump says Zelenskyy will get G20 invitation 'if he ends the war' - Euronews.com",
+    "GCC Leaders Meet In Riyadh For First Annual Summit Since Iran War - houseofsaud.com"
    ]
   },
   "today": [
