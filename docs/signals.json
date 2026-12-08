@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T15:00:20.251963-05:00",
+ "updated": "2026-12-08T15:05:20.274226-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3762.6,
-   "feed": "real-time gold (PAXG, matched to spot +19.41)",
-   "time": "2026-12-08T14:55:00-05:00"
+   "price": 3760.22,
+   "feed": "real-time gold (PAXG, matched to spot +16.79)",
+   "time": "2026-12-08T15:00:00-05:00"
   }
  },
  "stats": {
@@ -177,11 +177,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "EU votes Wednesday on sanctions against Iran over French fridge hacks - CyberScoop",
-    "Army Showcases Self-Navigating Black Hawk Helicopter - U.S. Department of War (.gov)",
-    "New Leamington Stop the War group gets its message out in town - WarwickshireWorld"
+    "Saudi Arabia Toughens Its War Warnings 10 Times And Keeps Talking To Iran - houseofsaud.com",
+    "U.K. Finds Private School Violated Sanctions by Taking Tuition Fees for a Putin Ally\u2019s Kids - Kharon",
+    "EU votes Wednesday on sanctions against Iran over French fridge hacks - CyberScoop"
    ]
   },
   "today": [
