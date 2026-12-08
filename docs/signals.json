@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T02:55:20.453902-05:00",
+ "updated": "2026-12-08T03:00:20.486456-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3777.1,
-   "feed": "real-time gold (PAXG, matched to spot +19.35)",
-   "time": "2026-12-08T02:50:00-05:00"
+   "price": 3781.81,
+   "feed": "real-time gold (PAXG, matched to spot +20.63)",
+   "time": "2026-12-08T02:55:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "US Lifts Sanctions on Eight Tankers Amid Shadow Fleet Review - Egypt Oil & Gas",
-    "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth - Reuters",
-    "Brent: Escalation risks undermine 2027 glut outlook - Rabobank - FXStreet"
+    "Ukraine War, Day 1,748: Zelensky \u2014 Russia at \u201cIts Weakest on the Battlefield in Years\u201d - EA WorldView",
+    "Afghan Authorities Say Pakistani Airstrike Kills 3 Security Personnel - ASHARQ AL-AWSAT English",
+    "US Lifts Sanctions on Eight Tankers Amid Shadow Fleet Review - Egypt Oil & Gas"
    ]
   },
   "today": [
