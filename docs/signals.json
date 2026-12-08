@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T12:25:20.242277-05:00",
+ "updated": "2026-12-08T12:30:20.289071-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3776.8,
-   "feed": "real-time gold (PAXG, matched to spot +16.96)",
-   "time": "2026-12-08T12:20:00-05:00"
+   "price": 3775.49,
+   "feed": "real-time gold (PAXG, matched to spot +16.18)",
+   "time": "2026-12-08T12:25:00-05:00"
   }
  },
  "stats": {
@@ -176,12 +176,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "Poland Urges China to Use Its Influence on Russia to Push for Ukraine Ceasefire - UNITED24 Media",
-    "Disc Dispatch: OH! WHAT A LOVELY WAR from Eureka! - Moviejawn",
-    "Private school trust fined for breaching sanctions on Russia - independentschoolmanagement.co.uk"
+    "Europe and Gulf share a front line in Iran\u2019s information war - \u30a2\u30e9\u30d6\u30cb\u30e5\u30fc\u30b9",
+    "Who profits from a war? The London shipbroker set to make \u00a3152.5m - The Times",
+    "Poland Urges China to Use Its Influence on Russia to Push for Ukraine Ceasefire - UNITED24 Media"
    ]
   },
   "today": [
