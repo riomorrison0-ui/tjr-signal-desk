@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T02:40:20.473852-05:00",
+ "updated": "2026-12-08T02:45:20.423311-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3778.8,
-   "feed": "real-time gold (PAXG, matched to spot +19.92)",
-   "time": "2026-12-08T02:35:00-05:00"
+   "price": 3776.98,
+   "feed": "real-time gold (PAXG, matched to spot +21.10)",
+   "time": "2026-12-08T02:40:00-05:00"
   }
  },
  "stats": {
@@ -169,11 +169,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Could New Israeli Leadership Reduce the Risk of Another War With Iran? - Modern Diplomacy",
-    "Man City charges: Enzo Maresca has no exit clause in event of sanctions - Paper Talk | Football News - Sky Sports",
-    "Sudan\u2019s Al-Burhan: War will end with the defeat of the rebellion - Arab News"
+    "US Lifts Sanctions on Eight Tankers Amid Shadow Fleet Review - Egypt Oil & Gas",
+    "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth - Reuters",
+    "Brent: Escalation risks undermine 2027 glut outlook - Rabobank - FXStreet"
    ]
   },
   "today": [
