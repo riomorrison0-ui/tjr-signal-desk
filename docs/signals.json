@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T18:10:20.223997-05:00",
+ "updated": "2026-12-08T18:15:20.277808-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3752.4,
-   "feed": "real-time gold (PAXG, matched to spot +17.37)",
-   "time": "2026-12-08T18:05:00-05:00"
+   "price": 3752.45,
+   "feed": "real-time gold (PAXG, matched to spot +17.97)",
+   "time": "2026-12-08T18:10:00-05:00"
   }
  },
  "stats": {
@@ -179,9 +179,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Editorial \u2022 Eisenkot must scrap the E-1 settlement plan before sanctions hit Israeli banks - Haaretz",
-    "UK should develop second nuclear missile programme, experts say - The Independent",
-    "Paul McCartney-inspired Sound & Vision auction raises over \u00a375,000 - War Child"
+    "Dems Could Block Money for Iran War. GOP Might Use This Trick to Fund It Anyway. - The Intercept",
+    "Democrats say they\u2019re close to deal with White House to stop funding Iran war - The Washington Post",
+    "Learning From \u201cThe Soul\u2019s Aggressions\u201d: A New Science of Nuclear War Avoidance - Modern Diplomacy"
    ]
   },
   "today": [
