@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T23:15:20.285767-05:00",
+ "updated": "2026-12-07T23:20:20.310314-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3777.28,
-   "feed": "real-time gold (PAXG, matched to spot +20.19)",
-   "time": "2026-12-07T23:10:00-05:00"
+   "price": 3776.53,
+   "feed": "real-time gold (PAXG, matched to spot +19.53)",
+   "time": "2026-12-07T23:15:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Navy discloses 14 suicides across carrier strike groups since Iran War began - Stars and Stripes",
     "War and Khamenei's death test Iran's nuclear taboo - Iran International",
-    "Trump says Zelenskyy will be 'first one' invited to G20 if he ends war - Anadolu Ajans\u0131",
-    "At Doha Forum, Iran talks tough on war, nukes and protests - Amwaj.media"
+    "Trump says Zelenskyy will be 'first one' invited to G20 if he ends war - Anadolu Ajans\u0131"
    ]
   },
   "today": [
