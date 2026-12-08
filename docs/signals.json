@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T23:50:20.459713-05:00",
+ "updated": "2026-12-07T23:55:20.437063-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3767.05,
-   "feed": "real-time gold (PAXG, matched to spot +17.05)",
-   "time": "2026-12-07T23:45:00-05:00"
+   "price": 3771.84,
+   "feed": "real-time gold (PAXG, matched to spot +20.39)",
+   "time": "2026-12-07T23:50:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll - CNBC",
     "Man City charges: Enzo Maresca has no exit clause in event of sanctions - Paper Talk | Football News - Sky Sports",
-    "Resident injured in violent Hollywood Hills home invasion, one of three L.A. break-ins in 24 hours - Los Angeles Times",
-    "Navy discloses 14 suicides across carrier strike groups since Iran War began - Stars and Stripes"
+    "Resident injured in violent Hollywood Hills home invasion, one of three L.A. break-ins in 24 hours - Los Angeles Times"
    ]
   },
   "today": [
