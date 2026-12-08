@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T06:20:20.521353-05:00",
+ "updated": "2026-12-08T06:25:20.489202-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3785.74,
-   "feed": "real-time gold (PAXG, matched to spot +22.52)",
-   "time": "2026-12-08T06:15:00-05:00"
+   "price": 3785.35,
+   "feed": "real-time gold (PAXG, matched to spot +22.46)",
+   "time": "2026-12-08T06:20:00-05:00"
   }
  },
  "stats": {
@@ -173,11 +173,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "From Ukraine to the Boer War - DMU conference explores the power of photography in conflict - De Montfort University",
-    "UN Security Council Divided Over Iran Sanctions - WANA News Agency",
-    "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth - Reuters"
+    "US Sanctions Are Accelerating Iran\u2019s 40-Year Push to End Oil Dependence - WANA News Agency",
+    "Germany Urges China to Tell Putin War \u201cWill Not Succeed\u201d During High-Level Talks in Beijing - UNITED24 Media",
+    "The War Room newsletter: Encode the laws of war into killer robots - The Economist"
    ]
   },
   "today": [
