@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T01:40:20.368656-05:00",
+ "updated": "2026-12-08T01:45:20.525251-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3784.72,
-   "feed": "real-time gold (PAXG, matched to spot +18.60)",
-   "time": "2026-12-08T01:35:00-05:00"
+   "price": 3783.05,
+   "feed": "real-time gold (PAXG, matched to spot +18.93)",
+   "time": "2026-12-08T01:40:00-05:00"
   }
  },
  "stats": {
@@ -171,7 +171,7 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine Faces Critical Months Ahead: 2 Big Questions on War Strategy and Western Support - Kyiv Post",
+    "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began - CNBC",
     "As War Looms, Is Iran up for Round Two? - Small Wars Journal",
     "Winning the Battle but Losing the War: Why America Needs a New Theory of Victory - Small Wars Journal"
    ]
