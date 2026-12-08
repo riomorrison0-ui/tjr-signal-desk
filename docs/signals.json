@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T12:40:20.319682-05:00",
+ "updated": "2026-12-08T12:45:20.291610-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3774.55,
-   "feed": "real-time gold (PAXG, matched to spot +16.97)",
-   "time": "2026-12-08T12:35:00-05:00"
+   "price": 3770.89,
+   "feed": "real-time gold (PAXG, matched to spot +18.80)",
+   "time": "2026-12-08T12:40:00-05:00"
   }
  },
  "stats": {
@@ -176,12 +176,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Europe and Gulf share a front line in Iran\u2019s information war - \u30a2\u30e9\u30d6\u30cb\u30e5\u30fc\u30b9",
-    "Who profits from a war? The London shipbroker set to make \u00a3152.5m - The Times",
-    "Poland Urges China to Use Its Influence on Russia to Push for Ukraine Ceasefire - UNITED24 Media"
+    "World Athletics president Sebastian Coe calls for tougher safeguarding sanctions after death of Ethiopian steeplechaser - Sport Resolutions",
+    "War-torn Sudan Grapples With Drug Addiction - Africa Defense Forum",
+    "The Eighteen-Year Global War - Keen On America"
    ]
   },
   "today": [
