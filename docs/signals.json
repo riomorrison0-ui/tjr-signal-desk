@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T17:40:20.237581-05:00",
+ "updated": "2026-12-08T17:45:20.240353-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3759.08,
-   "feed": "real-time gold (PAXG, matched to spot +17.71)",
-   "time": "2026-12-08T17:35:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +16.78)",
+   "time": "2026-12-08T17:40:00-05:00"
   }
  },
  "stats": {
@@ -179,9 +179,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Flood Doesn\u2019t Stop \u2018Gears of War: E-Day\u2019 Composer - Mixonline",
-    "More European Nations Acquiring Polish Piorun Missile System - Aviation Week",
-    "Humanitarian Access and the Human Cost of Sanctions with Austin Headrick and Obaidullah Baheer - Charity & Security Network"
+    "Paul McCartney-inspired Sound & Vision auction raises over \u00a375,000 - War Child",
+    "US Treasury Removes Old Tankers in Sanctions Modernization Effort - The Maritime Executive",
+    "Flood Doesn\u2019t Stop \u2018Gears of War: E-Day\u2019 Composer - Mixonline"
    ]
   },
   "today": [
