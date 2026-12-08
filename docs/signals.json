@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T23:36:28.888649-05:00",
+ "updated": "2026-12-07T23:38:03.082386-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3778.36,
-   "feed": "real-time gold (PAXG, matched to spot +19.47)",
+   "price": 3778.55,
+   "feed": "real-time gold (PAXG, matched to spot +19.66)",
    "time": "2026-12-07T23:30:00-05:00"
   }
  },
@@ -172,8 +172,8 @@
    "count": 6,
    "examples": [
     "Man City charges: Enzo Maresca has no exit clause in event of sanctions - Paper Talk | Football News - Sky Sports",
-    "Navy discloses 14 suicides across carrier strike groups since Iran War began - Stars and Stripes",
-    "War and Khamenei's death test Iran's nuclear taboo - Iran International"
+    "Resident injured in violent Hollywood Hills home invasion, one of three L.A. break-ins in 24 hours - Los Angeles Times",
+    "Navy discloses 14 suicides across carrier strike groups since Iran War began - Stars and Stripes"
    ]
   },
   "today": [
@@ -249,8 +249,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.98,
-  "gbpusd": 1.29953
+  "stop_cap_usd": 51.95,
+  "gbpusd": 1.29867
  },
  "backtest": {
   "portfolio": {
