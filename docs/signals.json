@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T16:50:20.294310-05:00",
+ "updated": "2026-12-08T16:54:54.082091-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3758.3,
-   "feed": "real-time gold (PAXG, matched to spot +19.92)",
-   "time": "2026-12-08T16:45:00-05:00"
+   "price": 3759.18,
+   "feed": "real-time gold (PAXG, matched to spot +19.14)",
+   "time": "2026-12-08T16:50:00-05:00"
   }
  },
  "stats": {
@@ -176,13 +176,9 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
-   "examples": [
-    "Paris were smarter: why don't PSG face the same sanctions as Manchester City? - Goal.com",
-    "For the first time since World War II, a far-right party will lead a German state - NPR",
-    "I Went to the High Arctic as Russia\u2019s War With Ukraine Hits the Region - WSJ"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
