@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T22:45:20.299112-05:00",
+ "updated": "2026-12-07T22:50:20.295944-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3784.66,
-   "feed": "real-time gold (PAXG, matched to spot +22.19)",
-   "time": "2026-12-07T22:40:00-05:00"
+   "price": 3787.93,
+   "feed": "real-time gold (PAXG, matched to spot +19.92)",
+   "time": "2026-12-07T22:45:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "elevated",
    "count": 4,
    "examples": [
+    "War and Khamenei's death test Iran's nuclear taboo - Iran International",
     "Trump says Zelenskyy will be 'first one' invited to G20 if he ends war - Anadolu Ajans\u0131",
-    "At Doha Forum, Iran talks tough on war, nukes and protests - Amwaj.media",
-    "How the Iran War Is Pushing \u2018Shadow Tankers\u2019 to Go Legit - WSJ"
+    "At Doha Forum, Iran talks tough on war, nukes and protests - Amwaj.media"
    ]
   },
   "today": [
