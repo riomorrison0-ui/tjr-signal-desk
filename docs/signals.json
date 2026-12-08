@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T07:10:20.491646-05:00",
+ "updated": "2026-12-08T07:15:20.478994-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3779.36,
-   "feed": "real-time gold (PAXG, matched to spot +20.47)",
-   "time": "2026-12-08T07:05:00-05:00"
+   "price": 3775.64,
+   "feed": "real-time gold (PAXG, matched to spot +20.42)",
+   "time": "2026-12-08T07:10:00-05:00"
   }
  },
  "stats": {
@@ -175,9 +175,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine Has Received No US Patriot Interceptors Since September Amid Russian Strikes, Zelenskyy Says - UNITED24 Media",
-    "EU eyes KuCoin ban under new Russia sanctions as Austria halts operations - Crypto News",
-    "Germany\u2019s AfD party forms first far-right state government since World War Two - Yahoo News UK"
+    "The War of Attrition in the Persian Gulf - Drezner\u2019s World",
+    "Coleford honours war hero Angus Buchanan with new bronze sculpture - The Forester",
+    "Will it solve supply problems? Tests of a cheaper Patriot missile coming soon - Defence24.com"
    ]
   },
   "today": [
