@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T08:25:20.490123-05:00",
+ "updated": "2026-12-08T08:30:20.498967-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3765.44,
-   "feed": "real-time gold (PAXG, matched to spot +21.31)",
-   "time": "2026-12-08T08:20:00-05:00"
+   "price": 3759.8,
+   "feed": "real-time gold (PAXG, matched to spot +21.16)",
+   "time": "2026-12-08T08:25:00-05:00"
   }
  },
  "stats": {
@@ -173,11 +173,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "More than 100 states sign declaration to uphold rules of war amid rising global violations - CNBC Africa",
-    "AfD forms Germany's first far-right state govt since World War II - AFP.com",
-    "Invasion of the Automatons in Helldivers 2\u2019s Wings of Annihilation Major Update, out now - PlayStation.Blog"
+    "Sanctions against Russia's shadow fleet are working - Phys.org",
+    "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions - CoinDesk",
+    "Neither Peace nor War: Why the Iran War Won\u2019t End Without a Treaty - Geopolitical Monitor"
    ]
   },
   "today": [
