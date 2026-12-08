@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-08T04:30:20.473587-05:00",
+ "updated": "2026-12-08T04:35:20.422046-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3782.08,
-   "feed": "real-time gold (PAXG, matched to spot +20.57)",
-   "time": "2026-12-08T04:25:00-05:00"
+   "price": 3781.94,
+   "feed": "real-time gold (PAXG, matched to spot +20.84)",
+   "time": "2026-12-08T04:30:00-05:00"
   }
  },
  "stats": {
-  "trades": 30,
-  "wins": 18,
-  "win_rate": 60.0,
-  "total_r": 1.41,
-  "avg_r": 0.047,
-  "balance": 2063.06,
+  "trades": 31,
+  "wins": 19,
+  "win_rate": 61.3,
+  "total_r": 1.44,
+  "avg_r": 0.046,
+  "balance": 2063.8,
   "start_balance": 2000.0,
   "curve": [
    {
@@ -136,6 +136,10 @@
    {
     "t": "2026-12-07T13:35:00-05:00",
     "balance": 2063.06
+   },
+   {
+    "t": "2026-12-08T04:35:00-05:00",
+    "balance": 2063.8
    }
   ]
  },
@@ -169,11 +173,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
-    "Seoul\u2019s foreign minister nominee voices support for UN sanctions on North Korea - NK News",
-    "Germany's AfD bids for first far-right state government since World War Two - Reuters",
-    "Qatar calls attack on LNG carrier Umm Slal a \u2018dangerous escalation\u2019 - Seatrade Maritime News"
+    "EU Proposes Transaction Ban on KuCoin in New Russia Sanctions Package - Global Banking & Finance Review",
+    "Commission proposes transaction ban on KuCoin in 22nd package of Russia sanctions, document shows - Reuters",
+    "Seoul\u2019s foreign minister nominee voices support for UN sanctions on North Korea - NK News"
    ]
   },
   "today": [
@@ -6895,12 +6899,14 @@
    "bias": "",
    "killzone": "",
    "valid_until": "2026-12-08T03:30:00-05:00",
-   "status": "open",
+   "status": "win",
    "fill_time": "2026-12-08T03:30:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
+   "exit_time": "2026-12-08T04:35:00-05:00",
+   "exit_price": 3781.94,
+   "r": 0.033,
+   "notes": [
+    "legs: TP2 early"
+   ],
    "strategy": "rsi2",
    "entry_type": "market",
    "hold_until": "2026-12-08T04:30:00-05:00",
@@ -6918,7 +6924,10 @@
      "tp": 3809.79,
      "r_mult": 1.0,
      "lots": 0.01,
-     "status": "open"
+     "status": "early",
+     "exit_price": 3781.94,
+     "exit_time": "2026-12-08T04:35:00-05:00",
+     "r": 0.033
     }
    ],
    "news": {
@@ -6931,7 +6940,8 @@
      "forecast": "4.25%",
      "previous": "4.00%"
     }
-   }
+   },
+   "pnl_gbp": 0.74
   },
   {
    "id": "XAUUSD-rsi2-20261207-1225-BUY",
