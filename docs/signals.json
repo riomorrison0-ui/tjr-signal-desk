@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T07:40:20.471131-05:00",
+ "updated": "2026-12-08T07:45:20.491188-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3769.84,
-   "feed": "real-time gold (PAXG, matched to spot +20.54)",
-   "time": "2026-12-08T07:35:00-05:00"
+   "price": 3770.18,
+   "feed": "real-time gold (PAXG, matched to spot +20.43)",
+   "time": "2026-12-08T07:40:00-05:00"
   }
  },
  "stats": {
@@ -173,11 +173,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "US lifts sanctions on eight tankers linked to Iran - safety4sea",
     "Syria and Iran in war of words over billions in Assad debt - The National",
-    "For the first time since World War II, the government of one of Germany\u2019s federal states will be headed by a far-right politician - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "Qalibaf: Iran Has Emerged Victorious in US-Israeli War of Aggression - Tasnim"
+    "For the first time since World War II, the government of one of Germany\u2019s federal states will be headed by a far-right politician - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
    ]
   },
   "today": [
