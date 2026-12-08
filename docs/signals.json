@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T11:20:20.271228-05:00",
+ "updated": "2026-12-08T11:25:20.351051-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3775.85,
-   "feed": "real-time gold (PAXG, matched to spot +17.29)",
-   "time": "2026-12-08T11:15:00-05:00"
+   "price": 3780.64,
+   "feed": "real-time gold (PAXG, matched to spot +17.42)",
+   "time": "2026-12-08T11:20:00-05:00"
   }
  },
  "stats": {
@@ -179,9 +179,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Chess.com Fog of War Championship Returns December 17-18 - Chess.com",
-    "Why is the US lifting sanctions on some of Iran\u2019s \u2018shadow\u2019 fleet? - Al Jazeera",
-    "Beware a Frozen Water War - Foreign Policy"
+    "US sanctions Greek shipping company, four Greeks over Iranian oil shipments - eKathimerini.com",
+    "EU tariffs fail to stop Russian fertilisers, new study shows - Euronews.com",
+    "Russia protests Japan\u2019s planned deployment of hypersonic missile systems on Hokkaido - Anadolu Ajans\u0131"
    ]
   },
   "today": [
