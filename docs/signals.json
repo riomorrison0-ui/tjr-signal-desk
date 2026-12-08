@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T16:54:54.082091-05:00",
+ "updated": "2026-12-08T16:55:44.178230-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3759.18,
-   "feed": "real-time gold (PAXG, matched to spot +19.14)",
+   "price": 3759.08,
+   "feed": "real-time gold (PAXG, matched to spot +19.04)",
    "time": "2026-12-08T16:50:00-05:00"
   }
  },
@@ -176,9 +176,13 @@
    }
   ],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 6,
+   "examples": [
+    "A Mental Health Crisis Beyond the Iran War Zone - MindSite News",
+    "Fourteen sailors took their lives during Iran war, raising questions about war management - The Guardian",
+    "Paris were smarter: why don't PSG face the same sanctions as Manchester City? - Goal.com"
+   ]
   },
   "today": [
    {
@@ -261,8 +265,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 52.02,
-  "gbpusd": 1.30054
+  "stop_cap_usd": 52.07,
+  "gbpusd": 1.30166
  },
  "backtest": {
   "portfolio": {
