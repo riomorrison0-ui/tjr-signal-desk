@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T04:45:20.423121-05:00",
+ "updated": "2026-12-08T04:50:20.375653-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3779.91,
-   "feed": "real-time gold (PAXG, matched to spot +19.64)",
-   "time": "2026-12-08T04:40:00-05:00"
+   "price": 3780.7,
+   "feed": "real-time gold (PAXG, matched to spot +21.06)",
+   "time": "2026-12-08T04:45:00-05:00"
   }
  },
  "stats": {
@@ -175,9 +175,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "EU Proposes Transaction Ban on KuCoin in New Russia Sanctions Package - Global Banking & Finance Review",
-    "Commission proposes transaction ban on KuCoin in 22nd package of Russia sanctions, document shows - Reuters",
-    "Seoul\u2019s foreign minister nominee voices support for UN sanctions on North Korea - NK News"
+    "Egypt steps up diplomacy to contain Sudan war\u2019s regional reach - The Arab Weekly",
+    "Mongolia Brings Home 8 Citizens Lured Into Russia's War - Stop Russian Recruiters",
+    "EU Proposes Transaction Ban on KuCoin in New Russia Sanctions Package - Global Banking & Finance Review"
    ]
   },
   "today": [
