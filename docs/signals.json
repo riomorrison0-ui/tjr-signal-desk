@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T16:15:20.318408-05:00",
+ "updated": "2026-12-08T16:20:20.373540-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3759.78,
-   "feed": "real-time gold (PAXG, matched to spot +18.19)",
-   "time": "2026-12-08T16:10:00-05:00"
+   "price": 3756.25,
+   "feed": "real-time gold (PAXG, matched to spot +15.83)",
+   "time": "2026-12-08T16:15:00-05:00"
   }
  },
  "stats": {
@@ -179,9 +179,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "US sanctions four Greek brokers \u2018linked to Iranian oil network\u2019 - TradeWinds News",
-    "\u2018There are still some loopholes being utilised by Russia\u2019 \u2013 Ukraine Sanctions Commissioner on JCB diggers reaching Russia despite sanctions - Channel 4",
-    "Warhammer 40,000: Dawn of War IV marks an excellent return to form for the series - The AU Review"
+    "From Chip War to Cold War? - N+1",
+    "US Navy confirms 14 suicides, 124 attempts by sailors since Iran war began - Middle East Eye",
+    "JCB chief summoned to face MPs over Russia war equipment claims - The Independent"
    ]
   },
   "today": [
