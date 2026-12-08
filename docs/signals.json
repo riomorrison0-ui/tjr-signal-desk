@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T01:25:20.415778-05:00",
+ "updated": "2026-12-08T01:30:20.452355-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3785.93,
-   "feed": "real-time gold (PAXG, matched to spot +19.56)",
-   "time": "2026-12-08T01:20:00-05:00"
+   "price": 3785.32,
+   "feed": "real-time gold (PAXG, matched to spot +18.44)",
+   "time": "2026-12-08T01:25:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "A New African Front in the Russo-Ukrainian War - Bloomsbury Intelligence and Security Institute (BISI)",
-    "ICC forms contact group to counter US sanctions - UkrMedia News",
-    "Sudan\u2019s Al-Burhan: War Will End with the Defeat of the Rebellion - ASHARQ AL-AWSAT English"
+    "Ukraine Faces Critical Months Ahead: 2 Big Questions on War Strategy and Western Support - Kyiv Post",
+    "As War Looms, Is Iran up for Round Two? - Small Wars Journal",
+    "Winning the Battle but Losing the War: Why America Needs a New Theory of Victory - Small Wars Journal"
    ]
   },
   "today": [
