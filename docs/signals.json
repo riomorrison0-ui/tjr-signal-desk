@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T20:40:20.288827-05:00",
+ "updated": "2026-12-07T20:45:20.307450-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3778.36,
-   "feed": "real-time gold (PAXG, matched to spot +21.33)",
-   "time": "2026-12-07T20:35:00-05:00"
+   "price": 3776.64,
+   "feed": "real-time gold (PAXG, matched to spot +22.68)",
+   "time": "2026-12-07T20:40:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "The big question in the Middle East will come after the war ends - The Korea Times",
     "Man City charges: Enzo Maresca has no exit clause in event of sanctions - Paper Talk | Football News - Sky Sports",
-    "One year after renewed Cambodia-Thailand fighting, questions remain over ceasefire - Asia News Network",
-    "Ukraine war briefing: Zelenskyy claims \u2018Russia now at its weakest on battlefield in years\u2019 - AOL.co.uk"
+    "Washington Policy Weekly: Senate Democrats Move to Restrict Funding for Iran War - Arab Center Washington DC"
    ]
   },
   "today": [
