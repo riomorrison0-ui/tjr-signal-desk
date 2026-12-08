@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T17:55:20.233119-05:00",
+ "updated": "2026-12-08T18:00:20.264376-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3759.08,
-   "feed": "real-time gold (PAXG, matched to spot +16.91)",
-   "time": "2026-12-08T17:50:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +17.69)",
+   "time": "2026-12-08T17:55:00-05:00"
   }
  },
  "stats": {
@@ -177,11 +177,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Paul McCartney-inspired Sound & Vision auction raises over \u00a375,000 - War Child",
-    "US Treasury Removes Old Tankers in Sanctions Modernization Effort - The Maritime Executive",
-    "Flood Doesn\u2019t Stop \u2018Gears of War: E-Day\u2019 Composer - Mixonline"
+    "Editorial \u2022 Eisenkot must scrap the E-1 settlement plan before sanctions hit Israeli banks - Haaretz",
+    "UK should develop second nuclear missile programme, experts say - The Independent",
+    "Paul McCartney-inspired Sound & Vision auction raises over \u00a375,000 - War Child"
    ]
   },
   "today": [
