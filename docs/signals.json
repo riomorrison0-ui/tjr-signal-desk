@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T08:10:20.470430-05:00",
+ "updated": "2026-12-08T08:15:20.477558-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3770.9,
-   "feed": "real-time gold (PAXG, matched to spot +20.24)",
-   "time": "2026-12-08T08:05:00-05:00"
+   "price": 3772.59,
+   "feed": "real-time gold (PAXG, matched to spot +24.46)",
+   "time": "2026-12-08T08:10:00-05:00"
   }
  },
  "stats": {
@@ -173,11 +173,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Far right takes power in German state for first time since World War Two - BBC",
-    "EU eyes ban on crypto exchange KuCoin in Russia sanctions package, document shows - Reuters",
-    "Germany\u2019s AfD party forms first far-right state government since World War Two - The Independent"
+    "More than 100 states sign declaration to uphold rules of war amid rising global violations - CNBC Africa",
+    "AfD forms Germany's first far-right state govt since World War II - AFP.com",
+    "Invasion of the Automatons in Helldivers 2\u2019s Wings of Annihilation Major Update, out now - PlayStation.Blog"
    ]
   },
   "today": [
