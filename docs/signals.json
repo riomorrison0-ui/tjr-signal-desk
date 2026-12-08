@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T07:55:20.470373-05:00",
+ "updated": "2026-12-08T08:00:20.524754-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3771.07,
-   "feed": "real-time gold (PAXG, matched to spot +21.76)",
-   "time": "2026-12-08T07:50:00-05:00"
+   "price": 3775.24,
+   "feed": "real-time gold (PAXG, matched to spot +23.71)",
+   "time": "2026-12-08T07:55:00-05:00"
   }
  },
  "stats": {
@@ -175,9 +175,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "US lifts sanctions on eight tankers linked to Iran - safety4sea",
-    "Syria and Iran in war of words over billions in Assad debt - The National",
-    "For the first time since World War II, the government of one of Germany\u2019s federal states will be headed by a far-right politician - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
+    "Far right takes power in German state for first time since World War Two - BBC",
+    "EU eyes ban on crypto exchange KuCoin in Russia sanctions package, document shows - Reuters",
+    "Germany\u2019s AfD party forms first far-right state government since World War Two - The Independent"
    ]
   },
   "today": [
