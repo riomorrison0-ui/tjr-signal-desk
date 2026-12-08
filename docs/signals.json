@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T00:35:20.431672-05:00",
+ "updated": "2026-12-08T00:40:20.489276-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3778.0,
-   "feed": "real-time gold (PAXG, matched to spot +20.91)",
-   "time": "2026-12-08T00:30:00-05:00"
+   "price": 3774.61,
+   "feed": "real-time gold (PAXG, matched to spot +18.07)",
+   "time": "2026-12-08T00:35:00-05:00"
   }
  },
  "stats": {
@@ -171,9 +171,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Ukraine-Russia war latest: UK to supply Kyiv with Storm Shadow missiles as Streeting warns of \u2018critical\u2019 weeks - Yahoo News UK",
     "Dora 2027: Nicholas Shaw - \"War\" - Eurovisionworld",
-    "How can Britain prepare for war when millions can't afford to eat? - The National Scot",
-    "Between two grim winters, AP photos in 2026 chronicled Ukraine\u2019s resistance to Russia\u2019s invasion - The Independent"
+    "How can Britain prepare for war when millions can't afford to eat? - The National Scot"
    ]
   },
   "today": [
