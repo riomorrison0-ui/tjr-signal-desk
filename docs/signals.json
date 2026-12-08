@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T06:05:20.496062-05:00",
+ "updated": "2026-12-08T06:10:20.485999-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3780.41,
-   "feed": "real-time gold (PAXG, matched to spot +21.14)",
-   "time": "2026-12-08T06:00:00-05:00"
+   "price": 3784.61,
+   "feed": "real-time gold (PAXG, matched to spot +23.91)",
+   "time": "2026-12-08T06:05:00-05:00"
   }
  },
  "stats": {
@@ -173,11 +173,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "From Ukraine to the Boer War - DMU conference explores the power of photography in conflict - De Montfort University",
     "UN Security Council Divided Over Iran Sanctions - WANA News Agency",
-    "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth - Reuters",
-    "The War On Drugs\u2019 Robbie Bennett Is Embarking On A Solo Odyssey - www.clashmusic.com"
+    "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth - Reuters"
    ]
   },
   "today": [
