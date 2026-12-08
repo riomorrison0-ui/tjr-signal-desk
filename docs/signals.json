@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T00:20:20.377559-05:00",
+ "updated": "2026-12-08T00:25:20.472810-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3773.11,
-   "feed": "real-time gold (PAXG, matched to spot +19.72)",
-   "time": "2026-12-08T00:15:00-05:00"
+   "price": 3769.55,
+   "feed": "real-time gold (PAXG, matched to spot +17.87)",
+   "time": "2026-12-08T00:20:00-05:00"
   }
  },
  "stats": {
@@ -173,7 +173,7 @@
    "examples": [
     "Dora 2027: Nicholas Shaw - \"War\" - Eurovisionworld",
     "How can Britain prepare for war when millions can't afford to eat? - The National Scot",
-    "Amid the Iran war and a changing region, Iraq is renegotiating its political order - Asociaci\u00f3n Almendr\u00f3n"
+    "Between two grim winters, AP photos in 2026 chronicled Ukraine\u2019s resistance to Russia\u2019s invasion - The Independent"
    ]
   },
   "today": [
