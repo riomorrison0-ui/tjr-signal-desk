@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T10:10:20.543057-05:00",
+ "updated": "2026-12-08T10:15:20.566617-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3782.19,
-   "feed": "real-time gold (PAXG, matched to spot +18.73)",
-   "time": "2026-12-08T10:05:00-05:00"
+   "price": 3776.38,
+   "feed": "real-time gold (PAXG, matched to spot +17.45)",
+   "time": "2026-12-08T10:10:00-05:00"
   }
  },
  "stats": {
@@ -179,9 +179,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "US sanctions \u2018major\u2019 Iranian oil export network - Arab News",
-    "Private school trust fined \u00a3140k for breaching Russian sanctions - The Telegraph",
-    "US Sanctions 11 Individuals, 22 Entities and Two Vessels Linked to Iran - WANA News Agency"
+    "Treasury sanctions Ukrainian-turned-Russian national and companies that helped transport Iranian oil - Los Angeles Times",
+    "UN Security Council demands end to attacks on hospitals in war - Al Jazeera",
+    "US Sanctions Shipping Network Moving Iranian Oil - Kurdistan24"
    ]
   },
   "today": [
