@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T14:20:20.460703-05:00",
+ "updated": "2026-12-09T14:25:20.389015-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3732.86,
-   "feed": "real-time gold (PAXG, matched to spot +19.49)",
-   "time": "2026-12-09T14:15:00-05:00"
+   "price": 3729.86,
+   "feed": "real-time gold (PAXG, matched to spot +25.43)",
+   "time": "2026-12-09T14:20:00-05:00"
   }
  },
  "stats": {
@@ -200,11 +200,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
     "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill - The Washington Post",
-    "Ukraine war latest: Russian military claims capture of Orikhiv, gets mocked by Ukraine's General Staff - The Kyiv Independent",
-    "Sion Mills war memorial rededicated after restoration - www.strabanenow.co.uk"
+    "Escalation and Looming Threats - The Foundation for Defense of Democracies",
+    "Autonomous Kitchen Enhances Food Options in Germany - U.S. Department of War (.gov)"
    ]
   },
   "today": [
