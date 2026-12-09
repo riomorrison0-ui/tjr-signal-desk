@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T21:15:20.247337-05:00",
+ "updated": "2026-12-08T21:20:20.238188-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3751.99,
-   "feed": "real-time gold (PAXG, matched to spot +21.34)",
-   "time": "2026-12-08T21:10:00-05:00"
+   "price": 3746.22,
+   "feed": "real-time gold (PAXG, matched to spot +19.80)",
+   "time": "2026-12-08T21:15:00-05:00"
   }
  },
  "stats": {
@@ -183,9 +183,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Iran attacks Gulf tankers, US tightens sanctions: Five reasons why ending the war is proving so difficult - Gulf News",
-    "Iran war fallout: 10 stories that shaped the global food sector this year - FoodNavigator.com",
-    "Ukraine war briefing: Zelenskyy frets about public morale as Russia steps up winter strikes - The Guardian"
+    "Democrats say they\u2019re close to deal with White House to stop funding Iran war - The Washington Post",
+    "An economic \u2018reckoning\u2019? US Treasury\u2019s Bessent announces new Iran sanctions - Al Jazeera",
+    "Iran attacks Gulf tankers, US tightens sanctions: Five reasons why ending the war is proving so difficult - Gulf News"
    ]
   },
   "today": [
