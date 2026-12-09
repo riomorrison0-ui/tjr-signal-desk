@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T08:45:20.375629-05:00",
+ "updated": "2026-12-09T08:50:20.431894-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3782.95,
-   "feed": "real-time gold (PAXG, matched to spot +21.92)",
-   "time": "2026-12-09T08:40:00-05:00"
+   "price": 3782.34,
+   "feed": "real-time gold (PAXG, matched to spot +22.47)",
+   "time": "2026-12-09T08:45:00-05:00"
   }
  },
  "stats": {
@@ -189,11 +189,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Middle East war: More vessels come under attack around the Strait of Hormuz - www.engine.online",
-    "Police increased security at Manchester United game after tip about possible pitch invasion - The New York Times",
-    "Sephora to Boots: Which retailer is winning the own-brand beauty war? - Cosmetics Business"
+    "Iran orders nationwide shutdown to save energy, curb flu cases as U.S. sanctions bite with war in stalemate - CBS News",
+    "$60B in losses to Iraqi economy from regional war: Government - Anadolu Ajans\u0131",
+    "The Day the Pagers Exploded: A doctor's diary of Lebanon at war - The New Arab"
    ]
   },
   "today": [
