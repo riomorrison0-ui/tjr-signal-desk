@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T07:00:20.355135-05:00",
+ "updated": "2026-12-09T07:05:20.422787-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3777.25,
-   "feed": "real-time gold (PAXG, matched to spot +21.28)",
-   "time": "2026-12-09T06:55:00-05:00"
+   "price": 3775.3,
+   "feed": "real-time gold (PAXG, matched to spot +21.63)",
+   "time": "2026-12-09T07:00:00-05:00"
   }
  },
  "stats": {
@@ -187,9 +187,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "TUI points to later booking trend and Iran war impact as profits slide - FlightGlobal",
-    "Tui expects profits to rise in 2027 despite Iran war disruption - The Times",
-    "EU Sanctions in Kyrgyzstan Could Extend to Two More Banks - The Times Of Central Asia"
+    "USS Zumwalt completes build yard modernisation period for hypersonic-missile upgrades - Janes Defence Intelligence",
+    "Houthis Offer Saudi Arabia A Ceasefire Via Oman, Then Hit Kingdom Tower - https://houseofsaud.com/",
+    "TUI points to later booking trend and Iran war impact as profits slide - FlightGlobal"
    ]
   },
   "today": [
