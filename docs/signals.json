@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T13:15:20.386568-05:00",
+ "updated": "2026-12-09T13:20:20.427010-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3776.64,
-   "feed": "real-time gold (PAXG, matched to spot +21.65)",
-   "time": "2026-12-09T13:10:00-05:00"
+   "price": 3776.91,
+   "feed": "real-time gold (PAXG, matched to spot +23.43)",
+   "time": "2026-12-09T13:15:00-05:00"
   }
  },
  "stats": {
@@ -192,8 +192,8 @@
    "count": 5,
    "examples": [
     "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill - The Washington Post",
-    "U.S. Pacific Command Statement on DPRK Missile Launches - PACOM (.mil)",
-    "Warrior Workout - U.S. Department of War (.gov)"
+    "'Loss of innocence': Saudis adjust to life in the shadow of war - Reuters",
+    "France Launches First Official Step Toward 2,500 km Ballistic Missile Ahead of 2035 Delivery - UNITED24 Media"
    ]
   },
   "today": [
