@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T02:50:20.214449-05:00",
+ "updated": "2026-12-09T02:55:20.230159-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3772.52,
-   "feed": "real-time gold (PAXG, matched to spot +23.01)",
-   "time": "2026-12-09T02:45:00-05:00"
+   "price": 3773.85,
+   "feed": "real-time gold (PAXG, matched to spot +21.64)",
+   "time": "2026-12-09T02:50:00-05:00"
   }
  },
  "stats": {
@@ -185,11 +185,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Saudi Defenses Intercept Cruise Missile, Two Drones - Fana News -",
-    "JCB boss faces questioning over \u00a3250m Russia war claims - The Independent",
-    "War, Peace, and Russia\u2019s Empire of Forests - Inkstick Media"
+    "Zelenskyy says current US administration does not want Ukraine to win war - Anadolu Ajans\u0131",
+    "Iran declares \u2018public holiday\u2019 amid gas shortages exacerbated by war with US - The Irish Times",
+    "Saudi Defenses Intercept Cruise Missile, Two Drones - Fana News -"
    ]
   },
   "today": [
