@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T04:20:20.263165-05:00",
+ "updated": "2026-12-09T04:25:20.256705-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3781.34,
-   "feed": "real-time gold (PAXG, matched to spot +22.02)",
-   "time": "2026-12-09T04:15:00-05:00"
+   "price": 3779.76,
+   "feed": "real-time gold (PAXG, matched to spot +20.80)",
+   "time": "2026-12-09T04:20:00-05:00"
   }
  },
  "stats": {
@@ -187,9 +187,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
-    "US sanctions former Ukrainian politician over alleged Iran oil shipping network - The New Region",
-    "US expands sanctions list to include entities linked to Bella-1 tanker - Quantum Commodity Intelligence"
+    "Iran\u2019s Araghchi visits Iraq amid US war: Why it matters - Al Jazeera",
+    "Iraq proposes regional diplomatic initiative to end Iran war - www.thenationalnews.com",
+    "US targets Iranian oil shipping network with new sanctions as economy falters - Free Press Kashmir"
    ]
   },
   "today": [
