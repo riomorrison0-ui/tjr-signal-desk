@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T05:40:20.442304-05:00",
+ "updated": "2026-12-09T05:45:20.417815-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3779.85,
-   "feed": "real-time gold (PAXG, matched to spot +22.92)",
-   "time": "2026-12-09T05:35:00-05:00"
+   "price": 3781.62,
+   "feed": "real-time gold (PAXG, matched to spot +21.77)",
+   "time": "2026-12-09T05:40:00-05:00"
   }
  },
  "stats": {
@@ -185,11 +185,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Iran shuts govt to conserve fuel as war strains energy supplies - Macau Business",
-    "Congress rejects Hegseth\u2019s \u2018Department of War\u2019 rebrand in latest blow to embattled secretary - The Independent",
-    "2,000+ British JCB Machines Reached Russia Despite Sanctions, Investigation Finds - UNITED24 Media"
+    "Russia Claims First Shoot-Down of a Ukrainian Bars Missile-Drone - MiGFlug",
+    "North Korea resumes missile tests, days after leader Kim\u2019s visit to China - NBC News",
+    "JCB addresses claims that its equipment has been used in Russia\u2019s war against Ukraine - Farmers Guide"
    ]
   },
   "today": [
