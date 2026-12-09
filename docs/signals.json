@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T15:35:20.461762-05:00",
+ "updated": "2026-12-09T15:40:20.524006-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3786.5,
-   "feed": "real-time gold (PAXG, matched to spot +29.04)",
-   "time": "2026-12-09T15:30:00-05:00"
+   "price": 3789.98,
+   "feed": "real-time gold (PAXG, matched to spot +26.09)",
+   "time": "2026-12-09T15:35:00-05:00"
   }
  },
  "stats": {
@@ -193,11 +193,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "No. 10: \u2018Serious questions\u2019 for JCB as diggers reach Russia despite sanctions - Channel 4",
     "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill - The Washington Post",
-    "Michael Caine was \u201can international paragon, a working-class war cry, a cultural icon\u201d - Global Comment"
+    "US pressing for 90-day humanitarian ceasefire in Sudan, says Rubio - Anadolu Ajans\u0131",
+    "How escalating Russian drone strikes are changing daily life in Ukraine\u2019s capital - NPR"
    ]
   },
   "today": [
