@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T05:10:20.387728-05:00",
+ "updated": "2026-12-09T05:15:20.350440-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3783.28,
-   "feed": "real-time gold (PAXG, matched to spot +20.15)",
-   "time": "2026-12-09T05:05:00-05:00"
+   "price": 3782.18,
+   "feed": "real-time gold (PAXG, matched to spot +21.87)",
+   "time": "2026-12-09T05:10:00-05:00"
   }
  },
  "stats": {
@@ -187,9 +187,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
-    "EA on Pakistan TV: The Limbo of the US War on Iran - EA WorldView",
-    "London private school fined nearly \u00a3150,000 over Russian sanctions breaches - Hromadske"
+    "2,000+ British JCB Machines Reached Russia Despite Sanctions, Investigation Finds - UNITED24 Media",
+    "Ukraine Takes the War to Africa, and Drags Washington\u2019s Southern Flank With It - The Cipher Brief",
+    "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters"
    ]
   },
   "today": [
