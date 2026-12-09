@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T04:55:20.470375-05:00",
+ "updated": "2026-12-09T05:00:20.446410-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3780.88,
-   "feed": "real-time gold (PAXG, matched to spot +21.20)",
-   "time": "2026-12-09T04:50:00-05:00"
+   "price": 3783.76,
+   "feed": "real-time gold (PAXG, matched to spot +23.62)",
+   "time": "2026-12-09T04:55:00-05:00"
   }
  },
  "stats": {
@@ -187,9 +187,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "First domestic missile production order for KONGSBERG\u2019s Australian Missile Factory - EDR Magazine - European Defence Review",
-    "EU votes on sanctions against Iran over French fridge hacks - Digital Watch Observatory",
-    "Iran\u2019s Araghchi visits Iraq amid US war: Why it matters - Al Jazeera"
+    "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
+    "EA on Pakistan TV: The Limbo of the US War on Iran - EA WorldView",
+    "London private school fined nearly \u00a3150,000 over Russian sanctions breaches - Hromadske"
    ]
   },
   "today": [
