@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T02:15:20.262898-05:00",
+ "updated": "2026-12-09T02:20:20.231572-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3759.2,
-   "feed": "real-time gold (PAXG, matched to spot +19.78)",
-   "time": "2026-12-09T02:10:00-05:00"
+   "price": 3760.51,
+   "feed": "real-time gold (PAXG, matched to spot +21.63)",
+   "time": "2026-12-09T02:15:00-05:00"
   }
  },
  "stats": {
@@ -183,9 +183,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Cheltenham needs to brace itself for a French invasion - and I\u2019m taking the 8-1 that Patrick Mullins is proved right - Racing Post",
+    "Ukraine War, Day 1,749: Zelensky Warning About Russia\u2019s Terror Attacks on Civilians - EA WorldView",
     "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
-    "US War on Iran, Day 286: Houthis Strike Towers in Saudi Capital Riyadh - EA WorldView"
+    "A battle like in the Atlantic during World War II. Chaos over Hormuz and a lost F-16 - Defence24.com"
    ]
   },
   "today": [
