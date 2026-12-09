@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T18:50:20.370729-05:00",
+ "updated": "2026-12-09T18:55:20.388025-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3832.25,
-   "feed": "real-time gold (PAXG, matched to spot +25.25)",
-   "time": "2026-12-09T18:45:00-05:00"
+   "price": 3829.38,
+   "feed": "real-time gold (PAXG, matched to spot +27.32)",
+   "time": "2026-12-09T18:50:00-05:00"
   }
  },
  "stats": {
@@ -195,9 +195,9 @@
    "level": "high",
    "count": 7,
    "examples": [
+    "European Commission reveals rapid-action trade war tools including \u2018kill switch\u2019 - The Guardian",
     "Bulgaria fears EU's new round of Russia sanctions will crush its sporting dreams - The Kyiv Independent",
-    "Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
-    "L3Harris Tests New Missile with RF Seeker on VAMPIRE - TURDEF"
+    "Top Commander Pushed for More Planning in Secret Message Before War - The New York Times"
    ]
   },
   "today": [
