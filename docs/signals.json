@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T09:50:20.442305-05:00",
+ "updated": "2026-12-09T09:55:20.423021-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3795.2,
-   "feed": "real-time gold (PAXG, matched to spot +22.75)",
-   "time": "2026-12-09T09:45:00-05:00"
+   "price": 3792.01,
+   "feed": "real-time gold (PAXG, matched to spot +22.24)",
+   "time": "2026-12-09T09:50:00-05:00"
   }
  },
  "stats": {
@@ -191,9 +191,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "EU presents tools to fight back in the event of trade war with China - Le Monde.fr",
     "European Commission reveals rapid-action trade war tools including \u2018kill switch\u2019 - The Guardian",
-    "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill - The Washington Post",
-    "China\u2019s Test an Escalation in Space Weaponization - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+    "France takes first step to develop long-range missile in bid to close Europe's strike gap - Yahoo News UK"
    ]
   },
   "today": [
