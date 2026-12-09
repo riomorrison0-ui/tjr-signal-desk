@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T01:00:20.540574-05:00",
+ "updated": "2026-12-09T01:05:20.218976-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3757.61,
-   "feed": "real-time gold (PAXG, matched to spot +20.39)",
-   "time": "2026-12-09T00:55:00-05:00"
+   "price": 3756.39,
+   "feed": "real-time gold (PAXG, matched to spot +18.25)",
+   "time": "2026-12-09T01:00:00-05:00"
   }
  },
  "stats": {
@@ -183,9 +183,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says - \u30a2\u30e9\u30d6\u30cb\u30e5\u30fc\u30b9",
-    "Saudi-led coalition says it intercepts Houthi missile, 2 drones targeting Saudi Arabia - Anadolu Ajans\u0131",
-    "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill - The Washington Post"
+    "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill - The Washington Post",
+    "Russia Protests Japan's Missile Deployment in Hokkaido - Nippon.com",
+    "Saudi-led coalition says it intercepts Houthi missile, 2 drones targeting Saudi Arabia - Anadolu Ajans\u0131"
    ]
   },
   "today": [
