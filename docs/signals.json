@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T15:05:20.460271-05:00",
+ "updated": "2026-12-09T15:10:20.510289-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3800.52,
-   "feed": "real-time gold (PAXG, matched to spot +21.95)",
-   "time": "2026-12-09T15:00:00-05:00"
+   "price": 3783.13,
+   "feed": "real-time gold (PAXG, matched to spot +24.56)",
+   "time": "2026-12-09T15:05:00-05:00"
   }
  },
  "stats": {
@@ -193,11 +193,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
     "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill - The Washington Post",
-    "Austria extends compulsory military service amid Russia-Ukraine war - Euronews.com",
-    "Escalation and Looming Threats - The Foundation for Defense of Democracies"
+    "Iran\u2019s Araghchi Visits Iraq Amid US War: Why It Matters - Caspian Post",
+    "Eight killed, 78 injured in missile and drone attack on Russia\u2019s Taganrog - \u0633\u0627\u0646\u0627"
    ]
   },
   "today": [
