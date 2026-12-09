@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T00:10:20.215615-05:00",
+ "updated": "2026-12-09T00:15:20.234367-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3772.92,
-   "feed": "real-time gold (PAXG, matched to spot +20.39)",
-   "time": "2026-12-09T00:05:00-05:00"
+   "price": 3768.38,
+   "feed": "real-time gold (PAXG, matched to spot +20.02)",
+   "time": "2026-12-09T00:10:00-05:00"
   }
  },
  "stats": {
@@ -183,9 +183,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "EU set to unveil \u2018kill switch\u2019 in case of trade war with China - Al Jazeera",
-    "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says - Arab News",
-    "Pompeo: Only a decisive strike ends Iran war - The National"
+    "A war crimes denier could soon become UN secretary-general - Responsible Statecraft",
+    "The data centre culture war is only just beginning - City AM",
+    "Democrats say they\u2019re close to deal with White House to stop funding Iran war - The Washington Post"
    ]
   },
   "today": [
