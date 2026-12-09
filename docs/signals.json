@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T10:25:20.408493-05:00",
+ "updated": "2026-12-09T10:30:20.710306-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3800.57,
-   "feed": "real-time gold (PAXG, matched to spot +23.03)",
-   "time": "2026-12-09T10:20:00-05:00"
+   "price": 3798.08,
+   "feed": "real-time gold (PAXG, matched to spot +23.37)",
+   "time": "2026-12-09T10:25:00-05:00"
   }
  },
  "stats": {
@@ -191,9 +191,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "As a gay RAF officer, being interrogated about my sexuality terrified me more than the Gulf War - The Telegraph",
-    "Brazil test fires extended-range anti-ship missile - Janes Defence Intelligence",
-    "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill - The Washington Post"
+    "Activist disrupts defence contractors forum over \u2018US war machine\u2019 - Al Jazeera",
+    "Ukraine is pushing for full ceasefire with Russia, Lubinets tells Euronews - Euronews.com",
+    "Video. Ukraine pushes for full ceasefire with Russia, Lubinets tells Euronews - Euronews.com"
    ]
   },
   "today": [
