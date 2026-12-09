@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T06:10:20.443012-05:00",
+ "updated": "2026-12-09T06:15:20.451232-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3778.39,
-   "feed": "real-time gold (PAXG, matched to spot +22.01)",
-   "time": "2026-12-09T06:05:00-05:00"
+   "price": 3775.55,
+   "feed": "real-time gold (PAXG, matched to spot +21.65)",
+   "time": "2026-12-09T06:10:00-05:00"
   }
  },
  "stats": {
@@ -187,9 +187,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Iran threatens to attack US data centers in region if war restarts - Data Center Dynamics",
-    "Why increasing sanctions show mounting US vulnerability - New African Magazine",
-    "Atlant-Aero drone plant in Taganrog hit by missile strike - UkrMedia News"
+    "Sweden\u2019s first raid of the Cold War - Engelsberg Ideas",
+    "Declining digital advertising and Iran war hit revenue at DMGT - Press Gazette",
+    "New US sanctions on Iran\u2019s oil trade: What are they, whom do they target? - Al Jazeera"
    ]
   },
   "today": [
