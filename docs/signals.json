@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T21:35:20.219405-05:00",
+ "updated": "2026-12-08T21:40:20.254829-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3742.35,
-   "feed": "real-time gold (PAXG, matched to spot +21.26)",
-   "time": "2026-12-08T21:30:00-05:00"
+   "price": 3741.32,
+   "feed": "real-time gold (PAXG, matched to spot +18.69)",
+   "time": "2026-12-08T21:35:00-05:00"
   }
  },
  "stats": {
@@ -181,11 +181,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
-    "Democrats say they\u2019re close to deal with White House to stop funding Iran war - The Washington Post",
-    "An economic \u2018reckoning\u2019? US Treasury\u2019s Bessent announces new Iran sanctions - Al Jazeera",
-    "Iran attacks Gulf tankers, US tightens sanctions: Five reasons why ending the war is proving so difficult - Gulf News"
+    "Tower damaged in Saudi capital amid Houthi missile attacks - The Malaysian Reserve",
+    "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
+    "An economic \u2018reckoning\u2019? US Treasury\u2019s Bessent announces new Iran sanctions - Al Jazeera"
    ]
   },
   "today": [
