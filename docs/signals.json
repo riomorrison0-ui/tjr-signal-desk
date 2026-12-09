@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-09T02:30:20.249504-05:00",
+ "updated": "2026-12-09T02:35:20.233019-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3759.99,
-   "feed": "real-time gold (PAXG, matched to spot +21.67)",
-   "time": "2026-12-09T02:25:00-05:00"
+   "price": 3758.08,
+   "feed": "real-time gold (PAXG, matched to spot +20.15)",
+   "time": "2026-12-09T02:30:00-05:00"
   }
  },
  "stats": {
-  "trades": 33,
-  "wins": 21,
-  "win_rate": 63.6,
-  "total_r": 2.05,
-  "avg_r": 0.062,
-  "balance": 2085.05,
+  "trades": 34,
+  "wins": 22,
+  "win_rate": 64.7,
+  "total_r": 2.19,
+  "avg_r": 0.064,
+  "balance": 2088.78,
   "start_balance": 2000.0,
   "curve": [
    {
@@ -148,6 +148,10 @@
    {
     "t": "2026-12-08T19:35:00-05:00",
     "balance": 2085.05
+   },
+   {
+    "t": "2026-12-09T02:35:00-05:00",
+    "balance": 2088.78
    }
   ]
  },
@@ -183,9 +187,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine War, Day 1,749: Zelensky Warning About Russia\u2019s Terror Attacks on Civilians - EA WorldView",
-    "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
-    "A battle like in the Atlantic during World War II. Chaos over Hormuz and a lost F-16 - Defence24.com"
+    "Saudi Defenses Intercept Cruise Missile, Two Drones - Fana News -",
+    "JCB boss faces questioning over \u00a3250m Russia war claims - The Independent",
+    "War, Peace, and Russia\u2019s Empire of Forests - Inkstick Media"
    ]
   },
   "today": [
@@ -6899,12 +6903,14 @@
    "bias": "",
    "killzone": "",
    "valid_until": "2026-12-09T02:00:00-05:00",
-   "status": "open",
+   "status": "win",
    "fill_time": "2026-12-09T02:00:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
+   "exit_time": "2026-12-09T02:35:00-05:00",
+   "exit_price": 3758.08,
+   "r": 0.135,
+   "notes": [
+    "legs: TP2 early"
+   ],
    "strategy": "rsi2",
    "entry_type": "market",
    "hold_until": "2026-12-09T02:30:00-05:00",
@@ -6922,7 +6928,10 @@
      "tp": 3788.64,
      "r_mult": 1.0,
      "lots": 0.01,
-     "status": "open"
+     "status": "early",
+     "exit_price": 3758.08,
+     "exit_time": "2026-12-09T02:35:00-05:00",
+     "r": 0.136
     }
    ],
    "news": {
@@ -6935,7 +6944,8 @@
      "forecast": "4.25%",
      "previous": "4.00%"
     }
-   }
+   },
+   "pnl_gbp": 3.73
   },
   {
    "id": "XAUUSD-rsi2-20261208-1425-BUY",
