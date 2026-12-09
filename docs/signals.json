@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T10:40:20.422907-05:00",
+ "updated": "2026-12-09T10:45:20.542536-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3790.85,
-   "feed": "real-time gold (PAXG, matched to spot +25.34)",
-   "time": "2026-12-09T10:35:00-05:00"
+   "price": 3791.1,
+   "feed": "real-time gold (PAXG, matched to spot +22.48)",
+   "time": "2026-12-09T10:40:00-05:00"
   }
  },
  "stats": {
@@ -191,9 +191,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Activist disrupts defence contractors forum over \u2018US war machine\u2019 - Al Jazeera",
-    "Ukraine is pushing for full ceasefire with Russia, Lubinets tells Euronews - Euronews.com",
-    "Video. Ukraine pushes for full ceasefire with Russia, Lubinets tells Euronews - Euronews.com"
+    "EU Weighs Sanctions on Networks Recruiting Foreigners for Russia\u2019s War - UNITED24 Media",
+    "How Trump\u2019s War Is Squeezing Iran\u2019s Economy - Bloomberg.com",
+    "Activist disrupts defence contractors forum over \u2018US war machine\u2019 - Al Jazeera"
    ]
   },
   "today": [
@@ -202,7 +202,7 @@
     "country": "USD",
     "impact": "Low",
     "time": "2026-12-09T15:00:00+00:00",
-    "forecast": "3.65B",
+    "forecast": "3.65M",
     "previous": "3.75M"
    },
    {
