@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T04:40:20.444446-05:00",
+ "updated": "2026-12-09T04:45:20.402477-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3780.74,
-   "feed": "real-time gold (PAXG, matched to spot +21.90)",
-   "time": "2026-12-09T04:35:00-05:00"
+   "price": 3778.84,
+   "feed": "real-time gold (PAXG, matched to spot +21.47)",
+   "time": "2026-12-09T04:40:00-05:00"
   }
  },
  "stats": {
@@ -185,7 +185,7 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
     "First domestic missile production order for KONGSBERG\u2019s Australian Missile Factory - EDR Magazine - European Defence Review",
     "EU votes on sanctions against Iran over French fridge hacks - Digital Watch Observatory",
