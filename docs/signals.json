@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-09T08:00:20.566427-05:00",
+ "updated": "2026-12-09T08:05:20.657982-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3772.55,
-   "feed": "real-time gold (PAXG, matched to spot +16.49)",
-   "time": "2026-12-09T07:55:00-05:00"
+   "price": 3770.97,
+   "feed": "real-time gold (PAXG, matched to spot +21.66)",
+   "time": "2026-12-09T08:00:00-05:00"
   }
  },
  "stats": {
-  "trades": 34,
-  "wins": 22,
-  "win_rate": 64.7,
-  "total_r": 2.19,
-  "avg_r": 0.064,
-  "balance": 2088.78,
+  "trades": 35,
+  "wins": 23,
+  "win_rate": 65.7,
+  "total_r": 2.21,
+  "avg_r": 0.063,
+  "balance": 2089.5,
   "start_balance": 2000.0,
   "curve": [
    {
@@ -152,6 +152,10 @@
    {
     "t": "2026-12-09T02:35:00-05:00",
     "balance": 2088.78
+   },
+   {
+    "t": "2026-12-09T08:05:00-05:00",
+    "balance": 2089.5
    }
   ]
  },
@@ -188,8 +192,8 @@
    "count": 5,
    "examples": [
     "Sephora to Boots: Which retailer is winning the own-brand beauty war? - Cosmetics Business",
-    "JCB issues statement after allegations around Russia war on Ukraine - This Is Oxfordshire",
-    "Iran orders one-day shutdown to curb flu surge and fuel shortages - Al Jazeera"
+    "JCB boss faces questioning by MPs over Russian war equipment claims - The Guardian",
+    "JCB issues statement after allegations around Russia war on Ukraine - Oxford Mail"
    ]
   },
   "today": [
@@ -6903,12 +6907,14 @@
    "bias": "",
    "killzone": "",
    "valid_until": "2026-12-09T07:30:00-05:00",
-   "status": "open",
+   "status": "win",
    "fill_time": "2026-12-09T07:30:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
+   "exit_time": "2026-12-09T08:05:00-05:00",
+   "exit_price": 3770.97,
+   "r": 0.019,
+   "notes": [
+    "legs: TP1 early, TP3 early"
+   ],
    "strategy": "rsi2",
    "entry_type": "market",
    "hold_until": "2026-12-09T08:00:00-05:00",
@@ -6926,14 +6932,20 @@
      "tp": 3782.68,
      "r_mult": 0.5,
      "lots": 0.01,
-     "status": "open"
+     "status": "early",
+     "exit_price": 3770.97,
+     "exit_time": "2026-12-09T08:05:00-05:00",
+     "r": 0.019
     },
     {
      "n": 3,
      "tp": 3807.65,
      "r_mult": 1.5,
      "lots": 0.01,
-     "status": "open"
+     "status": "early",
+     "exit_price": 3770.97,
+     "exit_time": "2026-12-09T08:05:00-05:00",
+     "r": 0.019
     }
    ],
    "news": {
@@ -6946,7 +6958,8 @@
      "forecast": "4.25%",
      "previous": "4.00%"
     }
-   }
+   },
+   "pnl_gbp": 0.72
   },
   {
    "id": "XAUUSD-rsi2-20261209-0155-BUY",
