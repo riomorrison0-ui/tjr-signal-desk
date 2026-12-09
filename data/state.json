@@ -2115,10 +2115,63 @@
     }
    },
    "pnl_gbp": 0.72
+  },
+  "XAUUSD-rsi2-20261209-1125-BUY": {
+   "id": "XAUUSD-rsi2-20261209-1125-BUY",
+   "instrument": "XAUUSD",
+   "side": "BUY",
+   "level_name": "rsi2",
+   "level": 3784.97,
+   "sweep_time": "2026-12-09T11:30:00-05:00",
+   "confirm_time": "2026-12-09T11:30:00-05:00",
+   "entry": 3784.97,
+   "stop": 3756.85,
+   "target": 3813.09,
+   "rr": 1.0,
+   "bias": "",
+   "killzone": "",
+   "valid_until": "2026-12-09T11:30:00-05:00",
+   "status": "open",
+   "fill_time": "2026-12-09T11:30:00-05:00",
+   "exit_time": null,
+   "exit_price": null,
+   "r": null,
+   "notes": [],
+   "strategy": "rsi2",
+   "entry_type": "market",
+   "hold_until": "2026-12-19T11:30:00-05:00",
+   "why": "Sharp dip (RSI(2) 17) against the 30min trend: fade it back to the 5-bar average",
+   "sent_at": "2026-12-09T11:30:20.441648-05:00",
+   "initial_status": "open",
+   "feed": "real-time gold (PAXG, matched to spot +24.82)",
+   "gbpusd": 1.30593,
+   "account_gbp": 2089.5,
+   "lots": 0.01,
+   "risk_pct": 2.0,
+   "legs": [
+    {
+     "n": 2,
+     "tp": 3813.09,
+     "r_mult": 1.0,
+     "lots": 0.01,
+     "status": "open"
+    }
+   ],
+   "news": {
+    "risk": "high",
+    "next": {
+     "title": "Federal Funds Rate",
+     "country": "USD",
+     "impact": "High",
+     "time": "2026-12-09T19:00:00+00:00",
+     "forecast": "4.25%",
+     "previous": "4.00%"
+    }
+   }
   }
  },
  "created": "2026-11-06T14:07:44.404822+00:00",
- "updated": "2026-12-09T11:25:20.451238-05:00",
+ "updated": "2026-12-09T11:30:20.441648-05:00",
  "tg_chat": "-5265949283",
  "tg_hello": "2026-11-06T09:11:55.080480-05:00",
  "tg_offset": 620043535,
