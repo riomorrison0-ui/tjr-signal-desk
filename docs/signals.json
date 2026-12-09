@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T13:50:20.458857-05:00",
+ "updated": "2026-12-09T13:55:20.458847-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3781.95,
-   "feed": "real-time gold (PAXG, matched to spot +24.04)",
-   "time": "2026-12-09T13:45:00-05:00"
+   "price": 3782.26,
+   "feed": "real-time gold (PAXG, matched to spot +23.78)",
+   "time": "2026-12-09T13:50:00-05:00"
   }
  },
  "stats": {
@@ -198,9 +198,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Our shared priority must be to uphold the rules of war, effectively deliver humanitarian assistance, and act before crises become overwhelming: UK statement at the UN General Assembly. - GOV.UK",
     "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill - The Washington Post",
-    "FACTBOX \u2013 What to know about the US' latest Iran sanctions - Anadolu Ajans\u0131",
-    "'Loss of innocence': Saudis adjust to life in the shadow of war - Reuters"
+    "FACTBOX \u2013 What to know about the US' latest Iran sanctions - Anadolu Ajans\u0131"
    ]
   },
   "today": [
