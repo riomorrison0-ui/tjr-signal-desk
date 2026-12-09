@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T01:45:20.221061-05:00",
+ "updated": "2026-12-09T01:50:20.228806-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3755.39,
-   "feed": "real-time gold (PAXG, matched to spot +18.21)",
-   "time": "2026-12-09T01:40:00-05:00"
+   "price": 3753.15,
+   "feed": "real-time gold (PAXG, matched to spot +19.12)",
+   "time": "2026-12-09T01:45:00-05:00"
   }
  },
  "stats": {
@@ -181,11 +181,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Iran Says Iraq Will Not Allow US to Pressure It into Sanctions, Blockade - ASHARQ AL-AWSAT English",
-    "U.S. sanctions shipping network linked to Iranian oil sales - Ticker News",
-    "TUI Expects Return to Earnings Growth by 2027 Despite War Impact - Global Banking & Finance Review"
+    "US War on Iran, Day 286: Houthis Strike Towers in Saudi Capital Riyadh - EA WorldView",
+    "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions - CNBC",
+    "Iran Says Iraq Will Not Allow US to Pressure It into Sanctions, Blockade - ASHARQ AL-AWSAT English"
    ]
   },
   "today": [
