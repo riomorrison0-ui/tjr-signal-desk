@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T14:55:20.464978-05:00",
+ "updated": "2026-12-09T15:00:20.444248-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3780.76,
-   "feed": "real-time gold (PAXG, matched to spot +37.63)",
-   "time": "2026-12-09T14:50:00-05:00"
+   "price": 3789.01,
+   "feed": "real-time gold (PAXG, matched to spot +19.69)",
+   "time": "2026-12-09T14:55:00-05:00"
   }
  },
  "stats": {
@@ -164,23 +164,8 @@
   ]
  },
  "news": {
-  "blackout": {
-   "title": "FOMC Press Conference",
-   "country": "USD",
-   "impact": "High",
-   "time": "2026-12-09T19:30:00+00:00",
-   "forecast": "",
-   "previous": ""
-  },
+  "blackout": null,
   "next": [
-   {
-    "title": "FOMC Press Conference",
-    "country": "USD",
-    "impact": "High",
-    "time": "2026-12-09T19:30:00+00:00",
-    "forecast": "",
-    "previous": ""
-   },
    {
     "title": "Core CPI m/m",
     "country": "USD",
@@ -196,6 +181,14 @@
     "time": "2026-12-10T13:30:00+00:00",
     "forecast": "2.9%",
     "previous": "2.6%"
+   },
+   {
+    "title": "CPI m/m",
+    "country": "USD",
+    "impact": "High",
+    "time": "2026-12-10T13:30:00+00:00",
+    "forecast": "-0.1%",
+    "previous": "0.4%"
    }
   ],
   "risk": {
