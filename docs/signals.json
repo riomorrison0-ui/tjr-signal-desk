@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T07:15:20.458670-05:00",
+ "updated": "2026-12-09T07:20:20.427086-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3771.14,
-   "feed": "real-time gold (PAXG, matched to spot +21.66)",
-   "time": "2026-12-09T07:10:00-05:00"
+   "price": 3771.98,
+   "feed": "real-time gold (PAXG, matched to spot +21.87)",
+   "time": "2026-12-09T07:15:00-05:00"
   }
  },
  "stats": {
@@ -187,9 +187,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "USS Zumwalt completes build yard modernisation period for hypersonic-missile upgrades - Janes Defence Intelligence",
-    "Houthis Offer Saudi Arabia A Ceasefire Via Oman, Then Hit Kingdom Tower - https://houseofsaud.com/",
-    "TUI points to later booking trend and Iran war impact as profits slide - FlightGlobal"
+    "JCB boss faces questioning by MPs over Russian war equipment claims - The Guardian",
+    "When will war be over, some Russians ask before Putin's marathon Q+A - Reuters",
+    "Ukraine\u2019s children: How to protect their rights and advance accountability in a total war - Chatham House"
    ]
   },
   "today": [
