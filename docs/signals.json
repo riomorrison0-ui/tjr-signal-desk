@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T22:55:20.234901-05:00",
+ "updated": "2026-12-08T23:00:20.231956-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3775.73,
-   "feed": "real-time gold (PAXG, matched to spot +20.04)",
-   "time": "2026-12-08T22:50:00-05:00"
+   "price": 3777.4,
+   "feed": "real-time gold (PAXG, matched to spot +19.46)",
+   "time": "2026-12-08T22:55:00-05:00"
   }
  },
  "stats": {
@@ -183,9 +183,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Imaginary Forces uses paint to bring War title sequence to life - Creative Review",
     "Democrats say they\u2019re close to deal with White House to stop funding Iran war - The Washington Post",
-    "Standard Chartered expects unabated growth in Gulf despite war disruptions - The National",
-    "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill - The Washington Post"
+    "Jeremy Clarkson once parked a Cold War fighter jet on the front lawn of his Oxfordshire home. He says the council ordered it removed because it wouldn\u2019t believe his claim that it was a leaf blower - British Heritage Travel"
    ]
   },
   "today": [
