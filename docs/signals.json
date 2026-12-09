@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T00:45:20.243330-05:00",
+ "updated": "2026-12-09T00:50:20.226170-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3761.87,
-   "feed": "real-time gold (PAXG, matched to spot +17.86)",
-   "time": "2026-12-09T00:40:00-05:00"
+   "price": 3756.28,
+   "feed": "real-time gold (PAXG, matched to spot +19.58)",
+   "time": "2026-12-09T00:45:00-05:00"
   }
  },
  "stats": {
@@ -180,9 +180,13 @@
    }
   ],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 6,
+   "examples": [
+    "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says - \u30a2\u30e9\u30d6\u30cb\u30e5\u30fc\u30b9",
+    "Saudi-led coalition says it intercepts Houthi missile, 2 drones targeting Saudi Arabia - Anadolu Ajans\u0131",
+    "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill - The Washington Post"
+   ]
   },
   "today": [
    {
