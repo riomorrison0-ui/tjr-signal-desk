@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T04:26:29.422790-05:00",
+ "updated": "2026-12-09T04:28:18.628979-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3779.94,
-   "feed": "real-time gold (PAXG, matched to spot +20.98)",
+   "price": 3777.59,
+   "feed": "real-time gold (PAXG, matched to spot +18.63)",
    "time": "2026-12-09T04:20:00-05:00"
   }
  },
@@ -187,9 +187,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Iran\u2019s Araghchi visits Iraq amid US war: Why it matters - Al Jazeera",
-    "Iraq proposes regional diplomatic initiative to end Iran war - www.thenationalnews.com",
-    "US targets Iranian oil shipping network with new sanctions as economy falters - Free Press Kashmir"
+    "First domestic missile production order for KONGSBERG\u2019s Australian Missile Factory - EDR Magazine - European Defence Review",
+    "EU votes on sanctions against Iran over French fridge hacks - Digital Watch Observatory",
+    "Iran\u2019s Araghchi visits Iraq amid US war: Why it matters - Al Jazeera"
    ]
   },
   "today": [
@@ -257,8 +257,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 52.08,
-  "gbpusd": 1.30196
+  "stop_cap_usd": 52.11,
+  "gbpusd": 1.30266
  },
  "backtest": {
   "portfolio": {
