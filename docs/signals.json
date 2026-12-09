@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T22:20:20.220004-05:00",
+ "updated": "2026-12-08T22:25:20.268470-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3770.26,
-   "feed": "real-time gold (PAXG, matched to spot +19.36)",
-   "time": "2026-12-08T22:15:00-05:00"
+   "price": 3766.14,
+   "feed": "real-time gold (PAXG, matched to spot +17.74)",
+   "time": "2026-12-08T22:20:00-05:00"
   }
  },
  "stats": {
@@ -183,9 +183,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Aces of Thunder: Skies of the Great War Update Adds Middle East Map, Dawn of Aces Campaign, & More - Simulation Daily",
     "Tower damaged in Saudi capital amid Houthi missile attacks - The Malaysian Reserve",
-    "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
-    "An economic \u2018reckoning\u2019? US Treasury\u2019s Bessent announces new Iran sanctions - Al Jazeera"
+    "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters"
    ]
   },
   "today": [
