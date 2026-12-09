@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T17:30:20.570512-05:00",
+ "updated": "2026-12-09T17:35:20.364911-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3833.28,
-   "feed": "real-time gold (PAXG, matched to spot +25.27)",
-   "time": "2026-12-09T17:25:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +25.13)",
+   "time": "2026-12-09T17:30:00-05:00"
   }
  },
  "stats": {
@@ -196,8 +196,8 @@
    "count": 6,
    "examples": [
     "\u2018Israel is using our religion for war crimes\u2019 - New Internationalist",
-    "Why Russia relies on war veterans to normalize perpetual military conflict - Kursiv Media",
-    "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill - The Washington Post"
+    "Three Good Reasons Why the War in Iran Might End Soon - Slate",
+    "Air Force chief says US will test space-based missile interceptor in 2027 - The Hill"
    ]
   },
   "today": [
