@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T20:00:20.238031-05:00",
+ "updated": "2026-12-08T20:05:20.265374-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3765.38,
-   "feed": "real-time gold (PAXG, matched to spot +24.35)",
-   "time": "2026-12-08T19:55:00-05:00"
+   "price": 3763.76,
+   "feed": "real-time gold (PAXG, matched to spot +19.43)",
+   "time": "2026-12-08T20:00:00-05:00"
   }
  },
  "stats": {
@@ -181,11 +181,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
+    "Tower damaged in Saudi capital amid Houthi missile attacks - Anadolu Ajans\u0131",
     "Democrats say they\u2019re close to deal with White House to stop funding Iran war - The Washington Post",
-    "Newsweek | Putin faces HIV epidemic in Russia alongside record war deaths - European AIDS Treatment Group",
-    "ETH Price Forecast: EF declares 'war mode' until Ethereum is post-quantum AI secure - FXStreet"
+    "Newsweek | Putin faces HIV epidemic in Russia alongside record war deaths - European AIDS Treatment Group"
    ]
   },
   "today": [
