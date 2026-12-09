@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T21:00:20.236182-05:00",
+ "updated": "2026-12-08T21:05:20.226343-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3744.26,
-   "feed": "real-time gold (PAXG, matched to spot +19.42)",
-   "time": "2026-12-08T20:55:00-05:00"
+   "price": 3748.82,
+   "feed": "real-time gold (PAXG, matched to spot +17.49)",
+   "time": "2026-12-08T21:00:00-05:00"
   }
  },
  "stats": {
@@ -183,9 +183,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Ukraine war briefing: Zelenskyy frets about public morale as Russia steps up winter strikes - The Guardian",
-    "Logan Rolleigh on how the Ukraine war is reshaping North Korea\u2019s military - NK News",
-    "Tower damaged in Saudi capital amid Houthi missile attacks - Anadolu Ajans\u0131"
+    "Iran attacks Gulf tankers, US tightens sanctions: Five reasons why ending the war is proving so difficult - Gulf News",
+    "Iran war fallout: 10 stories that shaped the global food sector this year - FoodNavigator.com",
+    "Ukraine war briefing: Zelenskyy frets about public morale as Russia steps up winter strikes - The Guardian"
    ]
   },
   "today": [
