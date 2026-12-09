@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T14:25:20.389015-05:00",
+ "updated": "2026-12-09T14:30:20.425634-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3729.86,
-   "feed": "real-time gold (PAXG, matched to spot +25.43)",
-   "time": "2026-12-09T14:20:00-05:00"
+   "price": 3735.63,
+   "feed": "real-time gold (PAXG, matched to spot +25.51)",
+   "time": "2026-12-09T14:25:00-05:00"
   }
  },
  "stats": {
@@ -165,37 +165,37 @@
  },
  "news": {
   "blackout": {
-   "title": "Federal Funds Rate",
+   "title": "FOMC Press Conference",
    "country": "USD",
    "impact": "High",
-   "time": "2026-12-09T19:00:00+00:00",
-   "forecast": "4.25%",
-   "previous": "4.00%"
+   "time": "2026-12-09T19:30:00+00:00",
+   "forecast": "",
+   "previous": ""
   },
   "next": [
    {
-    "title": "Federal Funds Rate",
+    "title": "FOMC Press Conference",
     "country": "USD",
     "impact": "High",
-    "time": "2026-12-09T19:00:00+00:00",
-    "forecast": "4.25%",
-    "previous": "4.00%"
-   },
-   {
-    "title": "FOMC Economic Projections",
-    "country": "USD",
-    "impact": "High",
-    "time": "2026-12-09T19:00:00+00:00",
+    "time": "2026-12-09T19:30:00+00:00",
     "forecast": "",
     "previous": ""
    },
    {
-    "title": "FOMC Statement",
+    "title": "Core CPI m/m",
     "country": "USD",
     "impact": "High",
-    "time": "2026-12-09T19:00:00+00:00",
-    "forecast": "",
-    "previous": ""
+    "time": "2026-12-10T13:30:00+00:00",
+    "forecast": "0.2%",
+    "previous": "0.3%"
+   },
+   {
+    "title": "Core CPI y/y",
+    "country": "USD",
+    "impact": "High",
+    "time": "2026-12-10T13:30:00+00:00",
+    "forecast": "2.9%",
+    "previous": "2.6%"
    }
   ],
   "risk": {
