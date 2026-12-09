@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T15:50:20.439734-05:00",
+ "updated": "2026-12-09T15:55:20.403795-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3838.28,
-   "feed": "real-time gold (PAXG, matched to spot +33.46)",
-   "time": "2026-12-09T15:45:00-05:00"
+   "price": 3845.82,
+   "feed": "real-time gold (PAXG, matched to spot +29.91)",
+   "time": "2026-12-09T15:50:00-05:00"
   }
  },
  "stats": {
@@ -193,11 +193,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
     "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill - The Washington Post",
-    "US pressing for 90-day humanitarian ceasefire in Sudan, says Rubio - Anadolu Ajans\u0131",
-    "How escalating Russian drone strikes are changing daily life in Ukraine\u2019s capital - NPR"
+    "NEWSLETTER: From the Gulf bureau: Nine months of war - Reuters",
+    "US pressing for 90-day humanitarian ceasefire in Sudan, says Rubio - Anadolu Ajans\u0131"
    ]
   },
   "today": [
