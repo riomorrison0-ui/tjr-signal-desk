@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T03:20:20.227008-05:00",
+ "updated": "2026-12-09T03:25:20.234497-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3765.32,
-   "feed": "real-time gold (PAXG, matched to spot +22.15)",
-   "time": "2026-12-09T03:15:00-05:00"
+   "price": 3764.31,
+   "feed": "real-time gold (PAXG, matched to spot +22.68)",
+   "time": "2026-12-09T03:20:00-05:00"
   }
  },
  "stats": {
@@ -187,9 +187,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Iran shuts government offices, businesses to conserve fuel as war strains energy supplies - The Times of Israel",
-    "North Korea fires possible ballistic missile into the sea - Al Jazeera",
-    "Zelenskyy says current US administration does not want Ukraine to win war - Anadolu Ajans\u0131"
+    "North Korea launches suspected missile towards sea, Seoul's military says - France 24",
+    "Iran Hit Qatar LNG Tanker Day Before GCC Iran War Summit - houseofsaud.com",
+    "How football declared war on ageing supporters - The Telegraph"
    ]
   },
   "today": [
