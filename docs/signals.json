@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T10:55:20.436732-05:00",
+ "updated": "2026-12-09T11:00:20.537671-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3793.34,
-   "feed": "real-time gold (PAXG, matched to spot +24.72)",
-   "time": "2026-12-09T10:50:00-05:00"
+   "price": 3800.07,
+   "feed": "real-time gold (PAXG, matched to spot +23.84)",
+   "time": "2026-12-09T10:55:00-05:00"
   }
  },
  "stats": {
@@ -191,8 +191,8 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "EU Weighs Sanctions on Networks Recruiting Foreigners for Russia\u2019s War - UNITED24 Media",
-    "How Trump\u2019s War Is Squeezing Iran\u2019s Economy - Bloomberg.com",
+    "Arctic shipping expands as sanctions fall short and environmental protections come under pressure - Bellona Foundation",
+    "Safeguarding sanctions warned after Ethiopian runner Gesese\u2019s death - DNE Africa",
     "Activist disrupts defence contractors forum over \u2018US war machine\u2019 - Al Jazeera"
    ]
   },
