@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T06:45:20.423314-05:00",
+ "updated": "2026-12-09T06:50:20.380911-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3774.57,
-   "feed": "real-time gold (PAXG, matched to spot +21.56)",
-   "time": "2026-12-09T06:40:00-05:00"
+   "price": 3775.62,
+   "feed": "real-time gold (PAXG, matched to spot +21.53)",
+   "time": "2026-12-09T06:45:00-05:00"
   }
  },
  "stats": {
@@ -185,11 +185,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Ukraine's Underground War: The Battle Through Abandoned Gas Pipelines - Radio Free Europe/Radio Liberty",
-    "Iran shuts government offices and businesses to save fuel as war strains energy supplies - AOL.co.uk",
-    "Sweden\u2019s first raid of the Cold War - Engelsberg Ideas"
+    "TUI points to later booking trend and Iran war impact as profits slide - FlightGlobal",
+    "Tui expects profits to rise in 2027 despite Iran war disruption - The Times",
+    "EU Sanctions in Kyrgyzstan Could Extend to Two More Banks - The Times Of Central Asia"
    ]
   },
   "today": [
