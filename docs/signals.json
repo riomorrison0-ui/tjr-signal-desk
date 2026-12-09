@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T19:10:20.257249-05:00",
+ "updated": "2026-12-08T19:15:20.250693-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3754.32,
-   "feed": "real-time gold (PAXG, matched to spot +21.27)",
-   "time": "2026-12-08T19:05:00-05:00"
+   "price": 3760.53,
+   "feed": "real-time gold (PAXG, matched to spot +21.04)",
+   "time": "2026-12-08T19:10:00-05:00"
   }
  },
  "stats": {
@@ -176,84 +176,68 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Dems Could Block Money for Iran War. GOP Might Use This Trick to Fund It Anyway. - The Intercept",
-    "Democrats say they\u2019re close to deal with White House to stop funding Iran war - The Washington Post",
-    "Learning From \u201cThe Soul\u2019s Aggressions\u201d: A New Science of Nuclear War Avoidance - Modern Diplomacy"
+    "US targets Greek tanker brokers in wider sanctions action against Baranskyi network - www.rivieramm.com",
+    "Week in Photos - U.S. Department of War (.gov)",
+    "Dems Could Block Money for Iran War. GOP Might Use This Trick to Fund It Anyway. - The Intercept"
    ]
   },
   "today": [
    {
-    "title": "NFIB Small Business Index",
+    "title": "Existing Home Sales",
     "country": "USD",
     "impact": "Low",
-    "time": "2026-12-08T11:00:00+00:00",
-    "forecast": "98.0",
-    "previous": "97.8"
+    "time": "2026-12-09T15:00:00+00:00",
+    "forecast": "3.65B",
+    "previous": "3.75M"
    },
    {
-    "title": "ADP Weekly Employment Change",
+    "title": "Final Wholesale Inventories m/m",
     "country": "USD",
     "impact": "Low",
-    "time": "2026-12-08T13:14:00+00:00",
-    "forecast": "",
-    "previous": "21.0K"
+    "time": "2026-12-09T15:00:00+00:00",
+    "forecast": "0.8%",
+    "previous": "0.9%"
    },
    {
-    "title": "ADP Weekly Employment Change",
+    "title": "Crude Oil Inventories",
     "country": "USD",
     "impact": "Low",
-    "time": "2026-12-08T13:15:00+00:00",
-    "forecast": "",
-    "previous": "16.5K"
+    "time": "2026-12-09T15:30:00+00:00",
+    "forecast": "1.5M",
+    "previous": "3.3M"
    },
    {
-    "title": "Revised Nonfarm Productivity q/q",
+    "title": "Federal Funds Rate",
     "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-08T13:30:00+00:00",
-    "forecast": "4.5%",
-    "previous": "3.6%"
+    "impact": "High",
+    "time": "2026-12-09T19:00:00+00:00",
+    "forecast": "4.25%",
+    "previous": "4.00%"
    },
    {
-    "title": "Revised Unit Labor Costs q/q",
+    "title": "FOMC Economic Projections",
     "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-08T13:30:00+00:00",
-    "forecast": "-1.4%",
-    "previous": "-0.7%"
-   },
-   {
-    "title": "Trade Balance",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-08T13:30:00+00:00",
-    "forecast": "-119.3B",
-    "previous": "-105.0B"
-   },
-   {
-    "title": "Treasury Sec Bessent Speaks",
-    "country": "USD",
-    "impact": "Medium",
-    "time": "2026-12-08T14:30:00+00:00",
+    "impact": "High",
+    "time": "2026-12-09T19:00:00+00:00",
     "forecast": "",
     "previous": ""
    },
    {
-    "title": "10-y Bond Auction",
+    "title": "FOMC Statement",
     "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-08T18:01:00+00:00",
+    "impact": "High",
+    "time": "2026-12-09T19:00:00+00:00",
     "forecast": "",
-    "previous": "5.02|2.5"
+    "previous": ""
    },
    {
-    "title": "API Weekly Statistical Bulletin",
+    "title": "FOMC Press Conference",
     "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-08T21:30:00+00:00",
+    "impact": "High",
+    "time": "2026-12-09T19:30:00+00:00",
     "forecast": "",
     "previous": ""
    }
