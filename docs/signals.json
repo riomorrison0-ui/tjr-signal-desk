@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T12:15:20.579447-05:00",
+ "updated": "2026-12-09T12:20:20.415158-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3784.31,
-   "feed": "real-time gold (PAXG, matched to spot +23.28)",
-   "time": "2026-12-09T12:10:00-05:00"
+   "price": 3782.88,
+   "feed": "real-time gold (PAXG, matched to spot +23.37)",
+   "time": "2026-12-09T12:15:00-05:00"
   }
  },
  "stats": {
@@ -191,9 +191,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Linking Climate Adaptation and Mental Health After War - New Security Beat",
-    "New plan to end supply chain reliance on China will not cause trade war, says EU - EUobserver",
-    "The Water Front in Sudan\u2019s War: From Darfur\u2019s Wells to the Threatened Roseires Dam - African Arguments"
+    "\u2018A Great War\u2019 \u2013 Johan Estupinan Looks To Close The Book On Johan Ghazali Rivalry At The Inner Circle 42 - ONE Championship",
+    "Royal Russell School fined for breaking Russian sanctions - Inside Croydon",
+    "EU arms itself with new powers in case of China trade war - AFP.com"
    ]
   },
   "today": [
