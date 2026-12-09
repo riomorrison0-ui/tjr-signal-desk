@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T17:15:20.368412-05:00",
+ "updated": "2026-12-09T17:20:20.344917-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3833.28,
-   "feed": "real-time gold (PAXG, matched to spot +22.91)",
-   "time": "2026-12-09T17:10:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +25.59)",
+   "time": "2026-12-09T17:15:00-05:00"
   }
  },
  "stats": {
@@ -193,11 +193,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill - The Washington Post",
-    "US sanctions and other economic tools harming its reputation with developing country leaders, study finds - W&M News",
-    "US pressing for 90-day humanitarian ceasefire in Sudan, says Rubio - A News"
+    "\u2018Israel is using our religion for war crimes\u2019 - New Internationalist",
+    "Why Russia relies on war veterans to normalize perpetual military conflict - Kursiv Media",
+    "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill - The Washington Post"
    ]
   },
   "today": [
