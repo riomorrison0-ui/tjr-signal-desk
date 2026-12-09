@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T09:05:20.352949-05:00",
+ "updated": "2026-12-09T09:10:20.391006-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3780.85,
-   "feed": "real-time gold (PAXG, matched to spot +20.92)",
-   "time": "2026-12-09T09:00:00-05:00"
+   "price": 3779.24,
+   "feed": "real-time gold (PAXG, matched to spot +23.13)",
+   "time": "2026-12-09T09:05:00-05:00"
   }
  },
  "stats": {
@@ -189,11 +189,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Iran orders nationwide shutdown to save energy, curb flu cases as U.S. sanctions bite with war in stalemate - CBS News",
-    "$60B in losses to Iraqi economy from regional war: Government - Anadolu Ajans\u0131",
-    "The Day the Pagers Exploded: A doctor's diary of Lebanon at war - The New Arab"
+    "EU unveils tools to fight back in case of China trade war - AFP.com",
+    "KuCoin protests inclusion in EU sanctions package - CoinGeek",
+    "Tributes are being paid to much-loved Second World War veteran Kenneth Wright after his death at the age of 104 \ud83d\udc94\n\nMr Wright - who landed on Sword Beach in Normandy, France, on D-Day in June 1944 - was Rochdale's last surviving veteran from the 1939-1945 war. He passed away earlier this month.\n\nKnown as Ken, he lived in Newbold, Rochdale, and served with the First Battalion of the Suffolk Regiment.\n\nAs a rifleman sniper, he was one of many British soldiers tasked with clearing the town of Colleville-sur-Orne, now Colleville-Montgomery, in Normandy. From his regiment of 34, only nine were left alive after the fighting that followed the D-Day landings of June 6, 1944.\n\nIn 2025, to mark the 80th anniversary of VE Day, Ken was a guest of honour at the town centre's war memorial for commemorations. \n\nOn that day, he said: \"We cleared the town and then we went and took two strong points. One gave up without a shot being fired. The second was a bigger task. Nothing was going through my mind a - Facebook"
    ]
   },
   "today": [
