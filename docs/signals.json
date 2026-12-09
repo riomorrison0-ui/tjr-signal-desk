@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T08:15:20.473618-05:00",
+ "updated": "2026-12-09T08:20:20.358188-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3780.49,
-   "feed": "real-time gold (PAXG, matched to spot +21.01)",
-   "time": "2026-12-09T08:10:00-05:00"
+   "price": 3778.74,
+   "feed": "real-time gold (PAXG, matched to spot +23.69)",
+   "time": "2026-12-09T08:15:00-05:00"
   }
  },
  "stats": {
@@ -191,9 +191,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Middle East war: More vessels come under attack around the Strait of Hormuz - www.engine.online",
     "Sephora to Boots: Which retailer is winning the own-brand beauty war? - Cosmetics Business",
-    "JCB boss faces questioning by MPs over Russian war equipment claims - The Guardian",
-    "JCB issues statement after allegations around Russia war on Ukraine - Oxford Mail"
+    "JCB boss faces questioning by MPs over Russian war equipment claims - The Guardian"
    ]
   },
   "today": [
