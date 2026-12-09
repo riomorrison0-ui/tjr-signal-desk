@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T18:20:20.357039-05:00",
+ "updated": "2026-12-09T18:25:20.394357-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3828.64,
-   "feed": "real-time gold (PAXG, matched to spot +28.99)",
-   "time": "2026-12-09T18:15:00-05:00"
+   "price": 3829.58,
+   "feed": "real-time gold (PAXG, matched to spot +27.99)",
+   "time": "2026-12-09T18:20:00-05:00"
   }
  },
  "stats": {
@@ -193,11 +193,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "\u2018Israel is using our religion for war crimes\u2019 - New Internationalist",
-    "Three Good Reasons Why the War in Iran Might End Soon - Slate",
-    "Air Force chief says US will test space-based missile interceptor in 2027 - The Hill"
+    "Bulgaria fears EU's new round of Russia sanctions will crush its sporting dreams - The Kyiv Independent",
+    "Top Commander Pushed for More Planning in Secret Message Before War - The New York Times",
+    "L3Harris Tests New Missile with RF Seeker on VAMPIRE - TURDEF"
    ]
   },
   "today": [
