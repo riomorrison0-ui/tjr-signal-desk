@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-08T19:30:20.227050-05:00",
+ "updated": "2026-12-08T19:35:20.236986-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3768.7,
-   "feed": "real-time gold (PAXG, matched to spot +21.23)",
-   "time": "2026-12-08T19:25:00-05:00"
+   "price": 3769.32,
+   "feed": "real-time gold (PAXG, matched to spot +21.11)",
+   "time": "2026-12-08T19:30:00-05:00"
   }
  },
  "stats": {
-  "trades": 32,
-  "wins": 20,
-  "win_rate": 62.5,
-  "total_r": 2.0,
-  "avg_r": 0.063,
-  "balance": 2083.9,
+  "trades": 33,
+  "wins": 21,
+  "win_rate": 63.6,
+  "total_r": 2.05,
+  "avg_r": 0.062,
+  "balance": 2085.05,
   "start_balance": 2000.0,
   "curve": [
    {
@@ -144,6 +144,10 @@
    {
     "t": "2026-12-08T09:35:00-05:00",
     "balance": 2083.9
+   },
+   {
+    "t": "2026-12-08T19:35:00-05:00",
+    "balance": 2085.05
    }
   ]
  },
@@ -176,13 +180,9 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
-   "examples": [
-    "US targets Greek tanker brokers in wider sanctions action against Baranskyi network - www.rivieramm.com",
-    "Week in Photos - U.S. Department of War (.gov)",
-    "Dems Could Block Money for Iran War. GOP Might Use This Trick to Fund It Anyway. - The Intercept"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
@@ -6895,12 +6895,14 @@
    "bias": "",
    "killzone": "",
    "valid_until": "2026-12-08T14:30:00-05:00",
-   "status": "open",
+   "status": "win",
    "fill_time": "2026-12-08T14:30:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
+   "exit_time": "2026-12-08T19:35:00-05:00",
+   "exit_price": 3769.32,
+   "r": 0.05,
+   "notes": [
+    "legs: TP2 early"
+   ],
    "strategy": "rsi2",
    "entry_type": "market",
    "hold_until": "2026-12-08T19:30:00-05:00",
@@ -6918,7 +6920,10 @@
      "tp": 3797.11,
      "r_mult": 1.0,
      "lots": 0.01,
-     "status": "open"
+     "status": "early",
+     "exit_price": 3769.32,
+     "exit_time": "2026-12-08T19:35:00-05:00",
+     "r": 0.05
     }
    ],
    "news": {
@@ -6931,7 +6936,8 @@
      "forecast": "4.25%",
      "previous": "4.00%"
     }
-   }
+   },
+   "pnl_gbp": 1.15
   },
   {
    "id": "XAUUSD-rsi2-20261208-0725-BUY",
