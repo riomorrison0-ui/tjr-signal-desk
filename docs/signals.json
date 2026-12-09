@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T23:55:20.265174-05:00",
+ "updated": "2026-12-09T00:00:20.223510-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3781.48,
-   "feed": "real-time gold (PAXG, matched to spot +19.66)",
-   "time": "2026-12-08T23:50:00-05:00"
+   "price": 3781.39,
+   "feed": "real-time gold (PAXG, matched to spot +19.72)",
+   "time": "2026-12-08T23:55:00-05:00"
   }
  },
  "stats": {
@@ -183,9 +183,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Pompeo: Only a decisive strike ends Iran war - The National",
+    "EU set to unveil \u2018kill switch\u2019 in case of trade war with China - Al Jazeera",
     "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says - Arab News",
-    "International relations researcher: US escalation poses new challenges for regional issues - ANHA"
+    "Pompeo: Only a decisive strike ends Iran war - The National"
    ]
   },
   "today": [
