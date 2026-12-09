@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T07:45:20.434738-05:00",
+ "updated": "2026-12-09T07:50:20.419775-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3777.25,
-   "feed": "real-time gold (PAXG, matched to spot +21.54)",
-   "time": "2026-12-09T07:40:00-05:00"
+   "price": 3775.59,
+   "feed": "real-time gold (PAXG, matched to spot +21.03)",
+   "time": "2026-12-09T07:45:00-05:00"
   }
  },
  "stats": {
@@ -187,9 +187,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "JCB issues statement after allegations around Russia war on Ukraine - Witney Gazette",
-    "Iran orders one-day shutdown to curb flu surge and fuel shortages - Al Jazeera",
-    "EU should weigh sanctions to counter Russia's recruitment of foreign fighters, diplomatic service says - Yahoo News Singapore"
+    "Sephora to Boots: Which retailer is winning the own-brand beauty war? - Cosmetics Business",
+    "JCB issues statement after allegations around Russia war on Ukraine - This Is Oxfordshire",
+    "Iran orders one-day shutdown to curb flu surge and fuel shortages - Al Jazeera"
    ]
   },
   "today": [
