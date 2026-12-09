@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T01:30:20.269189-05:00",
+ "updated": "2026-12-09T01:35:20.265104-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3756.78,
-   "feed": "real-time gold (PAXG, matched to spot +18.41)",
-   "time": "2026-12-09T01:25:00-05:00"
+   "price": 3753.7,
+   "feed": "real-time gold (PAXG, matched to spot +19.75)",
+   "time": "2026-12-09T01:30:00-05:00"
   }
  },
  "stats": {
@@ -184,8 +184,8 @@
    "count": 5,
    "examples": [
     "Iran Says Iraq Will Not Allow US to Pressure It into Sanctions, Blockade - ASHARQ AL-AWSAT English",
-    "TUI Expects Return to Earnings Growth by 2027 Despite War Impact - Global Banking & Finance Review",
-    "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill - The Washington Post"
+    "U.S. sanctions shipping network linked to Iranian oil sales - Ticker News",
+    "TUI Expects Return to Earnings Growth by 2027 Despite War Impact - Global Banking & Finance Review"
    ]
   },
   "today": [
