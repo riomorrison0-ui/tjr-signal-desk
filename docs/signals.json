@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T22:05:20.227080-05:00",
+ "updated": "2026-12-08T22:10:20.238409-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3760.63,
-   "feed": "real-time gold (PAXG, matched to spot +20.88)",
-   "time": "2026-12-08T22:00:00-05:00"
+   "price": 3767.4,
+   "feed": "real-time gold (PAXG, matched to spot +21.64)",
+   "time": "2026-12-08T22:05:00-05:00"
   }
  },
  "stats": {
@@ -180,9 +180,13 @@
    }
   ],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 6,
+   "examples": [
+    "Tower damaged in Saudi capital amid Houthi missile attacks - The Malaysian Reserve",
+    "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters",
+    "An economic \u2018reckoning\u2019? US Treasury\u2019s Bessent announces new Iran sanctions - Al Jazeera"
+   ]
   },
   "today": [
    {
