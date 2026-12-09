@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T05:55:20.414703-05:00",
+ "updated": "2026-12-09T06:00:20.442497-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3781.3,
-   "feed": "real-time gold (PAXG, matched to spot +20.29)",
-   "time": "2026-12-09T05:50:00-05:00"
+   "price": 3780.63,
+   "feed": "real-time gold (PAXG, matched to spot +21.06)",
+   "time": "2026-12-09T05:55:00-05:00"
   }
  },
  "stats": {
@@ -185,11 +185,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Russia Claims First Shoot-Down of a Ukrainian Bars Missile-Drone - MiGFlug",
-    "North Korea resumes missile tests, days after leader Kim\u2019s visit to China - NBC News",
-    "JCB addresses claims that its equipment has been used in Russia\u2019s war against Ukraine - Farmers Guide"
+    "Iran threatens to attack US data centers in region if war restarts - Data Center Dynamics",
+    "Why increasing sanctions show mounting US vulnerability - New African Magazine",
+    "Atlant-Aero drone plant in Taganrog hit by missile strike - UkrMedia News"
    ]
   },
   "today": [
