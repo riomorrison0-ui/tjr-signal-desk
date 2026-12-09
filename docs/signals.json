@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T11:45:20.426159-05:00",
+ "updated": "2026-12-09T11:50:20.464448-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3787.7,
-   "feed": "real-time gold (PAXG, matched to spot +24.02)",
-   "time": "2026-12-09T11:40:00-05:00"
+   "price": 3791.94,
+   "feed": "real-time gold (PAXG, matched to spot +24.89)",
+   "time": "2026-12-09T11:45:00-05:00"
   }
  },
  "stats": {
@@ -191,9 +191,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "France moves to develop new long-range missile as doubts about US military support grow - The Independent",
-    "Dawn of War IV Review \u2013 The Return We\u2019ve Been Waiting For - Invision Game Community",
-    "Which Western Companies Are Still Funding Russia\u2019s War Through Taxes? - UNITED24 Media"
+    "New plan to end supply chain reliance on China will not cause trade war, says EU - EUobserver",
+    "Burnham \u2018appalled\u2019 by allegations of JCB swerving Russian sanctions - City AM",
+    "Government \u2018appalled\u2019 at claims JCB has aided Russia\u2019s war effort in Ukraine - The Independent"
    ]
   },
   "today": [
