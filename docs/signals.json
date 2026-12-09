@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T15:58:37.607677-05:00",
+ "updated": "2026-12-09T16:01:12.324173-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3846.21,
-   "feed": "real-time gold (PAXG, matched to spot +30.30)",
-   "time": "2026-12-09T15:50:00-05:00"
+   "price": 3852.26,
+   "feed": "real-time gold (PAXG, matched to spot +27.70)",
+   "time": "2026-12-09T15:55:00-05:00"
   }
  },
  "stats": {
@@ -196,8 +196,8 @@
    "count": 5,
    "examples": [
     "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill - The Washington Post",
-    "NEWSLETTER: From the Gulf bureau: Nine months of war - Reuters",
-    "US pressing for 90-day humanitarian ceasefire in Sudan, says Rubio - Anadolu Ajans\u0131"
+    "Is World War III Closer Than We Think? - The New York Times",
+    "NEWSLETTER: From the Gulf bureau: Nine months of war - Reuters"
    ]
   },
   "today": [
@@ -265,8 +265,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 52.24,
-  "gbpusd": 1.30593
+  "stop_cap_usd": 52.23,
+  "gbpusd": 1.30564
  },
  "backtest": {
   "portfolio": {
