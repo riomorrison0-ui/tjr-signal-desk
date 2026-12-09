@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T16:30:20.430646-05:00",
+ "updated": "2026-12-09T16:35:20.382854-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3833.53,
-   "feed": "real-time gold (PAXG, matched to spot +23.68)",
-   "time": "2026-12-09T16:25:00-05:00"
+   "price": 3836.88,
+   "feed": "real-time gold (PAXG, matched to spot +24.23)",
+   "time": "2026-12-09T16:30:00-05:00"
   }
  },
  "stats": {
@@ -195,8 +195,8 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "US sanctions and other economic tools harming its reputation with developing country leaders, study finds - W&M News",
     "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill - The Washington Post",
+    "US sanctions and other economic tools harming its reputation with developing country leaders, study finds - W&M News",
     "US pressing for 90-day humanitarian ceasefire in Sudan, says Rubio - A News"
    ]
   },
