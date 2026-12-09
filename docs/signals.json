@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T00:30:20.218486-05:00",
+ "updated": "2026-12-09T00:35:20.220581-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3765.83,
-   "feed": "real-time gold (PAXG, matched to spot +23.46)",
-   "time": "2026-12-09T00:25:00-05:00"
+   "price": 3770.75,
+   "feed": "real-time gold (PAXG, matched to spot +21.06)",
+   "time": "2026-12-09T00:30:00-05:00"
   }
  },
  "stats": {
@@ -180,13 +180,9 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
-   "examples": [
-    "A war crimes denier could soon become UN secretary-general - Responsible Statecraft",
-    "The data centre culture war is only just beginning - City AM",
-    "Democrats say they\u2019re close to deal with White House to stop funding Iran war - The Washington Post"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
