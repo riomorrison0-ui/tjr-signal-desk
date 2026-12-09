@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T20:30:20.243545-05:00",
+ "updated": "2026-12-08T20:35:20.268639-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3754.33,
-   "feed": "real-time gold (PAXG, matched to spot +19.88)",
-   "time": "2026-12-08T20:25:00-05:00"
+   "price": 3752.78,
+   "feed": "real-time gold (PAXG, matched to spot +19.36)",
+   "time": "2026-12-08T20:30:00-05:00"
   }
  },
  "stats": {
@@ -183,9 +183,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Tower damaged in Saudi capital amid Houthi missile attacks - Anadolu Ajans\u0131",
-    "Democrats say they\u2019re close to deal with White House to stop funding Iran war - The Washington Post",
-    "Missile hits central Riyadh after Houthis threaten to attack tower, Reuters witness says - Reuters"
+    "Ukraine war briefing: Zelenskyy frets about public morale as Russia steps up winter strikes - The Guardian",
+    "Logan Rolleigh on how the Ukraine war is reshaping North Korea\u2019s military - NK News",
+    "Tower damaged in Saudi capital amid Houthi missile attacks - Anadolu Ajans\u0131"
    ]
   },
   "today": [
