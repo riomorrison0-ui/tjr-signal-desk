@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T05:25:20.367841-05:00",
+ "updated": "2026-12-09T05:30:20.468078-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3778.41,
-   "feed": "real-time gold (PAXG, matched to spot +18.71)",
-   "time": "2026-12-09T05:20:00-05:00"
+   "price": 3777.92,
+   "feed": "real-time gold (PAXG, matched to spot +21.13)",
+   "time": "2026-12-09T05:25:00-05:00"
   }
  },
  "stats": {
@@ -185,11 +185,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "2,000+ British JCB Machines Reached Russia Despite Sanctions, Investigation Finds - UNITED24 Media",
-    "Ukraine Takes the War to Africa, and Drags Washington\u2019s Southern Flank With It - The Cipher Brief",
-    "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters"
+    "Iran shuts govt to conserve fuel as war strains energy supplies - Macau Business",
+    "Congress rejects Hegseth\u2019s \u2018Department of War\u2019 rebrand in latest blow to embattled secretary - The Independent",
+    "2,000+ British JCB Machines Reached Russia Despite Sanctions, Investigation Finds - UNITED24 Media"
    ]
   },
   "today": [
