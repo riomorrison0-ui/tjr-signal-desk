@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T23:40:20.211428-05:00",
+ "updated": "2026-12-08T23:45:20.212853-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3782.45,
-   "feed": "real-time gold (PAXG, matched to spot +19.04)",
-   "time": "2026-12-08T23:35:00-05:00"
+   "price": 3782.18,
+   "feed": "real-time gold (PAXG, matched to spot +18.27)",
+   "time": "2026-12-08T23:40:00-05:00"
   }
  },
  "stats": {
@@ -181,11 +181,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "International relations researcher: US escalation poses new challenges for regional issues - ANHA",
-    "New strikes and mass protests in Italy against austerity and war - World Socialist Web Site",
-    "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill - The Washington Post"
+    "Pompeo: Only a decisive strike ends Iran war - The National",
+    "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says - Arab News",
+    "International relations researcher: US escalation poses new challenges for regional issues - ANHA"
    ]
   },
   "today": [
