@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T22:35:20.236434-05:00",
+ "updated": "2026-12-08T22:40:20.206916-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3768.7,
-   "feed": "real-time gold (PAXG, matched to spot +18.98)",
-   "time": "2026-12-08T22:30:00-05:00"
+   "price": 3774.72,
+   "feed": "real-time gold (PAXG, matched to spot +19.23)",
+   "time": "2026-12-08T22:35:00-05:00"
   }
  },
  "stats": {
@@ -183,9 +183,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Aces of Thunder: Skies of the Great War Update Adds Middle East Map, Dawn of Aces Campaign, & More - Simulation Daily",
-    "Tower damaged in Saudi capital amid Houthi missile attacks - The Malaysian Reserve",
-    "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark - Reuters"
+    "Democrats say they\u2019re close to deal with White House to stop funding Iran war - The Washington Post",
+    "Standard Chartered expects unabated growth in Gulf despite war disruptions - The National",
+    "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill - The Washington Post"
    ]
   },
   "today": [
