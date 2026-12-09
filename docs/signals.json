@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T03:05:20.257479-05:00",
+ "updated": "2026-12-09T03:10:20.229694-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3761.89,
-   "feed": "real-time gold (PAXG, matched to spot +21.18)",
-   "time": "2026-12-09T03:00:00-05:00"
+   "price": 3763.03,
+   "feed": "real-time gold (PAXG, matched to spot +19.59)",
+   "time": "2026-12-09T03:05:00-05:00"
   }
  },
  "stats": {
@@ -187,9 +187,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Zelenskyy says current US administration does not want Ukraine to win war - Anadolu Ajans\u0131",
-    "Iran declares \u2018public holiday\u2019 amid gas shortages exacerbated by war with US - The Irish Times",
-    "Saudi Defenses Intercept Cruise Missile, Two Drones - Fana News -"
+    "Iran shuts government offices, businesses to conserve fuel as war strains energy supplies - The Times of Israel",
+    "North Korea fires possible ballistic missile into the sea - Al Jazeera",
+    "Zelenskyy says current US administration does not want Ukraine to win war - Anadolu Ajans\u0131"
    ]
   },
   "today": [
