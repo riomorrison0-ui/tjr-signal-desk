@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T14:50:20.361914-05:00",
+ "updated": "2026-12-09T14:55:20.464978-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3769.28,
-   "feed": "real-time gold (PAXG, matched to spot +22.90)",
-   "time": "2026-12-09T14:45:00-05:00"
+   "price": 3780.76,
+   "feed": "real-time gold (PAXG, matched to spot +37.63)",
+   "time": "2026-12-09T14:50:00-05:00"
   }
  },
  "stats": {
@@ -202,8 +202,8 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Austria extends compulsory military service amid Russia-Ukraine war - Euronews.com",
     "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill - The Washington Post",
+    "Austria extends compulsory military service amid Russia-Ukraine war - Euronews.com",
     "Escalation and Looming Threats - The Foundation for Defense of Democracies"
    ]
   },
