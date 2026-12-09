@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T12:00:20.374671-05:00",
+ "updated": "2026-12-09T12:05:20.452218-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3787.11,
-   "feed": "real-time gold (PAXG, matched to spot +23.02)",
-   "time": "2026-12-09T11:55:00-05:00"
+   "price": 3787.67,
+   "feed": "real-time gold (PAXG, matched to spot +22.95)",
+   "time": "2026-12-09T12:00:00-05:00"
   }
  },
  "stats": {
@@ -191,9 +191,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Linking Climate Adaptation and Mental Health After War - New Security Beat",
     "New plan to end supply chain reliance on China will not cause trade war, says EU - EUobserver",
-    "Burnham \u2018appalled\u2019 by allegations of JCB swerving Russian sanctions - City AM",
-    "Government \u2018appalled\u2019 at claims JCB has aided Russia\u2019s war effort in Ukraine - The Independent"
+    "The Water Front in Sudan\u2019s War: From Darfur\u2019s Wells to the Threatened Roseires Dam - African Arguments"
    ]
   },
   "today": [
