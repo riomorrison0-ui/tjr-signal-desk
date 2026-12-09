@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T10:12:32.705643-05:00",
+ "updated": "2026-12-09T10:14:12.182976-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3814.44,
-   "feed": "real-time gold (PAXG, matched to spot +31.38)",
+   "price": 3809.11,
+   "feed": "real-time gold (PAXG, matched to spot +26.05)",
    "time": "2026-12-09T10:05:00-05:00"
   }
  },
@@ -191,9 +191,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "As a gay RAF officer, being interrogated about my sexuality terrified me more than the Gulf War - The Telegraph",
     "Brazil test fires extended-range anti-ship missile - Janes Defence Intelligence",
-    "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill - The Washington Post",
-    "EU presents tools to fight back in the event of trade war with China - Le Monde.fr"
+    "Congress rejects Trump\u2019s \u2018Department of War\u2019 rebrand in Pentagon policy bill - The Washington Post"
    ]
   },
   "today": [
@@ -261,8 +261,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 52.11,
-  "gbpusd": 1.30266
+  "stop_cap_usd": 52.24,
+  "gbpusd": 1.30593
  },
  "backtest": {
   "portfolio": {
