@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T11:35:20.260778-05:00",
+ "updated": "2026-12-10T11:40:20.245353-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3737.17,
-   "feed": "real-time gold (PAXG, matched to spot +15.04)",
-   "time": "2026-12-10T11:30:00-05:00"
+   "price": 3734.43,
+   "feed": "real-time gold (PAXG, matched to spot +16.27)",
+   "time": "2026-12-10T11:35:00-05:00"
   }
  },
  "stats": {
@@ -172,11 +172,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "EU ambassadors approve sanctions over Iran-linked supermarket fridge attacks - Anadolu Ajans\u0131",
     "Deadly Russian air strike hits northern Ukraine shopping centre - Al Jazeera",
-    "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference - France 24",
-    "Identity-Based Attacks: How a Leak Becomes Escalation - GitGuardian Blog"
+    "Putin declines to give timeline to end Ukraine war at annual end-of-year news conference - France 24"
    ]
   },
   "today": [
