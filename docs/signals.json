@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T13:40:20.239589-05:00",
+ "updated": "2026-12-10T13:45:20.360043-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3717.48,
-   "feed": "real-time gold (PAXG, matched to spot +14.15)",
-   "time": "2026-12-10T13:35:00-05:00"
+   "price": 3722.7,
+   "feed": "real-time gold (PAXG, matched to spot +15.29)",
+   "time": "2026-12-10T13:40:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Netanyahu must face trial in The Hague for war crimes: Ex-UK Labor leader Corbyn - PressTV",
     "The Ukraine war is among the deadliest in two centuries - The Economist",
-    "North Korea 'fires' suspected ballistic missile for 2nd consecutive day, Seoul says - A News",
-    "Thames Water in limbo, Capita in a fresh crisis: why trouble lies ahead for Burnham\u2019s war on neoliberalism - The Guardian"
+    "North Korea 'fires' suspected ballistic missile for 2nd consecutive day, Seoul says - A News"
    ]
   },
   "today": [
