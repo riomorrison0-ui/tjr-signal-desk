@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T06:05:20.449285-05:00",
+ "updated": "2026-12-10T06:10:20.459820-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3775.59,
-   "feed": "real-time gold (PAXG, matched to spot +20.74)",
-   "time": "2026-12-10T06:00:00-05:00"
+   "price": 3779.24,
+   "feed": "real-time gold (PAXG, matched to spot +21.44)",
+   "time": "2026-12-10T06:05:00-05:00"
   }
  },
  "stats": {
@@ -199,9 +199,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Rights Body Says US Sanctions Breach Iranians\u2019 Basic Rights - Tasnim",
-    "Iraq Has a Plan To End the Iran War. Who in Tehran Can Deliver a Deal? - The Media Line",
-    "US sanctions Greek shipping firm and global network over Iranian oil trade - safety4sea"
+    "UN envoy fears Russia's war in Ukraine may spill into Libya again - Euronews.com",
+    "Video. UN envoy fears Russia's war in Ukraine may spill into Libya again - Euronews.com",
+    "North Korea 'fires' suspected ballistic missile for 2nd consecutive day, Seoul says - Anadolu Ajans\u0131"
    ]
   },
   "today": [
