@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T16:05:20.218821-05:00",
+ "updated": "2026-12-10T16:10:20.252048-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3694.68,
-   "feed": "real-time gold (PAXG, matched to spot +14.33)",
-   "time": "2026-12-10T16:00:00-05:00"
+   "price": 3695.2,
+   "feed": "real-time gold (PAXG, matched to spot +15.01)",
+   "time": "2026-12-10T16:05:00-05:00"
   }
  },
  "stats": {
@@ -179,7 +179,7 @@
    "count": 6,
    "examples": [
     "Reading Simone Weil in a time of war: a symposium - America Magazine",
-    "Truth or Fake - Iran war: Elon Musk\u2019s Starlink found in Iranian military hands, FRANCE 24 reveals - France 24",
+    "A Clean KYC Check May Not Protect Brokers From UK Crypto Sanctions Risk - Finance Magnates",
     "Lockheed Martin\u2019s New Low-Cost Missile Completed Initial Interceptor Tests - The National Interest"
    ]
   },
