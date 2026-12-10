@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T04:30:20.479887-05:00",
+ "updated": "2026-12-10T04:35:20.449958-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3764.16,
-   "feed": "real-time gold (PAXG, matched to spot +20.80)",
-   "time": "2026-12-10T04:25:00-05:00"
+   "price": 3763.7,
+   "feed": "real-time gold (PAXG, matched to spot +19.56)",
+   "time": "2026-12-10T04:30:00-05:00"
   }
  },
  "stats": {
@@ -195,9 +195,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Bulgaria and Denmark hold up new EU sanctions against Russia - Euronews.com",
-    "Australia Viewed China\u2019s Pacific Missile Launch as WMD Test: Report - The Defense Post",
-    "Secret US memo exposed early concerns over Iran war\u2019s endgame - The Arab Weekly"
+    "France Kicks Off Ground-Launched Ballistic Missile Program for Deep Strike - The Defense Post",
+    "Japan deepens Middle East oil ties despite Iran war risks - Reuters",
+    "How Putin\u2019s war is wrecking Russia - The Economist"
    ]
   },
   "today": [
