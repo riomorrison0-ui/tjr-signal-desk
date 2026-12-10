@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T10:00:20.270437-05:00",
+ "updated": "2026-12-10T10:05:20.255845-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3763.3,
-   "feed": "real-time gold (PAXG, matched to spot +15.72)",
-   "time": "2026-12-10T09:55:00-05:00"
+   "price": 3747.3,
+   "feed": "real-time gold (PAXG, matched to spot +16.41)",
+   "time": "2026-12-10T10:00:00-05:00"
   }
  },
  "stats": {
@@ -174,9 +174,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Switzerland joins Russia boycott at Ice Hockey World Championship over Ukraine war - The Independent",
-    "Think tank floats nuclear role for UK-German strike missile - UK Defence Journal",
-    "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference - The Guardian"
+    "From sanctions to export bans: How to stress-test your trade against disruption - Trade Finance Global",
+    "White House ballroom architect looks to Trump-ify war memorial: report - The Independent",
+    "President Putin gives 'no clearer answers' about end to Ukraine war - Sky News"
    ]
   },
   "today": [
