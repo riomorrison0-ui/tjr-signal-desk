@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10T09:16:28.553284-05:00",
+ "updated": "2026-12-10T09:17:56.699439-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3770.82,
-   "feed": "real-time gold (PAXG, matched to spot +17.64)",
+   "price": 3770.35,
+   "feed": "real-time gold (PAXG, matched to spot +17.17)",
    "time": "2026-12-10T09:10:00-05:00"
   }
  },
@@ -174,9 +174,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "What to do about the increasing risk of war in space - The Economist",
-    "Trump Claims US Is 'Winning' Iran War, Dems Push Cuts - houseofsaud.com",
-    "Spain sanctions 10 illegal gambling firms to tune of \u20ac45m - SBC News"
+    "Threat perception in Europe: Is there a fear of war on the streets? - Anadolu Ajans\u0131",
+    "Polish support for Ukraine in war with Russia falls to 55%: Poll - Anadolu Ajans\u0131",
+    "Putin doubles down on Ukraine war aims as Russians ask when it will end - Reuters"
    ]
   },
   "today": [
@@ -252,8 +252,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 52.07,
-  "gbpusd": 1.30166
+  "stop_cap_usd": 51.94,
+  "gbpusd": 1.29862
  },
  "backtest": {
   "portfolio": {
