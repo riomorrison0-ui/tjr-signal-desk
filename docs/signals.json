@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10T15:02:35.932253-05:00",
+ "updated": "2026-12-10T15:04:06.628633-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3698.76,
-   "feed": "real-time gold (PAXG, matched to spot +14.55)",
+   "price": 3697.4,
+   "feed": "real-time gold (PAXG, matched to spot +13.19)",
    "time": "2026-12-10T14:55:00-05:00"
   }
  },
@@ -179,8 +179,8 @@
    "count": 6,
    "examples": [
     "GameChangers 2026: Measuring the Impact of the War on Crime | The InSight Take - InSight Crime",
-    "EU to sanction 3 Iranians, entity over French supermarket cyber attack, diplomats say - Reuters",
-    "Russia's Budget Counts on 1.1 Million More Veterans of Its War in Ukraine by 2029 - UNITED24 Media"
+    "Russia's Budget Counts on 1.1 Million More Veterans of Its War in Ukraine by 2029 - UNITED24 Media",
+    "Nobel laureate Pillay slams US sanctions on ICC as 'disgraceful' in Peace Prize speech - Anadolu Ajans\u0131"
    ]
   },
   "today": [
@@ -256,8 +256,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.94,
-  "gbpusd": 1.29862
+  "stop_cap_usd": 51.66,
+  "gbpusd": 1.29139
  },
  "backtest": {
   "portfolio": {
