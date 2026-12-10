@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T19:50:20.373245-05:00",
+ "updated": "2026-12-09T19:55:20.410125-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3814.26,
-   "feed": "real-time gold (PAXG, matched to spot +22.91)",
-   "time": "2026-12-09T19:45:00-05:00"
+   "price": 3816.03,
+   "feed": "real-time gold (PAXG, matched to spot +23.84)",
+   "time": "2026-12-09T19:50:00-05:00"
   }
  },
  "stats": {
@@ -195,9 +195,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "DR Congo war: In Goma, fashion takes to the streets despite the violence - BBC",
-    "Militarised and fractured: 20 years of Mexico's drug war - BBC",
-    "Have we left it too late to prepare for imminent war? - The Spectator"
+    "Suspects pose as Amazon workers in home invasion - NBC News",
+    "Have we left it too late to prepare for imminent war? - The Spectator",
+    "DW News. . US Secretary of State Marco Rubio slams Ukraine's leader Volodymyr Zelenskyy for \u200csaying President Donald Trump didn't want Ukraine to win the war against Russia. Instead, Rubio said, Zelenskyy should show \"appreciation and gratitude\" to the United States. Zelenskyy said \u200cin an interview with Politico that Trump did not want Ukraine to win the war because that meant Russia would lose. The relationship between Kyiv and Washington has come under increasing strain. #dwnews - Facebook"
    ]
   },
   "today": [
