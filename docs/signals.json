@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T18:20:20.218390-05:00",
+ "updated": "2026-12-10T18:25:20.269313-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3682.3,
-   "feed": "real-time gold (PAXG, matched to spot +11.26)",
-   "time": "2026-12-10T18:15:00-05:00"
+   "price": 3683.1,
+   "feed": "real-time gold (PAXG, matched to spot +12.28)",
+   "time": "2026-12-10T18:20:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "KUVR - Putin to hold annual press conference with Ukraine war among topics, Kremlin says - Rural Radio Network",
     "Ukraine's Zelenskyy congratulates Israel's incoming Prime Minister Eisenkot, praises his grasp of war\u2019s cost - Anadolu Ajans\u0131",
-    "Russian missile strike on Kyiv damages Southern Bridge and metro - Around Prague",
-    "Five years into the Ukraine war, Putin\u2019s meat grinder is losing more Russian troops than ever - The Independent"
+    "Russian missile strike on Kyiv damages Southern Bridge and metro - Around Prague"
    ]
   },
   "today": [
