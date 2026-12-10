@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T18:40:20.237801-05:00",
+ "updated": "2026-12-10T18:45:20.230629-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3678.15,
-   "feed": "real-time gold (PAXG, matched to spot +13.85)",
-   "time": "2026-12-10T18:35:00-05:00"
+   "price": 3675.11,
+   "feed": "real-time gold (PAXG, matched to spot +15.39)",
+   "time": "2026-12-10T18:40:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "KUVR - Putin to hold annual press conference with Ukraine war among topics, Kremlin says - Rural Radio Network",
-    "Ukraine's Zelenskyy congratulates Israel's incoming Prime Minister Eisenkot, praises his grasp of war\u2019s cost - Anadolu Ajans\u0131",
-    "Russian missile strike on Kyiv damages Southern Bridge and metro - Around Prague"
+    "Putin to hold annual press conference with Ukraine war among topics, Kremlin says - Rural Radio Network",
+    "House passes Iran war powers resolution for fourth time - The Hill",
+    "US House backs resolution seeking to end Iran war - Middle East Eye"
    ]
   },
   "today": [
