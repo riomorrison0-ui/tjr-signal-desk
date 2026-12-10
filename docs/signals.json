@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T05:45:20.559294-05:00",
+ "updated": "2026-12-10T05:50:20.501718-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3771.49,
-   "feed": "real-time gold (PAXG, matched to spot +19.96)",
-   "time": "2026-12-10T05:40:00-05:00"
+   "price": 3773.88,
+   "feed": "real-time gold (PAXG, matched to spot +20.18)",
+   "time": "2026-12-10T05:45:00-05:00"
   }
  },
  "stats": {
@@ -197,11 +197,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
-    "Poland: Donald Tusk warns China of trade war risk with European Union - Plataforma Media",
-    "Croydon school fined \u00a3140,000 for breaching Russian sanctions - Sutton Guardian",
-    "Putin takes questions on Ukraine war at annual press conference and phone-in - Reuters"
+    "Rights Body Says US Sanctions Breach Iranians\u2019 Basic Rights - Tasnim",
+    "Iraq Has a Plan To End the Iran War. Who in Tehran Can Deliver a Deal? - The Media Line",
+    "US sanctions Greek shipping firm and global network over Iranian oil trade - safety4sea"
    ]
   },
   "today": [
