@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T17:20:20.262760-05:00",
+ "updated": "2026-12-10T17:25:20.242200-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3682.68,
-   "feed": "real-time gold (PAXG, matched to spot +8.84)",
-   "time": "2026-12-10T17:15:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +8.04)",
+   "time": "2026-12-10T17:20:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Inside the GTA 6 Review War: Bots, Sock Puppets and a Real Split - Substack",
     "Eye on Africa - Sudan RSF chief says three and a half year war isn't his fault - France 24",
-    "New Eisenkot government will continue Israel/US war agenda - World Socialist Web Site",
-    "Al Qaeda\u2019s strength in Afghanistan is again being underestimated - The Long War Journal"
+    "New Eisenkot government will continue Israel/US war agenda - World Socialist Web Site"
    ]
   },
   "today": [
