@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T02:55:20.331339-05:00",
+ "updated": "2026-12-10T03:00:20.296924-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3767.9,
-   "feed": "real-time gold (PAXG, matched to spot +19.60)",
-   "time": "2026-12-10T02:50:00-05:00"
+   "price": 3765.24,
+   "feed": "real-time gold (PAXG, matched to spot +20.81)",
+   "time": "2026-12-10T02:55:00-05:00"
   }
  },
  "stats": {
@@ -195,9 +195,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Iran\u2019s Human Rights Headquarters: US Sanctions Violate Fundamental Rights of Iranian People - WANA News Agency",
-    "North Korea conducts second apparent missile test in two days, South Korea says - NK News",
-    "Ranbir Kapoor, Alia Bhatt, Vicky Kaushal in 'Love & War' Trailer - Variety"
+    "EU Says Russian Strikes Could Amount to War Crimes in Ukraine - The Defense Post",
+    "Daily Update: Russia Loses 2,274 Troops and 24 Artillery Systems and 26 Armored Vehicles in One Day - UNITED24 Media",
+    "Iran\u2019s Human Rights Headquarters: US Sanctions Violate Fundamental Rights of Iranian People - WANA News Agency"
    ]
   },
   "today": [
@@ -6904,6 +6904,59 @@
   "runtime_s": 5115
  },
  "signals": [
+  {
+   "id": "XAUUSD-rsi2-20261210-0255-BUY",
+   "instrument": "XAUUSD",
+   "side": "BUY",
+   "level_name": "rsi2",
+   "level": 3765.24,
+   "sweep_time": "2026-12-10T03:00:00-05:00",
+   "confirm_time": "2026-12-10T03:00:00-05:00",
+   "entry": 3765.24,
+   "stop": 3721.29,
+   "target": 3809.19,
+   "rr": 1.0,
+   "bias": "",
+   "killzone": "",
+   "valid_until": "2026-12-10T03:00:00-05:00",
+   "status": "open",
+   "fill_time": "2026-12-10T03:00:00-05:00",
+   "exit_time": null,
+   "exit_price": null,
+   "r": null,
+   "notes": [],
+   "strategy": "rsi2",
+   "entry_type": "market",
+   "hold_until": "2026-12-20T03:00:00-05:00",
+   "why": "Sharp dip (RSI(2) 12) against the 30min trend: fade it back to the 5-bar average",
+   "sent_at": "2026-12-10T03:00:20.296924-05:00",
+   "initial_status": "open",
+   "feed": "real-time gold (PAXG, matched to spot +20.81)",
+   "gbpusd": 1.30329,
+   "account_gbp": 2067.74,
+   "lots": 0.01,
+   "risk_pct": 2.0,
+   "legs": [
+    {
+     "n": 2,
+     "tp": 3809.19,
+     "r_mult": 1.0,
+     "lots": 0.01,
+     "status": "open"
+    }
+   ],
+   "news": {
+    "risk": "high",
+    "next": {
+     "title": "Core CPI m/m",
+     "country": "USD",
+     "impact": "High",
+     "time": "2026-12-10T13:30:00+00:00",
+     "forecast": "0.2%",
+     "previous": "0.3%"
+    }
+   }
+  },
   {
    "id": "XAUUSD-rsi2-20261209-1125-BUY",
    "instrument": "XAUUSD",
