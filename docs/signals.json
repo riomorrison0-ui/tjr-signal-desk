@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T13:10:20.267773-05:00",
+ "updated": "2026-12-10T13:15:20.245185-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3725.66,
-   "feed": "real-time gold (PAXG, matched to spot +14.25)",
-   "time": "2026-12-10T13:05:00-05:00"
+   "price": 3725.97,
+   "feed": "real-time gold (PAXG, matched to spot +15.87)",
+   "time": "2026-12-10T13:10:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "North Korea 'fires' suspected ballistic missile for 2nd consecutive day, Seoul says - A News",
     "Secretary of War General Officer Announcements for December 10, 2026 - U.S. Department of War (.gov)",
-    "Bulgaria and Denmark Stall EU\u2019s 22nd Sanctions Package Over Russian Athletes and Tourists - UNITED24 Media",
-    "The New York Times. . Navi Pillay, the Nobel Peace Prize laureate, criticized the U.S. sanctions against the International Criminal Court in a speech accepting the award on Thursday. She also warned that major powers were increasingly undermining efforts to punish human rights crimes. https://nytimes.visitlink.me/86qB83 - Facebook"
+    "Libya's O3 Group bets nearly $1 billion on turning war-scarred country into digital hub - Reuters"
    ]
   },
   "today": [
