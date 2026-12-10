@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T06:20:20.481147-05:00",
+ "updated": "2026-12-10T06:25:20.420205-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3785.2,
-   "feed": "real-time gold (PAXG, matched to spot +21.82)",
-   "time": "2026-12-10T06:15:00-05:00"
+   "price": 3786.24,
+   "feed": "real-time gold (PAXG, matched to spot +21.36)",
+   "time": "2026-12-10T06:20:00-05:00"
   }
  },
  "stats": {
@@ -201,7 +201,7 @@
    "examples": [
     "UN envoy fears Russia's war in Ukraine may spill into Libya again - Euronews.com",
     "Video. UN envoy fears Russia's war in Ukraine may spill into Libya again - Euronews.com",
-    "North Korea 'fires' suspected ballistic missile for 2nd consecutive day, Seoul says - Anadolu Ajans\u0131"
+    "Putin says war against Ukraine will end only once Russia captures eastern Ukrainian region - ABC News - Breaking News, Latest News and Videos"
    ]
   },
   "today": [
