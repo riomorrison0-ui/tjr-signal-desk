@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T03:45:20.442476-05:00",
+ "updated": "2026-12-10T03:50:20.459745-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3774.28,
-   "feed": "real-time gold (PAXG, matched to spot +21.07)",
-   "time": "2026-12-10T03:40:00-05:00"
+   "price": 3766.7,
+   "feed": "real-time gold (PAXG, matched to spot +18.54)",
+   "time": "2026-12-10T03:45:00-05:00"
   }
  },
  "stats": {
@@ -195,9 +195,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Five updates from the Ukraine-Russia war as US hit out at Zelensky - The Independent",
-    "$26m US Department of War mask order gives Avon Technologies major boost - TheBusinessDesk.com",
-    "Putin\u2019s Pro-war Poets - Asociaci\u00f3n Almendr\u00f3n"
+    "Seoul\u2019s foreign minister nominee endorses flexible North Korea sanctions relief - NK News",
+    "The 2026 War on the Rocks Holiday Reading List - War on the Rocks",
+    "Five updates from the Ukraine-Russia war as US hit out at Zelensky - The Independent"
    ]
   },
   "today": [
