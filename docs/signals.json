@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T11:00:20.289931-05:00",
+ "updated": "2026-12-10T11:05:20.284943-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3739.1,
-   "feed": "real-time gold (PAXG, matched to spot +17.03)",
-   "time": "2026-12-10T10:55:00-05:00"
+   "price": 3746.74,
+   "feed": "real-time gold (PAXG, matched to spot +16.32)",
+   "time": "2026-12-10T11:00:00-05:00"
   }
  },
  "stats": {
@@ -174,9 +174,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "CENTCOM chief\u2019s secret note shows how badly US got Iran war planning wrong - Al Jazeera",
-    "Qatar forecasts $5.4bn budget deficit as Iran war hits revenue - Al Jazeera",
-    "NeoTRACT Supports Investigation of TIL-Guided Neoadjuvant Treatment De-Escalation in Early-Stage TNBC - OncLive"
+    "Identity-Based Attacks: How a Leak Becomes Escalation - GitGuardian Blog",
+    "War on terror memorial design scrapped for one Donald Trump might like - The Independent",
+    "Deadly Russian air strike hits northern Ukraine shopping centre - Al Jazeera"
    ]
   },
   "today": [
