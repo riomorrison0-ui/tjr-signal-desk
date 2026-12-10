@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T21:25:20.364156-05:00",
+ "updated": "2026-12-09T21:36:11.749577-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3763.28,
-   "feed": "real-time gold (PAXG, matched to spot +22.04)",
-   "time": "2026-12-09T21:20:00-05:00"
+   "price": 3771.21,
+   "feed": "real-time gold (PAXG, matched to spot +22.83)",
+   "time": "2026-12-09T21:30:00-05:00"
   }
  },
  "stats": {
@@ -193,11 +193,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "CENTCOM chief warned of inadequate planning before Iran war - NYT - Iran International",
     "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan - Al Jazeera",
-    "Iran war funding feud sinks attempt to avoid US shutdown - The Telegraph",
-    "Putin stages marathon year-end news conference as war drags on - Arab News"
+    "Iran war funding feud sinks attempt to avoid US shutdown - The Telegraph"
    ]
   },
   "today": [
