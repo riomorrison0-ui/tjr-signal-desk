@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T19:05:20.360125-05:00",
+ "updated": "2026-12-09T19:10:20.387990-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3822.97,
-   "feed": "real-time gold (PAXG, matched to spot +25.87)",
-   "time": "2026-12-09T19:00:00-05:00"
+   "price": 3820.68,
+   "feed": "real-time gold (PAXG, matched to spot +28.72)",
+   "time": "2026-12-09T19:05:00-05:00"
   }
  },
  "stats": {
@@ -193,69 +193,77 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
+    "US Democrats vowed to end the Iran war. Is now their time? - Reuters",
     "European Commission reveals rapid-action trade war tools including \u2018kill switch\u2019 - The Guardian",
-    "Bulgaria fears EU's new round of Russia sanctions will crush its sporting dreams - The Kyiv Independent",
-    "Top Commander Pushed for More Planning in Secret Message Before War - The New York Times"
+    "Sen. Ted Budd ABC11 interview: Helene aid, hemp ban, Iran war - ABC11 News"
    ]
   },
   "today": [
    {
-    "title": "Existing Home Sales",
+    "title": "Core CPI m/m",
+    "country": "USD",
+    "impact": "High",
+    "time": "2026-12-10T13:30:00+00:00",
+    "forecast": "0.2%",
+    "previous": "0.3%"
+   },
+   {
+    "title": "Core CPI y/y",
+    "country": "USD",
+    "impact": "High",
+    "time": "2026-12-10T13:30:00+00:00",
+    "forecast": "2.9%",
+    "previous": "2.6%"
+   },
+   {
+    "title": "CPI m/m",
+    "country": "USD",
+    "impact": "High",
+    "time": "2026-12-10T13:30:00+00:00",
+    "forecast": "-0.1%",
+    "previous": "0.4%"
+   },
+   {
+    "title": "CPI y/y",
+    "country": "USD",
+    "impact": "High",
+    "time": "2026-12-10T13:30:00+00:00",
+    "forecast": "3.7%",
+    "previous": "3.7%"
+   },
+   {
+    "title": "Unemployment Claims",
     "country": "USD",
     "impact": "Low",
-    "time": "2026-12-09T15:00:00+00:00",
-    "forecast": "3.65M",
-    "previous": "3.75M"
+    "time": "2026-12-10T13:30:00+00:00",
+    "forecast": "192K",
+    "previous": "181K"
    },
    {
-    "title": "Final Wholesale Inventories m/m",
+    "title": "Natural Gas Storage",
     "country": "USD",
     "impact": "Low",
-    "time": "2026-12-09T15:00:00+00:00",
-    "forecast": "0.8%",
-    "previous": "0.9%"
+    "time": "2026-12-10T15:30:00+00:00",
+    "forecast": "-27B",
+    "previous": "-24B"
    },
    {
-    "title": "Crude Oil Inventories",
+    "title": "30-y Bond Auction",
     "country": "USD",
     "impact": "Low",
-    "time": "2026-12-09T15:30:00+00:00",
-    "forecast": "1.5M",
-    "previous": "3.3M"
-   },
-   {
-    "title": "Federal Funds Rate",
-    "country": "USD",
-    "impact": "High",
-    "time": "2026-12-09T19:00:00+00:00",
-    "forecast": "4.25%",
-    "previous": "4.00%"
-   },
-   {
-    "title": "FOMC Economic Projections",
-    "country": "USD",
-    "impact": "High",
-    "time": "2026-12-09T19:00:00+00:00",
+    "time": "2026-12-10T18:01:00+00:00",
     "forecast": "",
-    "previous": ""
+    "previous": "5.44|2.4"
    },
    {
-    "title": "FOMC Statement",
+    "title": "Federal Budget Balance",
     "country": "USD",
-    "impact": "High",
-    "time": "2026-12-09T19:00:00+00:00",
-    "forecast": "",
-    "previous": ""
-   },
-   {
-    "title": "FOMC Press Conference",
-    "country": "USD",
-    "impact": "High",
-    "time": "2026-12-09T19:30:00+00:00",
-    "forecast": "",
-    "previous": ""
+    "impact": "Low",
+    "time": "2026-12-10T19:00:00+00:00",
+    "forecast": "-264.7B",
+    "previous": "-404.1B"
    }
   ],
   "ok_calendar": true,
