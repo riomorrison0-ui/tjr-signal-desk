@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T16:20:20.213895-05:00",
+ "updated": "2026-12-10T16:25:20.239518-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3690.47,
-   "feed": "real-time gold (PAXG, matched to spot +14.36)",
-   "time": "2026-12-10T16:15:00-05:00"
+   "price": 3687.81,
+   "feed": "real-time gold (PAXG, matched to spot +14.13)",
+   "time": "2026-12-10T16:20:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Reading Simone Weil in a time of war: a symposium - America Magazine",
-    "A Clean KYC Check May Not Protect Brokers From UK Crypto Sanctions Risk - Finance Magnates",
-    "Lockheed Martin\u2019s New Low-Cost Missile Completed Initial Interceptor Tests - The National Interest"
+    "\u2018I was not a good father\u2019: Zelenskyy reveals the personal cost of war - POLITICO.eu",
+    "Partners must feel responsible for shortage of ballistic missile interceptors \u2013 Zelensky - Ukrinform",
+    "Reading Simone Weil in a time of war: a symposium - America Magazine"
    ]
   },
   "today": [
