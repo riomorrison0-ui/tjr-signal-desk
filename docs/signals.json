@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T03:10:20.343563-05:00",
+ "updated": "2026-12-10T03:15:20.300532-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3757.92,
-   "feed": "real-time gold (PAXG, matched to spot +20.72)",
-   "time": "2026-12-10T03:05:00-05:00"
+   "price": 3759.13,
+   "feed": "real-time gold (PAXG, matched to spot +19.58)",
+   "time": "2026-12-10T03:10:00-05:00"
   }
  },
  "stats": {
@@ -195,9 +195,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "EU Says Russian Strikes Could Amount to War Crimes in Ukraine - The Defense Post",
-    "Daily Update: Russia Loses 2,274 Troops and 24 Artillery Systems and 26 Armored Vehicles in One Day - UNITED24 Media",
-    "Iran\u2019s Human Rights Headquarters: US Sanctions Violate Fundamental Rights of Iranian People - WANA News Agency"
+    "$26m US Department of War mask order gives Avon Technologies major boost - TheBusinessDesk.com",
+    "Putin\u2019s Pro-war Poets - Asociaci\u00f3n Almendr\u00f3n",
+    "EU Says Russian Strikes Could Amount to War Crimes in Ukraine - The Defense Post"
    ]
   },
   "today": [
