@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T15:45:20.239734-05:00",
+ "updated": "2026-12-10T15:50:20.297715-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3698.9,
-   "feed": "real-time gold (PAXG, matched to spot +14.23)",
-   "time": "2026-12-10T15:40:00-05:00"
+   "price": 3697.85,
+   "feed": "real-time gold (PAXG, matched to spot +14.18)",
+   "time": "2026-12-10T15:45:00-05:00"
   }
  },
  "stats": {
@@ -176,11 +176,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Britain weighs buying stealthy anti-ship missile for F-35s - UK Defence Journal",
-    "Putin Says War in Ukraine to Go On While Digging In on Fake Call - Bloomberg",
-    "Women in Yemen face growing hardship as war rages on - Al Jazeera"
+    "Reading Simone Weil in a time of war: a symposium - America Magazine",
+    "Truth or Fake - Iran war: Elon Musk\u2019s Starlink found in Iranian military hands, FRANCE 24 reveals - France 24",
+    "Lockheed Martin\u2019s New Low-Cost Missile Completed Initial Interceptor Tests - The National Interest"
    ]
   },
   "today": [
