@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T16:35:20.263429-05:00",
+ "updated": "2026-12-10T16:40:20.238034-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3687.28,
-   "feed": "real-time gold (PAXG, matched to spot +13.91)",
-   "time": "2026-12-10T16:30:00-05:00"
+   "price": 3686.02,
+   "feed": "real-time gold (PAXG, matched to spot +13.48)",
+   "time": "2026-12-10T16:35:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "\u2018I was not a good father\u2019: Zelenskyy reveals the personal cost of war - POLITICO.eu",
-    "Partners must feel responsible for shortage of ballistic missile interceptors \u2013 Zelensky - Ukrinform",
-    "Reading Simone Weil in a time of war: a symposium - America Magazine"
+    "US House blocks $1.15 trillion defense bill amid Iran war dispute - Arab News",
+    "New Eisenkot government will continue Israel/US war agenda - World Socialist Web Site",
+    "Al Qaeda\u2019s strength in Afghanistan is again being underestimated - The Long War Journal"
    ]
   },
   "today": [
