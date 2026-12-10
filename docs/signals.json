@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T21:10:20.352218-05:00",
+ "updated": "2026-12-09T21:15:20.388009-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3760.86,
-   "feed": "real-time gold (PAXG, matched to spot +18.09)",
-   "time": "2026-12-09T21:05:00-05:00"
+   "price": 3760.01,
+   "feed": "real-time gold (PAXG, matched to spot +20.14)",
+   "time": "2026-12-09T21:10:00-05:00"
   }
  },
  "stats": {
@@ -195,9 +195,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Iran war funding feud sinks Republicans attempt to avoid US shutdown - The Telegraph",
-    "Putin stages marathon year-end news conference as war drags on - Arab News",
-    "Ukraine war briefing: Rubio says Zelenskyy being \u2018ungrateful\u2019 to Trump and US - AOL.co.uk"
+    "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan - Al Jazeera",
+    "Iran war funding feud sinks attempt to avoid US shutdown - The Telegraph",
+    "Putin stages marathon year-end news conference as war drags on - Arab News"
    ]
   },
   "today": [
