@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T07:35:20.428817-05:00",
+ "updated": "2026-12-10T07:40:20.441041-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3780.47,
-   "feed": "real-time gold (PAXG, matched to spot +21.15)",
-   "time": "2026-12-10T07:30:00-05:00"
+   "price": 3777.6,
+   "feed": "real-time gold (PAXG, matched to spot +19.81)",
+   "time": "2026-12-10T07:35:00-05:00"
   }
  },
  "stats": {
@@ -197,11 +197,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "FCA chief compares cyber attacks to Second World War run-up - The Actuary",
-    "JCB prepares Ofcom complaint over Russia sanctions report - Construction News",
-    "Starvation is being used as a weapon of war in Sudan, investigators warn - The Guardian"
+    "Russian Soldier on Trial for Killing Ukrainian POW - Institute for War & Peace Reporting - IWPR",
+    "Israeli airstrike targets police vehicle in northern Gaza, killing, wounding officers - Anadolu Ajans\u0131",
+    "FCA chief compares cyber attacks to Second World War run-up - The Actuary"
    ]
   },
   "today": [
