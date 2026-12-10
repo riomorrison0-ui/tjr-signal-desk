@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T01:05:20.343238-05:00",
+ "updated": "2026-12-10T01:10:20.322861-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3778.64,
-   "feed": "real-time gold (PAXG, matched to spot +22.69)",
-   "time": "2026-12-10T01:00:00-05:00"
+   "price": 3772.47,
+   "feed": "real-time gold (PAXG, matched to spot +22.46)",
+   "time": "2026-12-10T01:05:00-05:00"
   }
  },
  "stats": {
@@ -193,11 +193,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Five years into the Ukraine war, Putin\u2019s meat grinder is losing more Russian troops than ever - The Independent",
-    "Preserving Humanity in War: 133 countries pledge in Jordan to uphold rules of war - CGTN",
-    "EU ambassadors deadlocked on 22nd Russia sanctions package - EUalive"
+    "RAISING THE COGNITIVE FLOOR: LESSONS FROM AN SI-ENABLED WARGAME - War Room - U.S. Army War College",
+    "Harry and Meghan are slowly winning the PR war - The i Paper",
+    "Five years into the Ukraine war, Putin\u2019s meat grinder is losing more Russian troops than ever - The Independent"
    ]
   },
   "today": [
