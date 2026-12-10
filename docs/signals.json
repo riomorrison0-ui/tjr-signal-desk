@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T17:05:20.224969-05:00",
+ "updated": "2026-12-10T17:10:20.234985-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3682.68,
-   "feed": "real-time gold (PAXG, matched to spot +10.12)",
-   "time": "2026-12-10T17:00:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +9.50)",
+   "time": "2026-12-10T17:05:00-05:00"
   }
  },
  "stats": {
@@ -179,8 +179,8 @@
    "count": 6,
    "examples": [
     "Eye on Africa - Sudan RSF chief says three and a half year war isn't his fault - France 24",
-    "US House blocks $1.15 trillion defense bill amid Iran war dispute - Arab News",
-    "New Eisenkot government will continue Israel/US war agenda - World Socialist Web Site"
+    "New Eisenkot government will continue Israel/US war agenda - World Socialist Web Site",
+    "Al Qaeda\u2019s strength in Afghanistan is again being underestimated - The Long War Journal"
    ]
   },
   "today": [
