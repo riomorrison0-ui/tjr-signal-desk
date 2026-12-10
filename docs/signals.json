@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T09:45:20.255215-05:00",
+ "updated": "2026-12-10T09:50:20.226094-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3764.78,
-   "feed": "real-time gold (PAXG, matched to spot +19.28)",
-   "time": "2026-12-10T09:40:00-05:00"
+   "price": 3775.77,
+   "feed": "real-time gold (PAXG, matched to spot +17.73)",
+   "time": "2026-12-10T09:45:00-05:00"
   }
  },
  "stats": {
@@ -174,9 +174,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference - The Guardian",
-    "France commissions ArianeGroup for 2,500km-plus ballistic missile study - Army Technology",
-    "Germany Gets First Look at Army\u2019s Future Missile Air Defense Vehicle - The Defense Post"
+    "Switzerland joins Russia boycott at Ice Hockey World Championship over Ukraine war - The Independent",
+    "Think tank floats nuclear role for UK-German strike missile - UK Defence Journal",
+    "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference - The Guardian"
    ]
   },
   "today": [
