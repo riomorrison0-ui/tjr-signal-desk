@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T23:45:20.303404-05:00",
+ "updated": "2026-12-09T23:50:20.305027-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3791.34,
-   "feed": "real-time gold (PAXG, matched to spot +22.57)",
-   "time": "2026-12-09T23:40:00-05:00"
+   "price": 3799.2,
+   "feed": "real-time gold (PAXG, matched to spot +23.13)",
+   "time": "2026-12-09T23:45:00-05:00"
   }
  },
  "stats": {
@@ -195,9 +195,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Australia Fears China Tested Missile for \u2018Weapon of Mass Destruction\u2019: Govt Documents - The China-Global South Project",
-    "Greenland pushes for permanent Nato mission after Trump invasion threats - The Telegraph",
-    "Sinopec Sees Record Drop in Chinese Oil Demand After Iran War - Bloomberg.com"
+    "Ukraine-Russia war latest: Rubio slams \u2018ungrateful\u2019 Zelensky and claims his country wouldn\u2019t exist without Trump - Yahoo News New Zealand",
+    "Campaigners redesign Arsenal and Real Madrid shirts with 'Emirates Sportswash War Crimes' slogan ahead of Champions League clash - London TV",
+    "Pentagon Estimates Cost of Iran War & Blockade at $47 Billion - The Maritime Executive"
    ]
   },
   "today": [
