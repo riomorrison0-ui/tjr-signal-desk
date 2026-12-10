@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T20:05:20.362668-05:00",
+ "updated": "2026-12-09T20:10:20.357772-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3807.34,
-   "feed": "real-time gold (PAXG, matched to spot +23.54)",
-   "time": "2026-12-09T20:00:00-05:00"
+   "price": 3802.56,
+   "feed": "real-time gold (PAXG, matched to spot +23.70)",
+   "time": "2026-12-09T20:05:00-05:00"
   }
  },
  "stats": {
@@ -195,9 +195,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Suspects pose as Amazon workers in home invasion - NBC News",
-    "Have we left it too late to prepare for imminent war? - The Spectator",
-    "DW News. . US Secretary of State Marco Rubio slams Ukraine's leader Volodymyr Zelenskyy for \u200csaying President Donald Trump didn't want Ukraine to win the war against Russia. Instead, Rubio said, Zelenskyy should show \"appreciation and gratitude\" to the United States. Zelenskyy said \u200cin an interview with Politico that Trump did not want Ukraine to win the war because that meant Russia would lose. The relationship between Kyiv and Washington has come under increasing strain. #dwnews - Facebook"
+    "Integrated, versatile cruise missile system displayed - China Daily",
+    "Is Lebanon heading toward civil war? - Iran International",
+    "\"War has returned to Europe\" \u2013 Austria extends the duration of mandatory military service - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
    ]
   },
   "today": [
