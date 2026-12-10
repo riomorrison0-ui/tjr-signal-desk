@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T14:25:20.226610-05:00",
+ "updated": "2026-12-10T14:30:21.271229-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3709.6,
-   "feed": "real-time gold (PAXG, matched to spot +14.08)",
-   "time": "2026-12-10T14:20:00-05:00"
+   "price": 3705.69,
+   "feed": "real-time gold (PAXG, matched to spot +11.89)",
+   "time": "2026-12-10T14:25:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Israel must fully comply with Gaza ceasefire terms, says Turkish deputy foreign minister - Anadolu Ajans\u0131",
-    "Why Jordan\u2019s conference on the laws of war matters - The Strategist | ASPI's analysis and commentary site",
-    "Egypt raises fuel prices 10% as Iran war strains budget: What to know - Al-Monitor"
+    "Ukraine war latest: 'We'll see what can be done by tourist season' \u2014 Putin leaves timing of Crimean Bridge repairs unclear - The Kyiv Independent",
+    "To End the Iran War, Congress Needs to Cut Funding for Trump\u2019s Blockade - Foreign Policy",
+    "Beyond destruction: How images of human suffering shape perceptions of war - Phys.org"
    ]
   },
   "today": [
