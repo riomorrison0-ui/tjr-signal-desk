@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T22:00:20.345979-05:00",
+ "updated": "2026-12-09T22:05:20.328313-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3783.41,
-   "feed": "real-time gold (PAXG, matched to spot +23.07)",
-   "time": "2026-12-09T21:55:00-05:00"
+   "price": 3780.33,
+   "feed": "real-time gold (PAXG, matched to spot +21.73)",
+   "time": "2026-12-09T22:00:00-05:00"
   }
  },
  "stats": {
@@ -196,8 +196,8 @@
    "count": 5,
    "examples": [
     "Insight: Japan's rearmament reaches an island paradise where war ghosts linger - Reuters",
-    "CENTCOM chief warned of inadequate planning before Iran war - NYT - Iran International",
-    "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan - Al Jazeera"
+    "European Commission reveals rapid-action trade war tools including \u2018kill switch\u2019 - The Guardian",
+    "CENTCOM chief warned of inadequate planning before Iran war - NYT - Iran International"
    ]
   },
   "today": [
