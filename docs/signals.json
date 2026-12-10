@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T12:05:20.225050-05:00",
+ "updated": "2026-12-10T12:10:20.229447-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3733.62,
-   "feed": "real-time gold (PAXG, matched to spot +14.29)",
-   "time": "2026-12-10T12:00:00-05:00"
+   "price": 3731.18,
+   "feed": "real-time gold (PAXG, matched to spot +11.90)",
+   "time": "2026-12-10T12:05:00-05:00"
   }
  },
  "stats": {
@@ -172,11 +172,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
+    "It\u2019s Channel 4 v JCB in row over allegations of Russia sanctions being breached - The New European",
     "Russia\u2019s War Empowers Ukrainian Women - The Jamestown Foundation",
-    "Putin\u2019s war is in trouble. So he rambled for four hours about chicken and Tolstoy - The Independent",
-    "Bulgaria cites nuclear plant concerns over new EU sanctions on Russia - Anadolu Ajans\u0131"
+    "Putin\u2019s war in Ukraine and his economy is in trouble. So he spent four hours rambling about chicken and Tolstoy - The Independent"
    ]
   },
   "today": [
