@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T23:30:20.369046-05:00",
+ "updated": "2026-12-09T23:35:20.368001-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3784.37,
-   "feed": "real-time gold (PAXG, matched to spot +22.36)",
-   "time": "2026-12-09T23:25:00-05:00"
+   "price": 3788.32,
+   "feed": "real-time gold (PAXG, matched to spot +23.98)",
+   "time": "2026-12-09T23:30:00-05:00"
   }
  },
  "stats": {
@@ -195,9 +195,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Iran's airlines caught between war, sanctions and an aging fleet - Amwaj.media",
-    "Bulgaria and Slovakia are slowing the adoption of new EU sanctions against Russia over restrictions on athletes - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows - Al Jazeera"
+    "Australia Fears China Tested Missile for \u2018Weapon of Mass Destruction\u2019: Govt Documents - The China-Global South Project",
+    "Greenland pushes for permanent Nato mission after Trump invasion threats - The Telegraph",
+    "Sinopec Sees Record Drop in Chinese Oil Demand After Iran War - Bloomberg.com"
    ]
   },
   "today": [
