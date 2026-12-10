@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T14:10:20.292608-05:00",
+ "updated": "2026-12-10T14:15:20.240335-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3710.29,
-   "feed": "real-time gold (PAXG, matched to spot +13.86)",
-   "time": "2026-12-10T14:05:00-05:00"
+   "price": 3710.62,
+   "feed": "real-time gold (PAXG, matched to spot +16.54)",
+   "time": "2026-12-10T14:10:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Egypt raises fuel prices 10% as Iran war strains budget: What to know - Al-Monitor",
-    "French president says world enters '5th age of war' marked by AI, robotics - A News",
-    "Saudi Arabia's $1 trillion US investment pledge clashes with war and liquidity crunch - Middle East Eye"
+    "Israel must fully comply with Gaza ceasefire terms, says Turkish deputy foreign minister - Anadolu Ajans\u0131",
+    "Why Jordan\u2019s conference on the laws of war matters - The Strategist | ASPI's analysis and commentary site",
+    "Egypt raises fuel prices 10% as Iran war strains budget: What to know - Al-Monitor"
    ]
   },
   "today": [
