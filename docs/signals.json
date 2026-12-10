@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T15:30:20.265151-05:00",
+ "updated": "2026-12-10T15:35:20.245873-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3700.36,
-   "feed": "real-time gold (PAXG, matched to spot +16.18)",
-   "time": "2026-12-10T15:25:00-05:00"
+   "price": 3697.14,
+   "feed": "real-time gold (PAXG, matched to spot +14.38)",
+   "time": "2026-12-10T15:30:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Resist Britain\u2019s War Drive - Revolutionary Communist Group",
-    "Putin gives no timeline to end war on Ukraine in marathon presser - Euronews",
-    "GameChangers 2026: Measuring the Impact of the War on Crime | The InSight Take - InSight Crime"
+    "Britain weighs buying stealthy anti-ship missile for F-35s - UK Defence Journal",
+    "Putin Says War in Ukraine to Go On While Digging In on Fake Call - Bloomberg",
+    "Women in Yemen face growing hardship as war rages on - Al Jazeera"
    ]
   },
   "today": [
