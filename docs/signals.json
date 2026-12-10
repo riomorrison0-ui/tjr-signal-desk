@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T20:40:20.367368-05:00",
+ "updated": "2026-12-09T20:45:20.351193-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3774.07,
-   "feed": "real-time gold (PAXG, matched to spot +19.57)",
-   "time": "2026-12-09T20:35:00-05:00"
+   "price": 3758.87,
+   "feed": "real-time gold (PAXG, matched to spot +21.57)",
+   "time": "2026-12-09T20:40:00-05:00"
   }
  },
  "stats": {
@@ -195,9 +195,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Putin stages marathon year-end news conference as war drags on - Arab News",
     "Ukraine war briefing: Rubio says Zelenskyy being \u2018ungrateful\u2019 to Trump and US - The Guardian",
-    "Days before war with Iran, CENTCOM chief warned 'more rigorous planning' was required -- NYT - The Times of Israel",
-    "Integrated, versatile cruise missile system displayed - China Daily Global Edition"
+    "Days before war with Iran, CENTCOM chief warned 'more rigorous planning' was required -- NYT - The Times of Israel"
    ]
   },
   "today": [
