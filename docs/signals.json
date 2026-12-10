@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T09:10:20.471023-05:00",
+ "updated": "2026-12-10T09:15:20.558337-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3780.81,
-   "feed": "real-time gold (PAXG, matched to spot +22.16)",
-   "time": "2026-12-10T09:05:00-05:00"
+   "price": 3773.28,
+   "feed": "real-time gold (PAXG, matched to spot +20.10)",
+   "time": "2026-12-10T09:10:00-05:00"
   }
  },
  "stats": {
@@ -172,11 +172,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Russia committed over 282,000 war crimes since 2022, Ukraine\u2019s ombudsman says - Gwara Media",
-    "Japan deepens Middle East oil ties despite Iran war risks - \u30a2\u30e9\u30d6\u30cb\u30e5\u30fc\u30b9",
-    "Rangers ultra jailed for assaulting Ibrox steward during pitch invasion - BBC"
+    "What to do about the increasing risk of war in space - The Economist",
+    "Trump Claims US Is 'Winning' Iran War, Dems Push Cuts - houseofsaud.com",
+    "Spain sanctions 10 illegal gambling firms to tune of \u20ac45m - SBC News"
    ]
   },
   "today": [
