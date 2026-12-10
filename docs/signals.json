@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T07:50:20.516878-05:00",
+ "updated": "2026-12-10T07:55:20.392244-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3779.74,
-   "feed": "real-time gold (PAXG, matched to spot +20.46)",
-   "time": "2026-12-10T07:45:00-05:00"
+   "price": 3782.39,
+   "feed": "real-time gold (PAXG, matched to spot +21.60)",
+   "time": "2026-12-10T07:50:00-05:00"
   }
  },
  "stats": {
@@ -199,9 +199,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russian Soldier on Trial for Killing Ukrainian POW - Institute for War & Peace Reporting - IWPR",
-    "Israeli airstrike targets police vehicle in northern Gaza, killing, wounding officers - Anadolu Ajans\u0131",
-    "FCA chief compares cyber attacks to Second World War run-up - The Actuary"
+    "Column Rob de Wijk | Europe is being rapidly drawn into a war - The Hague Centre for Strategic Studies",
+    "Putin doubles down on Ukraine war aims as Russians ask when it will end - The Japan Times",
+    "Russian Soldier on Trial for Killing Ukrainian POW - Institute for War & Peace Reporting - IWPR"
    ]
   },
   "today": [
