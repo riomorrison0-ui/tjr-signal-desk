@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T04:00:20.426092-05:00",
+ "updated": "2026-12-10T04:05:20.444772-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3770.98,
-   "feed": "real-time gold (PAXG, matched to spot +23.00)",
-   "time": "2026-12-10T03:55:00-05:00"
+   "price": 3769.07,
+   "feed": "real-time gold (PAXG, matched to spot +23.86)",
+   "time": "2026-12-10T04:00:00-05:00"
   }
  },
  "stats": {
@@ -195,9 +195,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Seoul\u2019s foreign minister nominee endorses flexible North Korea sanctions relief - NK News",
-    "The 2026 War on the Rocks Holiday Reading List - War on the Rocks",
-    "Five updates from the Ukraine-Russia war as US hit out at Zelensky - The Independent"
+    "Portrait of the year: Starmer resigns, Trump declares war on Iran and French students riot - The Spectator",
+    "What war and conflict mean for people with disabilities in South Sudan - dandc.eu",
+    "Putin stages marathon year-end news conference as war drags on - Naharnet"
    ]
   },
   "today": [
