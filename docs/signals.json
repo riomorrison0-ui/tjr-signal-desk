@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T04:15:20.411310-05:00",
+ "updated": "2026-12-10T04:20:20.396340-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3766.51,
-   "feed": "real-time gold (PAXG, matched to spot +21.97)",
-   "time": "2026-12-10T04:10:00-05:00"
+   "price": 3764.68,
+   "feed": "real-time gold (PAXG, matched to spot +21.73)",
+   "time": "2026-12-10T04:15:00-05:00"
   }
  },
  "stats": {
@@ -195,9 +195,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Portrait of the year: Starmer resigns, Trump declares war on Iran and French students riot - The Spectator",
-    "What war and conflict mean for people with disabilities in South Sudan - dandc.eu",
-    "Putin stages marathon year-end news conference as war drags on - Naharnet"
+    "Bulgaria and Denmark hold up new EU sanctions against Russia - Euronews.com",
+    "Australia Viewed China\u2019s Pacific Missile Launch as WMD Test: Report - The Defense Post",
+    "Secret US memo exposed early concerns over Iran war\u2019s endgame - The Arab Weekly"
    ]
   },
   "today": [
