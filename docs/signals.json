@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T14:45:20.276282-05:00",
+ "updated": "2026-12-10T14:50:20.280072-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3700.8,
-   "feed": "real-time gold (PAXG, matched to spot +13.45)",
-   "time": "2026-12-10T14:40:00-05:00"
+   "price": 3702.51,
+   "feed": "real-time gold (PAXG, matched to spot +13.38)",
+   "time": "2026-12-10T14:45:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine war latest: 'We'll see what can be done by tourist season' \u2014 Putin leaves timing of Crimean Bridge repairs unclear - The Kyiv Independent",
-    "To End the Iran War, Congress Needs to Cut Funding for Trump\u2019s Blockade - Foreign Policy",
-    "Beyond destruction: How images of human suffering shape perceptions of war - Phys.org"
+    "Nobel laureate Pillay slams US sanctions on ICC as 'disgraceful' in Peace Prize speech - Anadolu Ajans\u0131",
+    "US lawmakers seek to choke off Iran war ahead of funding deadline - Iran International",
+    "Weaponisation of hunger in Sudan war is \u2018affront to humanity\u2019, says UK minister - The Guardian"
    ]
   },
   "today": [
@@ -244,7 +244,7 @@
     "title": "Federal Budget Balance",
     "country": "USD",
     "impact": "Low",
-    "time": "2026-12-10T19:00:00+00:00",
+    "time": "2026-12-10T18:58:00+00:00",
     "forecast": "-264.7B",
     "previous": "-404.1B"
    }
