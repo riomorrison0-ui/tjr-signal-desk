@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-10T05:30:20.445533-05:00",
+ "updated": "2026-12-10T05:35:20.453938-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3770.96,
-   "feed": "real-time gold (PAXG, matched to spot +20.88)",
-   "time": "2026-12-10T05:25:00-05:00"
+   "price": 3770.93,
+   "feed": "real-time gold (PAXG, matched to spot +20.32)",
+   "time": "2026-12-10T05:30:00-05:00"
   }
  },
  "stats": {
-  "trades": 36,
-  "wins": 23,
-  "win_rate": 63.9,
-  "total_r": 1.21,
-  "avg_r": 0.034,
-  "balance": 2067.74,
+  "trades": 37,
+  "wins": 24,
+  "win_rate": 64.9,
+  "total_r": 1.33,
+  "avg_r": 0.036,
+  "balance": 2071.88,
   "start_balance": 2000.0,
   "curve": [
    {
@@ -160,6 +160,10 @@
    {
     "t": "2026-12-09T14:05:00-05:00",
     "balance": 2067.74
+   },
+   {
+    "t": "2026-12-10T05:35:00-05:00",
+    "balance": 2071.88
    }
   ]
  },
@@ -195,9 +199,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Propaganda extravaganza: Putin stages annual TV phone-in amid war fatigue - TVP World",
-    "No contractual shelter in sanctions - Mishcon de Reya LLP",
-    "JCB threatens Channel 4 with legal action over Ukraine war claims - The Independent"
+    "Poland: Donald Tusk warns China of trade war risk with European Union - Plataforma Media",
+    "Croydon school fined \u00a3140,000 for breaching Russian sanctions - Sutton Guardian",
+    "Putin takes questions on Ukraine war at annual press conference and phone-in - Reuters"
    ]
   },
   "today": [
@@ -6919,12 +6923,14 @@
    "bias": "",
    "killzone": "",
    "valid_until": "2026-12-10T03:00:00-05:00",
-   "status": "open",
+   "status": "win",
    "fill_time": "2026-12-10T03:00:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
+   "exit_time": "2026-12-10T05:35:00-05:00",
+   "exit_price": 3770.93,
+   "r": 0.122,
+   "notes": [
+    "legs: TP2 early"
+   ],
    "strategy": "rsi2",
    "entry_type": "market",
    "hold_until": "2026-12-10T05:30:00-05:00",
@@ -6942,7 +6948,10 @@
      "tp": 3809.19,
      "r_mult": 1.0,
      "lots": 0.01,
-     "status": "open"
+     "status": "early",
+     "exit_price": 3770.93,
+     "exit_time": "2026-12-10T05:35:00-05:00",
+     "r": 0.123
     }
    ],
    "news": {
@@ -6955,7 +6964,8 @@
      "forecast": "0.2%",
      "previous": "0.3%"
     }
-   }
+   },
+   "pnl_gbp": 4.14
   },
   {
    "id": "XAUUSD-rsi2-20261209-1125-BUY",
