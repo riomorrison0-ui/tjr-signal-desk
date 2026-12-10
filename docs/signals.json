@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T12:40:20.254574-05:00",
+ "updated": "2026-12-10T12:45:20.257428-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3728.95,
-   "feed": "real-time gold (PAXG, matched to spot +14.51)",
-   "time": "2026-12-10T12:35:00-05:00"
+   "price": 3732.86,
+   "feed": "real-time gold (PAXG, matched to spot +14.21)",
+   "time": "2026-12-10T12:40:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Japan Deepens Middle East Oil Ties Despite Iran War Risks - EnergyNow.com",
-    "\u2018Blood on their hands\u2019: Democrat slams Trump and Hegseth after report on Iran war warning - MS NOW",
-    "U.S. Pacific Command Statement on DPRK Missile Launches - PACOM (.mil)"
+    "Australian Naval Strike Missile production passes first test - UK Defence Journal",
+    "Rheinmetall unveils mock-up of Germany\u2019s future air defense missile vehicle - Breaking Defense",
+    "Japan Deepens Middle East Oil Ties Despite Iran War Risks - EnergyNow.com"
    ]
   },
   "today": [
