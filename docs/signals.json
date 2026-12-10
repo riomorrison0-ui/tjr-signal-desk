@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T07:20:20.474653-05:00",
+ "updated": "2026-12-10T07:25:20.434377-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3785.07,
-   "feed": "real-time gold (PAXG, matched to spot +20.67)",
-   "time": "2026-12-10T07:15:00-05:00"
+   "price": 3789.0,
+   "feed": "real-time gold (PAXG, matched to spot +22.47)",
+   "time": "2026-12-10T07:20:00-05:00"
   }
  },
  "stats": {
@@ -199,9 +199,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "\u200bFrance Plans to Develop New Ballistic Missile With a Range of Up to 2,500 km by 2035 - Defense Express",
-    "Starvation is being used as a weapon of war in Sudan, investigators warn - The Guardian",
-    "STADIUMS OF WAR: Ukrainian football under siege - Sports Gazette"
+    "FCA chief compares cyber attacks to Second World War run-up - The Actuary",
+    "JCB prepares Ofcom complaint over Russia sanctions report - Construction News",
+    "Starvation is being used as a weapon of war in Sudan, investigators warn - The Guardian"
    ]
   },
   "today": [
