@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10T03:30:20.399943-05:00",
+ "updated": "2026-12-10T03:31:52.528415-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3766.29,
-   "feed": "real-time gold (PAXG, matched to spot +21.83)",
+   "price": 3771.57,
+   "feed": "real-time gold (PAXG, matched to spot +27.11)",
    "time": "2026-12-10T03:25:00-05:00"
   }
  },
@@ -195,9 +195,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Five updates from the Ukraine-Russia war as US hit out at Zelensky - The Independent",
     "$26m US Department of War mask order gives Avon Technologies major boost - TheBusinessDesk.com",
-    "Putin\u2019s Pro-war Poets - Asociaci\u00f3n Almendr\u00f3n",
-    "EU Says Russian Strikes Could Amount to War Crimes in Ukraine - The Defense Post"
+    "Putin\u2019s Pro-war Poets - Asociaci\u00f3n Almendr\u00f3n"
    ]
   },
   "today": [
@@ -273,8 +273,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 52.13,
-  "gbpusd": 1.30329
+  "stop_cap_usd": 52.07,
+  "gbpusd": 1.30166
  },
  "backtest": {
   "portfolio": {
