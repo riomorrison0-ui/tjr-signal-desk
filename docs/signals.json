@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T22:15:20.332313-05:00",
+ "updated": "2026-12-09T22:20:20.339585-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3781.28,
-   "feed": "real-time gold (PAXG, matched to spot +22.68)",
-   "time": "2026-12-09T22:10:00-05:00"
+   "price": 3786.08,
+   "feed": "real-time gold (PAXG, matched to spot +25.87)",
+   "time": "2026-12-09T22:15:00-05:00"
   }
  },
  "stats": {
@@ -195,9 +195,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Putin stages marathon year-end news conference as war drags on - Bangkok Post",
     "Insight: Japan's rearmament reaches an island paradise where war ghosts linger - Reuters",
-    "European Commission reveals rapid-action trade war tools including \u2018kill switch\u2019 - The Guardian",
-    "CENTCOM chief warned of inadequate planning before Iran war - NYT - Iran International"
+    "European Commission reveals rapid-action trade war tools including \u2018kill switch\u2019 - The Guardian"
    ]
   },
   "today": [
