@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T18:05:20.256860-05:00",
+ "updated": "2026-12-10T18:10:20.254089-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3688.55,
-   "feed": "real-time gold (PAXG, matched to spot +12.59)",
-   "time": "2026-12-10T18:00:00-05:00"
+   "price": 3688.84,
+   "feed": "real-time gold (PAXG, matched to spot +14.21)",
+   "time": "2026-12-10T18:05:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Hamas calls for pressure on Israel\u2019s new government to implement Gaza ceasefire - Anadolu Ajans\u0131",
-    "War Child UK appoints five new trustees to expand and strengthen its board ahead of a new five-year strategy - War Child",
-    "Year In Photos: 2026 - U.S. Department of War (.gov)"
+    "Ukraine's Zelenskyy congratulates Israel's incoming Prime Minister Eisenkot, praises his grasp of war\u2019s cost - Anadolu Ajans\u0131",
+    "Russian missile strike on Kyiv damages Southern Bridge and metro - Around Prague",
+    "Five years into the Ukraine war, Putin\u2019s meat grinder is losing more Russian troops than ever - The Independent"
    ]
   },
   "today": [
