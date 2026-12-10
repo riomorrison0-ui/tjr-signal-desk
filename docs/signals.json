@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T09:30:20.232614-05:00",
+ "updated": "2026-12-10T09:35:20.264206-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3786.25,
-   "feed": "real-time gold (PAXG, matched to spot +19.82)",
-   "time": "2026-12-10T09:25:00-05:00"
+   "price": 3775.9,
+   "feed": "real-time gold (PAXG, matched to spot +19.60)",
+   "time": "2026-12-10T09:30:00-05:00"
   }
  },
  "stats": {
@@ -174,9 +174,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Threat perception in Europe: Is there a fear of war on the streets? - Anadolu Ajans\u0131",
-    "Polish support for Ukraine in war with Russia falls to 55%: Poll - Anadolu Ajans\u0131",
-    "Putin doubles down on Ukraine war aims as Russians ask when it will end - Reuters"
+    "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference - The Guardian",
+    "France commissions ArianeGroup for 2,500km-plus ballistic missile study - Army Technology",
+    "Germany Gets First Look at Army\u2019s Future Missile Air Defense Vehicle - The Defense Post"
    ]
   },
   "today": [
