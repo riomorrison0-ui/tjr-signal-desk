@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T02:40:20.370046-05:00",
+ "updated": "2026-12-10T02:45:20.302105-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3776.95,
-   "feed": "real-time gold (PAXG, matched to spot +23.71)",
-   "time": "2026-12-10T02:35:00-05:00"
+   "price": 3773.45,
+   "feed": "real-time gold (PAXG, matched to spot +22.33)",
+   "time": "2026-12-10T02:40:00-05:00"
   }
  },
  "stats": {
@@ -195,9 +195,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ranbir Kapoor, Alia Bhatt, Vicky Kaushal in 'Love & War' Trailer - Variety",
-    "\u2018Historic Mistake\u2019: The Hague Risks Losing UN War Crimes Archive to Switzerland - Balkan Insight",
-    "#Daily_Brief: #US Secretary of State #Rubio calls for immediate 90-day ceasefire in #Sudan, describes conflict as \u2018proxy war\u2019\n\nAddis Abeba \u2014 US Secretary of State Marco Rubio has called for an immediate 90-day ceasefire in Sudan, describing the conflict between the Sudanese Armed Forces (#SAF) and the paramilitary Rapid Support Forces (#RSF) as a \u201cproxy war\u201d and urging greater regional engagement to end the fighting.\n\nhttps://addisstandard.com/brief/n-61902/ - Facebook"
+    "Iran\u2019s Human Rights Headquarters: US Sanctions Violate Fundamental Rights of Iranian People - WANA News Agency",
+    "North Korea conducts second apparent missile test in two days, South Korea says - NK News",
+    "Ranbir Kapoor, Alia Bhatt, Vicky Kaushal in 'Love & War' Trailer - Variety"
    ]
   },
   "today": [
