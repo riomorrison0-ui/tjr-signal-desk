@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T02:25:20.336471-05:00",
+ "updated": "2026-12-10T02:30:20.339456-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3776.27,
-   "feed": "real-time gold (PAXG, matched to spot +23.79)",
-   "time": "2026-12-10T02:20:00-05:00"
+   "price": 3781.43,
+   "feed": "real-time gold (PAXG, matched to spot +23.30)",
+   "time": "2026-12-10T02:25:00-05:00"
   }
  },
  "stats": {
@@ -195,9 +195,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Robotaxi war points to entente - Breakingviews",
-    "Putin faces Russian public as questions mount over the Ukraine war - NBC News",
-    "A New History of Civil War Cotton Smuggling Finds Parallels to Today - University of California, Berkeley"
+    "Ranbir Kapoor, Alia Bhatt, Vicky Kaushal in 'Love & War' Trailer - Variety",
+    "\u2018Historic Mistake\u2019: The Hague Risks Losing UN War Crimes Archive to Switzerland - Balkan Insight",
+    "#Daily_Brief: #US Secretary of State #Rubio calls for immediate 90-day ceasefire in #Sudan, describes conflict as \u2018proxy war\u2019\n\nAddis Abeba \u2014 US Secretary of State Marco Rubio has called for an immediate 90-day ceasefire in Sudan, describing the conflict between the Sudanese Armed Forces (#SAF) and the paramilitary Rapid Support Forces (#RSF) as a \u201cproxy war\u201d and urging greater regional engagement to end the fighting.\n\nhttps://addisstandard.com/brief/n-61902/ - Facebook"
    ]
   },
   "today": [
