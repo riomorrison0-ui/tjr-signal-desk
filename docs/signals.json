@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10T15:00:20.270747-05:00",
+ "updated": "2026-12-10T15:02:35.932253-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3698.47,
-   "feed": "real-time gold (PAXG, matched to spot +14.26)",
+   "price": 3698.76,
+   "feed": "real-time gold (PAXG, matched to spot +14.55)",
    "time": "2026-12-10T14:55:00-05:00"
   }
  },
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Nobel laureate Pillay slams US sanctions on ICC as 'disgraceful' in Peace Prize speech - Anadolu Ajans\u0131",
-    "US lawmakers seek to choke off Iran war ahead of funding deadline - Iran International",
-    "Weaponisation of hunger in Sudan war is \u2018affront to humanity\u2019, says UK minister - The Guardian"
+    "GameChangers 2026: Measuring the Impact of the War on Crime | The InSight Take - InSight Crime",
+    "EU to sanction 3 Iranians, entity over French supermarket cyber attack, diplomats say - Reuters",
+    "Russia's Budget Counts on 1.1 Million More Veterans of Its War in Ukraine by 2029 - UNITED24 Media"
    ]
   },
   "today": [
