@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T09:55:20.245615-05:00",
+ "updated": "2026-12-10T10:00:20.270437-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3773.4,
-   "feed": "real-time gold (PAXG, matched to spot +18.93)",
-   "time": "2026-12-10T09:50:00-05:00"
+   "price": 3763.3,
+   "feed": "real-time gold (PAXG, matched to spot +15.72)",
+   "time": "2026-12-10T09:55:00-05:00"
   }
  },
  "stats": {
@@ -6883,6 +6883,52 @@
   "runtime_s": 5115
  },
  "signals": [
+  {
+   "id": "XAUUSD-rsi2-20261210-0955-BUY",
+   "instrument": "XAUUSD",
+   "side": "BUY",
+   "level_name": "rsi2",
+   "level": 3763.3,
+   "sweep_time": "2026-12-10T10:00:00-05:00",
+   "confirm_time": "2026-12-10T10:00:00-05:00",
+   "entry": 3763.3,
+   "stop": 3714.05,
+   "target": 3812.55,
+   "rr": 1.0,
+   "bias": "",
+   "killzone": "",
+   "valid_until": "2026-12-10T10:00:00-05:00",
+   "status": "open",
+   "fill_time": "2026-12-10T10:00:00-05:00",
+   "exit_time": null,
+   "exit_price": null,
+   "r": null,
+   "notes": [],
+   "strategy": "rsi2",
+   "entry_type": "market",
+   "hold_until": "2026-12-20T10:00:00-05:00",
+   "why": "Sharp dip (RSI(2) 16) against the 30min trend: fade it back to the 5-bar average",
+   "sent_at": "2026-12-10T10:00:20.270437-05:00",
+   "initial_status": "open",
+   "feed": "real-time gold (PAXG, matched to spot +15.72)",
+   "gbpusd": 1.29862,
+   "account_gbp": 2071.88,
+   "lots": 0.01,
+   "risk_pct": 2.0,
+   "legs": [
+    {
+     "n": 2,
+     "tp": 3812.55,
+     "r_mult": 1.0,
+     "lots": 0.01,
+     "status": "open"
+    }
+   ],
+   "news": {
+    "risk": "high",
+    "next": null
+   }
+  },
   {
    "id": "XAUUSD-rsi2-20261210-0255-BUY",
    "instrument": "XAUUSD",
