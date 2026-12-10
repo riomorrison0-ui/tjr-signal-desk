@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T04:45:20.425541-05:00",
+ "updated": "2026-12-10T04:50:20.469527-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3763.62,
-   "feed": "real-time gold (PAXG, matched to spot +19.89)",
-   "time": "2026-12-10T04:40:00-05:00"
+   "price": 3766.2,
+   "feed": "real-time gold (PAXG, matched to spot +20.48)",
+   "time": "2026-12-10T04:45:00-05:00"
   }
  },
  "stats": {
@@ -193,11 +193,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Middle East War: Houthi strikes continue targeting Saudi energy assets - www.engine.online",
     "France Kicks Off Ground-Launched Ballistic Missile Program for Deep Strike - The Defense Post",
-    "Japan deepens Middle East oil ties despite Iran war risks - Reuters",
-    "How Putin\u2019s war is wrecking Russia - The Economist"
+    "Japan deepens Middle East oil ties despite Iran war risks - Reuters"
    ]
   },
   "today": [
