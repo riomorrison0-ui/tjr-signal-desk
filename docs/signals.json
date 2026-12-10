@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T07:55:20.392244-05:00",
+ "updated": "2026-12-10T08:00:20.463557-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3782.39,
-   "feed": "real-time gold (PAXG, matched to spot +21.60)",
-   "time": "2026-12-10T07:50:00-05:00"
+   "price": 3777.1,
+   "feed": "real-time gold (PAXG, matched to spot +18.51)",
+   "time": "2026-12-10T07:55:00-05:00"
   }
  },
  "stats": {
@@ -168,7 +168,14 @@
   ]
  },
  "news": {
-  "blackout": null,
+  "blackout": {
+   "title": "Core CPI m/m",
+   "country": "USD",
+   "impact": "High",
+   "time": "2026-12-10T13:30:00+00:00",
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
   "next": [
    {
     "title": "Core CPI m/m",
