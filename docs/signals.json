@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T05:00:20.469407-05:00",
+ "updated": "2026-12-10T05:05:20.484476-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3761.2,
-   "feed": "real-time gold (PAXG, matched to spot +20.16)",
-   "time": "2026-12-10T04:55:00-05:00"
+   "price": 3764.38,
+   "feed": "real-time gold (PAXG, matched to spot +19.54)",
+   "time": "2026-12-10T05:00:00-05:00"
   }
  },
  "stats": {
@@ -193,11 +193,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 7,
    "examples": [
-    "Middle East War: Houthi strikes continue targeting Saudi energy assets - www.engine.online",
-    "France Kicks Off Ground-Launched Ballistic Missile Program for Deep Strike - The Defense Post",
-    "Japan deepens Middle East oil ties despite Iran war risks - Reuters"
+    "No contractual shelter in sanctions - Mishcon de Reya LLP",
+    "JCB threatens Channel 4 with legal action over Ukraine war claims - The Independent",
+    "Strabane war memorial rededicated after restoration - www.strabanenow.co.uk"
    ]
   },
   "today": [
