@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T00:35:20.311604-05:00",
+ "updated": "2026-12-10T00:40:20.349366-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3787.78,
-   "feed": "real-time gold (PAXG, matched to spot +21.84)",
-   "time": "2026-12-10T00:30:00-05:00"
+   "price": 3786.36,
+   "feed": "real-time gold (PAXG, matched to spot +22.38)",
+   "time": "2026-12-10T00:35:00-05:00"
   }
  },
  "stats": {
@@ -195,9 +195,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "EU ambassadors deadlocked on 22nd Russia sanctions package - EUalive",
     "The U.S.\u2019s Economic War Is Driving a Medical Care Crisis in Iran - The New York Times",
-    "Behind World War II\u2019s Big Code-Breaking Secret, Hidden Polish Hands - The New York Times",
-    "Putin\u2019s War Is Coming Home, and Russia Is Struggling to Cope - Bloomberg"
+    "Behind World War II\u2019s Big Code-Breaking Secret, Hidden Polish Hands - The New York Times"
    ]
   },
   "today": [
