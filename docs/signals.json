@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T06:50:20.453657-05:00",
+ "updated": "2026-12-10T06:55:20.495408-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3779.05,
-   "feed": "real-time gold (PAXG, matched to spot +18.14)",
-   "time": "2026-12-10T06:45:00-05:00"
+   "price": 3779.6,
+   "feed": "real-time gold (PAXG, matched to spot +19.16)",
+   "time": "2026-12-10T06:50:00-05:00"
   }
  },
  "stats": {
@@ -196,12 +196,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Putin takes questions on Ukraine war at annual press conference and phone-in - Reuters",
-    "UN envoy fears Russia's war in Ukraine may spill into Libya again - Euronews.com",
-    "Video. UN envoy fears Russia's war in Ukraine may spill into Libya again - Euronews.com"
+    "Putin Has Created a War Machine. If He Doesn't Feed It, It Will Eat Him - UNITED24 Media",
+    "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war - BBC",
+    "Japan deepens Middle East oil ties despite Iran war risks - Zawya"
    ]
   },
   "today": [
