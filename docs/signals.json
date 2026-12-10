@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T20:25:20.357422-05:00",
+ "updated": "2026-12-09T20:30:20.322711-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3786.05,
-   "feed": "real-time gold (PAXG, matched to spot +23.60)",
-   "time": "2026-12-09T20:20:00-05:00"
+   "price": 3790.5,
+   "feed": "real-time gold (PAXG, matched to spot +22.40)",
+   "time": "2026-12-09T20:25:00-05:00"
   }
  },
  "stats": {
@@ -195,9 +195,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Integrated, versatile cruise missile system displayed - China Daily",
-    "Is Lebanon heading toward civil war? - Iran International",
-    "\"War has returned to Europe\" \u2013 Austria extends the duration of mandatory military service - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
+    "Ukraine war briefing: Rubio says Zelenskyy being \u2018ungrateful\u2019 to Trump and US - The Guardian",
+    "Days before war with Iran, CENTCOM chief warned 'more rigorous planning' was required -- NYT - The Times of Israel",
+    "Integrated, versatile cruise missile system displayed - China Daily Global Edition"
    ]
   },
   "today": [
