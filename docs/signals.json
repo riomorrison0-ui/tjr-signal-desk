@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T17:35:20.254558-05:00",
+ "updated": "2026-12-10T17:40:20.242445-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3682.68,
-   "feed": "real-time gold (PAXG, matched to spot +10.43)",
-   "time": "2026-12-10T17:30:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +12.39)",
+   "time": "2026-12-10T17:35:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Inside the GTA 6 Review War: Bots, Sock Puppets and a Real Split - Substack",
-    "Eye on Africa - Sudan RSF chief says three and a half year war isn't his fault - France 24",
-    "New Eisenkot government will continue Israel/US war agenda - World Socialist Web Site"
+    "War Child UK appoints five new trustees to expand and strengthen its board ahead of a new five-year strategy - War Child",
+    "Year In Photos: 2026 - U.S. Department of War (.gov)",
+    "Sudan's war for wealth: Gold, oil, chromium and the political economy of perpetual conflict - www.lvivherald.com"
    ]
   },
   "today": [
