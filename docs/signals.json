@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T13:25:20.249223-05:00",
+ "updated": "2026-12-10T13:30:21.300448-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3724.25,
-   "feed": "real-time gold (PAXG, matched to spot +13.40)",
-   "time": "2026-12-10T13:20:00-05:00"
+   "price": 3724.43,
+   "feed": "real-time gold (PAXG, matched to spot +15.05)",
+   "time": "2026-12-10T13:25:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "The Ukraine war is among the deadliest in two centuries - The Economist",
     "North Korea 'fires' suspected ballistic missile for 2nd consecutive day, Seoul says - A News",
-    "Secretary of War General Officer Announcements for December 10, 2026 - U.S. Department of War (.gov)",
-    "Libya's O3 Group bets nearly $1 billion on turning war-scarred country into digital hub - Reuters"
+    "Thames Water in limbo, Capita in a fresh crisis: why trouble lies ahead for Burnham\u2019s war on neoliberalism - The Guardian"
    ]
   },
   "today": [
