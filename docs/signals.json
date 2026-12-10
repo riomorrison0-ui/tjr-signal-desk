@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T01:35:20.343973-05:00",
+ "updated": "2026-12-10T01:40:20.327566-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3776.4,
-   "feed": "real-time gold (PAXG, matched to spot +22.36)",
-   "time": "2026-12-10T01:30:00-05:00"
+   "price": 3774.78,
+   "feed": "real-time gold (PAXG, matched to spot +22.69)",
+   "time": "2026-12-10T01:35:00-05:00"
   }
  },
  "stats": {
@@ -195,9 +195,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Court sanctions \u00a355.1m takeover of Time Finance by Bentley Park - Insider Media Ltd",
-    "Sanctions busters used UK companies to run tankers smuggling Iranian oil, says US - www.thenationalnews.com",
-    "RAISING THE COGNITIVE FLOOR: LESSONS FROM AN SI-ENABLED WARGAME - War Room - U.S. Army War College"
+    "'UK escalation \u2013 are we preparing for war with Russia?' - The Herald",
+    "Phenna Group secures \u00a3200m war chest to fuel acquisition drive - TheBusinessDesk.com",
+    "London vigil commemorates Palestinians killed in Israel's genocidal war on Gaza - TRT World"
    ]
   },
   "today": [
