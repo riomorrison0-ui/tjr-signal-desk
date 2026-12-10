@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T10:45:20.233527-05:00",
+ "updated": "2026-12-10T10:50:20.263522-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3750.59,
-   "feed": "real-time gold (PAXG, matched to spot +17.26)",
-   "time": "2026-12-10T10:40:00-05:00"
+   "price": 3744.78,
+   "feed": "real-time gold (PAXG, matched to spot +12.72)",
+   "time": "2026-12-10T10:45:00-05:00"
   }
  },
  "stats": {
@@ -174,9 +174,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Protecting the rights of war affected people: results and new priorities - www.coe.int",
-    "Proposed \u2018war on terrorism\u2019 memorial in Washington DC gets the Trump redesign treatment - The Guardian",
-    "Scottish National Palestine Demonstration - Stop the War"
+    "CENTCOM chief\u2019s secret note shows how badly US got Iran war planning wrong - Al Jazeera",
+    "Qatar forecasts $5.4bn budget deficit as Iran war hits revenue - Al Jazeera",
+    "NeoTRACT Supports Investigation of TIL-Guided Neoadjuvant Treatment De-Escalation in Early-Stage TNBC - OncLive"
    ]
   },
   "today": [
