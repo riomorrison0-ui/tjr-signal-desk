@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T08:35:20.482474-05:00",
+ "updated": "2026-12-10T08:40:20.664863-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3789.72,
-   "feed": "real-time gold (PAXG, matched to spot +25.72)",
-   "time": "2026-12-10T08:30:00-05:00"
+   "price": 3788.34,
+   "feed": "real-time gold (PAXG, matched to spot +22.09)",
+   "time": "2026-12-10T08:35:00-05:00"
   }
  },
  "stats": {
@@ -206,9 +206,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Putin boasts of nuclear might and Ukraine advances at annual news conference - NBC News",
-    "'Vile war crime' \u2014 Russia attacks shopping mall in Chernihiv, killing 1, injuring 32, including children - The Kyiv Independent",
-    "Putin uses year-end press conference to double down on war, threaten NATO, and invoke Roman Empire - The Kyiv Independent"
+    "Putin\u2019s Military Alliance Is Looking Increasingly Lonely as Russia\u2019s War Drags On - UNITED24 Media",
+    "Lusaka declaration calls for dismantling \"economies of war\" - United Reformed Church",
+    "Vladimir Putin tells Sky News Ukraine is responsible for escalating war - Sky News"
    ]
   },
   "today": [
