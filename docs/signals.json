@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T07:05:20.421000-05:00",
+ "updated": "2026-12-10T07:10:20.400946-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3778.7,
-   "feed": "real-time gold (PAXG, matched to spot +20.90)",
-   "time": "2026-12-10T07:00:00-05:00"
+   "price": 3775.87,
+   "feed": "real-time gold (PAXG, matched to spot +18.88)",
+   "time": "2026-12-10T07:05:00-05:00"
   }
  },
  "stats": {
@@ -199,9 +199,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Putin Has Created a War Machine. If He Doesn't Feed It, It Will Eat Him - UNITED24 Media",
-    "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war - BBC",
-    "Japan deepens Middle East oil ties despite Iran war risks - Zawya"
+    "\u200bFrance Plans to Develop New Ballistic Missile With a Range of Up to 2,500 km by 2035 - Defense Express",
+    "Starvation is being used as a weapon of war in Sudan, investigators warn - The Guardian",
+    "STADIUMS OF WAR: Ukrainian football under siege - Sports Gazette"
    ]
   },
   "today": [
