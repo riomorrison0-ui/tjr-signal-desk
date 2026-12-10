@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T19:20:20.352679-05:00",
+ "updated": "2026-12-09T19:25:20.365346-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3813.65,
-   "feed": "real-time gold (PAXG, matched to spot +26.22)",
-   "time": "2026-12-09T19:15:00-05:00"
+   "price": 3813.64,
+   "feed": "real-time gold (PAXG, matched to spot +25.25)",
+   "time": "2026-12-09T19:20:00-05:00"
   }
  },
  "stats": {
@@ -195,9 +195,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Inside India newsletter: Modi is turning Trump\u2019s trade war into trade deals for India - CNBC",
     "US Democrats vowed to end the Iran war. Is now their time? - Reuters",
-    "European Commission reveals rapid-action trade war tools including \u2018kill switch\u2019 - The Guardian",
-    "Sen. Ted Budd ABC11 interview: Helene aid, hemp ban, Iran war - ABC11 News"
+    "European Commission reveals rapid-action trade war tools including \u2018kill switch\u2019 - The Guardian"
    ]
   },
   "today": [
