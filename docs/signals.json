@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T08:20:20.478572-05:00",
+ "updated": "2026-12-10T08:25:20.439149-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3800.63,
-   "feed": "real-time gold (PAXG, matched to spot +24.64)",
-   "time": "2026-12-10T08:15:00-05:00"
+   "price": 3800.91,
+   "feed": "real-time gold (PAXG, matched to spot +22.13)",
+   "time": "2026-12-10T08:20:00-05:00"
   }
  },
  "stats": {
@@ -206,9 +206,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "\u201cDie Hard\u201d Director John Moore Visits Kharkiv to Witness Russia\u2019s War and Rally Support for Ukraine - UNITED24 Media",
-    "Historic Cornish war memorial damaged as vehicle sends granite post into harbour - Falmouth Packet",
-    "Column Rob de Wijk | Europe is being rapidly drawn into a war - The Hague Centre for Strategic Studies"
+    "Putin boasts of nuclear might and Ukraine advances at annual news conference - NBC News",
+    "'Vile war crime' \u2014 Russia attacks shopping mall in Chernihiv, killing 1, injuring 32, including children - The Kyiv Independent",
+    "Putin uses year-end press conference to double down on war, threaten NATO, and invoke Roman Empire - The Kyiv Independent"
    ]
   },
   "today": [
