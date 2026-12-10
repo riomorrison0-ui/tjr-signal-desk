@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T00:00:20.307730-05:00",
+ "updated": "2026-12-10T00:05:20.384144-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3798.22,
-   "feed": "real-time gold (PAXG, matched to spot +26.19)",
-   "time": "2026-12-09T23:55:00-05:00"
+   "price": 3798.26,
+   "feed": "real-time gold (PAXG, matched to spot +23.40)",
+   "time": "2026-12-10T00:00:00-05:00"
   }
  },
  "stats": {
@@ -193,11 +193,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Ukraine-Russia war latest: Rubio slams \u2018ungrateful\u2019 Zelensky and claims his country wouldn\u2019t exist without Trump - Yahoo News New Zealand",
-    "Campaigners redesign Arsenal and Real Madrid shirts with 'Emirates Sportswash War Crimes' slogan ahead of Champions League clash - London TV",
-    "Pentagon Estimates Cost of Iran War & Blockade at $47 Billion - The Maritime Executive"
+    "Behind World War II\u2019s Big Code-Breaking Secret, Hidden Polish Hands - The New York Times",
+    "Putin\u2019s War Is Coming Home, and Russia Is Struggling to Cope - Bloomberg",
+    "I look at the changes in my face and I wonder: has time done this, or four winters of war? - The Guardian"
    ]
   },
   "today": [
