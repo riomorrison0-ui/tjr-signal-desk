@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T07:15:20.231051-05:00",
+ "updated": "2026-12-11T07:20:20.232236-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3731.78,
-   "feed": "real-time gold (PAXG, matched to spot +22.09)",
-   "time": "2026-12-11T07:10:00-05:00"
+   "price": 3729.35,
+   "feed": "real-time gold (PAXG, matched to spot +21.35)",
+   "time": "2026-12-11T07:15:00-05:00"
   }
  },
  "stats": {
@@ -182,9 +182,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Kingsthorpe solider killed in First World War inspires South Korean songwriter - Northampton Chronicle and Echo",
-    "FIFA RSTP 2027 Article 17 - Sporting sanctions and assigning entitlement to third parties (Part 3) - LawInSport",
-    "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters"
+    "France orders ArianeGroup 2,500 km ballistic missile study - Calibre Defence",
+    "God of War Laufey is taking us somewhere even Kratos hasn\u2019t been - GAMINGbible",
+    "Kingsthorpe solider killed in First World War inspires South Korean songwriter - Northampton Chronicle and Echo"
    ]
   },
   "today": [
