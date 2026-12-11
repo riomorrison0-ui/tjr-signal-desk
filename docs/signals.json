@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T05:10:20.272707-05:00",
+ "updated": "2026-12-11T05:15:20.226725-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3730.39,
-   "feed": "real-time gold (PAXG, matched to spot +19.89)",
-   "time": "2026-12-11T05:05:00-05:00"
+   "price": 3725.18,
+   "feed": "real-time gold (PAXG, matched to spot +19.29)",
+   "time": "2026-12-11T05:10:00-05:00"
   }
  },
  "stats": {
@@ -182,9 +182,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Brent falls after US House vote to curb Iran war - https://www.engine.online/",
-    "Cardinal Energy sanctions crude oil pipeline - World Pipelines",
-    "VIDEX 2026: Viettel unveils Co Loa missile system - Janes Defence Intelligence"
+    "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - The Guardian",
+    "Congress moves to block Trump\u2019s \u2018Department of War\u2019 rebrand in $1.15T defense bill - The Independent",
+    "The real war on Christmas - wng.org"
    ]
   },
   "today": [
