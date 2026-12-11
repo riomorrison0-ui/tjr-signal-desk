@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T14:20:20.286540-05:00",
+ "updated": "2026-12-11T14:25:20.330102-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3720.64,
-   "feed": "real-time gold (PAXG, matched to spot +20.87)",
-   "time": "2026-12-11T14:15:00-05:00"
+   "price": 3717.32,
+   "feed": "real-time gold (PAXG, matched to spot +21.94)",
+   "time": "2026-12-11T14:20:00-05:00"
   }
  },
  "stats": {
@@ -182,9 +182,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "ACIC Model NPA Revisions: New Closing Conditions, Sanctions, KYC Provisions, Debt Ratings Covenants, and Expanded Reps - Mayer Brown",
     "Ukraine war latest: General, officers killed in Kyiv car bombing attack, source says (Graphic Content) - The Kyiv Independent",
-    "Cover Story newsletter: How Putin\u2019s war is wrecking Russia - The Economist",
-    "Europe\u2019s 22nd Russia Sanctions Package: Brussels Is Winning the Political Argument, but Can It Win the Economic War? - EU Today"
+    "Cover Story newsletter: How Putin\u2019s war is wrecking Russia - The Economist"
    ]
   },
   "today": [
