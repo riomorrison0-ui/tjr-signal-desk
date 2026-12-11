@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T04:55:20.239457-05:00",
+ "updated": "2026-12-11T05:00:20.252867-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3728.65,
-   "feed": "real-time gold (PAXG, matched to spot +21.01)",
-   "time": "2026-12-11T04:50:00-05:00"
+   "price": 3729.3,
+   "feed": "real-time gold (PAXG, matched to spot +21.06)",
+   "time": "2026-12-11T04:55:00-05:00"
   }
  },
  "stats": {
@@ -180,11 +180,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "God of War Laufey is back with a big trailer at The Game Awards - Instant Gaming News",
-    "France Launches NCM Mk2 Naval Cruise Missile Program with MBDA - Naval News",
-    "God of War Laufey has a new trailer! - TheSixthAxis"
+    "Brent falls after US House vote to curb Iran war - https://www.engine.online/",
+    "Cardinal Energy sanctions crude oil pipeline - World Pipelines",
+    "VIDEX 2026: Viettel unveils Co Loa missile system - Janes Defence Intelligence"
    ]
   },
   "today": [
