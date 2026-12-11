@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T19:40:20.217983-05:00",
+ "updated": "2026-12-10T19:45:20.233682-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3659.26,
-   "feed": "real-time gold (PAXG, matched to spot +11.45)",
-   "time": "2026-12-10T19:35:00-05:00"
+   "price": 3662.93,
+   "feed": "real-time gold (PAXG, matched to spot +12.68)",
+   "time": "2026-12-10T19:40:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "US House demands end to Iran war in fresh, symbolic rebuke to Trump - The Times of Israel",
-    "Defense policy bill would block Trump\u2019s \u2018Department of War\u2019 rebranding and push for Iran war details - Arab News",
-    "\u201cEssentially\u201d Winning the War? - Steady | Dan Rather"
+    "Partners in Russia\u2019s War - Toda Peace Institute",
+    "Streeting slammed for new war spending - Morning Star | The People\u2019s Daily",
+    "US House demands end to Iran war in fresh, symbolic rebuke to Trump - The Times of Israel"
    ]
   },
   "today": [
