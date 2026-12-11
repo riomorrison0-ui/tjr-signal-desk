@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T15:50:20.330267-05:00",
+ "updated": "2026-12-11T15:55:20.368631-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3721.14,
-   "feed": "real-time gold (PAXG, matched to spot +19.39)",
-   "time": "2026-12-11T15:45:00-05:00"
+   "price": 3721.64,
+   "feed": "real-time gold (PAXG, matched to spot +23.37)",
+   "time": "2026-12-11T15:50:00-05:00"
   }
  },
  "stats": {
@@ -186,9 +186,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Chancellor John Healey threatens Iran with more sanctions - Channel 4",
-    "JMSDF Tests Type 25 SSM Cruise Missile From JS Asuka - TURDEF",
-    "Zelenskyy gives Sky News more details on conditions of 'holiday ceasefire' - Sky News"
+    "Russia agrees to holiday ceasefire in Ukraine after Trump-Putin call - The Washington Post",
+    "Trump says Putin agreed to holiday ceasefire in Ukraine - ABC News - Breaking News, Latest News and Videos",
+    "Chancellor John Healey threatens Iran with more sanctions - Channel 4"
    ]
   },
   "today": [
