@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T11:10:20.454077-05:00",
+ "updated": "2026-12-11T11:15:20.462209-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3700.38,
-   "feed": "real-time gold (PAXG, matched to spot +21.41)",
-   "time": "2026-12-11T11:05:00-05:00"
+   "price": 3705.55,
+   "feed": "real-time gold (PAXG, matched to spot +22.07)",
+   "time": "2026-12-11T11:10:00-05:00"
   }
  },
  "stats": {
@@ -180,11 +180,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 8,
+   "count": 7,
    "examples": [
-    "EU sanctions Russia's banks, soldiers and athletes as Bulgaria lifts veto - Euronews.com",
-    "EU ambassadors agree on 22nd package of Russia sanctions - The Kyiv Independent",
-    "EU Agrees to Ban Ex-Russian Soldiers in New Sanctions Package - Bloomberg.com"
+    "EU agrees on 22nd sanctions package against Russia - UkrMedia News",
+    "Liberman revives plan for IDF 'missile corps': Why the timing could be a problem - Ynetnews",
+    "Finland \u2013 15 Investigations By Customs Into Suspected Sanctions Offences In 2026 - Legal 500"
    ]
   },
   "today": [
