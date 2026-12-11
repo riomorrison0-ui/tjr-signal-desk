@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T13:00:20.430722-05:00",
+ "updated": "2026-12-11T13:05:20.433069-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3720.84,
-   "feed": "real-time gold (PAXG, matched to spot +24.69)",
-   "time": "2026-12-11T12:55:00-05:00"
+   "price": 3725.49,
+   "feed": "real-time gold (PAXG, matched to spot +22.25)",
+   "time": "2026-12-11T13:00:00-05:00"
   }
  },
  "stats": {
@@ -179,12 +179,10 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "normal",
+   "count": 1,
    "examples": [
-    "Trump Says Putin Agrees to \u2018Holiday Ceasefire\u2019 in Phone Call - Bloomberg.com",
-    "Ukraine expects the EU to officially approve the 22nd package of sanctions against the Russian Federation on December 14 \u2014 Zelenskyy - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "Trump Announces \u2018Holiday Ceasefire\u2019 In Russia-Ukraine War - Forbes"
+    "Gold Futures Slip Below Key Averages as Senate Shutdown Deadline Nears - PrimeXBT"
    ]
   },
   "today": [
