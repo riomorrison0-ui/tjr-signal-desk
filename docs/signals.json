@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T14:00:20.436220-05:00",
+ "updated": "2026-12-11T14:05:20.492048-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3726.05,
-   "feed": "real-time gold (PAXG, matched to spot +20.07)",
-   "time": "2026-12-11T13:55:00-05:00"
+   "price": 3726.72,
+   "feed": "real-time gold (PAXG, matched to spot +19.58)",
+   "time": "2026-12-11T14:00:00-05:00"
   }
  },
  "stats": {
@@ -182,9 +182,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine-Russia war news today: Kyiv car bomb kills general, 3 others; 20 killed in missile strike on bus - ABC7 Bay Area",
-    "Oil plunges nearly 6% after Iran war powers vote, Netanyahu ouster - Al-Monitor",
-    "Trump Announces Ukraine Ceasefire Over Russia\u2019s Christmas After Putin Call - WSJ"
+    "Ukraine war latest: General, officers killed in Kyiv car bombing attack, source says (Graphic Content) - The Kyiv Independent",
+    "Cover Story newsletter: How Putin\u2019s war is wrecking Russia - The Economist",
+    "Europe\u2019s 22nd Russia Sanctions Package: Brussels Is Winning the Political Argument, but Can It Win the Economic War? - EU Today"
    ]
   },
   "today": [
