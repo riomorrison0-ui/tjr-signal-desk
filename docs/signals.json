@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T08:35:20.492574-05:00",
+ "updated": "2026-12-11T08:40:20.442614-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3732.3,
-   "feed": "real-time gold (PAXG, matched to spot +25.30)",
-   "time": "2026-12-11T08:30:00-05:00"
+   "price": 3725.74,
+   "feed": "real-time gold (PAXG, matched to spot +23.77)",
+   "time": "2026-12-11T08:35:00-05:00"
   }
  },
  "stats": {
@@ -182,9 +182,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Oil price falls to lowest since August on US-Iran war peace hopes - BBC",
-    "Oil Prices Tumble as US Moves to Curb Iran War, Netanyahu Ousted - Marine News Magazine",
-    "Crude Drops as Shifting Iran War Risks Hit Premium - TradingPedia"
+    "Russian strikes kill at least 16, target key infrastructure across Ukraine - Al Jazeera",
+    "Department of War Publishes Ninth Release of Unidentified Anomalous Phenomena Files on WAR.GOV/UFO - U.S. Department of War (.gov)",
+    "Head of Nuclear Watchdog Calls War With Iran a \u2018Waste of Time\u2019 - The New York Times"
    ]
   },
   "today": [
