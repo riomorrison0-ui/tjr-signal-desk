@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T02:50:20.219936-05:00",
+ "updated": "2026-12-11T02:55:20.251662-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3694.01,
-   "feed": "real-time gold (PAXG, matched to spot +20.58)",
-   "time": "2026-12-11T02:45:00-05:00"
+   "price": 3694.11,
+   "feed": "real-time gold (PAXG, matched to spot +16.16)",
+   "time": "2026-12-11T02:50:00-05:00"
   }
  },
  "stats": {
@@ -176,11 +176,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "US House approves resolution intended to end Iran war for fourth time - The New Region",
-    "Multibillion-pound fighter jet deal will make war \u2018less likely\u2019, says Streeting - malverngazette.co.uk",
-    "EU Plans Sanctions on Iran Over Cyberattack on Supermarket Freezers; Three Individuals and One Entity Listed - BigGo Finance"
+    "Drivers \u2018bear the brunt\u2019 of higher fuel prices as retailers reap profits of Iran war - City AM",
+    "Multibillion-pound fighter jet deal will make war \u2018less likely\u2019, says Streeting - Insider Media Ltd",
+    "Putin threatens to take maritime war global - Splash247"
    ]
   },
   "today": [
