@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T23:55:20.416811-05:00",
+ "updated": "2026-12-11T00:00:20.433861-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3649.5,
-   "feed": "real-time gold (PAXG, matched to spot +12.75)",
-   "time": "2026-12-10T23:50:00-05:00"
+   "price": 3655.53,
+   "feed": "real-time gold (PAXG, matched to spot +18.59)",
+   "time": "2026-12-10T23:55:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "UK's \u00a33.85bn fighter jet contract will make war 'less likely', says Streeting - Sky News",
     "U.S. House advances resolution to halt Iran war as government shutdown looms - CNBC",
-    "US House votes again to end war on Iran, with support of four Republicans - Al Jazeera",
-    "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Zawya"
+    "US House votes again to end war on Iran, with support of four Republicans - Al Jazeera"
    ]
   },
   "today": [
