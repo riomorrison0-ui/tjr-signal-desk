@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T00:25:20.391275-05:00",
+ "updated": "2026-12-11T00:30:20.414091-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3651.65,
-   "feed": "real-time gold (PAXG, matched to spot +13.80)",
-   "time": "2026-12-11T00:20:00-05:00"
+   "price": 3656.88,
+   "feed": "real-time gold (PAXG, matched to spot +16.09)",
+   "time": "2026-12-11T00:25:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Putin to hold annual press conference with Ukraine war among topics, Kremlin says - Rural Radio Network",
     "KuCoin calls EU sanctions plan as confusing, says it was never heard - CoinDesk",
-    "From Brazil to the Philippines. Russia is recruiting soldiers for its war across the globe - Defence24.com",
-    "Nine child ice-cream sellers killed in airstrike as \u2018entire generation\u2019 pays for war in Yemen - The Guardian"
+    "Trump and Democrats put off a reckoning over the Iran war and a government shutdown, but it\u2019s still coming - CNN"
    ]
   },
   "today": [
