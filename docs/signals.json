@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T23:10:20.383568-05:00",
+ "updated": "2026-12-10T23:15:20.407554-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3642.33,
-   "feed": "real-time gold (PAXG, matched to spot +14.32)",
-   "time": "2026-12-10T23:05:00-05:00"
+   "price": 3646.92,
+   "feed": "real-time gold (PAXG, matched to spot +14.82)",
+   "time": "2026-12-10T23:10:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "French FM calls on China to help avoid Ukraine war escalation - Arab News",
     "China\u2019s War on Fake Goods Takes a Twist: Now It Hunts Those Exposing Them - WSJ",
-    "Crude Oil Futures Plunge as U.S. House Resolution Restricting Iran War and Netanyahu's Departure Strip Away Geopolitical Premium - BigGo Finance",
-    "Macron, Zelensky agree to convene ballistic missile defense coalition in Paris - The Kyiv Independent"
+    "Crude Oil Futures Plunge as U.S. House Resolution Restricting Iran War and Netanyahu's Departure Strip Away Geopolitical Premium - BigGo Finance"
    ]
   },
   "today": [
