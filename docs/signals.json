@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T19:55:20.235425-05:00",
+ "updated": "2026-12-10T20:00:20.255434-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3676.92,
-   "feed": "real-time gold (PAXG, matched to spot +16.47)",
-   "time": "2026-12-10T19:50:00-05:00"
+   "price": 3668.65,
+   "feed": "real-time gold (PAXG, matched to spot +7.36)",
+   "time": "2026-12-10T19:55:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Lockheed Martin to test new missile-defense kill vehicle on Rocket Lab rocket - SpaceNews",
     "Partners in Russia\u2019s War - Toda Peace Institute",
-    "Streeting slammed for new war spending - Morning Star | The People\u2019s Daily",
-    "US House demands end to Iran war in fresh, symbolic rebuke to Trump - The Times of Israel"
+    "Streeting slammed for new war spending - Morning Star | The People\u2019s Daily"
    ]
   },
   "today": [
