@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T19:10:20.256464-05:00",
+ "updated": "2026-12-10T19:15:20.218828-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3665.24,
-   "feed": "real-time gold (PAXG, matched to spot +13.19)",
-   "time": "2026-12-10T19:05:00-05:00"
+   "price": 3666.7,
+   "feed": "real-time gold (PAXG, matched to spot +13.93)",
+   "time": "2026-12-10T19:10:00-05:00"
   }
  },
  "stats": {
@@ -178,75 +178,43 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "US House passes fourth war powers resolution in effort to end Iran war - The Guardian",
-    "Missile defence coalition to meet in Paris on Wednesday, Macron says - Reuters",
-    "House passes Iran war powers resolution for fourth time - The Hill"
+    "\u201cEssentially\u201d Winning the War? - Steady | Dan Rather",
+    "Drivers still paying price as petrol retailers reap profits of war - The Times",
+    "Multibillion-pound fighter jet deal will make war \u2018less likely\u2019, says Streeting - Belfast Telegraph"
    ]
   },
   "today": [
    {
-    "title": "Core CPI m/m",
-    "country": "USD",
-    "impact": "High",
-    "time": "2026-12-10T13:30:00+00:00",
-    "forecast": "0.2%",
-    "previous": "0.3%"
-   },
-   {
-    "title": "Core CPI y/y",
-    "country": "USD",
-    "impact": "High",
-    "time": "2026-12-10T13:30:00+00:00",
-    "forecast": "2.9%",
-    "previous": "2.6%"
-   },
-   {
-    "title": "CPI m/m",
-    "country": "USD",
-    "impact": "High",
-    "time": "2026-12-10T13:30:00+00:00",
-    "forecast": "-0.1%",
-    "previous": "0.4%"
-   },
-   {
-    "title": "CPI y/y",
-    "country": "USD",
-    "impact": "High",
-    "time": "2026-12-10T13:30:00+00:00",
-    "forecast": "3.7%",
-    "previous": "3.7%"
-   },
-   {
-    "title": "Unemployment Claims",
+    "title": "FOMC Member Barkin Speaks",
     "country": "USD",
     "impact": "Low",
-    "time": "2026-12-10T13:30:00+00:00",
-    "forecast": "192K",
-    "previous": "181K"
-   },
-   {
-    "title": "Natural Gas Storage",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-10T15:30:00+00:00",
-    "forecast": "-27B",
-    "previous": "-24B"
-   },
-   {
-    "title": "30-y Bond Auction",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-10T18:01:00+00:00",
+    "time": "2026-12-11T14:40:00+00:00",
     "forecast": "",
-    "previous": "5.44|2.4"
+    "previous": ""
    },
    {
-    "title": "Federal Budget Balance",
+    "title": "FOMC Member Goolsbee Speaks",
     "country": "USD",
     "impact": "Low",
-    "time": "2026-12-10T18:58:00+00:00",
-    "forecast": "-264.7B",
-    "previous": "-404.1B"
+    "time": "2026-12-11T14:40:00+00:00",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "title": "FOMC Member Waller Speaks",
+    "country": "USD",
+    "impact": "Medium",
+    "time": "2026-12-11T19:00:00+00:00",
+    "forecast": "",
+    "previous": ""
+   },
+   {
+    "title": "FOMC Member Cook Speaks",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-11T19:15:00+00:00",
+    "forecast": "",
+    "previous": ""
    }
   ],
   "ok_calendar": true,
