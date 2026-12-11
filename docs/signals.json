@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T07:30:20.273329-05:00",
+ "updated": "2026-12-11T07:35:20.263037-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3726.94,
-   "feed": "real-time gold (PAXG, matched to spot +23.95)",
-   "time": "2026-12-11T07:25:00-05:00"
+   "price": 3728.46,
+   "feed": "real-time gold (PAXG, matched to spot +22.45)",
+   "time": "2026-12-11T07:30:00-05:00"
   }
  },
  "stats": {
@@ -179,13 +179,9 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 6,
-   "examples": [
-    "France orders ArianeGroup 2,500 km ballistic missile study - Calibre Defence",
-    "God of War Laufey is taking us somewhere even Kratos hasn\u2019t been - GAMINGbible",
-    "Kingsthorpe solider killed in First World War inspires South Korean songwriter - Northampton Chronicle and Echo"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
@@ -222,7 +218,7 @@
    }
   ],
   "ok_calendar": true,
-  "ok_headlines": true
+  "ok_headlines": false
  },
  "account": {
   "gbp": 2000.0,
