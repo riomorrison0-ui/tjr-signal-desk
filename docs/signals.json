@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T13:30:20.449043-05:00",
+ "updated": "2026-12-11T13:35:20.432514-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3722.61,
-   "feed": "real-time gold (PAXG, matched to spot +22.23)",
-   "time": "2026-12-11T13:25:00-05:00"
+   "price": 3724.64,
+   "feed": "real-time gold (PAXG, matched to spot +21.28)",
+   "time": "2026-12-11T13:30:00-05:00"
   }
  },
  "stats": {
@@ -180,11 +180,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
-    "Trump says Putin has agreed to two holiday ceasefires in Ukraine war - www.thenationalnews.com",
-    "Scottish groups join open letter calling for sanctions on group which promoted West Bank settlement - ScottishNews.com",
-    "Are we heading for world war three? No, but maybe for something just as dangerous | Timothy Garton Ash - The Guardian"
+    "Sexual violence as a weapon of war is a global crime. Israeli women must not be silenced - The Observer",
+    "Defense policy bill would block Trump\u2019s \u2018Department of War\u2019 rebranding and push for Iran war details - Los Angeles Times",
+    "UN extends Sudan sanctions for 2 months as Russia blocks tougher US action on drone attacks - Arab News"
    ]
   },
   "today": [
