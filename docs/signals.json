@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T05:40:20.249947-05:00",
+ "updated": "2026-12-11T05:45:20.232914-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3727.98,
-   "feed": "real-time gold (PAXG, matched to spot +21.20)",
-   "time": "2026-12-11T05:35:00-05:00"
+   "price": 3729.97,
+   "feed": "real-time gold (PAXG, matched to spot +21.69)",
+   "time": "2026-12-11T05:40:00-05:00"
   }
  },
  "stats": {
@@ -182,9 +182,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Rheinmetall unveils missile vehicle for Germany\u2019s revived Army air defense branch - Defense News",
-    "Between War, Family, and Work: Stories of Ukrainian Women Journalists - European Federation of Journalists",
-    "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - AOL.co.uk"
+    "VIDEX 2026: Vietnam unveils PNA-2 missile system - Janes Defence Intelligence",
+    "Russian Tourist Visa Ban Is Floated by EU\u2019s New Sanctions Chief - Bloomberg.com",
+    "Russian strikes kill six, target key infrastructure across Ukraine - Al Jazeera"
    ]
   },
   "today": [
