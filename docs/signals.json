@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T16:25:20.330385-05:00",
+ "updated": "2026-12-11T16:30:20.442801-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3726.55,
-   "feed": "real-time gold (PAXG, matched to spot +21.29)",
-   "time": "2026-12-11T16:20:00-05:00"
+   "price": 3725.65,
+   "feed": "real-time gold (PAXG, matched to spot +19.39)",
+   "time": "2026-12-11T16:25:00-05:00"
   }
  },
  "stats": {
@@ -186,9 +186,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Trump says Putin agrees to holiday truce as Zelenskyy backs ceasefire - Euronews.com",
     "US set to bar enforcement of sanctions-related awards - Global Arbitration Review",
-    "Department of War Announces Autonomous Vehicle Orchestrator Challenge Results - U.S. Department of War (.gov)",
-    "Russia agrees to holiday ceasefire in Ukraine after Trump-Putin call - The Washington Post"
+    "Department of War Announces Autonomous Vehicle Orchestrator Challenge Results - U.S. Department of War (.gov)"
    ]
   },
   "today": [
