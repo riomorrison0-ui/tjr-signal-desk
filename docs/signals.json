@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T01:25:20.377784-05:00",
+ "updated": "2026-12-11T01:30:20.398650-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3651.28,
-   "feed": "real-time gold (PAXG, matched to spot +15.60)",
-   "time": "2026-12-11T01:20:00-05:00"
+   "price": 3648.97,
+   "feed": "real-time gold (PAXG, matched to spot +14.31)",
+   "time": "2026-12-11T01:25:00-05:00"
   }
  },
  "stats": {
@@ -176,11 +176,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "France: A Culinary Civil War - ASHARQ AL-AWSAT English",
-    "Russia\u2019s Karaganov Doctrine: Sleepwalking into Nuclear Escalation with NATO? - Small Wars Journal",
-    "War-game your way to better stress testing - TheBanker.com"
+    "Colombian president says 20 Farc dissidents killed in airstrike on camp - The Guardian",
+    "Russian missile and drone attack hits Ukraine targets - UkrMedia News",
+    "Russia\u2019s Karaganov Doctrine: Sleepwalking into Nuclear Escalation with NATO? - Small Wars Journal"
    ]
   },
   "today": [
