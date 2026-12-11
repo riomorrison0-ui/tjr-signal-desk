@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T01:40:20.379642-05:00",
+ "updated": "2026-12-11T01:45:20.418560-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3657.3,
-   "feed": "real-time gold (PAXG, matched to spot +15.32)",
-   "time": "2026-12-11T01:35:00-05:00"
+   "price": 3666.0,
+   "feed": "real-time gold (PAXG, matched to spot +15.34)",
+   "time": "2026-12-11T01:40:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Shafaq News..IAEA chief Grossi calls Iran war \"a waste of time\" - \u0634\u0641\u0642 \u0646\u064a\u0648\u0632",
     "Colombian president says 20 Farc dissidents killed in airstrike on camp - The Guardian",
-    "Russian missile and drone attack hits Ukraine targets - UkrMedia News",
-    "Russia\u2019s Karaganov Doctrine: Sleepwalking into Nuclear Escalation with NATO? - Small Wars Journal"
+    "Russian missile and drone attack hits Ukraine targets - UkrMedia News"
    ]
   },
   "today": [
