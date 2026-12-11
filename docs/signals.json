@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T09:20:20.489013-05:00",
+ "updated": "2026-12-11T09:25:20.461409-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3726.97,
-   "feed": "real-time gold (PAXG, matched to spot +22.82)",
-   "time": "2026-12-11T09:15:00-05:00"
+   "price": 3728.65,
+   "feed": "real-time gold (PAXG, matched to spot +22.61)",
+   "time": "2026-12-11T09:20:00-05:00"
   }
  },
  "stats": {
@@ -182,9 +182,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Hamas in Gaza: How strong is the group after years of war? - DW.com",
-    "France urges China to narrow EU trade deficit, help end Ukraine war - Anadolu Ajans\u0131",
-    "Ukraine strikes Russian plant supplying Iskander, Kinzhal missile components, General Staff says - The Kyiv Independent"
+    "Actors, writers and historians demand UK sanctions illegal settlement group - The National Scot",
+    "EU expected to lift sanctions on Venezuela's Rodriguez, sources say - Reuters",
+    "EU Weighs Tourist Visa Ban for 140M Russians as France, Italy and Spain Resist Tougher Sanctions - Kyiv Post"
    ]
   },
   "today": [
