@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T05:25:20.242958-05:00",
+ "updated": "2026-12-11T05:30:20.233103-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3720.61,
-   "feed": "real-time gold (PAXG, matched to spot +21.21)",
-   "time": "2026-12-11T05:20:00-05:00"
+   "price": 3722.64,
+   "feed": "real-time gold (PAXG, matched to spot +22.70)",
+   "time": "2026-12-11T05:25:00-05:00"
   }
  },
  "stats": {
@@ -182,9 +182,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - The Guardian",
-    "Congress moves to block Trump\u2019s \u2018Department of War\u2019 rebrand in $1.15T defense bill - The Independent",
-    "The real war on Christmas - wng.org"
+    "Rheinmetall unveils missile vehicle for Germany\u2019s revived Army air defense branch - Defense News",
+    "Between War, Family, and Work: Stories of Ukrainian Women Journalists - European Federation of Journalists",
+    "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - AOL.co.uk"
    ]
   },
   "today": [
