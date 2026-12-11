@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T05:55:20.221784-05:00",
+ "updated": "2026-12-11T06:00:20.268777-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3730.32,
-   "feed": "real-time gold (PAXG, matched to spot +21.17)",
-   "time": "2026-12-11T05:50:00-05:00"
+   "price": 3728.82,
+   "feed": "real-time gold (PAXG, matched to spot +19.87)",
+   "time": "2026-12-11T05:55:00-05:00"
   }
  },
  "stats": {
@@ -182,9 +182,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "VIDEX 2026: Vietnam unveils PNA-2 missile system - Janes Defence Intelligence",
-    "Russian Tourist Visa Ban Is Floated by EU\u2019s New Sanctions Chief - Bloomberg.com",
-    "Russian strikes kill six, target key infrastructure across Ukraine - Al Jazeera"
+    "Iran Condemns US Sanctions over Impact on Fundamental Rights - Tasnim",
+    "Putin stands firm on Ukraine war, warns West against confrontation - Daily Sabah",
+    "Hoegh Autoliners continues clawing back fuel costs raised by Iran war - TradeWinds News"
    ]
   },
   "today": [
