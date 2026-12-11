@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T16:40:20.310747-05:00",
+ "updated": "2026-12-11T16:45:20.336252-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3728.88,
-   "feed": "real-time gold (PAXG, matched to spot +19.93)",
-   "time": "2026-12-11T16:35:00-05:00"
+   "price": 3729.24,
+   "feed": "real-time gold (PAXG, matched to spot +21.99)",
+   "time": "2026-12-11T16:40:00-05:00"
   }
  },
  "stats": {
@@ -186,9 +186,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Trump says Putin agrees to holiday truce as Zelenskyy backs ceasefire - Euronews.com",
-    "US set to bar enforcement of sanctions-related awards - Global Arbitration Review",
-    "Department of War Announces Autonomous Vehicle Orchestrator Challenge Results - U.S. Department of War (.gov)"
+    "\u2018It\u2019s Not Like We Have the ICC or Nothing\u2019 \u2014 An Interview With Emma Palmer on Prosecuting Asia-Pacific War Crimes - Jurist.org",
+    "Zelenskyy Backs US Plan for Nine-Day Holiday Ceasefire, Says Large Prisoner Swap Is Near - UNITED24 Media",
+    "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire - Al Jazeera"
    ]
   },
   "today": [
