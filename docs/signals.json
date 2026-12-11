@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T13:45:20.455799-05:00",
+ "updated": "2026-12-11T13:50:20.433773-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3725.16,
-   "feed": "real-time gold (PAXG, matched to spot +21.73)",
-   "time": "2026-12-11T13:40:00-05:00"
+   "price": 3724.61,
+   "feed": "real-time gold (PAXG, matched to spot +21.69)",
+   "time": "2026-12-11T13:45:00-05:00"
   }
  },
  "stats": {
@@ -182,9 +182,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Sexual violence as a weapon of war is a global crime. Israeli women must not be silenced - The Observer",
-    "Defense policy bill would block Trump\u2019s \u2018Department of War\u2019 rebranding and push for Iran war details - Los Angeles Times",
-    "UN extends Sudan sanctions for 2 months as Russia blocks tougher US action on drone attacks - Arab News"
+    "Ukraine-Russia war news today: Kyiv car bomb kills general, 3 others; 20 killed in missile strike on bus - ABC7 Bay Area",
+    "Oil plunges nearly 6% after Iran war powers vote, Netanyahu ouster - Al-Monitor",
+    "Trump Announces Ukraine Ceasefire Over Russia\u2019s Christmas After Putin Call - WSJ"
    ]
   },
   "today": [
