@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T09:35:20.455259-05:00",
+ "updated": "2026-12-11T09:40:20.454991-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3720.14,
-   "feed": "real-time gold (PAXG, matched to spot +23.41)",
-   "time": "2026-12-11T09:30:00-05:00"
+   "price": 3718.65,
+   "feed": "real-time gold (PAXG, matched to spot +22.64)",
+   "time": "2026-12-11T09:35:00-05:00"
   }
  },
  "stats": {
@@ -182,9 +182,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Actors, writers and historians demand UK sanctions illegal settlement group - The National Scot",
-    "EU expected to lift sanctions on Venezuela's Rodriguez, sources say - Reuters",
-    "EU Weighs Tourist Visa Ban for 140M Russians as France, Italy and Spain Resist Tougher Sanctions - Kyiv Post"
+    "Council of EU says Bulgaria may face sanctions over excessive deficit - SeeNews",
+    "Melania Trump Names Humanitarian Ceasefire in Ukraine Among Her Biggest Achievements of 2026 - UNITED24 Media",
+    "Strait of Hormuz shipping traffic down 80% from pre-war levels: UK maritime agency - Anadolu Ajans\u0131"
    ]
   },
   "today": [
