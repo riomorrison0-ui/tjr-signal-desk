@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T00:10:20.395183-05:00",
+ "updated": "2026-12-11T00:15:20.393001-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3655.4,
-   "feed": "real-time gold (PAXG, matched to spot +15.29)",
-   "time": "2026-12-11T00:05:00-05:00"
+   "price": 3656.74,
+   "feed": "real-time gold (PAXG, matched to spot +16.61)",
+   "time": "2026-12-11T00:10:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "UK's \u00a33.85bn fighter jet contract will make war 'less likely', says Streeting - Sky News",
-    "U.S. House advances resolution to halt Iran war as government shutdown looms - CNBC",
-    "US House votes again to end war on Iran, with support of four Republicans - Al Jazeera"
+    "KuCoin calls EU sanctions plan as confusing, says it was never heard - CoinDesk",
+    "From Brazil to the Philippines. Russia is recruiting soldiers for its war across the globe - Defence24.com",
+    "Nine child ice-cream sellers killed in airstrike as \u2018entire generation\u2019 pays for war in Yemen - The Guardian"
    ]
   },
   "today": [
