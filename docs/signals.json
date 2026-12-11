@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T08:00:20.226625-05:00",
+ "updated": "2026-12-11T08:05:20.228289-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3708.4,
-   "feed": "real-time gold (PAXG, matched to spot +15.91)",
-   "time": "2026-12-11T07:55:00-05:00"
+   "price": 3718.26,
+   "feed": "real-time gold (PAXG, matched to spot +21.44)",
+   "time": "2026-12-11T08:00:00-05:00"
   }
  },
  "stats": {
@@ -180,11 +180,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "View / Gulf sovereigns are gaining leverage over Wall Street despite the Iran war - Semafor",
-    "Oil falls over 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
-    "Liberman pushing to establish new missile corps independent of Air Force - The Times of Israel"
+    "Escalating war, harsh winter and constant fear \u2013 we need peace now - United Nations in Ukraine",
+    "WTI Oil hits lows near $76.00 on Iran de-escalation hopes and Fed tightening expectations - FXStreet",
+    "Feij\u00f3o demands that S\u00e1nchez's Government vote against lifting sanctions on Delcy Rodr\u00edguez this Monday in the EU - El Constitucional"
    ]
   },
   "today": [
