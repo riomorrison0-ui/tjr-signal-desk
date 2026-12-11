@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-11T08:20:20.249192-05:00",
+ "updated": "2026-12-11T08:21:50.276217-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3721.76,
-   "feed": "real-time gold (PAXG, matched to spot +21.38)",
+   "price": 3725.79,
+   "feed": "real-time gold (PAXG, matched to spot +25.41)",
    "time": "2026-12-11T08:15:00-05:00"
   }
  },
@@ -182,9 +182,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Crude Drops as Shifting Iran War Risks Hit Premium - TradingPedia",
-    "Escalating war, harsh winter and constant fear \u2013 we need peace now - United Nations in Ukraine",
-    "WTI Oil hits lows near $76.00 on Iran de-escalation hopes and Fed tightening expectations - FXStreet"
+    "Oil price falls to lowest since August on US-Iran war peace hopes - BBC",
+    "Oil Prices Tumble as US Moves to Curb Iran War, Netanyahu Ousted - Marine News Magazine",
+    "Crude Drops as Shifting Iran War Risks Hit Premium - TradingPedia"
    ]
   },
   "today": [
@@ -228,8 +228,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.73,
-  "gbpusd": 1.29329
+  "stop_cap_usd": 51.82,
+  "gbpusd": 1.29542
  },
  "backtest": {
   "portfolio": {
