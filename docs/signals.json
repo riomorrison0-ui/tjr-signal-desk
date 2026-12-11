@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T09:50:20.448972-05:00",
+ "updated": "2026-12-11T09:55:20.436233-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3706.11,
-   "feed": "real-time gold (PAXG, matched to spot +21.76)",
-   "time": "2026-12-11T09:45:00-05:00"
+   "price": 3695.43,
+   "feed": "real-time gold (PAXG, matched to spot +20.94)",
+   "time": "2026-12-11T09:50:00-05:00"
   }
  },
  "stats": {
@@ -180,11 +180,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Council of EU says Bulgaria may face sanctions over excessive deficit - SeeNews",
-    "Melania Trump Names Humanitarian Ceasefire in Ukraine Among Her Biggest Achievements of 2026 - UNITED24 Media",
-    "Strait of Hormuz shipping traffic down 80% from pre-war levels: UK maritime agency - Anadolu Ajans\u0131"
+    "A Startup Logistics Firm Navigates The Russia-Ukraine War - Forbes",
+    "Iran war is \u2018waste of time\u2019, says nuclear watchdog chief - The Telegraph",
+    "Russian Sniper Sentenced for Murder - Institute for War & Peace Reporting - IWPR"
    ]
   },
   "today": [
