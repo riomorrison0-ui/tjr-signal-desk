@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T14:50:20.332988-05:00",
+ "updated": "2026-12-11T14:55:20.350095-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3721.91,
-   "feed": "real-time gold (PAXG, matched to spot +21.83)",
-   "time": "2026-12-11T14:45:00-05:00"
+   "price": 3719.56,
+   "feed": "real-time gold (PAXG, matched to spot +20.59)",
+   "time": "2026-12-11T14:50:00-05:00"
   }
  },
  "stats": {
@@ -182,9 +182,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "EU states back 22nd Russia sanctions package, including visa ban for combatants - Marine News Magazine",
-    "Kushner says \u2018considerable\u2019 work left to end Ukraine war - Al Jazeera",
-    "Putin\u2019s war moves to Kyiv\u2019s streets - The Economist"
+    "Russia's Putin agrees to a holiday ceasefire in Ukraine - Dubai Eye 103.8",
+    "EU member states agree on new sanctions against Russia - Belga English",
+    "EU states back 22nd Russia sanctions package, including visa ban for combatants - Marine News Magazine"
    ]
   },
   "today": [
