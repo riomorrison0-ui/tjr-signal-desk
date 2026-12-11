@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T00:55:20.422929-05:00",
+ "updated": "2026-12-11T01:00:20.401113-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3656.76,
-   "feed": "real-time gold (PAXG, matched to spot +15.69)",
-   "time": "2026-12-11T00:50:00-05:00"
+   "price": 3653.02,
+   "feed": "real-time gold (PAXG, matched to spot +14.05)",
+   "time": "2026-12-11T00:55:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Putin to hold annual press conference with Ukraine war among topics, Kremlin says - Rural Radio Network",
-    "KuCoin calls EU sanctions plan as confusing, says it was never heard - CoinDesk",
-    "Oil and gas industry reaps $1 trillion windfall from Iran war, Wood Mackenzie says - Yahoo Finance"
+    "Natural Gas and Oil Forecast: WTI Breaks $81.05 as House Iran War Vote Drains Risk Premium - FXEmpire",
+    "KuCoin Pushes Back on EU Sanctions Listing, Says It Was Never Told Why It Was Targeted - BigGo Finance",
+    "US House passes Iran war powers resolution for fourth time in a bid to curb Trump's powers - Firstpost"
    ]
   },
   "today": [
