@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T12:30:20.447243-05:00",
+ "updated": "2026-12-11T12:35:20.491253-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3713.11,
-   "feed": "real-time gold (PAXG, matched to spot +20.40)",
-   "time": "2026-12-11T12:25:00-05:00"
+   "price": 3713.23,
+   "feed": "real-time gold (PAXG, matched to spot +20.99)",
+   "time": "2026-12-11T12:30:00-05:00"
   }
  },
  "stats": {
@@ -179,13 +179,9 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 6,
-   "examples": [
-    "EU Approves 22nd Russia Sanctions, Bans Athletes & Combatants - Global Banking & Finance Review",
-    "EU targets Russian athletes in latest sanctions over Ukraine conflict - Le Monde.fr",
-    "Russia returns to the pool: Can sport welcome them back and condemn the war? - Sports Gazette"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
