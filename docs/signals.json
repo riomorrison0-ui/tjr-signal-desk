@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T06:55:20.248071-05:00",
+ "updated": "2026-12-11T07:00:20.273466-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3736.63,
-   "feed": "real-time gold (PAXG, matched to spot +22.63)",
-   "time": "2026-12-11T06:50:00-05:00"
+   "price": 3735.1,
+   "feed": "real-time gold (PAXG, matched to spot +19.87)",
+   "time": "2026-12-11T06:55:00-05:00"
   }
  },
  "stats": {
@@ -182,9 +182,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - The Guardian",
-    "A deadly Russian strike hits Ukraine's Kyiv region after a 16-missile barrage, officials say - The Washington Post",
-    "France signs NCM Mk 2 cruise missile contract with MBDA - Calibre Defence"
+    "Kingsthorpe solider killed in First World War inspires South Korean songwriter - Northampton Chronicle and Echo",
+    "FIFA RSTP 2027 Article 17 - Sporting sanctions and assigning entitlement to third parties (Part 3) - LawInSport",
+    "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters"
    ]
   },
   "today": [
