@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T02:15:20.375683-05:00",
+ "updated": "2026-12-11T02:20:20.404980-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3675.64,
-   "feed": "real-time gold (PAXG, matched to spot +18.97)",
-   "time": "2026-12-11T02:10:00-05:00"
+   "price": 3675.08,
+   "feed": "real-time gold (PAXG, matched to spot +18.07)",
+   "time": "2026-12-11T02:15:00-05:00"
   }
  },
  "stats": {
@@ -176,11 +176,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Sudan: The War That Need Never Have Lasted So Long - CounterPunch.org",
-    "Canada Adds Five Iranian Individuals and Entities to Sanctions List - - WANA News Agency",
-    "Japan deploys long-range missile system in Hokkaido - chinadailyhk"
+    "US House approves resolution intended to end Iran war for fourth time - The New Region",
+    "Multibillion-pound fighter jet deal will make war \u2018less likely\u2019, says Streeting - malverngazette.co.uk",
+    "EU Plans Sanctions on Iran Over Cyberattack on Supermarket Freezers; Three Individuals and One Entity Listed - BigGo Finance"
    ]
   },
   "today": [
