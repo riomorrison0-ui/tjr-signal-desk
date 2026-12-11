@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T21:35:20.361903-05:00",
+ "updated": "2026-12-10T21:40:20.376660-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3647.81,
-   "feed": "real-time gold (PAXG, matched to spot +12.22)",
-   "time": "2026-12-10T21:30:00-05:00"
+   "price": 3648.89,
+   "feed": "real-time gold (PAXG, matched to spot +13.65)",
+   "time": "2026-12-10T21:35:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters",
-    "Five years into the Ukraine war, Putin\u2019s meat grinder is losing more Russian troops than ever - The Independent",
-    "Another measure to end Iran war clears the House after 4 Republicans vote to constrain Trump - CBS News"
+    "God of War Laufey\u2019s new Story Trailer showcases Faye\u2019s deadly magic - PlayStation.Blog",
+    "Putin to hold annual press conference with Ukraine war among topics, Kremlin says - Rural Radio Network",
+    "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters"
    ]
   },
   "today": [
