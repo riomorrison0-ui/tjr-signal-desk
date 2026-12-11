@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T20:48:45.073666-05:00",
+ "updated": "2026-12-10T20:51:24.993193-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3658.97,
-   "feed": "real-time gold (PAXG, matched to spot +5.50)",
-   "time": "2026-12-10T20:40:00-05:00"
+   "price": 3656.3,
+   "feed": "real-time gold (PAXG, matched to spot +9.50)",
+   "time": "2026-12-10T20:45:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Ukraine war briefing: Russian missiles hammer Kyiv and Dnipro as Putin vows to fight on - AOL.co.uk",
-    "Head of Nuclear Watchdog Calls War With Iran a \u2018Waste of Time\u2019 - The New York Times",
-    "Outrage after GOP senator displays missile wrapped in Christmas lights - The Independent"
+    "Another measure to end Iran war clears the House after 4 Republicans vote to constrain Trump - CBS News",
+    "Ukraine war briefing: Russian missiles hammer Kyiv and Dnipro as Putin vows to fight on - The Guardian",
+    "Lawmakers Question NORAD Nominee over Deadly Aerial Attack in Iran War - Air & Space Forces Magazine"
    ]
   },
   "today": [
@@ -225,7 +225,7 @@
   "max_risk_pct": 2.0,
   "lot": 0.01,
   "stop_cap_usd": 51.66,
-  "gbpusd": 1.29139
+  "gbpusd": 1.29156
  },
  "backtest": {
   "portfolio": {
