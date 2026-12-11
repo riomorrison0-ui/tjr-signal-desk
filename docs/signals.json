@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T07:45:20.231879-05:00",
+ "updated": "2026-12-11T07:50:20.230935-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3721.68,
-   "feed": "real-time gold (PAXG, matched to spot +24.68)",
-   "time": "2026-12-11T07:40:00-05:00"
+   "price": 3722.41,
+   "feed": "real-time gold (PAXG, matched to spot +22.81)",
+   "time": "2026-12-11T07:45:00-05:00"
   }
  },
  "stats": {
@@ -179,9 +179,13 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 5,
+   "examples": [
+    "View / Gulf sovereigns are gaining leverage over Wall Street despite the Iran war - Semafor",
+    "Oil falls over 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
+    "Liberman pushing to establish new missile corps independent of Air Force - The Times of Israel"
+   ]
   },
   "today": [
    {
@@ -218,7 +222,7 @@
    }
   ],
   "ok_calendar": true,
-  "ok_headlines": false
+  "ok_headlines": true
  },
  "account": {
   "gbp": 2000.0,
