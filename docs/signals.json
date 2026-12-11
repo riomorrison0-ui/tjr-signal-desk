@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T03:05:20.262559-05:00",
+ "updated": "2026-12-11T03:10:20.228590-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3709.76,
-   "feed": "real-time gold (PAXG, matched to spot +20.11)",
-   "time": "2026-12-11T03:00:00-05:00"
+   "price": 3713.34,
+   "feed": "real-time gold (PAXG, matched to spot +20.28)",
+   "time": "2026-12-11T03:05:00-05:00"
   }
  },
  "stats": {
@@ -182,9 +182,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Drivers \u2018bear the brunt\u2019 of higher fuel prices as retailers reap profits of Iran war - City AM",
-    "Multibillion-pound fighter jet deal will make war \u2018less likely\u2019, says Streeting - Insider Media Ltd",
-    "Putin threatens to take maritime war global - Splash247"
+    "US Navy sets up 9th Fleet to manage ballistic missile submarines - NavalToday",
+    "Ukraine War, Day 1,751: Russia\u2019s Missiles on Kyiv and Dnipro Overnight - EA WorldView",
+    "Europe signals warmer ties with Israel under Eisenkot, but sanctions remain a test - Ynetnews"
    ]
   },
   "today": [
