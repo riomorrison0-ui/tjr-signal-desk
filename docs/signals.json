@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T21:50:20.386839-05:00",
+ "updated": "2026-12-10T21:55:20.361569-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3650.0,
-   "feed": "real-time gold (PAXG, matched to spot +14.60)",
-   "time": "2026-12-10T21:45:00-05:00"
+   "price": 3647.69,
+   "feed": "real-time gold (PAXG, matched to spot +10.81)",
+   "time": "2026-12-10T21:50:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Macron, Zelensky agree to convene ballistic missile defense coalition in Paris - The Kyiv Independent",
     "God of War Laufey\u2019s new Story Trailer showcases Faye\u2019s deadly magic - PlayStation.Blog",
-    "Putin to hold annual press conference with Ukraine war among topics, Kremlin says - Rural Radio Network",
-    "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Reuters"
+    "Putin to hold annual press conference with Ukraine war among topics, Kremlin says - Rural Radio Network"
    ]
   },
   "today": [
