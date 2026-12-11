@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T03:35:20.255490-05:00",
+ "updated": "2026-12-11T03:40:20.240252-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3714.64,
-   "feed": "real-time gold (PAXG, matched to spot +20.20)",
-   "time": "2026-12-11T03:30:00-05:00"
+   "price": 3711.11,
+   "feed": "real-time gold (PAXG, matched to spot +21.29)",
+   "time": "2026-12-11T03:35:00-05:00"
   }
  },
  "stats": {
@@ -182,9 +182,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "US Navy sets up 9th Fleet to manage ballistic missile submarines - NavalToday",
-    "Ukraine War, Day 1,751: Russia\u2019s Missiles on Kyiv and Dnipro Overnight - EA WorldView",
-    "US House backs resolution seeking to end Iran war - Reuters"
+    "Ministers consider stockpiling cables to keep lights on during war - The Telegraph",
+    "Iran economist warns war is making recovery harder by the day - Iran International",
+    "Japan deployed a long-range missile system near the borders of the Russian Federation: Moscow expressed its protest - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
    ]
   },
   "today": [
