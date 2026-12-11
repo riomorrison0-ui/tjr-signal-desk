@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T15:05:20.375859-05:00",
+ "updated": "2026-12-11T15:10:20.304047-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3718.8,
-   "feed": "real-time gold (PAXG, matched to spot +20.20)",
-   "time": "2026-12-11T15:00:00-05:00"
+   "price": 3719.05,
+   "feed": "real-time gold (PAXG, matched to spot +21.38)",
+   "time": "2026-12-11T15:05:00-05:00"
   }
  },
  "stats": {
@@ -186,9 +186,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Spain asks EU to delay vote on lifting sanctions against Venezuela\u2019s acting president - Anadolu Ajans\u0131",
     "Russia's Putin agrees to a holiday ceasefire in Ukraine - Dubai Eye 103.8",
-    "EU member states agree on new sanctions against Russia - Belga English",
-    "EU states back 22nd Russia sanctions package, including visa ban for combatants - Marine News Magazine"
+    "Zelensky, Trump hold phone call following holiday ceasefire announcement - The Kyiv Independent"
    ]
   },
   "today": [
