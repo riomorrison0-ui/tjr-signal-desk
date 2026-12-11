@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T01:10:20.468293-05:00",
+ "updated": "2026-12-11T01:15:20.376021-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3650.68,
-   "feed": "real-time gold (PAXG, matched to spot +12.85)",
-   "time": "2026-12-11T01:05:00-05:00"
+   "price": 3651.07,
+   "feed": "real-time gold (PAXG, matched to spot +16.15)",
+   "time": "2026-12-11T01:10:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Natural Gas and Oil Forecast: WTI Breaks $81.05 as House Iran War Vote Drains Risk Premium - FXEmpire",
-    "KuCoin Pushes Back on EU Sanctions Listing, Says It Was Never Told Why It Was Targeted - BigGo Finance",
-    "US House passes Iran war powers resolution for fourth time in a bid to curb Trump's powers - Firstpost"
+    "France: A Culinary Civil War - ASHARQ AL-AWSAT English",
+    "Russia\u2019s Karaganov Doctrine: Sleepwalking into Nuclear Escalation with NATO? - Small Wars Journal",
+    "War-game your way to better stress testing - TheBanker.com"
    ]
   },
   "today": [
