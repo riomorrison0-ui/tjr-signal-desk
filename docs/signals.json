@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T04:35:20.228215-05:00",
+ "updated": "2026-12-11T04:40:20.252662-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3724.55,
-   "feed": "real-time gold (PAXG, matched to spot +22.04)",
-   "time": "2026-12-11T04:30:00-05:00"
+   "price": 3722.39,
+   "feed": "real-time gold (PAXG, matched to spot +23.27)",
+   "time": "2026-12-11T04:35:00-05:00"
   }
  },
  "stats": {
@@ -182,9 +182,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Missile and Danish radar ready: what still stands between Freyja and intercepting Russia's ballistic missiles - Euromaidan Press",
-    "UKRAINE: Salesian reflects on support for youth during the war and beyond - missionnewswire.org",
-    "Canada imposes fresh sanctions on Iran over human rights abuses - The New Region"
+    "God of War Laufey is back with a big trailer at The Game Awards - Instant Gaming News",
+    "France Launches NCM Mk2 Naval Cruise Missile Program with MBDA - Naval News",
+    "God of War Laufey has a new trailer! - TheSixthAxis"
    ]
   },
   "today": [
