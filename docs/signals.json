@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T09:05:20.457027-05:00",
+ "updated": "2026-12-11T09:10:20.460055-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3720.64,
-   "feed": "real-time gold (PAXG, matched to spot +25.72)",
-   "time": "2026-12-11T09:00:00-05:00"
+   "price": 3712.56,
+   "feed": "real-time gold (PAXG, matched to spot +20.62)",
+   "time": "2026-12-11T09:05:00-05:00"
   }
  },
  "stats": {
@@ -182,9 +182,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Pentagon shifts long-range missile unit from Europe to the Pacific in major pivot toward China, officials say - The Independent",
-    "HRW urges probe into alleged war crimes by Ethiopian army in Tigray - Arab News",
-    "Russian strikes kill at least 16, target key infrastructure across Ukraine - Al Jazeera"
+    "Hamas in Gaza: How strong is the group after years of war? - DW.com",
+    "France urges China to narrow EU trade deficit, help end Ukraine war - Anadolu Ajans\u0131",
+    "Ukraine strikes Russian plant supplying Iskander, Kinzhal missile components, General Staff says - The Kyiv Independent"
    ]
   },
   "today": [
