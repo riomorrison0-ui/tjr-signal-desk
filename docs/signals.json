@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T11:40:20.468534-05:00",
+ "updated": "2026-12-11T11:45:20.472853-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3714.22,
-   "feed": "real-time gold (PAXG, matched to spot +22.28)",
-   "time": "2026-12-11T11:35:00-05:00"
+   "price": 3710.91,
+   "feed": "real-time gold (PAXG, matched to spot +21.58)",
+   "time": "2026-12-11T11:40:00-05:00"
   }
  },
  "stats": {
@@ -182,9 +182,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "The United States extended the sanctions waiver for the Serbian oil company controlled by Russians - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "EU approves new sanctions on Russian athletes, ex-fighters, crypto - POLITICO.eu",
-    "Israeli Military Announces Drill to Counter Missile and Drone Threats - IranWire"
+    "Are we heading for world war three? No, but maybe for something just as dangerous - The Guardian",
+    "EU Permanent Representatives agree on 22nd package of sanctions against Russia - EU NEIGHBOURS east",
+    "Deepseek eyes $250bn IPO amid AI price war - City AM"
    ]
   },
   "today": [
