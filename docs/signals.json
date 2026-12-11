@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T06:25:20.232251-05:00",
+ "updated": "2026-12-11T06:30:20.211386-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3728.97,
-   "feed": "real-time gold (PAXG, matched to spot +21.25)",
-   "time": "2026-12-11T06:20:00-05:00"
+   "price": 3730.12,
+   "feed": "real-time gold (PAXG, matched to spot +21.83)",
+   "time": "2026-12-11T06:25:00-05:00"
   }
  },
  "stats": {
@@ -182,9 +182,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Bulgaria pays 168 mln euro to farmers affected by Middle East war - SeeNews",
     "Iran Condemns US Sanctions over Impact on Fundamental Rights - Tasnim",
-    "Putin stands firm on Ukraine war, warns West against confrontation - Daily Sabah",
-    "Hoegh Autoliners continues clawing back fuel costs raised by Iran war - TradeWinds News"
+    "Putin stands firm on Ukraine war, warns West against confrontation - Daily Sabah"
    ]
   },
   "today": [
