@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T03:20:20.224478-05:00",
+ "updated": "2026-12-11T03:25:20.230429-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3709.88,
-   "feed": "real-time gold (PAXG, matched to spot +21.55)",
-   "time": "2026-12-11T03:15:00-05:00"
+   "price": 3711.55,
+   "feed": "real-time gold (PAXG, matched to spot +20.93)",
+   "time": "2026-12-11T03:20:00-05:00"
   }
  },
  "stats": {
@@ -184,7 +184,7 @@
    "examples": [
     "US Navy sets up 9th Fleet to manage ballistic missile submarines - NavalToday",
     "Ukraine War, Day 1,751: Russia\u2019s Missiles on Kyiv and Dnipro Overnight - EA WorldView",
-    "Europe signals warmer ties with Israel under Eisenkot, but sanctions remain a test - Ynetnews"
+    "US House backs resolution seeking to end Iran war - Reuters"
    ]
   },
   "today": [
