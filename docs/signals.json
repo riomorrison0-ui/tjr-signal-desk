@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T23:40:20.429856-05:00",
+ "updated": "2026-12-10T23:45:20.401228-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3654.24,
-   "feed": "real-time gold (PAXG, matched to spot +17.04)",
-   "time": "2026-12-10T23:35:00-05:00"
+   "price": 3652.67,
+   "feed": "real-time gold (PAXG, matched to spot +14.67)",
+   "time": "2026-12-10T23:40:00-05:00"
   }
  },
  "stats": {
@@ -178,9 +178,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Zawya",
-    "French FM calls on China to help avoid Ukraine war escalation - Arab News",
-    "China\u2019s War on Fake Goods Takes a Twist: Now It Hunts Those Exposing Them - WSJ"
+    "U.S. House advances resolution to halt Iran war as government shutdown looms - CNBC",
+    "US House votes again to end war on Iran, with support of four Republicans - Al Jazeera",
+    "Oil falls after US House vote to curb Iran war, Netanyahu ouster - Zawya"
    ]
   },
   "today": [
