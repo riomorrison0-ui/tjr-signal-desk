@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T08:50:20.471914-05:00",
+ "updated": "2026-12-11T08:55:20.426459-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3723.23,
-   "feed": "real-time gold (PAXG, matched to spot +24.22)",
-   "time": "2026-12-11T08:45:00-05:00"
+   "price": 3723.47,
+   "feed": "real-time gold (PAXG, matched to spot +23.71)",
+   "time": "2026-12-11T08:50:00-05:00"
   }
  },
  "stats": {
@@ -182,9 +182,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russian strikes kill at least 16, target key infrastructure across Ukraine - Al Jazeera",
-    "Department of War Publishes Ninth Release of Unidentified Anomalous Phenomena Files on WAR.GOV/UFO - U.S. Department of War (.gov)",
-    "Head of Nuclear Watchdog Calls War With Iran a \u2018Waste of Time\u2019 - The New York Times"
+    "Pentagon shifts long-range missile unit from Europe to the Pacific in major pivot toward China, officials say - The Independent",
+    "HRW urges probe into alleged war crimes by Ethiopian army in Tigray - Arab News",
+    "Russian strikes kill at least 16, target key infrastructure across Ukraine - Al Jazeera"
    ]
   },
   "today": [
