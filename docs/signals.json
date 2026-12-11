@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T06:40:20.229825-05:00",
+ "updated": "2026-12-11T06:45:20.272353-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3733.97,
-   "feed": "real-time gold (PAXG, matched to spot +22.08)",
-   "time": "2026-12-11T06:35:00-05:00"
+   "price": 3736.68,
+   "feed": "real-time gold (PAXG, matched to spot +23.82)",
+   "time": "2026-12-11T06:40:00-05:00"
   }
  },
  "stats": {
@@ -182,9 +182,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Bulgaria pays 168 mln euro to farmers affected by Middle East war - SeeNews",
-    "Iran Condemns US Sanctions over Impact on Fundamental Rights - Tasnim",
-    "Putin stands firm on Ukraine war, warns West against confrontation - Daily Sabah"
+    "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - The Guardian",
+    "A deadly Russian strike hits Ukraine's Kyiv region after a 16-missile barrage, officials say - The Washington Post",
+    "France signs NCM Mk 2 cruise missile contract with MBDA - Calibre Defence"
    ]
   },
   "today": [
