@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-12T07:24:46.091065-05:00",
+ "updated": "2026-12-12T13:10:20.236380-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3729.28,
-   "feed": "real-time gold (PAXG, matched to spot +26.01)",
-   "time": "2026-12-12T07:15:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +20.27)",
+   "time": "2026-12-12T13:05:00-05:00"
   }
  },
  "stats": {
@@ -184,11 +184,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Russia, Ukraine agree holiday ceasefire: Will it hold? - Al Jazeera",
-    "\u2018Why have they cut aid?\u2019 Hungry Yemenis struggle to feed families amid war - Al Jazeera",
-    "Ex-Pentagon official urges US to arm Iranians, says Trump stopped war too soon - Iran International"
+    "Christmas ceasefire shows that Donald Trump could promote peace - The Independent",
+    "IDF says 3 Palestinians killed after crossing Gaza ceasefire line over weekend - The Times of Israel",
+    "Trump-Zelenskyy Call: What We Know About the Ceasefire Plan and a Tense Exchange - Around Prague"
    ]
   },
   "today": [],
