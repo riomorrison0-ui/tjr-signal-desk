@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T16:55:20.348307-05:00",
+ "updated": "2026-12-11T19:52:33.096898-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3729.28,
-   "feed": "real-time gold (PAXG, matched to spot +18.92)",
-   "time": "2026-12-11T16:50:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +24.25)",
+   "time": "2026-12-11T19:45:00-05:00"
   }
  },
  "stats": {
@@ -183,48 +183,15 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "\u2018It\u2019s Not Like We Have the ICC or Nothing\u2019 \u2014 An Interview With Emma Palmer on Prosecuting Asia-Pacific War Crimes - Jurist.org",
-    "Zelenskyy Backs US Plan for Nine-Day Holiday Ceasefire, Says Large Prisoner Swap Is Near - UNITED24 Media",
-    "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire - Al Jazeera"
+    "President Trump works phones for holiday ceasefire in Ukraine - NBC News",
+    "VIDEO: On Senate Floor, Hirono Slams Republicans on War in Iran, Works to Prevent Government Shutdown - Senator Mazie Hirono (.gov)",
+    "How the U.S. Economic War Broke Iran\u2019s Once-Praised Health System - The New York Times"
    ]
   },
-  "today": [
-   {
-    "title": "FOMC Member Barkin Speaks",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-11T14:40:00+00:00",
-    "forecast": "",
-    "previous": ""
-   },
-   {
-    "title": "FOMC Member Goolsbee Speaks",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-11T14:40:00+00:00",
-    "forecast": "",
-    "previous": ""
-   },
-   {
-    "title": "FOMC Member Waller Speaks",
-    "country": "USD",
-    "impact": "Medium",
-    "time": "2026-12-11T19:00:00+00:00",
-    "forecast": "",
-    "previous": ""
-   },
-   {
-    "title": "FOMC Member Cook Speaks",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-11T19:15:00+00:00",
-    "forecast": "",
-    "previous": ""
-   }
-  ],
+  "today": [],
   "ok_calendar": true,
   "ok_headlines": true
  },
