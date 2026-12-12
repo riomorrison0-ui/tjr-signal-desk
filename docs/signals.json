@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T19:52:33.096898-05:00",
+ "updated": "2026-12-12T01:38:39.852503-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3729.28,
-   "feed": "real-time gold (PAXG, matched to spot +24.25)",
-   "time": "2026-12-11T19:45:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +19.39)",
+   "time": "2026-12-12T01:30:00-05:00"
   }
  },
  "stats": {
@@ -183,12 +183,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 6,
    "examples": [
-    "President Trump works phones for holiday ceasefire in Ukraine - NBC News",
-    "VIDEO: On Senate Floor, Hirono Slams Republicans on War in Iran, Works to Prevent Government Shutdown - Senator Mazie Hirono (.gov)",
-    "How the U.S. Economic War Broke Iran\u2019s Once-Praised Health System - The New York Times"
+    "Iran UN Mission Describes US Attack on Minab School as \u2018Blatant War Crime\u2019 - Tasnim",
+    "Russia lost 1,645 troops in one day of the war against Ukraine - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "EU ambassadors agree 22nd Russia sanctions package, activating combatant visa ban and restricting Russian athletes - EUalive"
    ]
   },
   "today": [],
@@ -199,8 +199,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.66,
-  "gbpusd": 1.29147
+  "stop_cap_usd": 51.67,
+  "gbpusd": 1.29179
  },
  "backtest": {
   "portfolio": {
