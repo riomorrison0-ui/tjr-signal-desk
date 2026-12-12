@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-12T01:38:39.852503-05:00",
+ "updated": "2026-12-12T07:24:46.091065-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3729.28,
-   "feed": "real-time gold (PAXG, matched to spot +19.39)",
-   "time": "2026-12-12T01:30:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +26.01)",
+   "time": "2026-12-12T07:15:00-05:00"
   }
  },
  "stats": {
@@ -184,11 +184,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Iran UN Mission Describes US Attack on Minab School as \u2018Blatant War Crime\u2019 - Tasnim",
-    "Russia lost 1,645 troops in one day of the war against Ukraine - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "EU ambassadors agree 22nd Russia sanctions package, activating combatant visa ban and restricting Russian athletes - EUalive"
+    "Russia, Ukraine agree holiday ceasefire: Will it hold? - Al Jazeera",
+    "\u2018Why have they cut aid?\u2019 Hungry Yemenis struggle to feed families amid war - Al Jazeera",
+    "Ex-Pentagon official urges US to arm Iranians, says Trump stopped war too soon - Iran International"
    ]
   },
   "today": [],
