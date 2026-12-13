@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T18:45:20.233776-05:00",
+ "updated": "2026-12-13T18:50:20.217468-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3736.32,
-   "feed": "real-time gold (PAXG, matched to spot +22.70)",
-   "time": "2026-12-13T18:40:00-05:00"
+   "price": 3734.51,
+   "feed": "real-time gold (PAXG, matched to spot +23.09)",
+   "time": "2026-12-13T18:45:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Is Russia at war with Europe? No, but Putin now says Russia is 'ready' if Europe attacks - Nacionale",
-    "Al-Hayya on Hamas Anniversary: Committed to Ceasefire Understandings and the Occupation Will Pay the Price for the War of Genocide - \u062c\u0631\u064a\u062f\u0629 \u0627\u0644\u0642\u062f\u0633",
-    "Hormuz tensions mount as regional powers push for US-Iran de-escalation - Iran International"
+    "Britain 'will not be ready for war in 1,000 days', MPs and peers warn Streeting amid Russian threat - www.lbc.co.uk",
+    "Palestinian fishermen work at fishing port damaged by Israeli strikes during war in Gaza City - Xinhua",
+    "Is Russia at war with Europe? No, but Putin now says Russia is 'ready' if Europe attacks - Nacionale"
    ]
   },
   "today": [],
