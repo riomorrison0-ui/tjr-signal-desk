@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T06:28:42.125269-05:00",
+ "updated": "2026-12-13T12:14:48.207941-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3729.28,
-   "feed": "real-time gold (PAXG, matched to spot +20.82)",
-   "time": "2026-12-13T06:20:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +22.38)",
+   "time": "2026-12-13T12:05:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "UN Security Council extends Sudan sanctions regime for two months - Dabanga Radio TV Online",
-    "Denis Villeneuve on Bond 26, the Cold War and the relevance of James Bond today - www.thejamesbonddossier.com",
-    "Zelenskyy urges G20 leaders to remember Russia started the war - TRT World"
+    "Houthi rebels blame Saudi airstrike for deaths of six children - Sentinel Colorado",
+    "Israeli airstrike near UNRWA facilities in central Gaza reportedly kills 4 - The Times of Israel",
+    "Sweden\u2019s war on \u2018Islamism\u2019 is shutting down Muslim schools, charities and associations - Middle East Eye"
    ]
   },
   "today": [],
