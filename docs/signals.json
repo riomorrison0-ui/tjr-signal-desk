@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T18:15:20.211585-05:00",
+ "updated": "2026-12-13T18:20:20.209672-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3729.93,
-   "feed": "real-time gold (PAXG, matched to spot +22.13)",
-   "time": "2026-12-13T18:10:00-05:00"
+   "price": 3730.93,
+   "feed": "real-time gold (PAXG, matched to spot +23.54)",
+   "time": "2026-12-13T18:15:00-05:00"
   }
  },
  "stats": {
@@ -208,9 +208,13 @@
    }
   ],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 5,
+   "examples": [
+    "Al-Hayya on Hamas Anniversary: Committed to Ceasefire Understandings and the Occupation Will Pay the Price for the War of Genocide - \u062c\u0631\u064a\u062f\u0629 \u0627\u0644\u0642\u062f\u0633",
+    "Hormuz tensions mount as regional powers push for US-Iran de-escalation - Iran International",
+    "Russia has accelerated its air war against Ukraine, and air defenses are unable to adapt to new threats in time \u2013 Le Monde - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
+   ]
   },
   "today": [],
   "ok_calendar": true,
