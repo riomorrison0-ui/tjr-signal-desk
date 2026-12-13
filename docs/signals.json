@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T12:14:48.207941-05:00",
+ "updated": "2026-12-13T18:00:20.251959-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3729.28,
-   "feed": "real-time gold (PAXG, matched to spot +22.38)",
-   "time": "2026-12-13T12:05:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +22.79)",
+   "time": "2026-12-13T17:55:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Houthi rebels blame Saudi airstrike for deaths of six children - Sentinel Colorado",
-    "Israeli airstrike near UNRWA facilities in central Gaza reportedly kills 4 - The Times of Israel",
-    "Sweden\u2019s war on \u2018Islamism\u2019 is shutting down Muslim schools, charities and associations - Middle East Eye"
+    "Hormuz tensions mount as regional powers push for US-Iran de-escalation - Iran International",
+    "Russia has accelerated its air war against Ukraine, and air defenses are unable to adapt to new threats in time \u2013 Le Monde - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "McCarthy's missile finds Xavier Gipson for a 20-yard gain - NFL.com"
    ]
   },
   "today": [],
