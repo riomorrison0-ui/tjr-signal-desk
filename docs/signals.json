@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T00:42:35.416436-05:00",
+ "updated": "2026-12-13T06:28:42.125269-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3729.28,
-   "feed": "real-time gold (PAXG, matched to spot +20.27)",
-   "time": "2026-12-13T00:35:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +20.82)",
+   "time": "2026-12-13T06:20:00-05:00"
   }
  },
  "stats": {
@@ -181,14 +181,39 @@
  },
  "news": {
   "blackout": null,
-  "next": [],
+  "next": [
+   {
+    "title": "Core PPI m/m",
+    "country": "USD",
+    "impact": "High",
+    "time": "2026-12-15T13:30:00+00:00",
+    "forecast": "0.2%",
+    "previous": "0.3%"
+   },
+   {
+    "title": "PPI m/m",
+    "country": "USD",
+    "impact": "High",
+    "time": "2026-12-15T13:30:00+00:00",
+    "forecast": "-0.2%",
+    "previous": "0.3%"
+   },
+   {
+    "title": "Core Retail Sales m/m",
+    "country": "USD",
+    "impact": "High",
+    "time": "2026-12-16T13:30:00+00:00",
+    "forecast": "-0.1%",
+    "previous": "0.6%"
+   }
+  ],
   "risk": {
    "level": "high",
    "count": 6,
    "examples": [
-    "Zelensky addresses relationship with Trump amid tensions over war with Russia - The Washington Post",
-    "UN Security Council Unanimously Extends Darfur-Related Sanctions on Sudan for Two Months: 23 outlets compared - NewsCord",
-    "Israel's genocidal war erases archives of most Gaza journalists \u2013 study - TRT World"
+    "UN Security Council extends Sudan sanctions regime for two months - Dabanga Radio TV Online",
+    "Denis Villeneuve on Bond 26, the Cold War and the relevance of James Bond today - www.thejamesbonddossier.com",
+    "Zelenskyy urges G20 leaders to remember Russia started the war - TRT World"
    ]
   },
   "today": [],
