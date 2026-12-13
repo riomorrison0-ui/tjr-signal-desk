@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:00:20.251959-05:00",
+ "updated": "2026-12-13T18:01:45.716201-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
@@ -208,13 +208,9 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
-   "examples": [
-    "Hormuz tensions mount as regional powers push for US-Iran de-escalation - Iran International",
-    "Russia has accelerated its air war against Ukraine, and air defenses are unable to adapt to new threats in time \u2013 Le Monde - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "McCarthy's missile finds Xavier Gipson for a 20-yard gain - NFL.com"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [],
   "ok_calendar": true,
