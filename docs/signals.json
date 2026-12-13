@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T18:30:20.209016-05:00",
+ "updated": "2026-12-13T18:35:20.219198-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3735.7,
-   "feed": "real-time gold (PAXG, matched to spot +20.68)",
-   "time": "2026-12-13T18:25:00-05:00"
+   "price": 3736.37,
+   "feed": "real-time gold (PAXG, matched to spot +22.43)",
+   "time": "2026-12-13T18:30:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Is Russia at war with Europe? No, but Putin now says Russia is 'ready' if Europe attacks - Nacionale",
     "Al-Hayya on Hamas Anniversary: Committed to Ceasefire Understandings and the Occupation Will Pay the Price for the War of Genocide - \u062c\u0631\u064a\u062f\u0629 \u0627\u0644\u0642\u062f\u0633",
-    "Hormuz tensions mount as regional powers push for US-Iran de-escalation - Iran International",
-    "Russia has accelerated its air war against Ukraine, and air defenses are unable to adapt to new threats in time \u2013 Le Monde - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
+    "Hormuz tensions mount as regional powers push for US-Iran de-escalation - Iran International"
    ]
   },
   "today": [],
