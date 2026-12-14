@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T13:35:20.387125-05:00",
+ "updated": "2026-12-14T13:40:20.342019-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3668.53,
-   "feed": "real-time gold (PAXG, matched to spot +15.35)",
-   "time": "2026-12-14T13:30:00-05:00"
+   "price": 3669.35,
+   "feed": "real-time gold (PAXG, matched to spot +14.69)",
+   "time": "2026-12-14T13:35:00-05:00"
   }
  },
  "stats": {
@@ -213,11 +213,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Putin denies Russian \u2018invasion\u2019 of Ukraine in speech to G20 - Arab News",
-    "EU targets Russian sports teams with fresh sanctions, clashing with IOC: \u2018We cannot give them this glory\u2019 - The New York Times",
-    "Putin: War in Ukraine 'not an invasion' - BBC"
+    "Iran war shows growing military alliance between Nato\u2019s rivals - www.thenationalnews.com",
+    "Burnham condemns 'illegal invasion of Ukraine' - BBC",
+    "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' - BBC"
    ]
   },
   "today": [
