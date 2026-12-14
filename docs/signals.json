@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T14:20:20.344188-05:00",
+ "updated": "2026-12-14T14:25:20.344570-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3661.99,
-   "feed": "real-time gold (PAXG, matched to spot +14.52)",
-   "time": "2026-12-14T14:15:00-05:00"
+   "price": 3664.06,
+   "feed": "real-time gold (PAXG, matched to spot +15.52)",
+   "time": "2026-12-14T14:20:00-05:00"
   }
  },
  "stats": {
@@ -215,9 +215,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "The Latest: World leaders tackle Russia-Ukraine war and the global economy at G20 summit - The Independent",
-    "EU Agrees New Russia Sanctions Targeting Moscow\u2019s Starlink Rival - Modern Diplomacy",
-    "UK PM on war in Ukraine: One person could stop the killing now - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 \u043f\u0440\u0430\u0432\u0434\u0430"
+    "EU Agrees To 22Nd Package Of Russian Sanctions - Marine News Magazine",
+    "Britain draws up new war plans to combat Russian aggression - The Telegraph",
+    "Norwegian premier sees 'glimmer of hope' in efforts to end Russia-Ukraine war - Anadolu Ajans\u0131"
    ]
   },
   "today": [
