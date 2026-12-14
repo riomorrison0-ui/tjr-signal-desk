@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T08:05:20.319150-05:00",
+ "updated": "2026-12-14T08:10:20.387117-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3703.19,
-   "feed": "real-time gold (PAXG, matched to spot +20.22)",
-   "time": "2026-12-14T08:00:00-05:00"
+   "price": 3702.4,
+   "feed": "real-time gold (PAXG, matched to spot +19.84)",
+   "time": "2026-12-14T08:05:00-05:00"
   }
  },
  "stats": {
@@ -215,9 +215,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Could Russia's 'shadow war' trigger a real war with Europe? - DW.com",
-    "EU sanctions Iranians over French supermarket cyberattack - TRT World",
-    "EU sanctions Iran Guards over fridge hacks in France and other countries - Le Monde.fr"
+    "Symposium on Propaganda for War: War Propaganda and Freedom of Expression at the Intersection of International Humanitarian Law and International Human Rights Law - Opinio Juris",
+    "The New York Times. . Shaima Abdulrahman fled the front line of Yemen\u2019s renewed war when she was nine months pregnant. Now her newborn son is fighting for his life in an incubator in the country\u2019s provisional capital, Aden, cared for by nurses who have gone months without pay. - Facebook",
+    "EU Sanctions Iranian Hackers Over Cyberattacks on Supermarket Refrigeration Systems - Caspian Post"
    ]
   },
   "today": [
