@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T21:50:20.228294-05:00",
+ "updated": "2026-12-13T21:55:20.227537-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3714.7,
-   "feed": "real-time gold (PAXG, matched to spot +17.54)",
-   "time": "2026-12-13T21:45:00-05:00"
+   "price": 3713.05,
+   "feed": "real-time gold (PAXG, matched to spot +17.43)",
+   "time": "2026-12-13T21:50:00-05:00"
   }
  },
  "stats": {
@@ -208,12 +208,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 3,
+   "level": "high",
+   "count": 5,
    "examples": [
+    "Trump threatens defence bill veto if Iran war funding restricted - Newswav",
     "Recording of Dec 12 Private Q&A - An update from the Doha Forum and the Congressional fight over war funding - Trita Parsi | Substack",
-    "Germany Nears \u20ac7 Billion Missile Deal with Israeli Arms Maker Elbit \u2013 Report - Palestine Chronicle",
-    "An endless war - Dawn"
+    "Germany Nears \u20ac7 Billion Missile Deal with Israeli Arms Maker Elbit \u2013 Report - Palestine Chronicle"
    ]
   },
   "today": [
