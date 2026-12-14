@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T18:35:20.312163-05:00",
+ "updated": "2026-12-14T18:40:20.339099-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3656.76,
-   "feed": "real-time gold (PAXG, matched to spot +17.85)",
-   "time": "2026-12-14T18:30:00-05:00"
+   "price": 3655.97,
+   "feed": "real-time gold (PAXG, matched to spot +13.89)",
+   "time": "2026-12-14T18:35:00-05:00"
   }
  },
  "stats": {
@@ -219,9 +219,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "EU imposes new sanctions on Russian sports teams and strengthens visa regulations - European Interest",
-    "Trump announces Russia\u2013Ukraine Christmas ceasefire at G20 after call with Putin - PinkNews",
-    "UN warns Ukraine war is \u2018escalating and expanding\u2019 as child casualties surge - Anadolu Ajans\u0131"
+    "Ireland\u2019s Martin Calls for a More Lasting Ceasefire in Ukraine - Bloomberg.com",
+    "G20 summit exposes divisions among world leaders on everything from Russia's war to global economy - The Kyiv Independent",
+    "Supply of NASAMS missile interceptors delayed, Zelenskiy says - Reuters"
    ]
   },
   "today": [
