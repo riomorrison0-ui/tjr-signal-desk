@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T11:30:20.338123-05:00",
+ "updated": "2026-12-14T11:35:20.363461-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3668.81,
-   "feed": "real-time gold (PAXG, matched to spot +16.55)",
-   "time": "2026-12-14T11:25:00-05:00"
+   "price": 3666.84,
+   "feed": "real-time gold (PAXG, matched to spot +16.83)",
+   "time": "2026-12-14T11:30:00-05:00"
   }
  },
  "stats": {
@@ -212,8 +212,8 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 4,
    "examples": [
     "EU states agree on new sanctions against Russia, target Moscow's answer to Starlink - Reuters",
     "EU sanctions IRGC cyber unit over attacks on French supermarkets, power facilities - Rudaw",
