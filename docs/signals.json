@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T04:10:20.353778-05:00",
+ "updated": "2026-12-14T04:15:20.346467-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3692.05,
-   "feed": "real-time gold (PAXG, matched to spot +18.57)",
-   "time": "2026-12-14T04:05:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +18.50)",
+   "time": "2026-12-14T04:10:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Britain sanctions Russian \u26a1 - Facebook",
-    "US and Russia plan joint fund for post-war rebuilding - UkrMedia News",
-    "North Korea threatens to put Japanese missile sites in nuclear crosshairs - NK News"
+    "Trump says US may go on offensive to 'finish' Iran war - Reuters",
+    "Sore feet, sunburn and war: Vocation is a journey taken one blind step at a time - Global Sisters Report",
+    "In new book, historian details Vatican efforts to protect Nazi war criminals - National Catholic Reporter"
    ]
   },
   "today": [
