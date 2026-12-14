@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T07:50:20.312347-05:00",
+ "updated": "2026-12-14T07:55:20.567753-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3714.03,
-   "feed": "real-time gold (PAXG, matched to spot +21.58)",
-   "time": "2026-12-14T07:45:00-05:00"
+   "price": 3713.24,
+   "feed": "real-time gold (PAXG, matched to spot +19.63)",
+   "time": "2026-12-14T07:50:00-05:00"
   }
  },
  "stats": {
@@ -215,9 +215,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "EU slaps sanctions on Iranian cyber unit over European supermarket freezer attacks - France 24",
-    "How Russia Uses the West\u2019s Desire for Peace to Keep Its War Going - UNITED24 Media",
-    "EU Sanctions Three Iranians over French Cyberattacks - WANA News Agency"
+    "Could Russia's 'shadow war' trigger a real war with Europe? - DW.com",
+    "EU sanctions Iranians over French supermarket cyberattack - TRT World",
+    "EU sanctions Iran Guards over fridge hacks in France and other countries - Le Monde.fr"
    ]
   },
   "today": [
