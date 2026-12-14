@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T19:45:20.241793-05:00",
+ "updated": "2026-12-13T19:50:20.249899-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3734.86,
-   "feed": "real-time gold (PAXG, matched to spot +22.33)",
-   "time": "2026-12-13T19:40:00-05:00"
+   "price": 3737.61,
+   "feed": "real-time gold (PAXG, matched to spot +21.79)",
+   "time": "2026-12-13T19:45:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Trump puts trade, war and peace on G20 agenda - Egyptian Gazette",
-    "Russia And Ukraine To Observe Holiday Ceasefire, Undertake Prisoner Exchange \u2013 OpEd - Eurasia Review",
-    "Russia expects to spend 50% more on prosthetics and other rehab equipment for Ukraine war veterans - Fortune"
+    "Trash, Roads and War: Why Jackals and Stray Dogs Are Turning up in Israeli Towns - Haaretz",
+    "Ukraine war briefing: Zelenskyy warns G20 leaders against welcoming Putin back into the fold - The Guardian",
+    "Trump puts trade, war and peace on G20 agenda - Egyptian Gazette"
    ]
   },
   "today": [
