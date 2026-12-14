@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T20:35:20.229691-05:00",
+ "updated": "2026-12-13T20:40:20.194858-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3719.89,
-   "feed": "real-time gold (PAXG, matched to spot +18.20)",
-   "time": "2026-12-13T20:30:00-05:00"
+   "price": 3718.83,
+   "feed": "real-time gold (PAXG, matched to spot +19.73)",
+   "time": "2026-12-13T20:35:00-05:00"
   }
  },
  "stats": {
@@ -209,11 +209,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Pakistan joins 7 other Muslim nations in condemning Israel\u2019s latest airstrike in Gaza - Arab News PK",
-    "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
-    "Will Russia attack Europe? What intelligence agencies say about the risk, and when - Nacionale"
+    "Inside Sudan\u2019s hidden prisons: Torture, disappearance and war on peace voices - Sudan Tribune",
+    "\"You are dragging us into war\" \u2013 Italy's former prime minister called for an end to arms supplies to Ukraine - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters"
    ]
   },
   "today": [
