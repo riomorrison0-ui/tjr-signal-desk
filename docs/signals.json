@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T16:25:20.340431-05:00",
+ "updated": "2026-12-14T16:30:20.325067-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3662.93,
-   "feed": "real-time gold (PAXG, matched to spot +14.49)",
-   "time": "2026-12-14T16:20:00-05:00"
+   "price": 3662.14,
+   "feed": "real-time gold (PAXG, matched to spot +15.46)",
+   "time": "2026-12-14T16:25:00-05:00"
   }
  },
  "stats": {
@@ -219,9 +219,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Putin tells G20 his war against Ukraine is not an invasion - CBC",
-    "\u2018It needs to end now\u2019: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war - The Guardian",
-    "Russia\u2019s nuclear giant Rosatom still escapes EU sanctions, Kyiv\u2019s envoy says - Euromaidan Press"
+    "Gibraltar Supreme Court sanctions Bally\u2019s Intralot acquisition of Evoke - iGaming Business",
+    "Russia-Ukraine war dominates discussions at G20 summit - Al Jazeera",
+    "Ukraine and Russia announce Christmas and New Year ceasefire: how long will it last? - Visit Ukraine.Today"
    ]
   },
   "today": [
