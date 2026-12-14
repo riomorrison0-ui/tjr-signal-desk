@@ -2458,10 +2458,63 @@
     }
    },
    "pnl_gbp": -38.35
+  },
+  "XAUUSD-rsi2-20261214-1355-SELL": {
+   "id": "XAUUSD-rsi2-20261214-1355-SELL",
+   "instrument": "XAUUSD",
+   "side": "SELL",
+   "level_name": "rsi2",
+   "level": 3667.87,
+   "sweep_time": "2026-12-14T14:00:00-05:00",
+   "confirm_time": "2026-12-14T14:00:00-05:00",
+   "entry": 3667.87,
+   "stop": 3699.46,
+   "target": 3636.28,
+   "rr": 1.0,
+   "bias": "",
+   "killzone": "",
+   "valid_until": "2026-12-14T14:00:00-05:00",
+   "status": "open",
+   "fill_time": "2026-12-14T14:00:00-05:00",
+   "exit_time": null,
+   "exit_price": null,
+   "r": null,
+   "notes": [],
+   "strategy": "rsi2",
+   "entry_type": "market",
+   "hold_until": "2026-12-24T14:00:00-05:00",
+   "why": "Sharp rally (RSI(2) 81) against the 30min trend: fade it back to the 5-bar average",
+   "sent_at": "2026-12-14T14:00:20.310447-05:00",
+   "initial_status": "open",
+   "feed": "real-time gold (PAXG, matched to spot +15.01)",
+   "gbpusd": 1.28692,
+   "account_gbp": 1968.4,
+   "lots": 0.01,
+   "risk_pct": 2.0,
+   "legs": [
+    {
+     "n": 2,
+     "tp": 3636.28,
+     "r_mult": 1.0,
+     "lots": 0.01,
+     "status": "open"
+    }
+   ],
+   "news": {
+    "risk": "high",
+    "next": {
+     "title": "Core PPI m/m",
+     "country": "USD",
+     "impact": "High",
+     "time": "2026-12-15T13:30:00+00:00",
+     "forecast": "0.2%",
+     "previous": "0.3%"
+    }
+   }
   }
  },
  "created": "2026-11-06T14:07:44.404822+00:00",
- "updated": "2026-12-14T13:55:20.307017-05:00",
+ "updated": "2026-12-14T14:00:20.310447-05:00",
  "tg_chat": "-5265949283",
  "tg_hello": "2026-11-06T09:11:55.080480-05:00",
  "tg_offset": 620043535,
