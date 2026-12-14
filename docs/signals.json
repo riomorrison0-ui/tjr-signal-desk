@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T13:20:20.317723-05:00",
+ "updated": "2026-12-14T13:25:20.388728-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3660.99,
-   "feed": "real-time gold (PAXG, matched to spot +14.03)",
-   "time": "2026-12-14T13:15:00-05:00"
+   "price": 3665.15,
+   "feed": "real-time gold (PAXG, matched to spot +14.81)",
+   "time": "2026-12-14T13:20:00-05:00"
   }
  },
  "stats": {
@@ -215,9 +215,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Putin: War in Ukraine 'not an invasion' - BBC",
-    "OFAC removes 63 entries from sanctions list in fourth modernization round - JD Supra",
-    "Putin deplores Western sanctions, hails Trump in G20 video speech - TRT World"
+    "Putin denies Russian \u2018invasion\u2019 of Ukraine in speech to G20 - Arab News",
+    "EU targets Russian sports teams with fresh sanctions, clashing with IOC: \u2018We cannot give them this glory\u2019 - The New York Times",
+    "Putin: War in Ukraine 'not an invasion' - BBC"
    ]
   },
   "today": [
