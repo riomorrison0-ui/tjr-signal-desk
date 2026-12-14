@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T11:50:20.328638-05:00",
+ "updated": "2026-12-14T11:55:20.305338-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3664.89,
-   "feed": "real-time gold (PAXG, matched to spot +16.56)",
-   "time": "2026-12-14T11:45:00-05:00"
+   "price": 3662.64,
+   "feed": "real-time gold (PAXG, matched to spot +16.61)",
+   "time": "2026-12-14T11:50:00-05:00"
   }
  },
  "stats": {
@@ -212,12 +212,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "EU states agree on new sanctions against Russia, target Moscow's answer to Starlink - Reuters",
-    "EU sanctions IRGC cyber unit over attacks on French supermarkets, power facilities - Rudaw",
-    "Israel's new cabinet approves inquiry into 7 October 2023 attack - BBC"
+    "EU slaps Russia with new sanctions \u2014 no flag, no anthem at sports events in Europe - DW.com",
+    "EU States Agree on New Sanctions Against Russia, Target Moscow's Answer to Starlink - U.S. News & World Report",
+    "FMA Closes Crypto Exchange To Ensure Observance Of EU Sanctions - Legal 500"
    ]
   },
   "today": [
