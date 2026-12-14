@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T12:50:20.351258-05:00",
+ "updated": "2026-12-14T12:55:20.349665-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3662.6,
-   "feed": "real-time gold (PAXG, matched to spot +13.73)",
-   "time": "2026-12-14T12:45:00-05:00"
+   "price": 3664.89,
+   "feed": "real-time gold (PAXG, matched to spot +14.65)",
+   "time": "2026-12-14T12:50:00-05:00"
   }
  },
  "stats": {
@@ -215,9 +215,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Putin hails November meeting with Trump, Xi, says leaders agreed nuclear war must never be unleashed - Anadolu Ajans\u0131",
-    "The FCA Rewrites Its Sanctions Guidance- Is Your Business Ready? - The National Law Review",
-    "G20 summit: Burnham urged Putin to end the war and cited Russia\u2019s losses on the front line - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
+    "French regulator fines conservative channel CNews over Ukraine war coverage - Reuters",
+    "Putin denies Russia invaded Ukraine and blames Western sanctions for cost of living crisis - www.lbc.co.uk",
+    "Putin Criticizes Sanctions, Denies Ukraine War an Invasion in G20 Address - Bloomberg"
    ]
   },
   "today": [
