@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T11:18:42.617646-05:00",
+ "updated": "2026-12-14T11:21:20.821080-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3675.79,
-   "feed": "real-time gold (PAXG, matched to spot +15.27)",
-   "time": "2026-12-14T11:10:00-05:00"
+   "price": 3673.2,
+   "feed": "real-time gold (PAXG, matched to spot +13.69)",
+   "time": "2026-12-14T11:15:00-05:00"
   }
  },
  "stats": {
@@ -213,11 +213,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "EU states agree on new sanctions against Russia, target Moscow's answer to Starlink - Global Banking & Finance Review",
-    "Israel's new cabinet approves inquiry into 7 October 2023 attack - BBC",
-    "From Election Interference to Video Games\u2014EU Targets Russia\u2019s War Propaganda Network - UNITED24 Media"
+    "EU states agree on new sanctions against Russia, target Moscow's answer to Starlink - Reuters",
+    "EU sanctions IRGC cyber unit over attacks on French supermarkets, power facilities - Rudaw",
+    "Israel's new cabinet approves inquiry into 7 October 2023 attack - BBC"
    ]
   },
   "today": [
@@ -237,8 +237,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.54,
-  "gbpusd": 1.28854
+  "stop_cap_usd": 51.48,
+  "gbpusd": 1.28692
  },
  "backtest": {
   "portfolio": {
