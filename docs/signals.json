@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T22:40:20.232995-05:00",
+ "updated": "2026-12-13T22:45:20.223389-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3702.92,
-   "feed": "real-time gold (PAXG, matched to spot +16.64)",
-   "time": "2026-12-13T22:35:00-05:00"
+   "price": 3703.36,
+   "feed": "real-time gold (PAXG, matched to spot +16.57)",
+   "time": "2026-12-13T22:40:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Trump threatens to veto defense spending bill if \u2018unpatriotic\u2019 Democrats push to restrict Iran war funding - The Independent",
-    "Eisenkot asks EU to scrap planned sanctions on Israel, as bloc says \u2018ready to reset\u2019 ties - The Times of Israel",
-    "Africa\u2019s Critical-Minerals War Is Being Won on the Roads, Not in the Mines - Modern Diplomacy"
+    "\u3010TMGM Financial Recap\u3011 August Lows for Oil as War Premium Dissipates and Fundamentals Reassert Control - www.tmgm.com",
+    "\u3010TMGM Financial Recap\u3011 Oil Falls to August Lows as War Premium Evaporates and Fundamentals Take Over - www.tmgm.com",
+    "8 Arab, Islamic countries condemn Israeli airstrike on Gaza - China.org.cn"
    ]
   },
   "today": [
