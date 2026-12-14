@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T10:40:20.428916-05:00",
+ "updated": "2026-12-14T10:45:20.413032-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3677.02,
-   "feed": "real-time gold (PAXG, matched to spot +19.51)",
-   "time": "2026-12-14T10:35:00-05:00"
+   "price": 3674.27,
+   "feed": "real-time gold (PAXG, matched to spot +18.42)",
+   "time": "2026-12-14T10:40:00-05:00"
   }
  },
  "stats": {
@@ -213,11 +213,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Commission welcomes new sanctions regime to fight migrant smuggling, human trafficking, and organised crime - The European Sting",
+    "Gary Neville: Man City's guilty verdict and uncertainty over potential sanctions has to be affecting Enzo Maresca's squad - Sky Sports",
     "What we know about Russia-Ukraine\u2019s Christmas and New Year ceasefire - The Independent",
-    "Fresh EU sanctions target Russia, Iran over 'hybrid campaign, cyberattacks' - TRT World"
+    "France Tests MaRV for New Ballistic Missile - \u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439"
    ]
   },
   "today": [
