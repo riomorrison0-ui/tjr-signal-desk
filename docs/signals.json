@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T21:35:20.217655-05:00",
+ "updated": "2026-12-13T21:40:20.215341-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3718.01,
-   "feed": "real-time gold (PAXG, matched to spot +18.92)",
-   "time": "2026-12-13T21:30:00-05:00"
+   "price": 3722.68,
+   "feed": "real-time gold (PAXG, matched to spot +19.93)",
+   "time": "2026-12-13T21:35:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "elevated",
    "count": 3,
    "examples": [
+    "Recording of Dec 12 Private Q&A - An update from the Doha Forum and the Congressional fight over war funding - Trita Parsi | Substack",
     "Germany Nears \u20ac7 Billion Missile Deal with Israeli Arms Maker Elbit \u2013 Report - Palestine Chronicle",
-    "An endless war - Dawn",
-    "Inside Sudan\u2019s hidden prisons: Torture, disappearance and war on peace voices - Sudan Tribune"
+    "An endless war - Dawn"
    ]
   },
   "today": [
