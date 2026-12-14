@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T15:10:20.342823-05:00",
+ "updated": "2026-12-14T15:15:20.330189-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3666.99,
-   "feed": "real-time gold (PAXG, matched to spot +16.24)",
-   "time": "2026-12-14T15:05:00-05:00"
+   "price": 3663.68,
+   "feed": "real-time gold (PAXG, matched to spot +16.09)",
+   "time": "2026-12-14T15:10:00-05:00"
   }
  },
  "stats": {
@@ -219,9 +219,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russia\u2019s hidden war on the West - Channel 4",
-    "Guillermo del Toro's Civil War: 'Pan's Labyrinth' at 20 - The Arts Desk",
-    "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' - BBC"
+    "EU reaches political agreement on 22nd sanctions package against Russia: Kallas - Xinhua",
+    "RUSSIA: European Union passes 22nd package of sanctions, including ban on Russian symbols in sports, but individual athletes can compete as neutrals - The Sports Examiner",
+    "Putin denies Russian 'invasion' of Ukraine in speech to G20 - France 24"
    ]
   },
   "today": [
