@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T03:25:20.373141-05:00",
+ "updated": "2026-12-14T03:30:20.389100-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3690.1,
-   "feed": "real-time gold (PAXG, matched to spot +19.77)",
-   "time": "2026-12-14T03:20:00-05:00"
+   "price": 3690.92,
+   "feed": "real-time gold (PAXG, matched to spot +19.00)",
+   "time": "2026-12-14T03:25:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "UK \u2018not equipped for war\u2019 amid growing Russian threat - The Independent",
-    "Middle East war: Fresh strikes hit ships around Strait of Hormuz - www.engine.online",
-    "Trump threatens veto of defence bill over Iran war restrictions - Middle East Online"
+    "New Cayman Islands AML And Sanctions Rules: What Fund Managers And Lawyers Need To Know - Legal 500",
+    "Dutch PM Jetten to lobby against ASML restrictions, ICC sanctions in sidelines of G20 - NL Times",
+    "North Korea, Russia threaten Japan with countermoves over missile deployment - Stars and Stripes"
    ]
   },
   "today": [
