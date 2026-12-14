@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T20:00:20.272601-05:00",
+ "updated": "2026-12-13T20:05:20.212142-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3729.9,
-   "feed": "real-time gold (PAXG, matched to spot +16.35)",
-   "time": "2026-12-13T19:55:00-05:00"
+   "price": 3743.24,
+   "feed": "real-time gold (PAXG, matched to spot +20.43)",
+   "time": "2026-12-13T20:00:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Trash, Roads and War: Why Jackals and Stray Dogs Are Turning up in Israeli Towns - Haaretz",
-    "Ukraine war briefing: Zelenskyy warns G20 leaders against welcoming Putin back into the fold - The Guardian",
-    "Trump puts trade, war and peace on G20 agenda - Egyptian Gazette"
+    "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
+    "Will Russia attack Europe? What intelligence agencies say about the risk, and when - Nacionale",
+    "Trash, Roads and War: Why Jackals and Stray Dogs Are Turning up in Israeli Towns - Haaretz"
    ]
   },
   "today": [
