@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T06:45:20.323048-05:00",
+ "updated": "2026-12-14T06:50:20.322373-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3687.26,
-   "feed": "real-time gold (PAXG, matched to spot +18.31)",
-   "time": "2026-12-14T06:40:00-05:00"
+   "price": 3688.78,
+   "feed": "real-time gold (PAXG, matched to spot +17.84)",
+   "time": "2026-12-14T06:45:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "EU Sanctions Iran Over Cyber Attack on French Supermarkets - Global Banking & Finance Review",
-    "Burnham acknowledges Trump\u2019s war in Iran has affected UK living standards - Nation.Cymru",
-    "Kallas: EU foreign ministers reach political agreement on 22nd sanctions package on Russia - The Sofia Globe"
+    "EU sanctions Iranians over France supermarket cyberattack By Investing.com - Investing.com UK",
+    "EU adopts new sanctions framework targeting human trafficking, drug smuggling networks - Anadolu Ajans\u0131",
+    "EU adopts sanctions against Iran over French supermarket cyber attack - Reuters"
    ]
   },
   "today": [
