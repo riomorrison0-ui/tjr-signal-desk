@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T14:05:20.295875-05:00",
+ "updated": "2026-12-14T14:10:20.318244-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3664.7,
-   "feed": "real-time gold (PAXG, matched to spot +15.59)",
-   "time": "2026-12-14T14:00:00-05:00"
+   "price": 3663.89,
+   "feed": "real-time gold (PAXG, matched to spot +15.66)",
+   "time": "2026-12-14T14:05:00-05:00"
   }
  },
  "stats": {
@@ -215,9 +215,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Putin calls into G20 to defend his war and criticize everyone else \u2014 except Trump - Politico",
-    "Burnham urges Putin to immediately end Ukraine war in G20 confrontation - ITVX",
-    "EU imposes new sanctions on Iran citing supermarket hacks - Al Jazeera"
+    "The Latest: World leaders tackle Russia-Ukraine war and the global economy at G20 summit - The Independent",
+    "EU Agrees New Russia Sanctions Targeting Moscow\u2019s Starlink Rival - Modern Diplomacy",
+    "UK PM on war in Ukraine: One person could stop the killing now - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 \u043f\u0440\u0430\u0432\u0434\u0430"
    ]
   },
   "today": [
