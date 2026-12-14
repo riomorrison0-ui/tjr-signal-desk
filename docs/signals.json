@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T07:35:20.351822-05:00",
+ "updated": "2026-12-14T07:40:20.304704-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3704.95,
-   "feed": "real-time gold (PAXG, matched to spot +20.83)",
-   "time": "2026-12-14T07:30:00-05:00"
+   "price": 3707.22,
+   "feed": "real-time gold (PAXG, matched to spot +19.25)",
+   "time": "2026-12-14T07:35:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Severity without frequency: How the Gulf war is reshaping credit claims - Global Trade Review (GTR)",
-    "Who\u2019s Moving: War Child, Citizens Advice, Oxfam and more - Civil Society Media",
-    "Ukraine and Russia agree to Christmas ceasefire - Semafor"
+    "EU slaps sanctions on Iranian cyber unit over European supermarket freezer attacks - France 24",
+    "How Russia Uses the West\u2019s Desire for Peace to Keep Its War Going - UNITED24 Media",
+    "EU Sanctions Three Iranians over French Cyberattacks - WANA News Agency"
    ]
   },
   "today": [
