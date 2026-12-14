@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T09:20:20.402850-05:00",
+ "updated": "2026-12-14T09:25:20.333049-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3701.58,
-   "feed": "real-time gold (PAXG, matched to spot +20.99)",
-   "time": "2026-12-14T09:15:00-05:00"
+   "price": 3698.36,
+   "feed": "real-time gold (PAXG, matched to spot +18.96)",
+   "time": "2026-12-14T09:20:00-05:00"
   }
  },
  "stats": {
@@ -215,9 +215,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Drone attack on Sudan\u2019s capital Khartoum kills one - Al Jazeera",
-    "Putin says Russia's RS-28 Sarmat missile has entered service - Aerospace Global News",
-    "Russia confirms ceasefire for Christmas, New Year holidays - The Kyiv Independent"
+    "Russia Announces Christmas Ceasefire With Ukraine - UNITED24 Media",
+    "Burnham to \u2018unreservedly\u2019 condemn invasion of Ukraine in meeting with Putin - Yahoo News UK",
+    "Russia claims it will observe Christmas ceasefire with Ukraine - The Independent"
    ]
   },
   "today": [
