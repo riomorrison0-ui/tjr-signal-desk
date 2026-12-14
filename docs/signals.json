@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T06:30:20.318530-05:00",
+ "updated": "2026-12-14T06:35:20.376276-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3685.97,
-   "feed": "real-time gold (PAXG, matched to spot +18.36)",
-   "time": "2026-12-14T06:25:00-05:00"
+   "price": 3689.89,
+   "feed": "real-time gold (PAXG, matched to spot +19.56)",
+   "time": "2026-12-14T06:30:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Why Russia\u2019s \u2018irregular war\u2019 may be escalating \u2013 and how to stop it - Chatham House",
-    "Living standards to fall for first time since 2022 as Iran war continues to drive up inflation - www.lbc.co.uk",
-    "Britain Sanctions FSB\u2019s Center 16 After Linking Russia to Energy Cyberattacks in the UK and Poland - Kyiv Post"
+    "EU Sanctions Iran Over Cyber Attack on French Supermarkets - Global Banking & Finance Review",
+    "Burnham acknowledges Trump\u2019s war in Iran has affected UK living standards - Nation.Cymru",
+    "Kallas: EU foreign ministers reach political agreement on 22nd sanctions package on Russia - The Sofia Globe"
    ]
   },
   "today": [
