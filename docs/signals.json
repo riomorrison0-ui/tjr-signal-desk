@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T13:50:20.357315-05:00",
+ "updated": "2026-12-14T13:55:20.307017-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3668.22,
-   "feed": "real-time gold (PAXG, matched to spot +15.09)",
-   "time": "2026-12-14T13:45:00-05:00"
+   "price": 3668.74,
+   "feed": "real-time gold (PAXG, matched to spot +14.79)",
+   "time": "2026-12-14T13:50:00-05:00"
   }
  },
  "stats": {
@@ -215,9 +215,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Iran war shows growing military alliance between Nato\u2019s rivals - www.thenationalnews.com",
-    "Burnham condemns 'illegal invasion of Ukraine' - BBC",
-    "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' - BBC"
+    "Putin calls into G20 to defend his war and criticize everyone else \u2014 except Trump - Politico",
+    "Burnham urges Putin to immediately end Ukraine war in G20 confrontation - ITVX",
+    "EU imposes new sanctions on Iran citing supermarket hacks - Al Jazeera"
    ]
   },
   "today": [
