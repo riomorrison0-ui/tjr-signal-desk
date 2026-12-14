@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T03:10:20.360141-05:00",
+ "updated": "2026-12-14T03:15:20.364319-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3695.76,
-   "feed": "real-time gold (PAXG, matched to spot +18.57)",
-   "time": "2026-12-14T03:05:00-05:00"
+   "price": 3695.07,
+   "feed": "real-time gold (PAXG, matched to spot +18.99)",
+   "time": "2026-12-14T03:10:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Trump gathers world leaders in Florida, with trade, the war in Ukraine and tensions with China in focus - dukagjini.com",
-    "UPDATES: US War on Iran, Day 291 \u2014 Iranian Drones Strike Kuwait - EA WorldView",
-    "Iran War, Ukraine Conflict, and US-China Rivalry Dominate G20 Summit in Florida - Kurdistan24"
+    "UK \u2018not equipped for war\u2019 amid growing Russian threat - The Independent",
+    "Middle East war: Fresh strikes hit ships around Strait of Hormuz - www.engine.online",
+    "Trump threatens veto of defence bill over Iran war restrictions - Middle East Online"
    ]
   },
   "today": [
