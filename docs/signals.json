@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T05:45:20.332392-05:00",
+ "updated": "2026-12-14T05:50:20.353410-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3686.12,
-   "feed": "real-time gold (PAXG, matched to spot +21.20)",
-   "time": "2026-12-14T05:40:00-05:00"
+   "price": 3683.84,
+   "feed": "real-time gold (PAXG, matched to spot +18.75)",
+   "time": "2026-12-14T05:45:00-05:00"
   }
  },
  "stats": {
@@ -209,11 +209,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "UK sanctions Russian spies behind cyber-attack on Britain - GOV.UK",
-    "Czechia supports possible EU sanctions on recruiters for Russian army - Anadolu Ajans\u0131",
-    "UK Military Chief to Warn Russia Likely to Escalate Ukraine War in 2027 - The Defense Post"
+    "IDF launches sweeping review of three years of war across six fronts, from Gaza to Iran - Ynetnews",
+    "EU Slaps Sanctions on Iranian State Actors Linked to Cyberattacks on Supermarkets - ASHARQ AL-AWSAT English",
+    "Freedom of Grantown conferred on World War II Bletchley Park codebreaker - Strathspey Herald"
    ]
   },
   "today": [
