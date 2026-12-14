@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13T23:46:28.416216-05:00",
+ "updated": "2026-12-13T23:47:52.635150-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3703.16,
-   "feed": "real-time gold (PAXG, matched to spot +18.38)",
+   "price": 3703.1,
+   "feed": "real-time gold (PAXG, matched to spot +18.32)",
    "time": "2026-12-13T23:40:00-05:00"
   }
  },
@@ -233,8 +233,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.67,
-  "gbpusd": 1.29179
+  "stop_cap_usd": 51.68,
+  "gbpusd": 1.29209
  },
  "backtest": {
   "portfolio": {
