@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T05:10:20.353519-05:00",
+ "updated": "2026-12-14T05:15:20.368731-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3691.53,
-   "feed": "real-time gold (PAXG, matched to spot +20.45)",
-   "time": "2026-12-14T05:05:00-05:00"
+   "price": 3689.22,
+   "feed": "real-time gold (PAXG, matched to spot +18.52)",
+   "time": "2026-12-14T05:10:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "India eyes bigger role in Gulf arms market as Iran war ups demand - Al-Monitor",
-    "Andy Burnham acknowledges Donald Trump\u2019s Iran war has affected UK living standards - The National Scot",
-    "China opposes military threats, sanctions against Cuba - chinadailyhk"
+    "Kremlin says no reaction from US on proposed fund for war-affected regions - Reuters",
+    "UK sanctions Russian FSB cyber unit over attacks on its energy sector - The Kyiv Independent",
+    "Video: Born Into Yemen\u2019s War - The New York Times"
    ]
   },
   "today": [
