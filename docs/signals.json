@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T01:20:20.352471-05:00",
+ "updated": "2026-12-14T01:25:20.359559-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3705.54,
-   "feed": "real-time gold (PAXG, matched to spot +17.28)",
-   "time": "2026-12-14T01:15:00-05:00"
+   "price": 3709.7,
+   "feed": "real-time gold (PAXG, matched to spot +19.87)",
+   "time": "2026-12-14T01:20:00-05:00"
   }
  },
  "stats": {
@@ -209,11 +209,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Hemel Hempstead post-war mural awarded Grade II listed status - BBC",
     "Small States, New Strategic Roles: How Drone War in Ukraine Is Redefining the Baltic States\u2019 Role in NATO - Small Wars Journal",
-    "Britain will not be ready for war in 1,000 days amid Russian threat - Yahoo News New Zealand",
-    "IRGC Announces Failed US Airstrike on Communications Tower on Hengam Island - Tasnim"
+    "Britain will not be ready for war in 1,000 days amid Russian threat - Yahoo News New Zealand"
    ]
   },
   "today": [
