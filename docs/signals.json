@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T23:40:20.221939-05:00",
+ "updated": "2026-12-13T23:45:20.236675-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3703.66,
-   "feed": "real-time gold (PAXG, matched to spot +17.84)",
-   "time": "2026-12-13T23:35:00-05:00"
+   "price": 3703.47,
+   "feed": "real-time gold (PAXG, matched to spot +18.69)",
+   "time": "2026-12-13T23:40:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Turkey Reaches Deal to Offload Russian S-400s to Indonesia, Shifting Sanctions Risk - The SOFX Report",
     "Exhibition on Japan's invasion of Northeast China opens in Liaoning - China Daily",
-    "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv\u2019s absence - AOL.co.uk",
-    "The war in Ukraine will be one of the key topics of the G20 summit in Miami; what else will be discussed - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
+    "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv\u2019s absence - AOL.co.uk"
    ]
   },
   "today": [
