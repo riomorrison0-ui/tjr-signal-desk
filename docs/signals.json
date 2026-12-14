@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T23:10:20.242049-05:00",
+ "updated": "2026-12-13T23:15:20.252560-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3705.68,
-   "feed": "real-time gold (PAXG, matched to spot +17.69)",
-   "time": "2026-12-13T23:05:00-05:00"
+   "price": 3704.49,
+   "feed": "real-time gold (PAXG, matched to spot +18.66)",
+   "time": "2026-12-13T23:10:00-05:00"
   }
  },
  "stats": {
@@ -209,11 +209,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Russian missile that can \u2018go around North and South Poles\u2019 is fully deployed: Report - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-    "\u3010TMGM Financial Recap\u3011 August Lows for Oil as War Premium Dissipates and Fundamentals Reassert Control - www.tmgm.com",
-    "\u3010TMGM Financial Recap\u3011 Oil Falls to August Lows as War Premium Evaporates and Fundamentals Take Over - www.tmgm.com"
+    "Putin Says New Sarmat Nuclear-Capable Missile System Is on Combat Duty - The SOFX Report",
+    "Russia\u2019s war against Ukraine: EU foreign ministers set to adopt new sanctions against Moscow - Table.Briefings",
+    "More than 100,000 Russian troops have deserted since full-scale war began \u2014 Le Monde - The New Voice of Ukraine"
    ]
   },
   "today": [
