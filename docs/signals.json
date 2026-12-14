@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T16:10:20.312013-05:00",
+ "updated": "2026-12-14T16:15:20.321565-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3665.57,
-   "feed": "real-time gold (PAXG, matched to spot +15.23)",
-   "time": "2026-12-14T16:05:00-05:00"
+   "price": 3664.64,
+   "feed": "real-time gold (PAXG, matched to spot +14.25)",
+   "time": "2026-12-14T16:10:00-05:00"
   }
  },
  "stats": {
@@ -217,11 +217,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Russia\u2019s nuclear giant Rosatom still escapes EU sanctions, Kyiv\u2019s envoy says - Euromaidan Press",
+    "Putin tells G20 his war against Ukraine is not an invasion - CBC",
     "\u2018It needs to end now\u2019: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war - The Guardian",
-    "Ukraine war is spreading as civilian casualties reach four-year high, UN warns - www.thenationalnews.com"
+    "Russia\u2019s nuclear giant Rosatom still escapes EU sanctions, Kyiv\u2019s envoy says - Euromaidan Press"
    ]
   },
   "today": [
