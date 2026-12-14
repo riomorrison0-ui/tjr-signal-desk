@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T23:25:20.227157-05:00",
+ "updated": "2026-12-13T23:30:20.244663-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3703.65,
-   "feed": "real-time gold (PAXG, matched to spot +19.70)",
-   "time": "2026-12-13T23:20:00-05:00"
+   "price": 3704.89,
+   "feed": "real-time gold (PAXG, matched to spot +17.72)",
+   "time": "2026-12-13T23:25:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Putin Says New Sarmat Nuclear-Capable Missile System Is on Combat Duty - The SOFX Report",
-    "Russia\u2019s war against Ukraine: EU foreign ministers set to adopt new sanctions against Moscow - Table.Briefings",
-    "More than 100,000 Russian troops have deserted since full-scale war began \u2014 Le Monde - The New Voice of Ukraine"
+    "Exhibition on Japan's invasion of Northeast China opens in Liaoning - China Daily",
+    "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv\u2019s absence - AOL.co.uk",
+    "The war in Ukraine will be one of the key topics of the G20 summit in Miami; what else will be discussed - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
    ]
   },
   "today": [
