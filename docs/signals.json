@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T17:04:49.346695-05:00",
+ "updated": "2026-12-14T17:05:41.317988-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3665.45,
-   "feed": "real-time gold (PAXG, matched to spot +14.90)",
-   "time": "2026-12-14T16:55:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +15.44)",
+   "time": "2026-12-14T17:00:00-05:00"
   }
  },
  "stats": {
@@ -219,8 +219,8 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "EU imposes sanctions on Iranian state actors behind supermarket cyberattacks - European Interest",
     "Iran war shows growing military alliance between Nato\u2019s rivals - The National",
-    "G20: Germany's Merz confronts Russia's Lavrov over 'pointless' war - DW.com",
     "Ukraine and Russia confirm ceasefire over end-of-year holidays - Arab News"
    ]
   },
@@ -241,8 +241,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.48,
-  "gbpusd": 1.28692
+  "stop_cap_usd": 51.42,
+  "gbpusd": 1.28543
  },
  "backtest": {
   "portfolio": {
