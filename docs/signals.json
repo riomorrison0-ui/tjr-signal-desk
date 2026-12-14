@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T12:05:20.360356-05:00",
+ "updated": "2026-12-14T12:10:20.322190-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3664.74,
-   "feed": "real-time gold (PAXG, matched to spot +14.21)",
-   "time": "2026-12-14T12:00:00-05:00"
+   "price": 3664.05,
+   "feed": "real-time gold (PAXG, matched to spot +15.07)",
+   "time": "2026-12-14T12:05:00-05:00"
   }
  },
  "stats": {
@@ -215,9 +215,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Trump says Russia, Ukraine agree to additional Christmas ceasefire - Anadolu Ajans\u0131",
     "EU slaps Russia with new sanctions \u2014 no flag, no anthem at sports events in Europe - DW.com",
-    "EU States Agree on New Sanctions Against Russia, Target Moscow's Answer to Starlink - U.S. News & World Report",
-    "FMA Closes Crypto Exchange To Ensure Observance Of EU Sanctions - Legal 500"
+    "We urge Russia to demonstrate genuine commitment to peace by accepting a full ceasefire and engaging meaningfully in negotiations: UK statement at the UN Security Council - GOV.UK"
    ]
   },
   "today": [
