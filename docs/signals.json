@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T03:40:20.350862-05:00",
+ "updated": "2026-12-14T03:45:20.376173-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3691.07,
-   "feed": "real-time gold (PAXG, matched to spot +21.21)",
-   "time": "2026-12-14T03:35:00-05:00"
+   "price": 3689.5,
+   "feed": "real-time gold (PAXG, matched to spot +20.04)",
+   "time": "2026-12-14T03:40:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "New Cayman Islands AML And Sanctions Rules: What Fund Managers And Lawyers Need To Know - Legal 500",
-    "Dutch PM Jetten to lobby against ASML restrictions, ICC sanctions in sidelines of G20 - NL Times",
-    "North Korea, Russia threaten Japan with countermoves over missile deployment - Stars and Stripes"
+    "Zaluzhnyi: Frozen Russian Assets Must Pay for the War in Ukraine - Oj - Odessa Journal",
+    "UK Intelligence Warns Putin Could Intensify Ukraine War, Expand Covert Operations Against NATO In 2027 - Arise News",
+    "Sanctions imposed after Russian state-backed cyber attack on UK energy - The Independent"
    ]
   },
   "today": [
