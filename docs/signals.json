@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T01:35:20.343562-05:00",
+ "updated": "2026-12-14T01:40:20.339387-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3709.14,
-   "feed": "real-time gold (PAXG, matched to spot +19.39)",
-   "time": "2026-12-14T01:30:00-05:00"
+   "price": 3707.66,
+   "feed": "real-time gold (PAXG, matched to spot +20.53)",
+   "time": "2026-12-14T01:35:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Hemel Hempstead post-war mural awarded Grade II listed status - BBC",
     "Small States, New Strategic Roles: How Drone War in Ukraine Is Redefining the Baltic States\u2019 Role in NATO - Small Wars Journal",
-    "Britain will not be ready for war in 1,000 days amid Russian threat - Yahoo News New Zealand"
+    "Iran won't bow to US sanctions, blockade, says foreign minister Abbas Araghchi | World News - Hindustan Times",
+    "UK will not be ready for war in 1,000 days, parliamentary group warns - London Evening Standard"
    ]
   },
   "today": [
