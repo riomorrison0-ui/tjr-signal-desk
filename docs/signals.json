@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T16:40:20.320072-05:00",
+ "updated": "2026-12-14T16:45:20.381340-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3661.34,
-   "feed": "real-time gold (PAXG, matched to spot +15.29)",
-   "time": "2026-12-14T16:35:00-05:00"
+   "price": 3662.32,
+   "feed": "real-time gold (PAXG, matched to spot +16.30)",
+   "time": "2026-12-14T16:40:00-05:00"
   }
  },
  "stats": {
@@ -203,7 +203,7 @@
     "country": "USD",
     "impact": "High",
     "time": "2026-12-15T13:30:00+00:00",
-    "forecast": "-0.2%",
+    "forecast": "-0.1%",
     "previous": "0.3%"
    },
    {
@@ -219,9 +219,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Gibraltar Supreme Court sanctions Bally\u2019s Intralot acquisition of Evoke - iGaming Business",
-    "Russia-Ukraine war dominates discussions at G20 summit - Al Jazeera",
-    "Ukraine and Russia announce Christmas and New Year ceasefire: how long will it last? - Visit Ukraine.Today"
+    "World News in Brief: Ukraine war \u2018waged against civilians\u2019, DR Congo fighting disrupts health care, Afghanistan winter hardship - UN News",
+    "Ukraine and Russia confirm ceasefire over end-of-year holidays - Arab News",
+    "Gibraltar Supreme Court sanctions Bally\u2019s Intralot acquisition of Evoke - iGaming Business"
    ]
   },
   "today": [
