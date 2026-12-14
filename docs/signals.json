@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T03:55:20.355577-05:00",
+ "updated": "2026-12-14T04:00:20.385956-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3693.04,
-   "feed": "real-time gold (PAXG, matched to spot +19.96)",
-   "time": "2026-12-14T03:50:00-05:00"
+   "price": 3693.2,
+   "feed": "real-time gold (PAXG, matched to spot +17.59)",
+   "time": "2026-12-14T03:55:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Zaluzhnyi: Frozen Russian Assets Must Pay for the War in Ukraine - Oj - Odessa Journal",
-    "UK Intelligence Warns Putin Could Intensify Ukraine War, Expand Covert Operations Against NATO In 2027 - Arise News",
-    "Sanctions imposed after Russian state-backed cyber attack on UK energy - The Independent"
+    "Britain sanctions Russian \u26a1 - Facebook",
+    "US and Russia plan joint fund for post-war rebuilding - UkrMedia News",
+    "North Korea threatens to put Japanese missile sites in nuclear crosshairs - NK News"
    ]
   },
   "today": [
