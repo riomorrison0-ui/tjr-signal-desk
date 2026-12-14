@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T09:05:20.361590-05:00",
+ "updated": "2026-12-14T09:10:20.406782-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3702.97,
-   "feed": "real-time gold (PAXG, matched to spot +19.54)",
-   "time": "2026-12-14T09:00:00-05:00"
+   "price": 3705.21,
+   "feed": "real-time gold (PAXG, matched to spot +21.86)",
+   "time": "2026-12-14T09:05:00-05:00"
   }
  },
  "stats": {
@@ -213,11 +213,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "EU sanctions Russian, Iranian individuals, entities over hybrid threats, cyberattacks - Anadolu Ajans\u0131",
-    "Council of the EU reaches political agreement on the 22nd sanctions package - EU NEIGHBOURS east",
-    "CDS on UK war capabilities: 'We're making right decisions, but can't do everything we want' - Forces News"
+    "Drone attack on Sudan\u2019s capital Khartoum kills one - Al Jazeera",
+    "Putin says Russia's RS-28 Sarmat missile has entered service - Aerospace Global News",
+    "Russia confirms ceasefire for Christmas, New Year holidays - The Kyiv Independent"
    ]
   },
   "today": [
