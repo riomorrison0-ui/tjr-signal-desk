@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T20:16:11.715115-05:00",
+ "updated": "2026-12-13T20:20:20.234698-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3729.4,
-   "feed": "real-time gold (PAXG, matched to spot +18.72)",
-   "time": "2026-12-13T20:10:00-05:00"
+   "price": 3727.54,
+   "feed": "real-time gold (PAXG, matched to spot +23.16)",
+   "time": "2026-12-13T20:15:00-05:00"
   }
  },
  "stats": {
@@ -209,11 +209,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Pakistan joins 7 other Muslim nations in condemning Israel\u2019s latest airstrike in Gaza - Arab News PK",
     "Ukraine hits back on battlefield while suffering under Russian strikes - Reuters",
-    "Will Russia attack Europe? What intelligence agencies say about the risk, and when - Nacionale",
-    "Trash, Roads and War: Why Jackals and Stray Dogs Are Turning up in Israeli Towns - Haaretz"
+    "Will Russia attack Europe? What intelligence agencies say about the risk, and when - Nacionale"
    ]
   },
   "today": [
