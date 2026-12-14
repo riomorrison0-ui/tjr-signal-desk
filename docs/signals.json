@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T11:10:20.327394-05:00",
+ "updated": "2026-12-14T11:15:20.344070-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3674.39,
-   "feed": "real-time gold (PAXG, matched to spot +17.27)",
-   "time": "2026-12-14T11:05:00-05:00"
+   "price": 3678.08,
+   "feed": "real-time gold (PAXG, matched to spot +17.56)",
+   "time": "2026-12-14T11:10:00-05:00"
   }
  },
  "stats": {
@@ -213,11 +213,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Russia says it is on board with Trump's Christmas ceasefire plan - Politico",
-    "EU expands sanctions against Russian propaganda and officials - UkrMedia News",
-    "Gary Neville: Man City's guilty verdict and uncertainty over potential sanctions has to be affecting Enzo Maresca's squad - Radio Royal"
+    "EU states agree on new sanctions against Russia, target Moscow's answer to Starlink - Global Banking & Finance Review",
+    "Israel's new cabinet approves inquiry into 7 October 2023 attack - BBC",
+    "From Election Interference to Video Games\u2014EU Targets Russia\u2019s War Propaganda Network - UNITED24 Media"
    ]
   },
   "today": [
