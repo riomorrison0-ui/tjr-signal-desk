@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T09:55:20.301394-05:00",
+ "updated": "2026-12-14T10:00:20.344209-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3684.9,
-   "feed": "real-time gold (PAXG, matched to spot +18.72)",
-   "time": "2026-12-14T09:50:00-05:00"
+   "price": 3682.82,
+   "feed": "real-time gold (PAXG, matched to spot +17.83)",
+   "time": "2026-12-14T09:55:00-05:00"
   }
  },
  "stats": {
@@ -215,9 +215,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "'We don't seek escalation', says Burnham on Ukraine war - BBC",
-    "EU sanctions Russian, Iranian individuals, entities over hybrid threats, cyberattacks - A News",
-    "EU sanctions head of Rwanda Mines board for illicit Congo trade - Mining.com"
+    "New EU sanctions against Russian athletes agreed ahead of LA Olympics - The Independent",
+    "Burnham vows to tell Putin he condemns Russia\u2019s war in Ukraine \u2018unreservedly\u2019 at G20 summit - The Independent",
+    "EU sanctions on Russia include ban on athletes - BBC"
    ]
   },
   "today": [
