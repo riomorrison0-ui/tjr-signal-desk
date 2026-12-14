@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T06:00:20.417622-05:00",
+ "updated": "2026-12-14T06:05:20.303212-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3680.43,
-   "feed": "real-time gold (PAXG, matched to spot +17.83)",
-   "time": "2026-12-14T05:55:00-05:00"
+   "price": 3679.3,
+   "feed": "real-time gold (PAXG, matched to spot +16.36)",
+   "time": "2026-12-14T06:00:00-05:00"
   }
  },
  "stats": {
@@ -209,11 +209,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "IDF launches sweeping review of three years of war across six fronts, from Gaza to Iran - Ynetnews",
-    "EU Slaps Sanctions on Iranian State Actors Linked to Cyberattacks on Supermarkets - ASHARQ AL-AWSAT English",
-    "Freedom of Grantown conferred on World War II Bletchley Park codebreaker - Strathspey Herald"
+    "John Healey backs freezing orders over \u00a32.35 million in suspected sanctions-evasion cryptoassets - www.labourhome.co.uk",
+    "The New Soldier in Trump\u2019s War on Journalism - Columbia Journalism Review",
+    "Symposium on Propaganda for War: The Many Faces of Propaganda for War - Opinio Juris"
    ]
   },
   "today": [
