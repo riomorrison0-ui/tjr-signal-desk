@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T00:50:20.323149-05:00",
+ "updated": "2026-12-14T00:55:20.355735-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3708.91,
-   "feed": "real-time gold (PAXG, matched to spot +19.96)",
-   "time": "2026-12-14T00:45:00-05:00"
+   "price": 3705.57,
+   "feed": "real-time gold (PAXG, matched to spot +20.02)",
+   "time": "2026-12-14T00:50:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Putin says Russia has put new nuclear-capable intercontinental missile into service - The Copenhagen Post",
-    "The Church Needs to Step up Amid Sudan\u2019s \u201cSilent War\u201d - Mission Network News",
-    "New book on US-Israeli war crimes against Iran released in France - ABNA English"
+    "Trump warns US may \u2018finish off\u2019 Iran war; retail inflation likely to rise; ICICI Securities\u2019 2027 picks - LinkedIn",
+    "Trump warns US may \u2018finish off\u2019 Iran war; retail inflation likely to rise; ICICI Securities\u2019 2027 picks - LinkedIn",
+    "Iraq stays in OPEC and seeks higher output despite the regional war | energynews.pro - Howl.Link"
    ]
   },
   "today": [
