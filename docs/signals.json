@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:00:20.319784-05:00",
+ "updated": "2026-12-14T17:04:49.346695-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
@@ -219,9 +219,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "World News in Brief: Ukraine war \u2018waged against civilians\u2019, DR Congo fighting disrupts health care, Afghanistan winter hardship - UN News",
-    "Ukraine and Russia confirm ceasefire over end-of-year holidays - Arab News",
-    "Gibraltar Supreme Court sanctions Bally\u2019s Intralot acquisition of Evoke - iGaming Business"
+    "Iran war shows growing military alliance between Nato\u2019s rivals - The National",
+    "G20: Germany's Merz confronts Russia's Lavrov over 'pointless' war - DW.com",
+    "Ukraine and Russia confirm ceasefire over end-of-year holidays - Arab News"
    ]
   },
   "today": [
