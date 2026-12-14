@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T12:20:20.463089-05:00",
+ "updated": "2026-12-14T12:25:20.337997-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3659.32,
-   "feed": "real-time gold (PAXG, matched to spot +14.83)",
-   "time": "2026-12-14T12:15:00-05:00"
+   "price": 3659.4,
+   "feed": "real-time gold (PAXG, matched to spot +13.97)",
+   "time": "2026-12-14T12:20:00-05:00"
   }
  },
  "stats": {
@@ -212,13 +212,9 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
-   "examples": [
-    "Trump says Russia, Ukraine agree to additional Christmas ceasefire - Anadolu Ajans\u0131",
-    "EU slaps Russia with new sanctions \u2014 no flag, no anthem at sports events in Europe - DW.com",
-    "We urge Russia to demonstrate genuine commitment to peace by accepting a full ceasefire and engaging meaningfully in negotiations: UK statement at the UN Security Council - GOV.UK"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
@@ -231,7 +227,7 @@
    }
   ],
   "ok_calendar": true,
-  "ok_headlines": true
+  "ok_headlines": false
  },
  "account": {
   "gbp": 2000.0,
