@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T08:20:20.318384-05:00",
+ "updated": "2026-12-14T08:25:20.316524-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3706.32,
-   "feed": "real-time gold (PAXG, matched to spot +25.87)",
-   "time": "2026-12-14T08:15:00-05:00"
+   "price": 3699.72,
+   "feed": "real-time gold (PAXG, matched to spot +19.64)",
+   "time": "2026-12-14T08:20:00-05:00"
   }
  },
  "stats": {
@@ -215,9 +215,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Symposium on Propaganda for War: War Propaganda and Freedom of Expression at the Intersection of International Humanitarian Law and International Human Rights Law - Opinio Juris",
-    "The New York Times. . Shaima Abdulrahman fled the front line of Yemen\u2019s renewed war when she was nine months pregnant. Now her newborn son is fighting for his life in an incubator in the country\u2019s provisional capital, Aden, cared for by nurses who have gone months without pay. - Facebook",
-    "EU Sanctions Iranian Hackers Over Cyberattacks on Supermarket Refrigeration Systems - Caspian Post"
+    "Zelenskyy urges G20 allies to push US for faster missile deliveries to Ukraine - TRT World",
+    "Russia announced three periods of a ceasefire in Ukraine for Christmas and New Year - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "Trump Says He Would Veto Defense Bill That Limits Iran War Operations - Around Prague"
    ]
   },
   "today": [
