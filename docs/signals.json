@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T22:10:20.219647-05:00",
+ "updated": "2026-12-13T22:15:20.245994-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3710.17,
-   "feed": "real-time gold (PAXG, matched to spot +18.65)",
-   "time": "2026-12-13T22:05:00-05:00"
+   "price": 3711.37,
+   "feed": "real-time gold (PAXG, matched to spot +19.76)",
+   "time": "2026-12-13T22:10:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Trump threatens defence bill veto if Iran war funding restricted - Newswav",
-    "Recording of Dec 12 Private Q&A - An update from the Doha Forum and the Congressional fight over war funding - Trita Parsi | Substack",
-    "Germany Nears \u20ac7 Billion Missile Deal with Israeli Arms Maker Elbit \u2013 Report - Palestine Chronicle"
+    "Africa\u2019s Critical-Minerals War Is Being Won on the Roads, Not in the Mines - Modern Diplomacy",
+    "Putin boasts about deploying the \"Sarmats,\" but there is a catch: is Russia really ready to use an intercontinental missile? - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "Russia to escalate Ukraine war, UK military chief warns - The Canberra Times"
    ]
   },
   "today": [
