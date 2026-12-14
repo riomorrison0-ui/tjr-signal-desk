@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T07:00:20.353591-05:00",
+ "updated": "2026-12-14T07:05:20.341556-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3687.95,
-   "feed": "real-time gold (PAXG, matched to spot +15.37)",
-   "time": "2026-12-14T06:55:00-05:00"
+   "price": 3690.62,
+   "feed": "real-time gold (PAXG, matched to spot +18.98)",
+   "time": "2026-12-14T07:00:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "EU sanctions Iranians over France supermarket cyberattack By Investing.com - Investing.com UK",
-    "EU adopts new sanctions framework targeting human trafficking, drug smuggling networks - Anadolu Ajans\u0131",
-    "EU adopts sanctions against Iran over French supermarket cyber attack - Reuters"
+    "Who\u2019s Moving: War Child, Citizens Advice, Oxfam and more - Civil Society Media",
+    "Ukraine and Russia agree to Christmas ceasefire - Semafor",
+    "OPINION - The Mecca Joint Defense Agreement and the security order after the Iran war - Anadolu Ajans\u0131"
    ]
   },
   "today": [
