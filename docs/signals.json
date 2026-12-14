@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T19:00:20.240405-05:00",
+ "updated": "2026-12-13T19:05:20.204394-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3738.69,
-   "feed": "real-time gold (PAXG, matched to spot +23.54)",
-   "time": "2026-12-13T18:55:00-05:00"
+   "price": 3744.78,
+   "feed": "real-time gold (PAXG, matched to spot +23.21)",
+   "time": "2026-12-13T19:00:00-05:00"
   }
  },
  "stats": {
@@ -211,12 +211,21 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Britain 'will not be ready for war in 1,000 days', MPs and peers warn Streeting amid Russian threat - www.lbc.co.uk",
-    "Palestinian fishermen work at fishing port damaged by Israeli strikes during war in Gaza City - Xinhua",
-    "Is Russia at war with Europe? No, but Putin now says Russia is 'ready' if Europe attacks - Nacionale"
+    "UK says 'highly likely' Russia will intensify war in Ukraine and ramp up attacks on Europe - Sky News",
+    "Iran war funding dispute threatens passage of $1.15 trillion US defense bill - Iran International",
+    "Britain 'will not be ready for war in 1,000 days', MPs and peers warn Streeting amid Russian threat - www.lbc.co.uk"
    ]
   },
-  "today": [],
+  "today": [
+   {
+    "title": "FOMC Member Musalem Speaks",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-14T13:30:00+00:00",
+    "forecast": "",
+    "previous": ""
+   }
+  ],
   "ok_calendar": true,
   "ok_headlines": true
  },
