@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T05:25:20.353527-05:00",
+ "updated": "2026-12-14T05:30:20.513158-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3686.82,
-   "feed": "real-time gold (PAXG, matched to spot +19.68)",
-   "time": "2026-12-14T05:20:00-05:00"
+   "price": 3682.65,
+   "feed": "real-time gold (PAXG, matched to spot +20.66)",
+   "time": "2026-12-14T05:25:00-05:00"
   }
  },
  "stats": {
@@ -209,11 +209,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Kremlin says no reaction from US on proposed fund for war-affected regions - Reuters",
-    "UK sanctions Russian FSB cyber unit over attacks on its energy sector - The Kyiv Independent",
-    "Video: Born Into Yemen\u2019s War - The New York Times"
+    "UK Military Chief to Warn Russia Likely to Escalate Ukraine War in 2027 - The Defense Post",
+    "120 Zircon Missiles, 42% More Ballistic Attacks: UK Warns Russia Could Escalate in 2027 - Kyiv Post",
+    "China Lifts Sanctions on German Company in ASML Supply Chain - Bloomberg.com"
    ]
   },
   "today": [
