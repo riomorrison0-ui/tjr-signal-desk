@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14T05:32:35.648721-05:00",
+ "updated": "2026-12-14T05:34:02.772016-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3679.86,
-   "feed": "real-time gold (PAXG, matched to spot +17.87)",
+   "price": 3678.93,
+   "feed": "real-time gold (PAXG, matched to spot +16.94)",
    "time": "2026-12-14T05:25:00-05:00"
   }
  },
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "UK Military Chief to Warn Russia Likely to Escalate Ukraine War in 2027 - The Defense Post",
-    "120 Zircon Missiles, 42% More Ballistic Attacks: UK Warns Russia Could Escalate in 2027 - Kyiv Post",
-    "China Lifts Sanctions on German Company in ASML Supply Chain - Bloomberg.com"
+    "UK sanctions Russian spies behind cyber-attack on Britain - GOV.UK",
+    "Czechia supports possible EU sanctions on recruiters for Russian army - Anadolu Ajans\u0131",
+    "UK Military Chief to Warn Russia Likely to Escalate Ukraine War in 2027 - The Defense Post"
    ]
   },
   "today": [
@@ -233,8 +233,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.68,
-  "gbpusd": 1.29209
+  "stop_cap_usd": 51.54,
+  "gbpusd": 1.28854
  },
  "backtest": {
   "portfolio": {
