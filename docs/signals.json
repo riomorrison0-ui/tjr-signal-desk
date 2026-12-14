@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T01:05:20.327217-05:00",
+ "updated": "2026-12-14T01:10:20.365321-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3710.36,
-   "feed": "real-time gold (PAXG, matched to spot +19.87)",
-   "time": "2026-12-14T01:00:00-05:00"
+   "price": 3708.68,
+   "feed": "real-time gold (PAXG, matched to spot +17.07)",
+   "time": "2026-12-14T01:05:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Trump warns US may \u2018finish off\u2019 Iran war; retail inflation likely to rise; ICICI Securities\u2019 2027 picks - LinkedIn",
-    "Trump warns US may \u2018finish off\u2019 Iran war; retail inflation likely to rise; ICICI Securities\u2019 2027 picks - LinkedIn",
-    "Iraq stays in OPEC and seeks higher output despite the regional war | energynews.pro - Howl.Link"
+    "Small States, New Strategic Roles: How Drone War in Ukraine Is Redefining the Baltic States\u2019 Role in NATO - Small Wars Journal",
+    "Britain will not be ready for war in 1,000 days amid Russian threat - Yahoo News New Zealand",
+    "IRGC Announces Failed US Airstrike on Communications Tower on Hengam Island - Tasnim"
    ]
   },
   "today": [
