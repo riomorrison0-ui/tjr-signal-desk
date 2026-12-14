@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T10:10:20.360300-05:00",
+ "updated": "2026-12-14T10:15:20.322774-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3673.8,
-   "feed": "real-time gold (PAXG, matched to spot +18.10)",
-   "time": "2026-12-14T10:05:00-05:00"
+   "price": 3676.87,
+   "feed": "real-time gold (PAXG, matched to spot +17.46)",
+   "time": "2026-12-14T10:10:00-05:00"
   }
  },
  "stats": {
@@ -213,11 +213,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "New EU sanctions against Russian athletes agreed ahead of LA Olympics - The Independent",
-    "Burnham vows to tell Putin he condemns Russia\u2019s war in Ukraine \u2018unreservedly\u2019 at G20 summit - The Independent",
-    "EU sanctions on Russia include ban on athletes - BBC"
+    "Fresh EU sanctions target Russia, Iran over 'hybrid campaign, cyberattacks' - TRT World",
+    "Rangers and Hibs face pyro sanctions as SPFL aware of sectarian chants - BBC",
+    "UK will not be ready for war in 1,000 days, parliamentary group warns - Anadolu Ajans\u0131"
    ]
   },
   "today": [
