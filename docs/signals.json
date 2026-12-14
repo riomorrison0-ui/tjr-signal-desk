@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T06:15:20.311595-05:00",
+ "updated": "2026-12-14T06:20:20.304017-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3686.05,
-   "feed": "real-time gold (PAXG, matched to spot +18.84)",
-   "time": "2026-12-14T06:10:00-05:00"
+   "price": 3686.63,
+   "feed": "real-time gold (PAXG, matched to spot +18.81)",
+   "time": "2026-12-14T06:15:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "John Healey backs freezing orders over \u00a32.35 million in suspected sanctions-evasion cryptoassets - www.labourhome.co.uk",
-    "The New Soldier in Trump\u2019s War on Journalism - Columbia Journalism Review",
-    "Symposium on Propaganda for War: The Many Faces of Propaganda for War - Opinio Juris"
+    "Why Russia\u2019s \u2018irregular war\u2019 may be escalating \u2013 and how to stop it - Chatham House",
+    "Living standards to fall for first time since 2022 as Iran war continues to drive up inflation - www.lbc.co.uk",
+    "Britain Sanctions FSB\u2019s Center 16 After Linking Russia to Energy Cyberattacks in the UK and Poland - Kyiv Post"
    ]
   },
   "today": [
