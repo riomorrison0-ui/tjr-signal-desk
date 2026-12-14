@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T10:25:20.386103-05:00",
+ "updated": "2026-12-14T10:30:20.317990-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3677.38,
-   "feed": "real-time gold (PAXG, matched to spot +17.23)",
-   "time": "2026-12-14T10:20:00-05:00"
+   "price": 3676.03,
+   "feed": "real-time gold (PAXG, matched to spot +19.64)",
+   "time": "2026-12-14T10:25:00-05:00"
   }
  },
  "stats": {
@@ -213,11 +213,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Fresh EU sanctions target Russia, Iran over 'hybrid campaign, cyberattacks' - TRT World",
-    "Rangers and Hibs face pyro sanctions as SPFL aware of sectarian chants - BBC",
-    "UK will not be ready for war in 1,000 days, parliamentary group warns - Anadolu Ajans\u0131"
+    "Commission welcomes new sanctions regime to fight migrant smuggling, human trafficking, and organised crime - The European Sting",
+    "What we know about Russia-Ukraine\u2019s Christmas and New Year ceasefire - The Independent",
+    "Fresh EU sanctions target Russia, Iran over 'hybrid campaign, cyberattacks' - TRT World"
    ]
   },
   "today": [
