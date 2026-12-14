@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T17:50:20.324154-05:00",
+ "updated": "2026-12-14T17:55:20.404313-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3665.45,
-   "feed": "real-time gold (PAXG, matched to spot +27.53)",
-   "time": "2026-12-14T17:45:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +22.97)",
+   "time": "2026-12-14T17:50:00-05:00"
   }
  },
  "stats": {
@@ -219,9 +219,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "UN warns Ukraine war is \u2018escalating and expanding\u2019 as child casualties surge - Anadolu Ajans\u0131",
-    "Putin tells G20 his war against Ukraine is not an invasion - CBC",
-    "Putin tells G20 the war in Ukraine is 'not an illegal invasion' - MercoPress"
+    "EU imposes new sanctions on Russian sports teams and strengthens visa regulations - European Interest",
+    "Trump announces Russia\u2013Ukraine Christmas ceasefire at G20 after call with Putin - PinkNews",
+    "UN warns Ukraine war is \u2018escalating and expanding\u2019 as child casualties surge - Anadolu Ajans\u0131"
    ]
   },
   "today": [
