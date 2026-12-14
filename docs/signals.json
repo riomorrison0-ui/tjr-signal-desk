@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T00:00:20.381503-05:00",
+ "updated": "2026-12-14T00:05:20.362130-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3701.55,
-   "feed": "real-time gold (PAXG, matched to spot +18.66)",
-   "time": "2026-12-13T23:55:00-05:00"
+   "price": 3704.86,
+   "feed": "real-time gold (PAXG, matched to spot +19.39)",
+   "time": "2026-12-14T00:00:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Turkey Reaches Deal to Offload Russian S-400s to Indonesia, Shifting Sanctions Risk - The SOFX Report",
-    "Exhibition on Japan's invasion of Northeast China opens in Liaoning - China Daily",
-    "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv\u2019s absence - AOL.co.uk"
+    "Russia\u2019s War In Ukraine Looms Over Miami G20 As Moscow Tests Diplomatic Waters - Radio Free Europe/Radio Liberty",
+    "UK-made munition apparently used in deadly Saudi airstrike on Yemen - The Guardian",
+    "Pipeline Politics: Canada's oil and Trump's trade war | FT Film - Financial Times"
    ]
   },
   "today": [
