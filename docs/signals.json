@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T04:55:20.354138-05:00",
+ "updated": "2026-12-14T05:00:20.366381-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3689.47,
-   "feed": "real-time gold (PAXG, matched to spot +18.60)",
-   "time": "2026-12-14T04:50:00-05:00"
+   "price": 3690.43,
+   "feed": "real-time gold (PAXG, matched to spot +19.55)",
+   "time": "2026-12-14T04:55:00-05:00"
   }
  },
  "stats": {
@@ -209,11 +209,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "China lifts sanctions against German company in ASML\u2019s supply chain - Techzine Global",
-    "Russia likely to escalate attacks on Ukraine and avoid war with NATO, UK intelligence says - Big Rapids Pioneer",
-    "Smaller banks and renminbi fuel Russia\u2019s war machine, study claims - TheBanker.com"
+    "India eyes bigger role in Gulf arms market as Iran war ups demand - Al-Monitor",
+    "Andy Burnham acknowledges Donald Trump\u2019s Iran war has affected UK living standards - The National Scot",
+    "China opposes military threats, sanctions against Cuba - chinadailyhk"
    ]
   },
   "today": [
