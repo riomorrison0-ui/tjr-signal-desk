@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T00:15:20.354040-05:00",
+ "updated": "2026-12-14T00:20:20.346246-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3709.39,
-   "feed": "real-time gold (PAXG, matched to spot +17.49)",
-   "time": "2026-12-14T00:10:00-05:00"
+   "price": 3711.52,
+   "feed": "real-time gold (PAXG, matched to spot +16.62)",
+   "time": "2026-12-14T00:15:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russia\u2019s War In Ukraine Looms Over Miami G20 As Moscow Tests Diplomatic Waters - Radio Free Europe/Radio Liberty",
-    "UK-made munition apparently used in deadly Saudi airstrike on Yemen - The Guardian",
-    "Pipeline Politics: Canada's oil and Trump's trade war | FT Film - Financial Times"
+    "Putin says Russia has put new nuclear-capable intercontinental missile into service - The Copenhagen Post",
+    "The Church Needs to Step up Amid Sudan\u2019s \u201cSilent War\u201d - Mission Network News",
+    "New book on US-Israeli war crimes against Iran released in France - ABNA English"
    ]
   },
   "today": [
