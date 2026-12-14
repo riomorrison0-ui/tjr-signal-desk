@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T15:40:20.324474-05:00",
+ "updated": "2026-12-14T15:45:20.352851-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3666.76,
-   "feed": "real-time gold (PAXG, matched to spot +14.39)",
-   "time": "2026-12-14T15:35:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +15.45)",
+   "time": "2026-12-14T15:40:00-05:00"
   }
  },
  "stats": {
@@ -217,11 +217,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Washington Policy Weekly: Congress Fails to Restrict Iran War Funding, Strips US-Israel Military Integration Provisions from NDAA - Arab Center Washington DC",
-    "EU reaches political agreement on 22nd sanctions package against Russia: Kallas - Xinhua",
-    "RUSSIA: European Union passes 22nd package of sanctions, including ban on Russian symbols in sports, but individual athletes can compete as neutrals - The Sports Examiner"
+    "Ukraine war is spreading as civilian casualties reach four-year high, UN warns - www.thenationalnews.com",
+    "\u2018It needs to end now\u2019: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war - The Guardian",
+    "Putin hits out at western sanctions and denies 'invasion' of Ukraine at G20 summit - Euronews.com"
    ]
   },
   "today": [
