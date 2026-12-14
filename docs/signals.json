@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T01:50:20.353349-05:00",
+ "updated": "2026-12-14T01:55:20.329922-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3709.28,
-   "feed": "real-time gold (PAXG, matched to spot +20.44)",
-   "time": "2026-12-14T01:45:00-05:00"
+   "price": 3712.64,
+   "feed": "real-time gold (PAXG, matched to spot +19.56)",
+   "time": "2026-12-14T01:50:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Small States, New Strategic Roles: How Drone War in Ukraine Is Redefining the Baltic States\u2019 Role in NATO - Small Wars Journal",
-    "Iran won't bow to US sanctions, blockade, says foreign minister Abbas Araghchi | World News - Hindustan Times",
-    "UK will not be ready for war in 1,000 days, parliamentary group warns - London Evening Standard"
+    "Kuwait calls Iranian drone attack \u2018dangerous escalation\u2019 - Arab News",
+    "The government had said the UK must be ready for war amid a growing Russian threat - Facebook",
+    "Ukrainian steel town in dire straits as Russia\u2019s war grinds on - Inquirer.net"
    ]
   },
   "today": [
