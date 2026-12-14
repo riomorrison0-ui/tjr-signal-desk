@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T02:35:20.409961-05:00",
+ "updated": "2026-12-14T02:40:20.364068-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3705.42,
-   "feed": "real-time gold (PAXG, matched to spot +17.90)",
-   "time": "2026-12-14T02:30:00-05:00"
+   "price": 3707.18,
+   "feed": "real-time gold (PAXG, matched to spot +19.49)",
+   "time": "2026-12-14T02:35:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "War, latest news. Kallas: \u2018New sanctions against Russia today, and we will extend them for three years\u2019 - Il Sole 24 ORE",
-    "Burnham to call out Putin over Ukraine invasion at G20 summit - The Independent",
-    "Ukraine War, Day 1,754: Zelensky to G20 \u2014 Stand Up to Putin - EA WorldView"
+    "Kuwait slams \u2018dangerous escalation\u2019 after Iranian drone attack - Al Arabiya English",
+    "Kuwait condemns \u2018dangerous escalation\u2019 after Iranian drones target base used by US - South China Morning Post",
+    "Oil: Escalation risks remain underpriced - Rabobank - FXStreet"
    ]
   },
   "today": [
