@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T22:25:20.233463-05:00",
+ "updated": "2026-12-13T22:30:20.224704-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3709.49,
-   "feed": "real-time gold (PAXG, matched to spot +18.64)",
-   "time": "2026-12-13T22:20:00-05:00"
+   "price": 3707.01,
+   "feed": "real-time gold (PAXG, matched to spot +19.80)",
+   "time": "2026-12-13T22:25:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Africa\u2019s Critical-Minerals War Is Being Won on the Roads, Not in the Mines - Modern Diplomacy",
-    "Putin boasts about deploying the \"Sarmats,\" but there is a catch: is Russia really ready to use an intercontinental missile? - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "Russia to escalate Ukraine war, UK military chief warns - The Canberra Times"
+    "Trump threatens to veto defense spending bill if \u2018unpatriotic\u2019 Democrats push to restrict Iran war funding - The Independent",
+    "Eisenkot asks EU to scrap planned sanctions on Israel, as bloc says \u2018ready to reset\u2019 ties - The Times of Israel",
+    "Africa\u2019s Critical-Minerals War Is Being Won on the Roads, Not in the Mines - Modern Diplomacy"
    ]
   },
   "today": [
