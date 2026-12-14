@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T02:50:20.357577-05:00",
+ "updated": "2026-12-14T02:55:20.362136-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3704.42,
-   "feed": "real-time gold (PAXG, matched to spot +19.27)",
-   "time": "2026-12-14T02:45:00-05:00"
+   "price": 3703.78,
+   "feed": "real-time gold (PAXG, matched to spot +20.69)",
+   "time": "2026-12-14T02:50:00-05:00"
   }
  },
  "stats": {
@@ -211,9 +211,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Kuwait slams \u2018dangerous escalation\u2019 after Iranian drone attack - Al Arabiya English",
-    "Kuwait condemns \u2018dangerous escalation\u2019 after Iranian drones target base used by US - South China Morning Post",
-    "Oil: Escalation risks remain underpriced - Rabobank - FXStreet"
+    "Trump gathers world leaders in Florida, with trade, the war in Ukraine and tensions with China in focus - dukagjini.com",
+    "UPDATES: US War on Iran, Day 291 \u2014 Iranian Drones Strike Kuwait - EA WorldView",
+    "Iran War, Ukraine Conflict, and US-China Rivalry Dominate G20 Summit in Florida - Kurdistan24"
    ]
   },
   "today": [
