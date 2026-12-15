@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T10:15:20.353389-05:00",
+ "updated": "2026-12-15T10:20:20.384900-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3696.24,
-   "feed": "real-time gold (PAXG, matched to spot +14.91)",
-   "time": "2026-12-15T10:10:00-05:00"
+   "price": 3693.82,
+   "feed": "real-time gold (PAXG, matched to spot +16.76)",
+   "time": "2026-12-15T10:15:00-05:00"
   }
  },
  "stats": {
@@ -216,12 +216,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 6,
    "examples": [
-    "Russia, Ukraine exchange 500 prisoners of war each in Belarus: Moscow - Anadolu Ajans\u0131",
-    "Mercuria Loses Case Over Baltic Exchange Iran War Tanker Rates - Bloomberg",
-    "Russia and Ukraine begin largest prisoner swap of war, Russian state media says - France 24"
+    "Downing Street says there is \u2018only one aggressor\u2019 in Ukraine-Russia war - The Independent",
+    "Kallas sanctions ok - European Interest",
+    "UK to lose air superiority over North Sea \u201cwithin weeks\u201d of war with Russia, parliament warns - Janes Defence Intelligence"
    ]
   },
   "today": [
