@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T12:40:20.232870-05:00",
+ "updated": "2026-12-15T12:45:20.216010-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3708.13,
-   "feed": "real-time gold (PAXG, matched to spot +13.75)",
-   "time": "2026-12-15T12:35:00-05:00"
+   "price": 3708.15,
+   "feed": "real-time gold (PAXG, matched to spot +14.59)",
+   "time": "2026-12-15T12:40:00-05:00"
   }
  },
  "stats": {
@@ -219,9 +219,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "The New York Times. . Hunger is rising across Cuba under U.S. sanctions and a nearly year-long fuel blockade. Under pressure, the Cuban government has allowed pricey food markets to displace state-run food banks. Now a divide is emerging between ordinary Cubans and a new class of wealthy entrepreneurs. - Facebook",
-    "Mexico: Two decades of the militarised war on drugs continuing - International Drug Policy Consortium (IDPC)",
-    "Remarks at UNSC Briefing and Consultations on UNSMIL/Libya Sanctions - United States Mission to the United Nations (.gov)"
+    "Chairman\u2019s sanctions charges reveal US probe into Czech steel loans - Global Investigations Review",
+    "Seven tests to spot bad analysis of Russia's war on Ukraine - The Kyiv Independent",
+    "The New York Times. . Hunger is rising across Cuba under U.S. sanctions and a nearly year-long fuel blockade. Under pressure, the Cuban government has allowed pricey food markets to displace state-run food banks. Now a divide is emerging between ordinary Cubans and a new class of wealthy entrepreneurs. - Facebook"
    ]
   },
   "today": [
