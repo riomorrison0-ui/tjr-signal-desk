@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T07:40:20.343721-05:00",
+ "updated": "2026-12-15T07:45:20.365661-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3706.76,
-   "feed": "real-time gold (PAXG, matched to spot +14.58)",
-   "time": "2026-12-15T07:35:00-05:00"
+   "price": 3707.97,
+   "feed": "real-time gold (PAXG, matched to spot +17.47)",
+   "time": "2026-12-15T07:40:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "ICC urges EU to act now to shield court from US sanctions - Anadolu Ajans\u0131",
-    "Iran War Sets Up Trump-Congress Clashes for New Year - Bloomberg.com",
-    "UK sanctions 4 over suspected links to atrocities, instability in South Sudan - A News"
+    "Sudanese army airstrike kills, wounds dozens of RSF fighters in South Darfur: Report - Anadolu Ajans\u0131",
+    "Britain is not ready for war in 1,000 days: Defence chief warns of rising Russian threat - tovima.com",
+    "ICC urges EU to act now to shield court from US sanctions - Anadolu Ajans\u0131"
    ]
   },
   "today": [
