@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T14:00:20.218189-05:00",
+ "updated": "2026-12-15T14:05:20.216480-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3718.55,
-   "feed": "real-time gold (PAXG, matched to spot +15.28)",
-   "time": "2026-12-15T13:55:00-05:00"
+   "price": 3712.01,
+   "feed": "real-time gold (PAXG, matched to spot +14.45)",
+   "time": "2026-12-15T14:00:00-05:00"
   }
  },
  "stats": {
@@ -216,9 +216,13 @@
    }
   ],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 5,
+   "examples": [
+    "Turning Ukraine truces into ceasefire \u2018is our goal,' says Italian premier - Anadolu Ajans\u0131",
+    "Venezuela's Rodriguez Urges EU to Drop Sanctions Discussion - Global Banking & Finance Review",
+    "Ukraine war latest: 500 Ukrainian POWs returned from Russian captivity as multiple-stage swap starts - The Kyiv Independent"
+   ]
   },
   "today": [
    {
