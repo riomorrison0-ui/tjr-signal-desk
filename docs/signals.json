@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T16:40:20.390374-05:00",
+ "updated": "2026-12-15T16:45:20.338769-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3707.28,
-   "feed": "real-time gold (PAXG, matched to spot +14.98)",
-   "time": "2026-12-15T16:35:00-05:00"
+   "price": 3706.48,
+   "feed": "real-time gold (PAXG, matched to spot +15.53)",
+   "time": "2026-12-15T16:40:00-05:00"
   }
  },
  "stats": {
@@ -221,11 +221,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "The Iran war has changed the world forever - Foreign Policy",
-    "As the Houthis Advance, Aden Braces for the Return of Yemen\u2019s War - dawnmena.org",
-    "US sanctions 8 entities, individuals over scam compounds in Southeast Asia - Anadolu Ajans\u0131"
+    "Could Sudan\u2019s war spill into a wider conflict in the Horn of Africa? - Al Jazeera",
+    "Zelensky says he is ready to step down if Russia ends the war - France 24",
+    "As the Houthis Advance, Aden Braces for the Return of Yemen\u2019s War - Democracy for the Arab World Now"
    ]
   },
   "today": [
