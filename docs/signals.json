@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T02:25:20.292711-05:00",
+ "updated": "2026-12-15T02:30:20.388410-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3705.24,
-   "feed": "real-time gold (PAXG, matched to spot +16.72)",
-   "time": "2026-12-15T02:20:00-05:00"
+   "price": 3705.36,
+   "feed": "real-time gold (PAXG, matched to spot +18.07)",
+   "time": "2026-12-15T02:25:00-05:00"
   }
  },
  "stats": {
@@ -219,9 +219,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Trump says 'it takes two to tango' in Ukraine war after Putin dials into G20 | ITV News - ITVX",
     "Full speech: Putin tells G20 Ukraine war was not an \u2018invasion\u2019 - Al Jazeera",
-    "France\u2019s missile plans, from the conventionally-tipped ground launched ballistic missile to the MK2 variant of the Missile de Croisi\u00e8re Naval - FW-MAG Future Warfare Magazine",
-    "Paid \u20ac100 for a war report: French freelance journalists denounce precarious working conditions - The Fix Media"
+    "France\u2019s missile plans, from the conventionally-tipped ground launched ballistic missile to the MK2 variant of the Missile de Croisi\u00e8re Naval - FW-MAG Future Warfare Magazine"
    ]
   },
   "today": [
@@ -6936,6 +6936,59 @@
   "runtime_s": 3854
  },
  "signals": [
+  {
+   "id": "XAUUSD-rsi2-20261215-0225-SELL",
+   "instrument": "XAUUSD",
+   "side": "SELL",
+   "level_name": "rsi2",
+   "level": 3705.36,
+   "sweep_time": "2026-12-15T02:30:00-05:00",
+   "confirm_time": "2026-12-15T02:30:00-05:00",
+   "entry": 3705.36,
+   "stop": 3731.26,
+   "target": 3679.46,
+   "rr": 1.0,
+   "bias": "",
+   "killzone": "",
+   "valid_until": "2026-12-15T02:30:00-05:00",
+   "status": "open",
+   "fill_time": "2026-12-15T02:30:00-05:00",
+   "exit_time": null,
+   "exit_price": null,
+   "r": null,
+   "notes": [],
+   "strategy": "rsi2",
+   "entry_type": "market",
+   "hold_until": "2026-12-25T02:30:00-05:00",
+   "why": "Sharp rally (RSI(2) 89) against the 30min trend: fade it back to the 5-bar average",
+   "sent_at": "2026-12-15T02:30:20.388410-05:00",
+   "initial_status": "open",
+   "feed": "real-time gold (PAXG, matched to spot +18.07)",
+   "gbpusd": 1.28403,
+   "account_gbp": 1970.79,
+   "lots": 0.01,
+   "risk_pct": 2.0,
+   "legs": [
+    {
+     "n": 2,
+     "tp": 3679.46,
+     "r_mult": 1.0,
+     "lots": 0.01,
+     "status": "open"
+    }
+   ],
+   "news": {
+    "risk": "high",
+    "next": {
+     "title": "Core PPI m/m",
+     "country": "USD",
+     "impact": "High",
+     "time": "2026-12-15T13:30:00+00:00",
+     "forecast": "0.2%",
+     "previous": "0.3%"
+    }
+   }
+  },
   {
    "id": "XAUUSD-rsi2-20261214-1355-SELL",
    "instrument": "XAUUSD",
