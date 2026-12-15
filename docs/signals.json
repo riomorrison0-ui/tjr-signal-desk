@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15T04:36:28.053502-05:00",
+ "updated": "2026-12-15T04:37:55.633379-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3699.49,
-   "feed": "real-time gold (PAXG, matched to spot +18.41)",
+   "price": 3698.54,
+   "feed": "real-time gold (PAXG, matched to spot +17.46)",
    "time": "2026-12-15T04:30:00-05:00"
   }
  },
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Western leaders confront Putin over Ukraine war at Trump\u2019s G20 summit - CNBC",
     "Kongsberg\u2019s NSM-SL Submarine Cruise Missile Takes Shape as Spain Assumes Solo Funding - Naval News",
-    "Aughinish Alumina to submit quarterly reports on alumina exports to Russia under new EU sanctions - AL Circle",
-    "Double Standards in Sports Sanctions: Russia Punished, Israel Exempted - Politics Today"
+    "Aughinish Alumina to submit quarterly reports on alumina exports to Russia under new EU sanctions - AL Circle"
    ]
   },
   "today": [
@@ -309,8 +309,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.36,
-  "gbpusd": 1.28403
+  "stop_cap_usd": 51.3,
+  "gbpusd": 1.28253
  },
  "backtest": {
   "portfolio": {
