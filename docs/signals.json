@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T03:30:20.313469-05:00",
+ "updated": "2026-12-15T03:35:20.359371-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3704.63,
-   "feed": "real-time gold (PAXG, matched to spot +16.76)",
-   "time": "2026-12-15T03:25:00-05:00"
+   "price": 3705.67,
+   "feed": "real-time gold (PAXG, matched to spot +16.21)",
+   "time": "2026-12-15T03:30:00-05:00"
   }
  },
  "stats": {
@@ -219,9 +219,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Saudi-led coalition says Houthi ballistic missile intercepted over Riyadh - A News",
-    "Trump says 'it takes two to tango' in Ukraine war after Putin dials into G20 | ITV News - ITVX",
-    "Debt, climate change, AI and war: new drivers of change in the global economy - Atalayar"
+    "EU Plans Three-Year Extension of Economic Sanctions Against Russia - Hungarian Conservative",
+    "Middle East war: Strait of Hormuz may end 2026 as active conflict zone - https://www.engine.online/",
+    "Five updates from the Ukraine-Russia war as G20 leaders confront Putin - The Independent"
    ]
   },
   "today": [
