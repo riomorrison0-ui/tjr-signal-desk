@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T08:10:20.329300-05:00",
+ "updated": "2026-12-15T08:15:20.357805-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3709.07,
-   "feed": "real-time gold (PAXG, matched to spot +15.77)",
-   "time": "2026-12-15T08:05:00-05:00"
+   "price": 3709.69,
+   "feed": "real-time gold (PAXG, matched to spot +16.10)",
+   "time": "2026-12-15T08:10:00-05:00"
   }
  },
  "stats": {
@@ -228,11 +228,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Burnham is losing his war of words with Putin - The Telegraph",
-    "Sudanese army airstrike kills, wounds dozens of RSF fighters in South Darfur: Report - Anadolu Ajans\u0131",
-    "Britain is not ready for war in 1,000 days: Defence chief warns of rising Russian threat - tovima.com"
+    "Symposium on Propaganda for War: Propaganda for War and Universal Jurisdiction - Opinio Juris",
+    "\u201cResisting the Long War\u201d and the Prison-Military Overlap - Newcity Art",
+    "Burnham is losing his war of words with Putin - The Telegraph"
    ]
   },
   "today": [
