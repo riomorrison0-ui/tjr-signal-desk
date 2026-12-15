@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T08:40:20.462792-05:00",
+ "updated": "2026-12-15T08:45:20.342914-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3696.59,
-   "feed": "real-time gold (PAXG, matched to spot +17.93)",
-   "time": "2026-12-15T08:35:00-05:00"
+   "price": 3690.84,
+   "feed": "real-time gold (PAXG, matched to spot +15.11)",
+   "time": "2026-12-15T08:40:00-05:00"
   }
  },
  "stats": {
@@ -230,9 +230,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Donald Trump\u2019s \u2018two to tango\u2019 Ukraine war remark rebuffed by Downing Street - Ealing Times",
     "EU sanctions Iranian cyber unit over French supermarket refrigeration attacks - FreshPlaza",
-    "The covert front of the Russia-Ukraine war: Europe - Anadolu Ajans\u0131",
-    "Bored of war, sport\u2019s guardians are quietly welcoming Russia\u2019s return - The Times"
+    "The covert front of the Russia-Ukraine war: Europe - Anadolu Ajans\u0131"
    ]
   },
   "today": [
@@ -6985,7 +6985,10 @@
      "tp": 3692.69,
      "r_mult": 0.5,
      "lots": 0.01,
-     "status": "open"
+     "status": "tp",
+     "exit_price": 3692.69,
+     "exit_time": "2026-12-15T08:40:00-05:00",
+     "r": 0.486
     },
     {
      "n": 3,
