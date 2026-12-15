@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T06:05:20.331884-05:00",
+ "updated": "2026-12-15T06:10:20.309612-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3705.2,
-   "feed": "real-time gold (PAXG, matched to spot +16.02)",
-   "time": "2026-12-15T06:00:00-05:00"
+   "price": 3701.35,
+   "feed": "real-time gold (PAXG, matched to spot +15.08)",
+   "time": "2026-12-15T06:05:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Should the EU ban Russian tourists? Measure discussed as part of latest sanctions - The Independent",
-    "EU to blacklist 74 more shadow fleet vessels under new sanctions - safety4sea",
-    "EU Agrees New Russia Sanctions, Extends Economic Curbs to Three Years - The Defense Post"
+    "IDF kills Yahya Sinwar\u2019s former bodyguard in Gaza airstrike - The Jewish Chronicle",
+    "Symposium on Propaganda for War: The Temporal Scope of the Prohibition of Propaganda for War - Opinio Juris",
+    "'Avengers: Infinity War' (2018) Review: A Monumental Achievement in Superhero Cinema - Film Focus Online"
    ]
   },
   "today": [
