@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T17:55:20.324710-05:00",
+ "updated": "2026-12-15T18:00:20.359405-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3705.16,
-   "feed": "real-time gold (PAXG, matched to spot +16.30)",
-   "time": "2026-12-15T17:50:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +15.86)",
+   "time": "2026-12-15T17:55:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "First British war book since the eighties now drafted - UK Defence Journal",
-    "EXCLUSIVE: Zelenskiy says he is ready to step down if Russia stops the war - Reuters",
-    "Trump says he brokered extended ceasefire for Christmas - Sky News"
+    "War Book first draft completed, government confirms - Sky News",
+    "BA passengers taken hostage after UK failed to warn pilot of Kuwait invasion - The Telegraph",
+    "First British war book since the eighties now drafted - UK Defence Journal"
    ]
   },
   "today": [
