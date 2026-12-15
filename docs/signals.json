@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T20:10:20.305272-05:00",
+ "updated": "2026-12-14T20:16:07.805194-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3676.19,
-   "feed": "real-time gold (PAXG, matched to spot +21.05)",
-   "time": "2026-12-14T20:05:00-05:00"
+   "price": 3676.55,
+   "feed": "real-time gold (PAXG, matched to spot +21.80)",
+   "time": "2026-12-14T20:10:00-05:00"
   }
  },
  "stats": {
@@ -217,11 +217,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Glennys Young publishes \"The Return from the Soviet Union to Franco's Spain during the Cold War\" - The Henry M. Jackson School of International Studies",
-    "Saudi Arabia warns of wider risks from open-ended regional war - The Arab Weekly",
-    "G20 Exposes Competing Approaches To Ending Russia\u2019s War In Ukraine - Radio Free Europe/Radio Liberty"
+    "Ukraine war briefing: Fresh EU sanctions take aim at Russia\u2019s version of Starlink - The Guardian",
+    "European leaders confront Putin over Ukraine war at G20 summit - France 24",
+    "Vatican raises Iran war concerns in rare call with Pezeshkian - The Arab Weekly"
    ]
   },
   "today": [
