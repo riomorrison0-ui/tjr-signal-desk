@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T15:30:20.276933-05:00",
+ "updated": "2026-12-15T15:35:20.222516-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3711.63,
-   "feed": "real-time gold (PAXG, matched to spot +14.18)",
-   "time": "2026-12-15T15:25:00-05:00"
+   "price": 3709.89,
+   "feed": "real-time gold (PAXG, matched to spot +15.24)",
+   "time": "2026-12-15T15:30:00-05:00"
   }
  },
  "stats": {
@@ -220,12 +220,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "\u2018Hello, Mum\u2019: Ukrainians rejoice in biggest prisoner swap of the war - The Times",
-    "EU\u2019s Kallas offers Israel a reset as Lapid works to shelve sanctions threat - Al-Monitor",
-    "Canada: New Sanctions for Job Bank Misuse Take Effect - Fragomen"
+    "US sanctions 8 entities, individuals over scam compounds in Southeast Asia - Anadolu Ajans\u0131",
+    "Iran says US sanctions blocking food and medicine - Middle East Eye",
+    "Democrats refuse to back Republicans\u2019 $1.14tn defense bill without Iran war limits - The Guardian"
    ]
   },
   "today": [
