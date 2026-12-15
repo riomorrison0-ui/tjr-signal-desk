@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T12:25:20.233707-05:00",
+ "updated": "2026-12-15T12:30:20.222013-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3705.51,
-   "feed": "real-time gold (PAXG, matched to spot +14.23)",
-   "time": "2026-12-15T12:20:00-05:00"
+   "price": 3704.56,
+   "feed": "real-time gold (PAXG, matched to spot +14.39)",
+   "time": "2026-12-15T12:25:00-05:00"
   }
  },
  "stats": {
@@ -217,11 +217,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "The New York Times. . Hunger is rising across Cuba under U.S. sanctions and a nearly year-long fuel blockade. Under pressure, the Cuban government has allowed pricey food markets to displace state-run food banks. Now a divide is emerging between ordinary Cubans and a new class of wealthy entrepreneurs. - Facebook",
     "Mexico: Two decades of the militarised war on drugs continuing - International Drug Policy Consortium (IDPC)",
-    "Remarks at UNSC Briefing and Consultations on UNSMIL/Libya Sanctions - United States Mission to the United Nations (.gov)",
-    "How Russian Operators Used AI to Lure Foreigners Into War in Ukraine - The New York Times"
+    "Remarks at UNSC Briefing and Consultations on UNSMIL/Libya Sanctions - United States Mission to the United Nations (.gov)"
    ]
   },
   "today": [
