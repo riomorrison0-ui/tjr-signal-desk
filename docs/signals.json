@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T09:10:20.388442-05:00",
+ "updated": "2026-12-15T09:15:20.344758-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3683.46,
-   "feed": "real-time gold (PAXG, matched to spot +14.57)",
-   "time": "2026-12-15T09:05:00-05:00"
+   "price": 3678.51,
+   "feed": "real-time gold (PAXG, matched to spot +15.11)",
+   "time": "2026-12-15T09:10:00-05:00"
   }
  },
  "stats": {
@@ -217,11 +217,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "How tactical radios allow maintaining command in the fog of war - Electronics Weekly",
     "Annual Tug of War bout for New Brighton RNLI - RNLI",
-    "Kremlin-linked A7 moved $10.4B of Tether to dodge sanctions, FT finds - Dealroom",
-    "UK sanctions four South Sudan officials for \u2018atrocities\u2019 - Arab News"
+    "Kremlin-linked A7 moved $10.4B of Tether to dodge sanctions, FT finds - Dealroom"
    ]
   },
   "today": [
