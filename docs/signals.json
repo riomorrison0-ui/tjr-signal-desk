@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T01:55:20.347005-05:00",
+ "updated": "2026-12-15T02:00:20.332026-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3695.55,
-   "feed": "real-time gold (PAXG, matched to spot +18.54)",
-   "time": "2026-12-15T01:50:00-05:00"
+   "price": 3698.69,
+   "feed": "real-time gold (PAXG, matched to spot +19.83)",
+   "time": "2026-12-15T01:55:00-05:00"
   }
  },
  "stats": {
@@ -219,9 +219,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "ARU gets funding to showcase women veterans' stories at Imperial War Museum - BBC",
-    "Book Review: Strategy in War and Peace by Aaron Edwards - Small Wars Journal",
-    "G20 summit opens with leaders divided on Ukraine war, international trade - Al Jazeera"
+    "France\u2019s missile plans, from the conventionally-tipped ground launched ballistic missile to the MK2 variant of the Missile de Croisi\u00e8re Naval - FW-MAG Future Warfare Magazine",
+    "UK military launches Operation Forceful to boost war-fighting readiness amid rising Russian threat - EUalive",
+    "Ukraine War, Day 1,755: G20 Leaders Challenge Putin Over His Invasion of Ukraine - EA WorldView"
    ]
   },
   "today": [
