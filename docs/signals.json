@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T05:35:20.331273-05:00",
+ "updated": "2026-12-15T05:40:20.330757-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3703.1,
-   "feed": "real-time gold (PAXG, matched to spot +14.71)",
-   "time": "2026-12-15T05:30:00-05:00"
+   "price": 3702.03,
+   "feed": "real-time gold (PAXG, matched to spot +16.04)",
+   "time": "2026-12-15T05:35:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "UK ramps up war readiness over threat from Russia - The Independent",
-    "UK sanctions individuals driving violence and instability in South Sudan as millions face risk of humanitarian catastrophe - GOV.UK",
-    "Trump: 'It takes two to tango' to end war in Ukraine - BBC"
+    "EU to blacklist 74 more shadow fleet vessels under new sanctions - safety4sea",
+    "EU Agrees New Russia Sanctions, Extends Economic Curbs to Three Years - The Defense Post",
+    "UK Imposes Sanctions on South Sudan Over Atrocities and Instability - Global Banking & Finance Review"
    ]
   },
   "today": [
