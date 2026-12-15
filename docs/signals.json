@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T16:55:20.350866-05:00",
+ "updated": "2026-12-15T17:00:20.348422-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3705.16,
-   "feed": "real-time gold (PAXG, matched to spot +13.52)",
-   "time": "2026-12-15T16:50:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +16.30)",
+   "time": "2026-12-15T16:55:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Hundreds of prisoners of war exchanged by Russia and Ukraine - Barking and Dagenham Post",
     "Could Sudan\u2019s war spill into a wider conflict in the Horn of Africa? - Al Jazeera",
-    "Zelensky says he is ready to step down if Russia ends the war - France 24",
-    "As the Houthis Advance, Aden Braces for the Return of Yemen\u2019s War - Democracy for the Arab World Now"
+    "Russia and Ukraine say they've exchanged 500 prisoners of war from each side - PBS"
    ]
   },
   "today": [
