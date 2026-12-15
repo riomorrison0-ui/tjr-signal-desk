@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T13:10:20.217346-05:00",
+ "updated": "2026-12-15T13:15:20.239963-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3724.92,
-   "feed": "real-time gold (PAXG, matched to spot +16.14)",
-   "time": "2026-12-15T13:05:00-05:00"
+   "price": 3724.35,
+   "feed": "real-time gold (PAXG, matched to spot +16.13)",
+   "time": "2026-12-15T13:10:00-05:00"
   }
  },
  "stats": {
@@ -219,9 +219,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "The war Russia tells itself it's winning - The Kyiv Independent",
     "U.S., Morocco Partner for Casualty Evacuation Test - U.S. Department of War (.gov)",
-    "\u2018Historic Mistake\u2019: The Hague Risks Losing UN War Crimes Archive to Switzerland - Genocide Watch",
-    "Chairman\u2019s sanctions charges reveal US probe into Czech steel loans - Global Investigations Review"
+    "\u2018Historic Mistake\u2019: The Hague Risks Losing UN War Crimes Archive to Switzerland - Genocide Watch"
    ]
   },
   "today": [
