@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T05:20:20.310142-05:00",
+ "updated": "2026-12-15T05:25:20.329280-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3705.31,
-   "feed": "real-time gold (PAXG, matched to spot +15.02)",
-   "time": "2026-12-15T05:15:00-05:00"
+   "price": 3707.49,
+   "feed": "real-time gold (PAXG, matched to spot +17.00)",
+   "time": "2026-12-15T05:20:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Trump: 'It takes two to tango' to end war in Ukraine - BBC",
-    "Wife of The Killers guitarist sustained severe injuries during home invasion - The Independent",
-    "\u2018Blow up\u2019 over PM\u2019s position on war in Ukraine at G20 | Morning Call - Sky News"
+    "UK ramps up war readiness over threat from Russia - The Independent",
+    "UK sanctions individuals driving violence and instability in South Sudan as millions face risk of humanitarian catastrophe - GOV.UK",
+    "Trump: 'It takes two to tango' to end war in Ukraine - BBC"
    ]
   },
   "today": [
