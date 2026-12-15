@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T22:45:20.334174-05:00",
+ "updated": "2026-12-14T22:50:20.315129-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3693.35,
-   "feed": "real-time gold (PAXG, matched to spot +18.58)",
-   "time": "2026-12-14T22:40:00-05:00"
+   "price": 3692.86,
+   "feed": "real-time gold (PAXG, matched to spot +18.19)",
+   "time": "2026-12-14T22:45:00-05:00"
   }
  },
  "stats": {
@@ -216,9 +216,13 @@
    }
   ],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 6,
+   "examples": [
+    "EU reaches political agreement on 22nd sanctions package against Russia: Kallas - China.org.cn",
+    "EU Sanctions Iran's Revolutionary Guards Over Fridge Hacks - NDTV",
+    "UK insists Ukraine war policy remains unchanged after Johnson accuses Burnham of U-turn - Anadolu Ajans\u0131"
+   ]
   },
   "today": [
    {
