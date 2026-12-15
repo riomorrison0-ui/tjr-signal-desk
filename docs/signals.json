@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T11:40:20.221326-05:00",
+ "updated": "2026-12-15T11:45:20.307048-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3695.26,
-   "feed": "real-time gold (PAXG, matched to spot +14.07)",
-   "time": "2026-12-15T11:35:00-05:00"
+   "price": 3693.09,
+   "feed": "real-time gold (PAXG, matched to spot +12.97)",
+   "time": "2026-12-15T11:40:00-05:00"
   }
  },
  "stats": {
@@ -216,13 +216,9 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
-   "examples": [
-    "Russia and Ukraine conduct largest prisoner swap of war - Al Jazeera",
-    "Russia Wants Chaos in Europe, Not a War With NATO, Bloomberg Reports - UNITED24 Media",
-    "The biggest prisoner swap of the Russia-Ukraine war is expected to take place in Belarus - Arab News"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
