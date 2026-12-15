@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T11:55:20.232974-05:00",
+ "updated": "2026-12-15T12:00:20.258884-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3701.36,
-   "feed": "real-time gold (PAXG, matched to spot +13.11)",
-   "time": "2026-12-15T11:50:00-05:00"
+   "price": 3701.38,
+   "feed": "real-time gold (PAXG, matched to spot +15.62)",
+   "time": "2026-12-15T11:55:00-05:00"
   }
  },
  "stats": {
@@ -216,9 +216,13 @@
    }
   ],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 6,
+   "examples": [
+    "EU approves new sanctions against Russian developers of Rassvet satellites, Moscow\u2019s equivalent of Starlink - \u0490\u0432\u0430\u0440\u0430 \u041c\u0435\u0434\u0456\u0430",
+    "Russia and Ukraine conduct largest prisoner swap of war - Al Jazeera",
+    "Remarks at UNSC Briefing on Haiti Sanctions - United States Mission to the United Nations (.gov)"
+   ]
   },
   "today": [
    {
@@ -6932,6 +6936,59 @@
   "runtime_s": 3854
  },
  "signals": [
+  {
+   "id": "XAUUSD-rsi2-20261215-1155-SELL",
+   "instrument": "XAUUSD",
+   "side": "SELL",
+   "level_name": "rsi2",
+   "level": 3701.38,
+   "sweep_time": "2026-12-15T12:00:00-05:00",
+   "confirm_time": "2026-12-15T12:00:00-05:00",
+   "entry": 3701.38,
+   "stop": 3733.64,
+   "target": 3669.12,
+   "rr": 1.0,
+   "bias": "",
+   "killzone": "",
+   "valid_until": "2026-12-15T12:00:00-05:00",
+   "status": "open",
+   "fill_time": "2026-12-15T12:00:00-05:00",
+   "exit_time": null,
+   "exit_price": null,
+   "r": null,
+   "notes": [],
+   "strategy": "rsi2",
+   "entry_type": "market",
+   "hold_until": "2026-12-25T12:00:00-05:00",
+   "why": "Sharp rally (RSI(2) 85) against the 30min trend: fade it back to the 5-bar average",
+   "sent_at": "2026-12-15T12:00:20.258884-05:00",
+   "initial_status": "open",
+   "feed": "real-time gold (PAXG, matched to spot +15.62)",
+   "gbpusd": 1.28243,
+   "account_gbp": 2002.03,
+   "lots": 0.01,
+   "risk_pct": 2.0,
+   "legs": [
+    {
+     "n": 2,
+     "tp": 3669.12,
+     "r_mult": 1.0,
+     "lots": 0.01,
+     "status": "open"
+    }
+   ],
+   "news": {
+    "risk": "high",
+    "next": {
+     "title": "Core Retail Sales m/m",
+     "country": "USD",
+     "impact": "High",
+     "time": "2026-12-16T13:30:00+00:00",
+     "forecast": "-0.1%",
+     "previous": "0.6%"
+    }
+   }
+  },
   {
    "id": "XAUUSD-rsi2-20261215-0725-SELL",
    "instrument": "XAUUSD",
