@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T07:55:20.337660-05:00",
+ "updated": "2026-12-15T08:00:20.392805-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3708.97,
-   "feed": "real-time gold (PAXG, matched to spot +15.51)",
-   "time": "2026-12-15T07:50:00-05:00"
+   "price": 3703.89,
+   "feed": "real-time gold (PAXG, matched to spot +13.37)",
+   "time": "2026-12-15T07:55:00-05:00"
   }
  },
  "stats": {
@@ -192,7 +192,14 @@
   ]
  },
  "news": {
-  "blackout": null,
+  "blackout": {
+   "title": "Core PPI m/m",
+   "country": "USD",
+   "impact": "High",
+   "time": "2026-12-15T13:30:00+00:00",
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
   "next": [
    {
     "title": "Core PPI m/m",
@@ -223,9 +230,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Burnham is losing his war of words with Putin - The Telegraph",
     "Sudanese army airstrike kills, wounds dozens of RSF fighters in South Darfur: Report - Anadolu Ajans\u0131",
-    "Britain is not ready for war in 1,000 days: Defence chief warns of rising Russian threat - tovima.com",
-    "ICC urges EU to act now to shield court from US sanctions - Anadolu Ajans\u0131"
+    "Britain is not ready for war in 1,000 days: Defence chief warns of rising Russian threat - tovima.com"
    ]
   },
   "today": [
