@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T17:40:20.346864-05:00",
+ "updated": "2026-12-15T17:45:20.414974-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3705.16,
-   "feed": "real-time gold (PAXG, matched to spot +16.15)",
-   "time": "2026-12-15T17:35:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +16.77)",
+   "time": "2026-12-15T17:40:00-05:00"
   }
  },
  "stats": {
@@ -221,11 +221,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "France to work toward turning Ukraine ceasefire into armistice: Macron - Anadolu Ajans\u0131",
-    "Ukrainian prisoners of war return home as exchange begins - NBC News",
-    "Why Zelensky Says He Would Step Aside If Russia Ends the War - Around Prague"
+    "First British war book since the eighties now drafted - UK Defence Journal",
+    "EXCLUSIVE: Zelenskiy says he is ready to step down if Russia stops the war - Reuters",
+    "Trump says he brokered extended ceasefire for Christmas - Sky News"
    ]
   },
   "today": [
