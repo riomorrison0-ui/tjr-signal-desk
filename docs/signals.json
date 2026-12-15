@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T19:20:20.311509-05:00",
+ "updated": "2026-12-14T19:25:20.326255-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3673.35,
-   "feed": "real-time gold (PAXG, matched to spot +19.47)",
-   "time": "2026-12-14T19:15:00-05:00"
+   "price": 3678.78,
+   "feed": "real-time gold (PAXG, matched to spot +18.77)",
+   "time": "2026-12-14T19:20:00-05:00"
   }
  },
  "stats": {
@@ -217,11 +217,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "USAF Accelerating 1,000-Mile-Range Air-To-Air Missile Program - TWZ",
-    "Ireland\u2019s Martin Calls for a More Lasting Ceasefire in Ukraine - Bloomberg.com",
-    "DW News. . New EU sanctions ban Russian teams and athletes from competing in Europe under the Russian flag. But the move could put Germany on a collision course with the International Olympic Committee and jeopardize Munich's bid for the 2036 Summer Games. \n\n#dwsports - Facebook"
+    "Saudi Arabia warns of wider risks from open-ended regional war - The Arab Weekly",
+    "G20 Exposes Competing Approaches To Ending Russia\u2019s War In Ukraine - Radio Free Europe/Radio Liberty",
+    "Putin Criticizes Sanctions Against Russia, Denies Ukraine Invasion in Virtual G20 Remarks - Time Magazine"
    ]
   },
   "today": [
