@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T14:15:20.477558-05:00",
+ "updated": "2026-12-15T14:20:20.230640-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3715.22,
-   "feed": "real-time gold (PAXG, matched to spot +15.13)",
-   "time": "2026-12-15T14:10:00-05:00"
+   "price": 3716.01,
+   "feed": "real-time gold (PAXG, matched to spot +16.22)",
+   "time": "2026-12-15T14:15:00-05:00"
   }
  },
  "stats": {
@@ -216,12 +216,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
+    "Washington arms both Greece and T\u00fcrkiye as Eastern Mediterranean edges toward war - World Socialist Web Site",
     "Turning Ukraine truces into ceasefire \u2018is our goal,' says Italian premier - Anadolu Ajans\u0131",
-    "Venezuela's Rodriguez Urges EU to Drop Sanctions Discussion - Global Banking & Finance Review",
-    "Ukraine war latest: 500 Ukrainian POWs returned from Russian captivity as multiple-stage swap starts - The Kyiv Independent"
+    "Inside Hezbollah's major underground missile complex Israel struck deep in Lebanon - Ynetnews"
    ]
   },
   "today": [
