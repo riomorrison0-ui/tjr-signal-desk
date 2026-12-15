@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T02:10:20.301081-05:00",
+ "updated": "2026-12-15T02:15:20.324522-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3702.89,
-   "feed": "real-time gold (PAXG, matched to spot +17.99)",
-   "time": "2026-12-15T02:05:00-05:00"
+   "price": 3705.85,
+   "feed": "real-time gold (PAXG, matched to spot +17.02)",
+   "time": "2026-12-15T02:10:00-05:00"
   }
  },
  "stats": {
@@ -217,11 +217,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
+    "Full speech: Putin tells G20 Ukraine war was not an \u2018invasion\u2019 - Al Jazeera",
     "France\u2019s missile plans, from the conventionally-tipped ground launched ballistic missile to the MK2 variant of the Missile de Croisi\u00e8re Naval - FW-MAG Future Warfare Magazine",
-    "UK military launches Operation Forceful to boost war-fighting readiness amid rising Russian threat - EUalive",
-    "Ukraine War, Day 1,755: G20 Leaders Challenge Putin Over His Invasion of Ukraine - EA WorldView"
+    "Paid \u20ac100 for a war report: French freelance journalists denounce precarious working conditions - The Fix Media"
    ]
   },
   "today": [
