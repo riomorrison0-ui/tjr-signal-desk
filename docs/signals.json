@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T20:55:20.287795-05:00",
+ "updated": "2026-12-14T21:00:20.313952-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3672.27,
-   "feed": "real-time gold (PAXG, matched to spot +18.45)",
-   "time": "2026-12-14T20:50:00-05:00"
+   "price": 3670.86,
+   "feed": "real-time gold (PAXG, matched to spot +19.59)",
+   "time": "2026-12-14T20:55:00-05:00"
   }
  },
  "stats": {
@@ -220,8 +220,8 @@
    "count": 6,
    "examples": [
     "Ukraine war briefing: Fresh EU sanctions take aim at Russia\u2019s version of Starlink - The Guardian",
-    "European leaders confront Putin over Ukraine war at G20 summit - France 24",
-    "Vatican raises Iran war concerns in rare call with Pezeshkian - The Arab Weekly"
+    "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' - BBC",
+    "European leaders confront Putin over Ukraine war at G20 summit - France 24"
    ]
   },
   "today": [
