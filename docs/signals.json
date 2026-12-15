@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-15T04:00:20.724826-05:00",
+ "updated": "2026-12-15T04:05:20.332763-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3700.41,
-   "feed": "real-time gold (PAXG, matched to spot +18.46)",
-   "time": "2026-12-15T03:55:00-05:00"
+   "price": 3702.45,
+   "feed": "real-time gold (PAXG, matched to spot +18.58)",
+   "time": "2026-12-15T04:00:00-05:00"
   }
  },
  "stats": {
-  "trades": 42,
-  "wins": 25,
-  "win_rate": 59.5,
-  "total_r": -1.58,
-  "avg_r": -0.038,
-  "balance": 1970.79,
+  "trades": 43,
+  "wins": 26,
+  "win_rate": 60.5,
+  "total_r": -1.48,
+  "avg_r": -0.034,
+  "balance": 1972.82,
   "start_balance": 2000.0,
   "curve": [
    {
@@ -184,6 +184,10 @@
    {
     "t": "2026-12-14T14:35:00-05:00",
     "balance": 1970.79
+   },
+   {
+    "t": "2026-12-15T04:05:00-05:00",
+    "balance": 1972.82
    }
   ]
  },
@@ -219,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "EU Plans Three-Year Extension of Economic Sanctions Against Russia - Hungarian Conservative",
-    "Middle East war: Strait of Hormuz may end 2026 as active conflict zone - https://www.engine.online/",
-    "Five updates from the Ukraine-Russia war as G20 leaders confront Putin - The Independent"
+    "Symposium on Propaganda for War: Reflections on War Propaganda and Free Expression Standards - Opinio Juris",
+    "Eight countries warn against escalation on Sudan\u2019s eastern borders - The Arab Weekly",
+    "Dave Keuning\u2019s \u2018deeply traumatised\u2019 wife broke both feet during home invasion escape, musician reveals - The Independent"
    ]
   },
   "today": [
@@ -6951,12 +6955,14 @@
    "bias": "",
    "killzone": "",
    "valid_until": "2026-12-15T02:30:00-05:00",
-   "status": "open",
+   "status": "win",
    "fill_time": "2026-12-15T02:30:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
+   "exit_time": "2026-12-15T04:05:00-05:00",
+   "exit_price": 3702.45,
+   "r": 0.1,
+   "notes": [
+    "legs: TP2 early"
+   ],
    "strategy": "rsi2",
    "entry_type": "market",
    "hold_until": "2026-12-15T04:00:00-05:00",
@@ -6974,7 +6980,10 @@
      "tp": 3679.46,
      "r_mult": 1.0,
      "lots": 0.01,
-     "status": "open"
+     "status": "early",
+     "exit_price": 3702.45,
+     "exit_time": "2026-12-15T04:05:00-05:00",
+     "r": 0.101
     }
    ],
    "news": {
@@ -6987,7 +6996,8 @@
      "forecast": "0.2%",
      "previous": "0.3%"
     }
-   }
+   },
+   "pnl_gbp": 2.03
   },
   {
    "id": "XAUUSD-rsi2-20261214-1355-SELL",
