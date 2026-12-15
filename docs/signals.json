@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T09:25:20.352718-05:00",
+ "updated": "2026-12-15T09:30:20.391696-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3682.39,
-   "feed": "real-time gold (PAXG, matched to spot +14.42)",
-   "time": "2026-12-15T09:20:00-05:00"
+   "price": 3681.9,
+   "feed": "real-time gold (PAXG, matched to spot +12.84)",
+   "time": "2026-12-15T09:25:00-05:00"
   }
  },
  "stats": {
@@ -217,11 +217,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "How tactical radios allow maintaining command in the fog of war - Electronics Weekly",
-    "Annual Tug of War bout for New Brighton RNLI - RNLI",
-    "Kremlin-linked A7 moved $10.4B of Tether to dodge sanctions, FT finds - Dealroom"
+    "From Cold War to Star Wars: Is space the next battlefield? - Al Jazeera",
+    "Donald Trump\u2019s \u2018two to tango\u2019 Ukraine war remark rebuffed by Downing Street - https://www.birmingham-now.co.uk/",
+    "How tactical radios allow maintaining command in the fog of war - Electronics Weekly"
    ]
   },
   "today": [
