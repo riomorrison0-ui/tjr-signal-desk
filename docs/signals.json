@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T01:05:20.297706-05:00",
+ "updated": "2026-12-15T01:10:20.354136-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3695.18,
-   "feed": "real-time gold (PAXG, matched to spot +17.41)",
-   "time": "2026-12-15T01:00:00-05:00"
+   "price": 3692.45,
+   "feed": "real-time gold (PAXG, matched to spot +18.39)",
+   "time": "2026-12-15T01:05:00-05:00"
   }
  },
  "stats": {
@@ -217,11 +217,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "G20 Summit: Germany's Merz calls out Russia over Ukraine war - DW.com",
-    "EU Targets Traffickers With Sanctions - Kurdistan24",
-    "Trump's Defense Bill Veto Threat: What It Means for Iran War Funding and Fuel Costs - Around Prague"
+    "Book Review: Strategy in War and Peace by Aaron Edwards - Small Wars Journal",
+    "The Middle East reckons with war\u2019s environmental costs - Al Majalla",
+    "Putin's Direct Line: pro-Kremlin press says accept terms or face war - Around Prague"
    ]
   },
   "today": [
