@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T02:55:20.399077-05:00",
+ "updated": "2026-12-15T03:00:20.343526-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3709.22,
-   "feed": "real-time gold (PAXG, matched to spot +17.96)",
-   "time": "2026-12-15T02:50:00-05:00"
+   "price": 3710.63,
+   "feed": "real-time gold (PAXG, matched to spot +19.30)",
+   "time": "2026-12-15T02:55:00-05:00"
   }
  },
  "stats": {
@@ -219,9 +219,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Saudi-led coalition says Houthi ballistic missile intercepted over Riyadh - A News",
     "Trump says 'it takes two to tango' in Ukraine war after Putin dials into G20 | ITV News - ITVX",
-    "Full speech: Putin tells G20 Ukraine war was not an \u2018invasion\u2019 - Al Jazeera",
-    "France\u2019s missile plans, from the conventionally-tipped ground launched ballistic missile to the MK2 variant of the Missile de Croisi\u00e8re Naval - FW-MAG Future Warfare Magazine"
+    "Full speech: Putin tells G20 Ukraine war was not an \u2018invasion\u2019 - Al Jazeera"
    ]
   },
   "today": [
