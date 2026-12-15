@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T16:08:44.131752-05:00",
+ "updated": "2026-12-15T16:11:17.176553-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3705.44,
-   "feed": "real-time gold (PAXG, matched to spot +13.73)",
-   "time": "2026-12-15T16:00:00-05:00"
+   "price": 3706.21,
+   "feed": "real-time gold (PAXG, matched to spot +13.17)",
+   "time": "2026-12-15T16:05:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "The Iran war has changed the world forever - Foreign Policy",
     "US sanctions 8 entities, individuals over scam compounds in Southeast Asia - Anadolu Ajans\u0131",
-    "Ukraine and Russia to begin biggest prisoner swap since 2022 invasion - The Irish Times",
-    "Iran says US sanctions blocking food and medicine - Middle East Eye"
+    "'Largest exchange of this war': 500 Ukrainian POWs returned from Russian captivity as multiple-stage swap starts - The Kyiv Independent"
    ]
   },
   "today": [
@@ -309,8 +309,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.3,
-  "gbpusd": 1.28243
+  "stop_cap_usd": 51.39,
+  "gbpusd": 1.28484
  },
  "backtest": {
   "portfolio": {
