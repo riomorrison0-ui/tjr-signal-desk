@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-15T14:30:20.267587-05:00",
+ "updated": "2026-12-15T14:35:20.236251-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3714.1,
-   "feed": "real-time gold (PAXG, matched to spot +16.40)",
-   "time": "2026-12-15T14:25:00-05:00"
+   "price": 3713.84,
+   "feed": "real-time gold (PAXG, matched to spot +16.68)",
+   "time": "2026-12-15T14:30:00-05:00"
   }
  },
  "stats": {
-  "trades": 44,
+  "trades": 45,
   "wins": 27,
-  "win_rate": 61.4,
-  "total_r": -0.61,
-  "avg_r": -0.014,
-  "balance": 2002.03,
+  "win_rate": 60.0,
+  "total_r": -1.01,
+  "avg_r": -0.022,
+  "balance": 1992.08,
   "start_balance": 2000.0,
   "curve": [
    {
@@ -192,6 +192,10 @@
    {
     "t": "2026-12-15T09:05:00-05:00",
     "balance": 2002.03
+   },
+   {
+    "t": "2026-12-15T14:35:00-05:00",
+    "balance": 1992.08
    }
   ]
  },
@@ -219,9 +223,9 @@
    "level": "elevated",
    "count": 4,
    "examples": [
+    "Canada: New Sanctions for Job Bank Misuse Take Effect - Fragomen",
     "Washington arms both Greece and T\u00fcrkiye as Eastern Mediterranean edges toward war - World Socialist Web Site",
-    "Turning Ukraine truces into ceasefire \u2018is our goal,' says Italian premier - Anadolu Ajans\u0131",
-    "Inside Hezbollah's major underground missile complex Israel struck deep in Lebanon - Ynetnews"
+    "Turning Ukraine truces into ceasefire \u2018is our goal,' says Italian premier - Anadolu Ajans\u0131"
    ]
   },
   "today": [
@@ -6951,12 +6955,14 @@
    "bias": "",
    "killzone": "",
    "valid_until": "2026-12-15T12:00:00-05:00",
-   "status": "open",
+   "status": "loss",
    "fill_time": "2026-12-15T12:00:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
+   "exit_time": "2026-12-15T14:35:00-05:00",
+   "exit_price": 3713.84,
+   "r": -0.392,
+   "notes": [
+    "legs: TP2 early"
+   ],
    "strategy": "rsi2",
    "entry_type": "market",
    "hold_until": "2026-12-15T14:30:00-05:00",
@@ -6974,7 +6980,10 @@
      "tp": 3669.12,
      "r_mult": 1.0,
      "lots": 0.01,
-     "status": "open"
+     "status": "early",
+     "exit_price": 3713.84,
+     "exit_time": "2026-12-15T14:35:00-05:00",
+     "r": -0.396
     }
    ],
    "news": {
@@ -6987,7 +6996,8 @@
      "forecast": "-0.1%",
      "previous": "0.6%"
     }
-   }
+   },
+   "pnl_gbp": -9.95
   },
   {
    "id": "XAUUSD-rsi2-20261215-0725-SELL",
