@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T11:20:20.254102-05:00",
+ "updated": "2026-12-15T11:25:20.233396-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3703.28,
-   "feed": "real-time gold (PAXG, matched to spot +14.15)",
-   "time": "2026-12-15T11:15:00-05:00"
+   "price": 3699.67,
+   "feed": "real-time gold (PAXG, matched to spot +12.98)",
+   "time": "2026-12-15T11:20:00-05:00"
   }
  },
  "stats": {
@@ -216,12 +216,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 6,
    "examples": [
-    "UK military chief to TNA: Iran war should end in negotiated deal - The New Arab",
-    "Mercuria loses Baltic Exchange claim over war-hit Gulf rate - Quantum Commodity Intelligence",
-    "In a Taiwan War, Would China Strike First in Space? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+    "Russia and Ukraine conduct largest prisoner swap of war - Al Jazeera",
+    "Russia Wants Chaos in Europe, Not a War With NATO, Bloomberg Reports - UNITED24 Media",
+    "The biggest prisoner swap of the Russia-Ukraine war is expected to take place in Belarus - Arab News"
    ]
   },
   "today": [
