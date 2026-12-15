@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T00:20:20.409782-05:00",
+ "updated": "2026-12-15T00:25:20.310288-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3705.5,
-   "feed": "real-time gold (PAXG, matched to spot +19.30)",
-   "time": "2026-12-15T00:15:00-05:00"
+   "price": 3705.19,
+   "feed": "real-time gold (PAXG, matched to spot +19.42)",
+   "time": "2026-12-15T00:20:00-05:00"
   }
  },
  "stats": {
@@ -217,11 +217,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Ukraine \u2022 Kyiv\u2019s ballistic missile thwarted by diplomatic standoff - Intelligence Online",
-    "Boom heard in Riyadh as Saudi-led coalition reports missile interception - i24NEWS",
-    "G20 summit dominated by war and economic crisis - World Socialist Web Site"
+    "Trump's Defense Bill Veto Threat: What It Means for Iran War Funding and Fuel Costs - Around Prague",
+    "The Ethiopia\u2013Eritrea Border War Is About the Sea, Not Tigray - Modern Diplomacy",
+    "Ukraine \u2022 Kyiv\u2019s ballistic missile thwarted by diplomatic standoff - Intelligence Online"
    ]
   },
   "today": [
