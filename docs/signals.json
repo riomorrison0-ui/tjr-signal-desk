@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T07:05:20.353840-05:00",
+ "updated": "2026-12-15T07:10:20.354687-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3697.64,
-   "feed": "real-time gold (PAXG, matched to spot +15.61)",
-   "time": "2026-12-15T07:00:00-05:00"
+   "price": 3698.59,
+   "feed": "real-time gold (PAXG, matched to spot +15.24)",
+   "time": "2026-12-15T07:05:00-05:00"
   }
  },
  "stats": {
@@ -221,11 +221,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Get ready for war, says government minister - Punchline-Gloucester.com",
-    "UK sanctions South Sudan military figures responsible for atrocities - LBC",
-    "UK sanctions 4 over suspected links to atrocities, instability in South Sudan - Anadolu Ajans\u0131"
+    "European parliament sanctions far-left lawmaker over October 7 memorial disruption - The Jewish Chronicle",
+    "France launches development and production of next-gen Naval Cruise Missile - Janes Defence Intelligence",
+    "Get ready for war, says government minister - Punchline-Gloucester.com"
    ]
   },
   "today": [
