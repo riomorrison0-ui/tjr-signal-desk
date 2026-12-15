@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T16:20:20.313755-05:00",
+ "updated": "2026-12-15T16:25:21.326911-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3709.27,
-   "feed": "real-time gold (PAXG, matched to spot +14.62)",
-   "time": "2026-12-15T16:15:00-05:00"
+   "price": 3709.35,
+   "feed": "real-time gold (PAXG, matched to spot +15.54)",
+   "time": "2026-12-15T16:20:00-05:00"
   }
  },
  "stats": {
@@ -221,11 +221,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
     "The Iran war has changed the world forever - Foreign Policy",
-    "US sanctions 8 entities, individuals over scam compounds in Southeast Asia - Anadolu Ajans\u0131",
-    "'Largest exchange of this war': 500 Ukrainian POWs returned from Russian captivity as multiple-stage swap starts - The Kyiv Independent"
+    "As the Houthis Advance, Aden Braces for the Return of Yemen\u2019s War - dawnmena.org",
+    "US sanctions 8 entities, individuals over scam compounds in Southeast Asia - Anadolu Ajans\u0131"
    ]
   },
   "today": [
