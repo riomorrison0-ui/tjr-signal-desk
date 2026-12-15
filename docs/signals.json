@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T22:30:20.388343-05:00",
+ "updated": "2026-12-14T22:35:20.286301-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3694.68,
-   "feed": "real-time gold (PAXG, matched to spot +18.04)",
-   "time": "2026-12-14T22:25:00-05:00"
+   "price": 3694.36,
+   "feed": "real-time gold (PAXG, matched to spot +18.71)",
+   "time": "2026-12-14T22:30:00-05:00"
   }
  },
  "stats": {
@@ -216,13 +216,9 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
-   "examples": [
-    "Four Russian deserters recount horrors of Putin's war: 'More than a hundred soldiers died in my arms' - Le Monde.fr",
-    "Ukraine war is spreading as civilian casualties reach four-year high, UN warns - The National",
-    "For Gaza women, war takes away chance to become mothers - Al-Monitor"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
