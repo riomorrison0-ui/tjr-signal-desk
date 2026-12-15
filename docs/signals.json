@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T23:35:20.315792-05:00",
+ "updated": "2026-12-14T23:40:20.279411-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3698.35,
-   "feed": "real-time gold (PAXG, matched to spot +18.80)",
-   "time": "2026-12-14T23:30:00-05:00"
+   "price": 3697.61,
+   "feed": "real-time gold (PAXG, matched to spot +19.85)",
+   "time": "2026-12-14T23:35:00-05:00"
   }
  },
  "stats": {
@@ -217,11 +217,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Donald Trump says 'it takes two to tango' to end war in Ukraine after Vladimir Putin addresses G20 - BBC",
-    "EU Sanctions Iran's Revolutionary Guards Over Fridge Hacks - NDTV",
-    "UK insists Ukraine war policy remains unchanged after Johnson accuses Burnham of U-turn - Anadolu Ajans\u0131"
+    "Boom heard in Riyadh as Saudi-led coalition reports missile interception - i24NEWS",
+    "G20 summit dominated by war and economic crisis - World Socialist Web Site",
+    "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 - BBC"
    ]
   },
   "today": [
