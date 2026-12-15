@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T08:55:20.357850-05:00",
+ "updated": "2026-12-15T09:00:20.355044-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3683.34,
-   "feed": "real-time gold (PAXG, matched to spot +15.21)",
-   "time": "2026-12-15T08:50:00-05:00"
+   "price": 3675.24,
+   "feed": "real-time gold (PAXG, matched to spot +14.40)",
+   "time": "2026-12-15T08:55:00-05:00"
   }
  },
  "stats": {
@@ -192,31 +192,8 @@
   ]
  },
  "news": {
-  "blackout": {
-   "title": "Core PPI m/m",
-   "country": "USD",
-   "impact": "High",
-   "time": "2026-12-15T13:30:00+00:00",
-   "forecast": "0.2%",
-   "previous": "0.3%"
-  },
+  "blackout": null,
   "next": [
-   {
-    "title": "Core PPI m/m",
-    "country": "USD",
-    "impact": "High",
-    "time": "2026-12-15T13:30:00+00:00",
-    "forecast": "0.2%",
-    "previous": "0.3%"
-   },
-   {
-    "title": "PPI m/m",
-    "country": "USD",
-    "impact": "High",
-    "time": "2026-12-15T13:30:00+00:00",
-    "forecast": "-0.1%",
-    "previous": "0.3%"
-   },
    {
     "title": "Core Retail Sales m/m",
     "country": "USD",
@@ -224,15 +201,23 @@
     "time": "2026-12-16T13:30:00+00:00",
     "forecast": "-0.1%",
     "previous": "0.6%"
+   },
+   {
+    "title": "Retail Sales m/m",
+    "country": "USD",
+    "impact": "High",
+    "time": "2026-12-16T13:30:00+00:00",
+    "forecast": "0.0%",
+    "previous": "0.2%"
    }
   ],
   "risk": {
    "level": "high",
    "count": 6,
    "examples": [
-    "Donald Trump\u2019s \u2018two to tango\u2019 Ukraine war remark rebuffed by Downing Street - Ealing Times",
-    "EU sanctions Iranian cyber unit over French supermarket refrigeration attacks - FreshPlaza",
-    "The covert front of the Russia-Ukraine war: Europe - Anadolu Ajans\u0131"
+    "Annual Tug of War bout for New Brighton RNLI - RNLI",
+    "Kremlin-linked A7 moved $10.4B of Tether to dodge sanctions, FT finds - Dealroom",
+    "UK sanctions four South Sudan officials for \u2018atrocities\u2019 - Arab News"
    ]
   },
   "today": [
@@ -6970,7 +6955,7 @@
    "notes": [],
    "strategy": "rsi2",
    "entry_type": "market",
-   "hold_until": "2026-12-25T07:30:00-05:00",
+   "hold_until": "2026-12-15T09:00:00-05:00",
    "why": "Sharp rally (RSI(2) 82) against the 30min trend: fade it back to the 5-bar average",
    "sent_at": "2026-12-15T07:30:20.480738-05:00",
    "initial_status": "open",
