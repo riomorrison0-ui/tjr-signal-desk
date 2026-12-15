@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T10:50:20.256549-05:00",
+ "updated": "2026-12-15T10:55:20.220484-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3695.03,
-   "feed": "real-time gold (PAXG, matched to spot +15.84)",
-   "time": "2026-12-15T10:45:00-05:00"
+   "price": 3702.82,
+   "feed": "real-time gold (PAXG, matched to spot +17.23)",
+   "time": "2026-12-15T10:50:00-05:00"
   }
  },
  "stats": {
@@ -216,12 +216,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "Downing Street says there is \u2018only one aggressor\u2019 in Ukraine-Russia war - The Independent",
-    "Kallas sanctions ok - European Interest",
-    "UK to lose air superiority over North Sea \u201cwithin weeks\u201d of war with Russia, parliament warns - Janes Defence Intelligence"
+    "In a Taiwan War, Would China Strike First in Space? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+    "Putin\u2019s price for peace: what his G20 demands mean for war in Ukraine - The Times",
+    "Downing Street says there is \u2018only one aggressor\u2019 in Ukraine-Russia war - The Independent"
    ]
   },
   "today": [
