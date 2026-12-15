@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T23:50:20.339052-05:00",
+ "updated": "2026-12-14T23:55:20.286029-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3698.9,
-   "feed": "real-time gold (PAXG, matched to spot +19.21)",
-   "time": "2026-12-14T23:45:00-05:00"
+   "price": 3700.86,
+   "feed": "real-time gold (PAXG, matched to spot +18.86)",
+   "time": "2026-12-14T23:50:00-05:00"
   }
  },
  "stats": {
@@ -217,11 +217,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses - Reuters",
     "Boom heard in Riyadh as Saudi-led coalition reports missile interception - i24NEWS",
-    "G20 summit dominated by war and economic crisis - World Socialist Web Site",
-    "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20 - BBC"
+    "G20 summit dominated by war and economic crisis - World Socialist Web Site"
    ]
   },
   "today": [
