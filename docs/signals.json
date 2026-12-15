@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T05:05:20.359695-05:00",
+ "updated": "2026-12-15T05:10:20.319773-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3708.03,
-   "feed": "real-time gold (PAXG, matched to spot +17.28)",
-   "time": "2026-12-15T05:00:00-05:00"
+   "price": 3706.82,
+   "feed": "real-time gold (PAXG, matched to spot +15.03)",
+   "time": "2026-12-15T05:05:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "\u2018Blow up\u2019 over PM\u2019s position on war in Ukraine at G20 | Morning Call - Sky News",
-    "Western leaders confront Putin over Ukraine war at Trump\u2019s G20 summit - CNBC",
-    "Kongsberg\u2019s NSM-SL Submarine Cruise Missile Takes Shape as Spain Assumes Solo Funding - Naval News"
+    "Trump: 'It takes two to tango' to end war in Ukraine - BBC",
+    "Wife of The Killers guitarist sustained severe injuries during home invasion - The Independent",
+    "\u2018Blow up\u2019 over PM\u2019s position on war in Ukraine at G20 | Morning Call - Sky News"
    ]
   },
   "today": [
