@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T00:50:20.323103-05:00",
+ "updated": "2026-12-15T00:55:20.341495-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3696.09,
-   "feed": "real-time gold (PAXG, matched to spot +18.70)",
-   "time": "2026-12-15T00:45:00-05:00"
+   "price": 3700.29,
+   "feed": "real-time gold (PAXG, matched to spot +18.98)",
+   "time": "2026-12-15T00:50:00-05:00"
   }
  },
  "stats": {
@@ -217,11 +217,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
     "G20 Summit: Germany's Merz calls out Russia over Ukraine war - DW.com",
-    "Putin\u2019s defense of Ukraine war gets heavy pushback at G20 - The Japan Times",
-    "\"It takes two to tango\" \u2013 Trump again said that ending the war depends not only on Putin, but also on Zelenskyy - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
+    "EU Targets Traffickers With Sanctions - Kurdistan24",
+    "Trump's Defense Bill Veto Threat: What It Means for Iran War Funding and Fuel Costs - Around Prague"
    ]
   },
   "today": [
