@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T00:35:20.349995-05:00",
+ "updated": "2026-12-15T00:40:20.311460-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3696.38,
-   "feed": "real-time gold (PAXG, matched to spot +18.19)",
-   "time": "2026-12-15T00:30:00-05:00"
+   "price": 3695.16,
+   "feed": "real-time gold (PAXG, matched to spot +16.94)",
+   "time": "2026-12-15T00:35:00-05:00"
   }
  },
  "stats": {
@@ -219,9 +219,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Trump's Defense Bill Veto Threat: What It Means for Iran War Funding and Fuel Costs - Around Prague",
-    "The Ethiopia\u2013Eritrea Border War Is About the Sea, Not Tigray - Modern Diplomacy",
-    "Ukraine \u2022 Kyiv\u2019s ballistic missile thwarted by diplomatic standoff - Intelligence Online"
+    "G20 Summit: Germany's Merz calls out Russia over Ukraine war - DW.com",
+    "Putin\u2019s defense of Ukraine war gets heavy pushback at G20 - The Japan Times",
+    "\"It takes two to tango\" \u2013 Trump again said that ending the war depends not only on Putin, but also on Zelenskyy - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
    ]
   },
   "today": [
