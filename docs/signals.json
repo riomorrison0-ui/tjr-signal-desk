@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T12:55:20.239102-05:00",
+ "updated": "2026-12-15T13:00:20.241498-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3714.33,
-   "feed": "real-time gold (PAXG, matched to spot +13.65)",
-   "time": "2026-12-15T12:50:00-05:00"
+   "price": 3721.28,
+   "feed": "real-time gold (PAXG, matched to spot +17.05)",
+   "time": "2026-12-15T12:55:00-05:00"
   }
  },
  "stats": {
@@ -219,9 +219,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Chairman\u2019s sanctions charges reveal US probe into Czech steel loans - Global Investigations Review",
-    "Seven tests to spot bad analysis of Russia's war on Ukraine - The Kyiv Independent",
-    "The New York Times. . Hunger is rising across Cuba under U.S. sanctions and a nearly year-long fuel blockade. Under pressure, the Cuban government has allowed pricey food markets to displace state-run food banks. Now a divide is emerging between ordinary Cubans and a new class of wealthy entrepreneurs. - Facebook"
+    "U.S., Morocco Partner for Casualty Evacuation Test - U.S. Department of War (.gov)",
+    "\u2018Historic Mistake\u2019: The Hague Risks Losing UN War Crimes Archive to Switzerland - Genocide Watch",
+    "Chairman\u2019s sanctions charges reveal US probe into Czech steel loans - Global Investigations Review"
    ]
   },
   "today": [
