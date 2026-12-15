@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T04:15:20.326627-05:00",
+ "updated": "2026-12-15T04:20:20.394547-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3700.64,
-   "feed": "real-time gold (PAXG, matched to spot +17.02)",
-   "time": "2026-12-15T04:10:00-05:00"
+   "price": 3698.36,
+   "feed": "real-time gold (PAXG, matched to spot +15.80)",
+   "time": "2026-12-15T04:15:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Symposium on Propaganda for War: Reflections on War Propaganda and Free Expression Standards - Opinio Juris",
-    "Eight countries warn against escalation on Sudan\u2019s eastern borders - The Arab Weekly",
-    "Dave Keuning\u2019s \u2018deeply traumatised\u2019 wife broke both feet during home invasion escape, musician reveals - The Independent"
+    "European Union stamps 22nd sanctions package banning Russian symbols - Inside The Games",
+    "Two Centuries of Hostility: How the Historical 'Cold War' Between the UK and Russia Has Been Revived - El Mundo America",
+    "Life on the list: how a UN sanctions designation derailed a Yemeni governor's life - Statewatch"
    ]
   },
   "today": [
