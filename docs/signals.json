@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T22:00:20.313114-05:00",
+ "updated": "2026-12-14T22:05:20.319196-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3686.8,
-   "feed": "real-time gold (PAXG, matched to spot +17.08)",
-   "time": "2026-12-14T21:55:00-05:00"
+   "price": 3689.43,
+   "feed": "real-time gold (PAXG, matched to spot +18.93)",
+   "time": "2026-12-14T22:00:00-05:00"
   }
  },
  "stats": {
@@ -217,11 +217,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Ukraine war is spreading as civilian casualties reach four-year high, UN warns - The National",
     "G20 summit: Germany's Merz calls out Russia over Ukraine war - DW.com",
-    "For Gaza women, war takes away chance to become mothers - Al-Monitor",
-    "New EU sanctions ban Russian teams and athletes from competing in Europe under the Russian flag. But the move could put Germany on a collision course with the International Olympic Committee and jeopardize Munich's bid for the 2036 Summer Games. \n\n#dwsports - Facebook"
+    "For Gaza women, war takes away chance to become mothers - Al-Monitor"
    ]
   },
   "today": [
