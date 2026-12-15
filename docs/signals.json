@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T18:10:20.335279-05:00",
+ "updated": "2026-12-15T18:15:20.342173-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3702.47,
-   "feed": "real-time gold (PAXG, matched to spot +15.56)",
-   "time": "2026-12-15T18:05:00-05:00"
+   "price": 3697.74,
+   "feed": "real-time gold (PAXG, matched to spot +13.83)",
+   "time": "2026-12-15T18:10:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "War Book first draft completed, government confirms - Sky News",
-    "BA passengers taken hostage after UK failed to warn pilot of Kuwait invasion - The Telegraph",
-    "First British war book since the eighties now drafted - UK Defence Journal"
+    "How China Is Trying to Isolate and Wear Down Taiwan Without Going to War - Bloomberg",
+    "Russian ballistic missile attack kills 7, injures another 12, including 4 children in Kyiv as prisoner exchange underway - The Kyiv Independent",
+    "War Book first draft completed, government confirms - Sky News"
    ]
   },
   "today": [
