@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T11:05:23.208769-05:00",
+ "updated": "2026-12-15T11:10:20.216132-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3697.68,
-   "feed": "real-time gold (PAXG, matched to spot +16.63)",
-   "time": "2026-12-15T11:00:00-05:00"
+   "price": 3695.82,
+   "feed": "real-time gold (PAXG, matched to spot +15.11)",
+   "time": "2026-12-15T11:05:00-05:00"
   }
  },
  "stats": {
@@ -219,9 +219,9 @@
    "level": "elevated",
    "count": 4,
    "examples": [
-    "In a Taiwan War, Would China Strike First in Space? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
-    "Putin\u2019s price for peace: what his G20 demands mean for war in Ukraine - The Times",
-    "Downing Street says there is \u2018only one aggressor\u2019 in Ukraine-Russia war - The Independent"
+    "UK military chief to TNA: Iran war should end in negotiated deal - The New Arab",
+    "Mercuria loses Baltic Exchange claim over war-hit Gulf rate - Quantum Commodity Intelligence",
+    "In a Taiwan War, Would China Strike First in Space? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
    ]
   },
   "today": [
