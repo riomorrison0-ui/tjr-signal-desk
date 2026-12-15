@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T08:25:20.342898-05:00",
+ "updated": "2026-12-15T08:30:20.351660-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3707.43,
-   "feed": "real-time gold (PAXG, matched to spot +16.42)",
-   "time": "2026-12-15T08:20:00-05:00"
+   "price": 3701.49,
+   "feed": "real-time gold (PAXG, matched to spot +7.11)",
+   "time": "2026-12-15T08:25:00-05:00"
   }
  },
  "stats": {
@@ -228,11 +228,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Symposium on Propaganda for War: Propaganda for War and Universal Jurisdiction - Opinio Juris",
-    "\u201cResisting the Long War\u201d and the Prison-Military Overlap - Newcity Art",
-    "Burnham is losing his war of words with Putin - The Telegraph"
+    "EU sanctions Iranian cyber unit over French supermarket refrigeration attacks - FreshPlaza",
+    "The covert front of the Russia-Ukraine war: Europe - Anadolu Ajans\u0131",
+    "Bored of war, sport\u2019s guardians are quietly welcoming Russia\u2019s return - The Times"
    ]
   },
   "today": [
