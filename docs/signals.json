@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T06:50:20.314706-05:00",
+ "updated": "2026-12-15T06:55:20.339056-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3696.41,
-   "feed": "real-time gold (PAXG, matched to spot +15.33)",
-   "time": "2026-12-15T06:45:00-05:00"
+   "price": 3697.49,
+   "feed": "real-time gold (PAXG, matched to spot +17.13)",
+   "time": "2026-12-15T06:50:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "UK sanctions 4 over suspected links to atrocities, instability in South Sudan - Anadolu Ajans\u0131",
-    "HTX Sanctions: TRM Labs Tracks the Exchange\u2019s On-Chain Response as It Exits the UK - Disruption Banking",
-    "EU: sanctions against Russian athletes - eurotopics.net"
+    "Get ready for war, says government minister - Punchline-Gloucester.com",
+    "UK sanctions South Sudan military figures responsible for atrocities - LBC",
+    "UK sanctions 4 over suspected links to atrocities, instability in South Sudan - Anadolu Ajans\u0131"
    ]
   },
   "today": [
