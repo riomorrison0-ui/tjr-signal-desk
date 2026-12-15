@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T07:25:20.316906-05:00",
+ "updated": "2026-12-15T07:30:20.480738-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3700.8,
-   "feed": "real-time gold (PAXG, matched to spot +13.80)",
-   "time": "2026-12-15T07:20:00-05:00"
+   "price": 3703.36,
+   "feed": "real-time gold (PAXG, matched to spot +14.82)",
+   "time": "2026-12-15T07:25:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "European parliament sanctions far-left lawmaker over October 7 memorial disruption - The Jewish Chronicle",
-    "France launches development and production of next-gen Naval Cruise Missile - Janes Defence Intelligence",
-    "Get ready for war, says government minister - Punchline-Gloucester.com"
+    "ICC urges EU to act now to shield court from US sanctions - Anadolu Ajans\u0131",
+    "Iran War Sets Up Trump-Congress Clashes for New Year - Bloomberg.com",
+    "UK sanctions 4 over suspected links to atrocities, instability in South Sudan - A News"
    ]
   },
   "today": [
@@ -6940,6 +6940,66 @@
   "runtime_s": 3854
  },
  "signals": [
+  {
+   "id": "XAUUSD-rsi2-20261215-0725-SELL",
+   "instrument": "XAUUSD",
+   "side": "SELL",
+   "level_name": "rsi2",
+   "level": 3703.36,
+   "sweep_time": "2026-12-15T07:30:00-05:00",
+   "confirm_time": "2026-12-15T07:30:00-05:00",
+   "entry": 3703.36,
+   "stop": 3724.71,
+   "target": 3671.34,
+   "rr": 1.0,
+   "bias": "",
+   "killzone": "",
+   "valid_until": "2026-12-15T07:30:00-05:00",
+   "status": "open",
+   "fill_time": "2026-12-15T07:30:00-05:00",
+   "exit_time": null,
+   "exit_price": null,
+   "r": null,
+   "notes": [],
+   "strategy": "rsi2",
+   "entry_type": "market",
+   "hold_until": "2026-12-25T07:30:00-05:00",
+   "why": "Sharp rally (RSI(2) 82) against the 30min trend: fade it back to the 5-bar average",
+   "sent_at": "2026-12-15T07:30:20.480738-05:00",
+   "initial_status": "open",
+   "feed": "real-time gold (PAXG, matched to spot +14.82)",
+   "gbpusd": 1.28253,
+   "account_gbp": 1972.82,
+   "lots": 0.02,
+   "risk_pct": 2.0,
+   "legs": [
+    {
+     "n": 1,
+     "tp": 3692.69,
+     "r_mult": 0.5,
+     "lots": 0.01,
+     "status": "open"
+    },
+    {
+     "n": 3,
+     "tp": 3671.34,
+     "r_mult": 1.5,
+     "lots": 0.01,
+     "status": "open"
+    }
+   ],
+   "news": {
+    "risk": "high",
+    "next": {
+     "title": "Core PPI m/m",
+     "country": "USD",
+     "impact": "High",
+     "time": "2026-12-15T13:30:00+00:00",
+     "forecast": "0.2%",
+     "previous": "0.3%"
+    }
+   }
+  },
   {
    "id": "XAUUSD-rsi2-20261215-0225-SELL",
    "instrument": "XAUUSD",
