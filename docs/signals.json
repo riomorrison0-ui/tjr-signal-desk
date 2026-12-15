@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T15:15:20.222551-05:00",
+ "updated": "2026-12-15T15:20:20.237974-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3715.21,
-   "feed": "real-time gold (PAXG, matched to spot +14.16)",
-   "time": "2026-12-15T15:10:00-05:00"
+   "price": 3715.39,
+   "feed": "real-time gold (PAXG, matched to spot +15.39)",
+   "time": "2026-12-15T15:15:00-05:00"
   }
  },
  "stats": {
@@ -220,8 +220,8 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 4,
    "examples": [
     "\u2018Hello, Mum\u2019: Ukrainians rejoice in biggest prisoner swap of the war - The Times",
     "EU\u2019s Kallas offers Israel a reset as Lapid works to shelve sanctions threat - Al-Monitor",
