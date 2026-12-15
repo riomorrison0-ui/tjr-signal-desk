@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T15:00:20.236261-05:00",
+ "updated": "2026-12-15T15:05:20.254565-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3716.15,
-   "feed": "real-time gold (PAXG, matched to spot +16.35)",
-   "time": "2026-12-15T14:55:00-05:00"
+   "price": 3721.11,
+   "feed": "real-time gold (PAXG, matched to spot +15.25)",
+   "time": "2026-12-15T15:00:00-05:00"
   }
  },
  "stats": {
@@ -220,12 +220,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 6,
    "examples": [
-    "Canada: New Sanctions for Job Bank Misuse Take Effect - Fragomen",
-    "Washington arms both Greece and T\u00fcrkiye as Eastern Mediterranean edges toward war - World Socialist Web Site",
-    "Turning Ukraine truces into ceasefire \u2018is our goal,' says Italian premier - Anadolu Ajans\u0131"
+    "\u2018Hello, Mum\u2019: Ukrainians rejoice in biggest prisoner swap of the war - The Times",
+    "EU\u2019s Kallas offers Israel a reset as Lapid works to shelve sanctions threat - Al-Monitor",
+    "Canada: New Sanctions for Job Bank Misuse Take Effect - Fragomen"
    ]
   },
   "today": [
