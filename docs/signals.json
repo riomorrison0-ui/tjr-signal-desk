@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T06:35:20.324692-05:00",
+ "updated": "2026-12-15T06:40:20.325273-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3694.68,
-   "feed": "real-time gold (PAXG, matched to spot +15.45)",
-   "time": "2026-12-15T06:30:00-05:00"
+   "price": 3694.49,
+   "feed": "real-time gold (PAXG, matched to spot +15.42)",
+   "time": "2026-12-15T06:35:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "DW News. . With tensions at the G20 running high over the war in Ukraine, German Chancellor Friedrich Merz hit out at Russia's Foreign Minister Sergey Lavrov, the most senior Russian representative in Miami. Merz explicitly rejected Moscow's claim that it is fighting \"Nazis\" in Ukraine and said that Russia hasn't won a single square kilometer of Ukrainian territory this year. Russian President Vladimir Putin addressed world leaders at the Miami summit via video link, using the opportunity to criticize Western sanctions against Russia. #dwnews - Facebook",
-    "Collection: The Rules of War Under International Law - Diplomacy and Law",
-    "IDF kills Yahya Sinwar\u2019s former bodyguard in Gaza airstrike - The Jewish Chronicle"
+    "UK sanctions 4 over suspected links to atrocities, instability in South Sudan - Anadolu Ajans\u0131",
+    "HTX Sanctions: TRM Labs Tracks the Exchange\u2019s On-Chain Response as It Exits the UK - Disruption Banking",
+    "EU: sanctions against Russian athletes - eurotopics.net"
    ]
   },
   "today": [
