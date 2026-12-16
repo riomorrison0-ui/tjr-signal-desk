@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T13:50:20.245582-05:00",
+ "updated": "2026-12-16T13:55:20.286989-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3636.38,
-   "feed": "real-time gold (PAXG, matched to spot +12.13)",
-   "time": "2026-12-16T13:45:00-05:00"
+   "price": 3633.42,
+   "feed": "real-time gold (PAXG, matched to spot +12.31)",
+   "time": "2026-12-16T13:50:00-05:00"
   }
  },
  "stats": {
@@ -206,9 +206,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Air Force officer departs military as conscientious objector over Iran war - The Independent",
-    "US imposes sanctions on Bahamas-based cocaine trafficking network - Anadolu Ajans\u0131",
-    "A Ceasefire Is Not a Peace Deal - Persuasion | Yascha Mounk"
+    "Departing UN chief Guterres blames big powers for war-ridden world - Reuters",
+    "100,000 civil servants strike\u2014Burnham government has money for war but not for pay - World Socialist Web Site",
+    "Air Force officer departs military as conscientious objector over Iran war - The Independent"
    ]
   },
   "today": [
