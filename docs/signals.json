@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T07:55:20.453373-05:00",
+ "updated": "2026-12-16T08:00:20.456010-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3658.72,
-   "feed": "real-time gold (PAXG, matched to spot +13.78)",
-   "time": "2026-12-16T07:50:00-05:00"
+   "price": 3656.05,
+   "feed": "real-time gold (PAXG, matched to spot +10.04)",
+   "time": "2026-12-16T07:55:00-05:00"
   }
  },
  "stats": {
@@ -200,7 +200,14 @@
   ]
  },
  "news": {
-  "blackout": null,
+  "blackout": {
+   "title": "Core Retail Sales m/m",
+   "country": "USD",
+   "impact": "High",
+   "time": "2026-12-16T13:30:00+00:00",
+   "forecast": "-0.1%",
+   "previous": "0.6%"
+  },
   "next": [
    {
     "title": "Core Retail Sales m/m",
@@ -6948,6 +6955,57 @@
   "runtime_s": 3854
  },
  "signals": [
+  {
+   "id": "XAUUSD-rsi2-20261216-0755-SELL",
+   "instrument": "XAUUSD",
+   "side": "SELL",
+   "level_name": "rsi2",
+   "level": 3656.05,
+   "sweep_time": "2026-12-16T08:00:00-05:00",
+   "confirm_time": "2026-12-16T08:00:00-05:00",
+   "entry": 3656.05,
+   "stop": 3678.96,
+   "target": 3621.69,
+   "rr": 1.0,
+   "bias": "",
+   "killzone": "",
+   "valid_until": "2026-12-16T08:00:00-05:00",
+   "status": "skipped",
+   "fill_time": "2026-12-16T08:00:00-05:00",
+   "exit_time": null,
+   "exit_price": null,
+   "r": null,
+   "notes": [
+    "news blackout: Core Retail Sales m/m"
+   ],
+   "strategy": "rsi2",
+   "entry_type": "market",
+   "hold_until": "2026-12-26T08:00:00-05:00",
+   "why": "Sharp rally (RSI(2) 85) against the 30min trend: fade it back to the 5-bar average",
+   "sent_at": "2026-12-16T08:00:20.456010-05:00",
+   "initial_status": "open",
+   "feed": "real-time gold (PAXG, matched to spot +10.04)",
+   "gbpusd": 1.27753,
+   "account_gbp": 1992.08,
+   "lots": 0.02,
+   "risk_pct": 2.0,
+   "legs": [
+    {
+     "n": 1,
+     "tp": 3644.6,
+     "r_mult": 0.5,
+     "lots": 0.01,
+     "status": "open"
+    },
+    {
+     "n": 3,
+     "tp": 3621.69,
+     "r_mult": 1.5,
+     "lots": 0.01,
+     "status": "open"
+    }
+   ]
+  },
   {
    "id": "XAUUSD-rsi2-20261215-1155-SELL",
    "instrument": "XAUUSD",

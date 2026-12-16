@@ -2704,10 +2704,61 @@
     }
    },
    "pnl_gbp": -9.95
+  },
+  "XAUUSD-rsi2-20261216-0755-SELL": {
+   "id": "XAUUSD-rsi2-20261216-0755-SELL",
+   "instrument": "XAUUSD",
+   "side": "SELL",
+   "level_name": "rsi2",
+   "level": 3656.05,
+   "sweep_time": "2026-12-16T08:00:00-05:00",
+   "confirm_time": "2026-12-16T08:00:00-05:00",
+   "entry": 3656.05,
+   "stop": 3678.96,
+   "target": 3621.69,
+   "rr": 1.0,
+   "bias": "",
+   "killzone": "",
+   "valid_until": "2026-12-16T08:00:00-05:00",
+   "status": "skipped",
+   "fill_time": "2026-12-16T08:00:00-05:00",
+   "exit_time": null,
+   "exit_price": null,
+   "r": null,
+   "notes": [
+    "news blackout: Core Retail Sales m/m"
+   ],
+   "strategy": "rsi2",
+   "entry_type": "market",
+   "hold_until": "2026-12-26T08:00:00-05:00",
+   "why": "Sharp rally (RSI(2) 85) against the 30min trend: fade it back to the 5-bar average",
+   "sent_at": "2026-12-16T08:00:20.456010-05:00",
+   "initial_status": "open",
+   "feed": "real-time gold (PAXG, matched to spot +10.04)",
+   "gbpusd": 1.27753,
+   "account_gbp": 1992.08,
+   "lots": 0.02,
+   "risk_pct": 2.0,
+   "legs": [
+    {
+     "n": 1,
+     "tp": 3644.6,
+     "r_mult": 0.5,
+     "lots": 0.01,
+     "status": "open"
+    },
+    {
+     "n": 3,
+     "tp": 3621.69,
+     "r_mult": 1.5,
+     "lots": 0.01,
+     "status": "open"
+    }
+   ]
   }
  },
  "created": "2026-11-06T14:07:44.404822+00:00",
- "updated": "2026-12-16T07:55:20.453373-05:00",
+ "updated": "2026-12-16T08:00:20.456010-05:00",
  "tg_chat": "-5265949283",
  "tg_hello": "2026-11-06T09:11:55.080480-05:00",
  "tg_offset": 620043535,
