@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T14:05:20.263971-05:00",
+ "updated": "2026-12-16T14:10:20.243141-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3634.99,
-   "feed": "real-time gold (PAXG, matched to spot +13.96)",
-   "time": "2026-12-16T14:00:00-05:00"
+   "price": 3644.05,
+   "feed": "real-time gold (PAXG, matched to spot +14.05)",
+   "time": "2026-12-16T14:05:00-05:00"
   }
  },
  "stats": {
@@ -206,9 +206,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Departing UN chief Guterres blames big powers for war-ridden world - Reuters",
-    "100,000 civil servants strike\u2014Burnham government has money for war but not for pay - World Socialist Web Site",
-    "Air Force officer departs military as conscientious objector over Iran war - The Independent"
+    "Ukraine war latest: Ukraine returns 1002 POWs over 2 days in biggest prisoner exchange of Russia's war - The Kyiv Independent",
+    "Departing UN chief Guterres blames big powers for war-ridden world - Arab News",
+    "100,000 civil servants strike\u2014Burnham government has money for war but not for pay - World Socialist Web Site"
    ]
   },
   "today": [
