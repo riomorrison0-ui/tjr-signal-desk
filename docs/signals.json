@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T12:30:20.263911-05:00",
+ "updated": "2026-12-16T12:35:20.312678-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3622.89,
-   "feed": "real-time gold (PAXG, matched to spot +13.47)",
-   "time": "2026-12-16T12:25:00-05:00"
+   "price": 3622.32,
+   "feed": "real-time gold (PAXG, matched to spot +13.26)",
+   "time": "2026-12-16T12:30:00-05:00"
   }
  },
  "stats": {
@@ -204,11 +204,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "The risks of 'no war, no peace' between Washington and Tehran - The New Arab",
-    "EU Slaps Sanctions on Iranian State Actors Linked to Cyberattacks on Supermarkets - Food Manufacturing",
-    "Russian Oligarch's Wife Secures Sanctions List Removal - Law360"
+    "Don\u2019t Draft Me Into The War On Cancer - Noema Magazine",
+    "How did the Rohilla War later become an accusation against Warren Hastings? - Britannica",
+    "What caused the First Maratha War during Warren Hastings's administration? - Britannica"
    ]
   },
   "today": [
