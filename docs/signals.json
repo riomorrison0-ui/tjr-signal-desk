@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T08:30:20.447463-05:00",
+ "updated": "2026-12-16T08:35:20.449547-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3636.03,
-   "feed": "real-time gold (PAXG, matched to spot +8.71)",
-   "time": "2026-12-16T08:25:00-05:00"
+   "price": 3631.7,
+   "feed": "real-time gold (PAXG, matched to spot +13.27)",
+   "time": "2026-12-16T08:30:00-05:00"
   }
  },
  "stats": {
@@ -230,9 +230,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "\u2018This isn\u2019t what I want to be a part of\u2019: Air Force officer leaves military over Iran war - MS NOW",
-    "Symposium on Propaganda for War: A View from Ukraine - How Propaganda Turns Children into Soldiers - Opinio Juris",
-    "France's Macron says first Freyja missile test to take place in early 2027 - Reuters"
+    "Spies Across Europe See Russia Wanting Chaos Without Wider War - Insurance Journal",
+    "Sanctions, Economic Pressure on Iran Destined to Fail: FM - Tasnim",
+    "\u2018This isn\u2019t what I want to be a part of\u2019: Air Force officer leaves military over Iran war - MS NOW"
    ]
   },
   "today": [
