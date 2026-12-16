@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T11:15:20.270134-05:00",
+ "updated": "2026-12-16T11:20:20.248223-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3626.12,
-   "feed": "real-time gold (PAXG, matched to spot +9.64)",
-   "time": "2026-12-16T11:10:00-05:00"
+   "price": 3621.57,
+   "feed": "real-time gold (PAXG, matched to spot +12.58)",
+   "time": "2026-12-16T11:15:00-05:00"
   }
  },
  "stats": {
@@ -204,11 +204,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Wage War: \u201cYou can direct-quote this: I want to be Metallica!\u201d - Kerrang!",
-    "YEAR-ENDER - Global economy in 2026: War and inflation contrast with AI-driven growth - Anadolu Ajans\u0131",
-    "Associated Press: US Sanctions South Sudan\u2019s Vice President Over Abuses - https://thesentry.org/"
+    "German energy industry warns of rising household bills as Iran war costs filter through - Anadolu Ajans\u0131",
+    "Russia and Ukraine Launch Exchange of Over 3,400 Prisoners of War - caspiannews.com",
+    "Fabiola Mart\u00ednez Rodr\u00edguez Traces Mexican Art's Influence in Cold War Europe : SLU - Saint Louis University"
    ]
   },
   "today": [
