@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T05:10:20.487050-05:00",
+ "updated": "2026-12-16T05:15:20.423827-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3668.88,
-   "feed": "real-time gold (PAXG, matched to spot +13.81)",
-   "time": "2026-12-16T05:05:00-05:00"
+   "price": 3663.36,
+   "feed": "real-time gold (PAXG, matched to spot +12.99)",
+   "time": "2026-12-16T05:10:00-05:00"
   }
  },
  "stats": {
@@ -220,12 +220,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
+    "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war - The Guardian",
     "OpenAI, Anthropic and Meta Expose Russian AI Network Recruiting Foreigners for War - UNITED24 Media",
-    "Kirsty McNeill imposes South Sudan sanctions and releases \u00a36.5m aid uplift - www.labourhome.co.uk",
-    "On the Strait of Hormuz, Oman Becomes Iran\u2019s Sanctions Loophole - Inkstick Media"
+    "European Court holds Russia responsible in cases concerning 2008 war and occupation of Georgian territories - JAMnews"
    ]
   },
   "today": [
