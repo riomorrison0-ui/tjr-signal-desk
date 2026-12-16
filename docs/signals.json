@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T23:55:20.366306-05:00",
+ "updated": "2026-12-16T00:00:20.427936-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3686.6,
-   "feed": "real-time gold (PAXG, matched to spot +16.91)",
-   "time": "2026-12-15T23:50:00-05:00"
+   "price": 3689.9,
+   "feed": "real-time gold (PAXG, matched to spot +17.45)",
+   "time": "2026-12-15T23:55:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Japan's November oil import price in yen hits record as Iran war drags on - Reuters",
+    "Is Zelensky resigning? He says he would step down if Russia ends the war, and Trump says 'let him do it' - Nacionale",
     "Tech firms say they busted recruitment campaign for Russia\u2019s war in Ukraine - Al Jazeera",
-    "Seven killed, 20 injured in Russian missile attack on Kyiv on Dec 15 - Ukrinform"
+    "Japan's November oil import price in yen hits record as Iran war drags on - Reuters"
    ]
   },
   "today": [
