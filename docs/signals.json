@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T07:45:20.442475-05:00",
+ "updated": "2026-12-16T07:50:20.461124-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3661.12,
-   "feed": "real-time gold (PAXG, matched to spot +14.55)",
-   "time": "2026-12-16T07:40:00-05:00"
+   "price": 3661.4,
+   "feed": "real-time gold (PAXG, matched to spot +15.19)",
+   "time": "2026-12-16T07:45:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Andy Burnham threatens \u2018significant\u2019 sanctions against households that fail to pay his new \u00a3150 BBC tax - as Labour warned it faces revolt - www.lbc.co.uk",
-    "Russia and Ukraine Begin Largest Prisoner Exchange of the War, While G20 Leaders Critique Putin - commonspace.eu",
-    "Thanks given to Flitwick historian for highlighting heroic World War Two story - Bedford Today"
+    "Trump\u2019s special envoys refuse to call Russia\u2019s Ukraine invasion illegal - The Independent",
+    "Rubio defends Russia engagement to end war in Ukraine - \u0633\u0627\u0646\u0627",
+    "Zelenskyy seeks European backing to build a new missile defense system for Ukraine - ABC News - Breaking News, Latest News and Videos"
    ]
   },
   "today": [
