@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T20:50:20.321132-05:00",
+ "updated": "2026-12-15T20:55:20.308333-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3685.49,
-   "feed": "real-time gold (PAXG, matched to spot +14.16)",
-   "time": "2026-12-15T20:45:00-05:00"
+   "price": 3685.45,
+   "feed": "real-time gold (PAXG, matched to spot +14.49)",
+   "time": "2026-12-15T20:50:00-05:00"
   }
  },
  "stats": {
@@ -221,7 +221,7 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
     "Russia and Ukraine begin the biggest prisoner exchange of the war | BBC News - Modern Ghana",
     "An Australian targeting network for a missile-based maritime denial force - The Strategist | ASPI's analysis and commentary site",
