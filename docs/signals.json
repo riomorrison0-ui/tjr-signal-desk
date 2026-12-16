@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T06:30:20.451499-05:00",
+ "updated": "2026-12-16T06:35:20.455627-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3656.51,
-   "feed": "real-time gold (PAXG, matched to spot +13.28)",
-   "time": "2026-12-16T06:25:00-05:00"
+   "price": 3660.57,
+   "feed": "real-time gold (PAXG, matched to spot +15.25)",
+   "time": "2026-12-16T06:30:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "VIDEO | Are sanctions on Russia working? - Trade Finance Global",
-    "\u2018This isn\u2019t what I want to be a part of\u2019: Air Force officer leaves military over Iran war - MS NOW",
-    "Symposium on Propaganda for War: Caging Minds - Militarised Indoctrination as a Legal Wrong - Opinio Juris"
+    "Row Over Serb War Victims\u2019 Memorial Splits Croatia\u2019s Ruling Coalition - Balkan Insight",
+    "Europe Has a Secret Spy Network Helping Ukraine Disrupt Russia\u2019s War Effort\u2014It\u2019s Called Legoland - UNITED24 Media",
+    "IOM Chief: War and Cold Force Nearly 4 Million Ukrainians from Home - International Organization for Migration"
    ]
   },
   "today": [
