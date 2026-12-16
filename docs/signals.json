@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T21:35:20.337017-05:00",
+ "updated": "2026-12-15T21:40:20.331868-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3680.37,
-   "feed": "real-time gold (PAXG, matched to spot +16.71)",
-   "time": "2026-12-15T21:30:00-05:00"
+   "price": 3684.14,
+   "feed": "real-time gold (PAXG, matched to spot +16.13)",
+   "time": "2026-12-15T21:35:00-05:00"
   }
  },
  "stats": {
@@ -221,11 +221,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war - Reuters",
-    "Japan to earmark 1.3 trillion yen for missile-equipped submarines - Asia News Network",
-    "Russia and Ukraine begin the biggest prisoner exchange of the war | BBC News - Modern Ghana"
+    "Trump says Putin wants to end Ukraine war and Zelensky doesn\u2019t - The Washington Post",
+    "As G20 Summit Ends, Trump Blames Zelensky for Ukraine War - The New York Times",
+    "EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war - Reuters"
    ]
   },
   "today": [
