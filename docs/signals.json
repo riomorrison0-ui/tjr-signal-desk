@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T12:00:20.320362-05:00",
+ "updated": "2026-12-16T12:05:20.231822-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3624.43,
-   "feed": "real-time gold (PAXG, matched to spot +12.77)",
-   "time": "2026-12-16T11:55:00-05:00"
+   "price": 3625.7,
+   "feed": "real-time gold (PAXG, matched to spot +11.30)",
+   "time": "2026-12-16T12:00:00-05:00"
   }
  },
  "stats": {
@@ -204,11 +204,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "NAZA, Birds of War: MENA films feature in 2027 Oscars shortlists - The New Arab",
-    "Russia Escalates War, Says UK at FSC - Mirage News",
-    "German energy industry warns of rising household bills as Iran war costs filter through - Anadolu Ajans\u0131"
+    "Call for Christmas 'ceasefire' as protest tensions rise - Colchester Gazette",
+    "EU Slaps Sanctions on Iranian State Actors Linked to Cyberattacks on Supermarkets - Food Manufacturing",
+    "At least five injured after missile strikes Russian gunpowder factory - The Independent"
    ]
   },
   "today": [
