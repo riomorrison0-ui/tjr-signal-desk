@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T01:30:20.418942-05:00",
+ "updated": "2026-12-16T01:35:20.355206-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3679.47,
-   "feed": "real-time gold (PAXG, matched to spot +17.56)",
-   "time": "2026-12-16T01:25:00-05:00"
+   "price": 3679.25,
+   "feed": "real-time gold (PAXG, matched to spot +18.09)",
+   "time": "2026-12-16T01:30:00-05:00"
   }
  },
  "stats": {
@@ -221,11 +221,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Scottish football is waging a war on pyro it cannot win - The National Scot",
-    "Local elections and the chip war put Taiwan back in the spotlight - Al Majalla",
-    "Leak of UK ambassador\u2019s note on Trump could lead to criminal sanctions \u2013 Burnham - EDP24"
+    "UPDATES: US War on Iran, Day 293 \u2014 400,000+ Displaced in Yemen - EA WorldView",
+    "Trump Hits Out at Zelensky as Ukraine War Divides G20 Leaders - ASHARQ AL-AWSAT English",
+    "Trump says his 'gut' tells him Zelenskyy doesn't want deal to end war but Putin does - Euronews.com"
    ]
   },
   "today": [
