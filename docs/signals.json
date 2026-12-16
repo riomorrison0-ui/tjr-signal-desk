@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T11:45:20.249749-05:00",
+ "updated": "2026-12-16T11:50:20.270972-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3618.6,
-   "feed": "real-time gold (PAXG, matched to spot +11.86)",
-   "time": "2026-12-16T11:40:00-05:00"
+   "price": 3624.13,
+   "feed": "real-time gold (PAXG, matched to spot +12.13)",
+   "time": "2026-12-16T11:45:00-05:00"
   }
  },
  "stats": {
@@ -206,9 +206,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "NAZA, Birds of War: MENA films feature in 2027 Oscars shortlists - The New Arab",
     "Russia Escalates War, Says UK at FSC - Mirage News",
-    "German energy industry warns of rising household bills as Iran war costs filter through - Anadolu Ajans\u0131",
-    "Fabiola Mart\u00ednez Rodr\u00edguez Traces Mexican Art's Influence in Cold War Europe : SLU - Saint Louis University"
+    "German energy industry warns of rising household bills as Iran war costs filter through - Anadolu Ajans\u0131"
    ]
   },
   "today": [
