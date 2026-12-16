@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T23:25:20.339167-05:00",
+ "updated": "2026-12-15T23:30:20.341817-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3691.05,
-   "feed": "real-time gold (PAXG, matched to spot +17.09)",
-   "time": "2026-12-15T23:20:00-05:00"
+   "price": 3689.22,
+   "feed": "real-time gold (PAXG, matched to spot +15.10)",
+   "time": "2026-12-15T23:25:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Rubio describes exchange with Lavrov as 'mostly casual,' stresses need for dialogue to end Ukraine war - A News",
-    "Trump says Putin wants to end Ukraine war and Zelensky doesn\u2019t - The Washington Post",
-    "In Jordan, International Conference Highlights Duty To Protect Civilians in War - Peace News Network"
+    "Zelensky says he is willing to step down if Russia ends war but doubts Putin's sincerity - Korea JoongAng Daily",
+    "Ukraine-Russia war latest: Trump ends G20 by cosying up to Putin and telling Zelensky to quit - Yahoo News UK",
+    "Rubio describes exchange with Lavrov as 'mostly casual,' stresses need for dialogue to end Ukraine war - A News"
    ]
   },
   "today": [
