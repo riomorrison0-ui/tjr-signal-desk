@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T02:30:20.379335-05:00",
+ "updated": "2026-12-16T02:35:20.329905-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3684.53,
-   "feed": "real-time gold (PAXG, matched to spot +14.53)",
-   "time": "2026-12-16T02:25:00-05:00"
+   "price": 3685.46,
+   "feed": "real-time gold (PAXG, matched to spot +15.99)",
+   "time": "2026-12-16T02:30:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine War, Day 1,756: Russia Murders 7+ Civilians In Kyiv - EA WorldView",
-    "Lessons from 2026: War does not work - Funding the Future",
-    "France orders next-generation naval cruise missile from MBDA - UK Defence Journal"
+    "Madrid political transition could test FMC\u2019s Spain sanctions push - Seatrade Maritime News",
+    "Ben Stokes picked up for \u00a31.2m after bidding war in IPL auction - The Times",
+    "Ukraine War, Day 1,756: Russia Murders 7+ Civilians In Kyiv - EA WorldView"
    ]
   },
   "today": [
