@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T12:15:20.560514-05:00",
+ "updated": "2026-12-16T12:20:20.230944-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3626.03,
-   "feed": "real-time gold (PAXG, matched to spot +12.25)",
-   "time": "2026-12-16T12:10:00-05:00"
+   "price": 3625.14,
+   "feed": "real-time gold (PAXG, matched to spot +12.61)",
+   "time": "2026-12-16T12:15:00-05:00"
   }
  },
  "stats": {
@@ -206,9 +206,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Call for Christmas 'ceasefire' as protest tensions rise - Colchester Gazette",
+    "The risks of 'no war, no peace' between Washington and Tehran - The New Arab",
     "EU Slaps Sanctions on Iranian State Actors Linked to Cyberattacks on Supermarkets - Food Manufacturing",
-    "At least five injured after missile strikes Russian gunpowder factory - The Independent"
+    "Russian Oligarch's Wife Secures Sanctions List Removal - Law360"
    ]
   },
   "today": [
