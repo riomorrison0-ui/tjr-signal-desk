@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T08:55:20.488468-05:00",
+ "updated": "2026-12-16T09:00:20.447826-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3644.24,
-   "feed": "real-time gold (PAXG, matched to spot +13.85)",
-   "time": "2026-12-16T08:50:00-05:00"
+   "price": 3642.89,
+   "feed": "real-time gold (PAXG, matched to spot +13.32)",
+   "time": "2026-12-16T08:55:00-05:00"
   }
  },
  "stats": {
@@ -200,32 +200,8 @@
   ]
  },
  "news": {
-  "blackout": {
-   "title": "Core Retail Sales m/m",
-   "country": "USD",
-   "impact": "High",
-   "time": "2026-12-16T13:30:00+00:00",
-   "forecast": "-0.1%",
-   "previous": "0.6%"
-  },
-  "next": [
-   {
-    "title": "Core Retail Sales m/m",
-    "country": "USD",
-    "impact": "High",
-    "time": "2026-12-16T13:30:00+00:00",
-    "forecast": "-0.1%",
-    "previous": "0.6%"
-   },
-   {
-    "title": "Retail Sales m/m",
-    "country": "USD",
-    "impact": "High",
-    "time": "2026-12-16T13:30:00+00:00",
-    "forecast": "0.0%",
-    "previous": "0.2%"
-   }
-  ],
+  "blackout": null,
+  "next": [],
   "risk": {
    "level": "high",
    "count": 6,
