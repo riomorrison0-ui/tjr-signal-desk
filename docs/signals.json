@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T01:00:20.339681-05:00",
+ "updated": "2026-12-16T01:05:20.370533-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3682.7,
-   "feed": "real-time gold (PAXG, matched to spot +16.03)",
-   "time": "2026-12-16T00:55:00-05:00"
+   "price": 3682.94,
+   "feed": "real-time gold (PAXG, matched to spot +17.17)",
+   "time": "2026-12-16T01:00:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "EU and UK issue fresh cyber sanctions - Risky Business Newsletters",
-    "What Trump says his \u2018gut\u2019 tells him about how the Ukraine war ends - The i Paper",
-    "Total War Aired a Special Show & Tell Livestream to Close Out 2026 - Bleeding Cool News"
+    "A Ukrainian artist\u2019s film opens the door on life in a war zone - Wallpaper*",
+    "Houthis Claim Six Attacks on Saudi Arabia as Regional Escalation Intensifies - Kurdistan24",
+    "Three killed in Russian drone and missile strikes on Sumy - UkrMedia News"
    ]
   },
   "today": [
