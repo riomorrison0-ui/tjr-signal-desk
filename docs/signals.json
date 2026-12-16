@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T03:40:20.362390-05:00",
+ "updated": "2026-12-16T03:41:49.211736-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3666.12,
-   "feed": "real-time gold (PAXG, matched to spot +12.11)",
+   "price": 3665.53,
+   "feed": "real-time gold (PAXG, matched to spot +11.52)",
    "time": "2026-12-16T03:35:00-05:00"
   }
  },
@@ -221,11 +221,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Decoder Replay: A civil war with worldwide impact - News Decoder",
     "Five Ukraine-Russia war updates as Trump calls for Zelensky to quit - The Independent",
-    "Coalition air defenses intercept Houthi cruise missile headed towards Riyadh - Arab News",
-    "Trump: Putin Ready to End Ukraine War, Zelenskyy Is Not... - www.jordannews.jo"
+    "Coalition air defenses intercept Houthi cruise missile headed towards Riyadh - Arab News"
    ]
   },
   "today": [
@@ -317,8 +317,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.31,
-  "gbpusd": 1.28263
+  "stop_cap_usd": 51.1,
+  "gbpusd": 1.27753
  },
  "backtest": {
   "portfolio": {
