@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T03:35:20.353108-05:00",
+ "updated": "2026-12-16T03:40:20.362390-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3671.47,
-   "feed": "real-time gold (PAXG, matched to spot +12.87)",
-   "time": "2026-12-16T03:30:00-05:00"
+   "price": 3666.12,
+   "feed": "real-time gold (PAXG, matched to spot +12.11)",
+   "time": "2026-12-16T03:35:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Belgium Joins European FREYA Missile Defence Project with Ukraine - Oj - Odessa Journal",
-    "Zelenskyy says he will step down if Putin ends the war - POLITICO.eu",
-    "Saudi-led coalition says it intercepted Houthi cruise missile targeting Riyadh region - Anadolu Ajans\u0131"
+    "Five Ukraine-Russia war updates as Trump calls for Zelensky to quit - The Independent",
+    "Coalition air defenses intercept Houthi cruise missile headed towards Riyadh - Arab News",
+    "Trump: Putin Ready to End Ukraine War, Zelenskyy Is Not... - www.jordannews.jo"
    ]
   },
   "today": [
