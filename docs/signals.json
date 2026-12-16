@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T08:00:20.456010-05:00",
+ "updated": "2026-12-16T08:05:20.440301-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3656.05,
-   "feed": "real-time gold (PAXG, matched to spot +10.04)",
-   "time": "2026-12-16T07:55:00-05:00"
+   "price": 3653.6,
+   "feed": "real-time gold (PAXG, matched to spot +13.43)",
+   "time": "2026-12-16T08:00:00-05:00"
   }
  },
  "stats": {
@@ -230,9 +230,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Trump\u2019s special envoys refuse to call Russia\u2019s Ukraine invasion illegal - The Independent",
-    "Rubio defends Russia engagement to end war in Ukraine - \u0633\u0627\u0646\u0627",
-    "Zelenskyy seeks European backing to build a new missile defense system for Ukraine - ABC News - Breaking News, Latest News and Videos"
+    "\u2018This isn\u2019t what I want to be a part of\u2019: Air Force officer leaves military over Iran war - MS NOW",
+    "Symposium on Propaganda for War: A View from Ukraine - How Propaganda Turns Children into Soldiers - Opinio Juris",
+    "Russia almost certainly does not want NATO war, CDS says - UK Defence Journal"
    ]
   },
   "today": [
