@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T04:40:20.452392-05:00",
+ "updated": "2026-12-16T04:45:20.441476-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3659.79,
-   "feed": "real-time gold (PAXG, matched to spot +14.34)",
-   "time": "2026-12-16T04:35:00-05:00"
+   "price": 3660.52,
+   "feed": "real-time gold (PAXG, matched to spot +14.33)",
+   "time": "2026-12-16T04:40:00-05:00"
   }
  },
  "stats": {
@@ -220,12 +220,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Ukraine and Russia swap prisoners ahead of ceasefire - NPR",
-    "Volodymyr Zelenskyy: 'I'll go yesterday if Putin stops the war' - Sky News",
-    "Trump says his 'gut' tells him Zelenskyy doesn't want deal to end war but Putin does - Euronews.com"
+    "Kirsty McNeill imposes South Sudan sanctions and releases \u00a36.5m aid uplift - www.labourhome.co.uk",
+    "On the Strait of Hormuz, Oman Becomes Iran\u2019s Sanctions Loophole - Inkstick Media",
+    "Bomarc Missile: The Nuclear Interceptor That Split Canada - MiGFlug"
    ]
   },
   "today": [
