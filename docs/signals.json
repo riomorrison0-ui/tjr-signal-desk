@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T15:40:20.344289-05:00",
+ "updated": "2026-12-16T15:45:20.343169-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3648.61,
-   "feed": "real-time gold (PAXG, matched to spot +14.34)",
-   "time": "2026-12-16T15:35:00-05:00"
+   "price": 3650.67,
+   "feed": "real-time gold (PAXG, matched to spot +17.38)",
+   "time": "2026-12-16T15:40:00-05:00"
   }
  },
  "stats": {
@@ -206,9 +206,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "U.S. Pacific Command Statement on DPRK Missile Launches - PACOM (.mil)",
-    "Largest prisoner swap in five years of war between Russia and Ukraine - Channel 4",
-    "The UK simulated an AI war \u2013 this is what happened - Channel 4"
+    "The New Fast-Food War: McDonald\u2019s vs. Its Own Franchisees - WSJ",
+    "US Sentinel Nuclear Missile Program Delayed By Five Years - Bloomberg.com",
+    "U.S. Pacific Command Statement on DPRK Missile Launches - PACOM (.mil)"
    ]
   },
   "today": [
