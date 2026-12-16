@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T05:25:20.478205-05:00",
+ "updated": "2026-12-16T05:30:20.458700-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3654.2,
-   "feed": "real-time gold (PAXG, matched to spot +12.46)",
-   "time": "2026-12-16T05:20:00-05:00"
+   "price": 3653.23,
+   "feed": "real-time gold (PAXG, matched to spot +13.31)",
+   "time": "2026-12-16T05:25:00-05:00"
   }
  },
  "stats": {
@@ -220,12 +220,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war - The Guardian",
-    "OpenAI, Anthropic and Meta Expose Russian AI Network Recruiting Foreigners for War - UNITED24 Media",
-    "European Court holds Russia responsible in cases concerning 2008 war and occupation of Georgian territories - JAMnews"
+    "North Korea Again Launches Ballistic Missile Toward the Sea - U.S. News & World Report",
+    "Trump\u2019s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change - CNBC",
+    "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war - The Guardian"
    ]
   },
   "today": [
