@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T06:45:20.439021-05:00",
+ "updated": "2026-12-16T06:50:20.466828-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3660.12,
-   "feed": "real-time gold (PAXG, matched to spot +12.45)",
-   "time": "2026-12-16T06:40:00-05:00"
+   "price": 3656.78,
+   "feed": "real-time gold (PAXG, matched to spot +12.28)",
+   "time": "2026-12-16T06:45:00-05:00"
   }
  },
  "stats": {
@@ -220,13 +220,9 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
-   "examples": [
-    "Row Over Serb War Victims\u2019 Memorial Splits Croatia\u2019s Ruling Coalition - Balkan Insight",
-    "Europe Has a Secret Spy Network Helping Ukraine Disrupt Russia\u2019s War Effort\u2014It\u2019s Called Legoland - UNITED24 Media",
-    "IOM Chief: War and Cold Force Nearly 4 Million Ukrainians from Home - International Organization for Migration"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
