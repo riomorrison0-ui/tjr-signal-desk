@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T20:15:20.341376-05:00",
+ "updated": "2026-12-15T20:20:20.310718-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3694.9,
-   "feed": "real-time gold (PAXG, matched to spot +16.53)",
-   "time": "2026-12-15T20:10:00-05:00"
+   "price": 3690.08,
+   "feed": "real-time gold (PAXG, matched to spot +13.08)",
+   "time": "2026-12-15T20:15:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "An Australian targeting network for a missile-based maritime denial force - The Strategist | ASPI's analysis and commentary site",
     "Trump says Putin wants to end Ukraine war and Zelensky doesn\u2019t - The Washington Post",
-    "Just War and the Development of Doctrine - Public Discourse",
-    "UK sanctions four South Sudan officials for 'atrocities' - The New Arab"
+    "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war - The Guardian"
    ]
   },
   "today": [
