@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T02:15:20.360284-05:00",
+ "updated": "2026-12-16T02:20:20.361377-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3678.44,
-   "feed": "real-time gold (PAXG, matched to spot +16.48)",
-   "time": "2026-12-16T02:10:00-05:00"
+   "price": 3678.55,
+   "feed": "real-time gold (PAXG, matched to spot +16.72)",
+   "time": "2026-12-16T02:15:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Badr bloc cautions Zaidi against escalation over armed factions - Middle East Online",
-    "War-driven LNG squeeze drives up Asian coal power even as China uses less - Reuters",
-    "OPINION - The covert front of the Russia-Ukraine war: Europe - Anadolu Ajans\u0131"
+    "Ukraine War, Day 1,756: Russia Murders 7+ Civilians In Kyiv - EA WorldView",
+    "Lessons from 2026: War does not work - Funding the Future",
+    "France orders next-generation naval cruise missile from MBDA - UK Defence Journal"
    ]
   },
   "today": [
