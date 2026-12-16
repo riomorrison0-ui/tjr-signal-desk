@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T05:40:20.469905-05:00",
+ "updated": "2026-12-16T05:45:20.428738-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3655.47,
-   "feed": "real-time gold (PAXG, matched to spot +12.71)",
-   "time": "2026-12-16T05:35:00-05:00"
+   "price": 3653.52,
+   "feed": "real-time gold (PAXG, matched to spot +13.37)",
+   "time": "2026-12-16T05:40:00-05:00"
   }
  },
  "stats": {
@@ -221,11 +221,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "North Korea Again Launches Ballistic Missile Toward the Sea - U.S. News & World Report",
-    "Trump\u2019s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change - CNBC",
-    "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war - The Guardian"
+    "The war on drugs is a war on democracy - International Drug Policy Consortium (IDPC)",
+    "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham - BBC",
+    "North Korea fires ballistic missile toward sea in third weapons launch in a week - Yahoo News UK"
    ]
   },
   "today": [
