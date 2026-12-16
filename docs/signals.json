@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T19:45:20.309959-05:00",
+ "updated": "2026-12-15T19:50:20.304148-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3700.25,
-   "feed": "real-time gold (PAXG, matched to spot +13.50)",
-   "time": "2026-12-15T19:40:00-05:00"
+   "price": 3694.36,
+   "feed": "real-time gold (PAXG, matched to spot +15.69)",
+   "time": "2026-12-15T19:45:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Trump\u2019s Vow To End War Fails Again As Russia Calls Ukraine \u2018Nazis\u2019 At His Golf Resort - Yahoo News Singapore",
-    "Could regional rivalries widen Sudan\u2019s war? - Al Jazeera",
-    "Trump deepens Zelensky rift as Ukraine war hijacks G20 summit - Arab News"
+    "Ukraine war briefing: Zelenskyy says he would step down \u2018yesterday\u2019 if it would help end the war - The Guardian",
+    "G20 declaration fails to mention \u2018Ukraine\u2019 for first time since full-scale war began - POLITICO.eu",
+    "Russia and Ukraine exchange 500 prisoners of war each in Belarus - Anadolu Ajans\u0131"
    ]
   },
   "today": [
