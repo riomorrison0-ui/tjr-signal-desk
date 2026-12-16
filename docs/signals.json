@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T15:10:20.206682-05:00",
+ "updated": "2026-12-16T15:12:37.473025-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3645.85,
-   "feed": "real-time gold (PAXG, matched to spot +14.30)",
+   "price": 3644.41,
+   "feed": "real-time gold (PAXG, matched to spot +12.86)",
    "time": "2026-12-16T15:05:00-05:00"
   }
  },
@@ -206,9 +206,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Ukraine Finds Radioactive Material in Russian R-60 Missile Debris in Sumy Region - UNITED24 Media",
-    "Flamingo Missile Perm Strike: New 2,185 km Range Record - MiGFlug",
-    "The Debate - How to fight a hybrid war? What's the answer to Russian disinformation and sabotage? - France 24"
+    "Largest prisoner swap in five years of war between Russia and Ukraine - Channel 4",
+    "The UK simulated an AI war \u2013 this is what happened - Channel 4",
+    "Ukraine Finds Radioactive Material in Russian R-60 Missile Debris in Sumy Region - UNITED24 Media"
    ]
   },
   "today": [
