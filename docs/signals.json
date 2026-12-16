@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T06:10:20.465650-05:00",
+ "updated": "2026-12-16T06:15:20.474406-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3649.11,
-   "feed": "real-time gold (PAXG, matched to spot +12.61)",
-   "time": "2026-12-16T06:05:00-05:00"
+   "price": 3651.81,
+   "feed": "real-time gold (PAXG, matched to spot +14.81)",
+   "time": "2026-12-16T06:10:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Shipping Sanctions Compliance Italy: An Operating Model for Owners and Finance Teams - Global Advisory Experts",
-    "Ursa Major Flies High-Speed Test for Throttling HAVOC Missile - The Defense Post",
-    "Defending humanity in war: turning commitments to international humanitarian law into accountability - Caritas Internationalis"
+    "VIDEO | Are sanctions on Russia working? - Trade Finance Global",
+    "\u2018This isn\u2019t what I want to be a part of\u2019: Air Force officer leaves military over Iran war - MS NOW",
+    "Symposium on Propaganda for War: Caging Minds - Militarised Indoctrination as a Legal Wrong - Opinio Juris"
    ]
   },
   "today": [
