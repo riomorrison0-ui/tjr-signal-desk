@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T19:15:20.346224-05:00",
+ "updated": "2026-12-15T19:20:20.294900-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3686.66,
-   "feed": "real-time gold (PAXG, matched to spot +12.66)",
-   "time": "2026-12-15T19:10:00-05:00"
+   "price": 3687.78,
+   "feed": "real-time gold (PAXG, matched to spot +14.78)",
+   "time": "2026-12-15T19:15:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "EXCLUSIVE: Zelenskiy says he is ready to step down if Russia stops the war - Reuters",
-    "Trump claims US 'essentially won the war' in Iran, vows it will 'never' have nuclear weapon - Anadolu Ajans\u0131",
-    "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down - AOL.co.uk"
+    "Could regional rivalries widen Sudan\u2019s war? - Al Jazeera",
+    "Trump deepens Zelensky rift as Ukraine war hijacks G20 summit - Arab News",
+    "War gaming in the classroom: a guide - Times Higher Education"
    ]
   },
   "today": [
