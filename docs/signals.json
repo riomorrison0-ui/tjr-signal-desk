@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T00:25:20.329584-05:00",
+ "updated": "2026-12-16T00:30:20.354891-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3692.84,
-   "feed": "real-time gold (PAXG, matched to spot +18.67)",
-   "time": "2026-12-16T00:20:00-05:00"
+   "price": 3687.89,
+   "feed": "real-time gold (PAXG, matched to spot +16.22)",
+   "time": "2026-12-16T00:25:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Zelenskiy willing to step down if it would end Russia's war against Ukraine - The Vibes",
     "Russian strikes on Kyiv kill seven, as prisoner exchange in Belarus underway - France 24",
-    "I believe Putin wants peace deal, Zelenskyy doesn't: US President Trump on Russia-Ukraine war - Open Magazine",
-    "Calling for an end to the war is not abandoning Ukrainians - The National Scot"
+    "I believe Putin wants peace deal, Zelenskyy doesn't: US President Trump on Russia-Ukraine war - Open Magazine"
    ]
   },
   "today": [
