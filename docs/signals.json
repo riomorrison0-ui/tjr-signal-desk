@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T17:30:20.393872-05:00",
+ "updated": "2026-12-16T17:35:20.345013-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3656.85,
-   "feed": "real-time gold (PAXG, matched to spot +13.98)",
-   "time": "2026-12-16T17:25:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +13.01)",
+   "time": "2026-12-16T17:30:00-05:00"
   }
  },
  "stats": {
@@ -204,11 +204,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Dr Tarantino on AI-Based Patient Selection for Chemotherapy De-escalation in PHERGain and PHERGain-2 in HER2+ Early Breast Cancer - OncLive",
-    "US Sentinel Nuclear Missile Program Delayed by Five Years - Bloomberg",
-    "Top general\u2019s promotion is derailed by Senate amid Iran war fallout, officials say - The Washington Post"
+    "The New Fast-Food War: McDonald\u2019s vs. Its Own Franchisees - WSJ",
+    "Contracts for Dec. 16, 2026 - U.S. Department of War (.gov)",
+    "Dr Tarantino on AI-Based Patient Selection for Chemotherapy De-escalation in PHERGain and PHERGain-2 in HER2+ Early Breast Cancer - OncLive"
    ]
   },
   "today": [
