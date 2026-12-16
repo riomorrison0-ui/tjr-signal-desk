@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T09:26:28.326288-05:00",
+ "updated": "2026-12-16T09:27:51.833213-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3641.51,
-   "feed": "real-time gold (PAXG, matched to spot +10.76)",
+   "price": 3644.86,
+   "feed": "real-time gold (PAXG, matched to spot +14.11)",
    "time": "2026-12-16T09:20:00-05:00"
   }
  },
@@ -206,9 +206,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Hoylake\u2019s traditional Boxing Day Tug of War is back - The Guide Liverpool |",
-    "France's Macron says first Freyja missile test to take place in early 2027 - TVP World",
-    "Turkey's Erdogan says in talks with Indonesia, Russia over S-400 missile systems - Reuters"
+    "Lebanese president says reforms on right track despite Israeli war - Anadolu Ajans\u0131",
+    "EU ambassadors agree to temporarily extend Venezuela sanctions - Reuters",
+    "Hoylake\u2019s traditional Boxing Day Tug of War is back - The Guide Liverpool |"
    ]
   },
   "today": [
@@ -300,8 +300,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.1,
-  "gbpusd": 1.27753
+  "stop_cap_usd": 51.09,
+  "gbpusd": 1.27724
  },
  "backtest": {
   "portfolio": {
