@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T09:40:20.230283-05:00",
+ "updated": "2026-12-16T09:45:20.308092-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3638.04,
-   "feed": "real-time gold (PAXG, matched to spot +12.89)",
-   "time": "2026-12-16T09:35:00-05:00"
+   "price": 3645.79,
+   "feed": "real-time gold (PAXG, matched to spot +21.86)",
+   "time": "2026-12-16T09:40:00-05:00"
   }
  },
  "stats": {
@@ -204,11 +204,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Lebanese president says reforms on right track despite Israeli war - Anadolu Ajans\u0131",
-    "EU ambassadors agree to temporarily extend Venezuela sanctions - Reuters",
-    "Hoylake\u2019s traditional Boxing Day Tug of War is back - The Guide Liverpool |"
+    "The New Fast-Food War: McDonald\u2019s vs. Its Own Franchisees - WSJ",
+    "Macron says first test of new missile interceptor for Ukraine in early 2027 - Arab News",
+    "EU lawmakers push for tougher Myanmar sanctions after genocide verdict - TRT World"
    ]
   },
   "today": [
