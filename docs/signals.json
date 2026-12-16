@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T02:45:20.379909-05:00",
+ "updated": "2026-12-16T02:50:20.345769-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3680.71,
-   "feed": "real-time gold (PAXG, matched to spot +15.09)",
-   "time": "2026-12-16T02:40:00-05:00"
+   "price": 3676.62,
+   "feed": "real-time gold (PAXG, matched to spot +14.12)",
+   "time": "2026-12-16T02:45:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Madrid political transition could test FMC\u2019s Spain sanctions push - Seatrade Maritime News",
-    "Ben Stokes picked up for \u00a31.2m after bidding war in IPL auction - The Times",
-    "Ukraine War, Day 1,756: Russia Murders 7+ Civilians In Kyiv - EA WorldView"
+    "Daily Update: Russia Loses 1,570 Troops, 563 Drones and 26 Armored Vehicles in One Day - UNITED24 Media",
+    "Zelenskyy says war must end without ceding Donbas and with security guarantees - UkrMedia News",
+    "Scottish football is waging a war on pyro it cannot win - is there another way? - The Herald"
    ]
   },
   "today": [
