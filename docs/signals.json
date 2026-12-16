@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T15:12:37.473025-05:00",
+ "updated": "2026-12-16T15:14:25.005777-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3644.41,
-   "feed": "real-time gold (PAXG, matched to spot +12.86)",
+   "price": 3643.2,
+   "feed": "real-time gold (PAXG, matched to spot +11.65)",
    "time": "2026-12-16T15:05:00-05:00"
   }
  },
@@ -204,11 +204,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
+    "U.S. Pacific Command Statement on DPRK Missile Launches - PACOM (.mil)",
     "Largest prisoner swap in five years of war between Russia and Ukraine - Channel 4",
-    "The UK simulated an AI war \u2013 this is what happened - Channel 4",
-    "Ukraine Finds Radioactive Material in Russian R-60 Missile Debris in Sumy Region - UNITED24 Media"
+    "The UK simulated an AI war \u2013 this is what happened - Channel 4"
    ]
   },
   "today": [
@@ -300,8 +300,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.09,
-  "gbpusd": 1.27724
+  "stop_cap_usd": 51.01,
+  "gbpusd": 1.27527
  },
  "backtest": {
   "portfolio": {
