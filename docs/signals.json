@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T05:55:20.443565-05:00",
+ "updated": "2026-12-16T06:00:20.454206-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3651.53,
-   "feed": "real-time gold (PAXG, matched to spot +13.12)",
-   "time": "2026-12-16T05:50:00-05:00"
+   "price": 3650.5,
+   "feed": "real-time gold (PAXG, matched to spot +13.19)",
+   "time": "2026-12-16T05:55:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "The war on drugs is a war on democracy - International Drug Policy Consortium (IDPC)",
-    "Leak of ambassador's Trump memo could lead to criminal sanctions, says Burnham - BBC",
-    "North Korea fires ballistic missile toward sea in third weapons launch in a week - Yahoo News UK"
+    "Shipping Sanctions Compliance Italy: An Operating Model for Owners and Finance Teams - Global Advisory Experts",
+    "Ursa Major Flies High-Speed Test for Throttling HAVOC Missile - The Defense Post",
+    "Defending humanity in war: turning commitments to international humanitarian law into accountability - Caritas Internationalis"
    ]
   },
   "today": [
