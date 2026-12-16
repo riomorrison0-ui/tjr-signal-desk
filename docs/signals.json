@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T14:20:20.298913-05:00",
+ "updated": "2026-12-16T14:25:20.219747-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3639.71,
-   "feed": "real-time gold (PAXG, matched to spot +13.13)",
-   "time": "2026-12-16T14:15:00-05:00"
+   "price": 3639.51,
+   "feed": "real-time gold (PAXG, matched to spot +13.29)",
+   "time": "2026-12-16T14:20:00-05:00"
   }
  },
  "stats": {
@@ -206,9 +206,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Top US Senate Republican sees no path for Iran war restrictions in funding talks - Reuters",
     "Ukraine war latest: Ukraine returns 1002 POWs over 2 days in biggest prisoner exchange of Russia's war - The Kyiv Independent",
-    "Departing UN chief Guterres blames big powers for war-ridden world - Arab News",
-    "100,000 civil servants strike\u2014Burnham government has money for war but not for pay - World Socialist Web Site"
+    "Departing UN chief Guterres blames big powers for war-ridden world - Reuters"
    ]
   },
   "today": [
