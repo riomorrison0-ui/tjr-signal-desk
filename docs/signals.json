@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T13:20:20.223135-05:00",
+ "updated": "2026-12-16T13:25:20.234544-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3618.59,
-   "feed": "real-time gold (PAXG, matched to spot +9.93)",
-   "time": "2026-12-16T13:15:00-05:00"
+   "price": 3618.61,
+   "feed": "real-time gold (PAXG, matched to spot +10.53)",
+   "time": "2026-12-16T13:20:00-05:00"
   }
  },
  "stats": {
@@ -204,11 +204,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "'Restoring Israel means rejecting a certain strategic vision, in which perpetual war was a choice' - Le Monde.fr",
-    "Europe wants an alternative to Patriot. The anti-ballistic missile coalition is expanding - Defence24.com",
-    "US ends Sudan\u2019s temporary protected status despite civil war - Al-Monitor"
+    "A Ceasefire Is Not a Peace Deal - Persuasion | Yascha Mounk",
+    "Russia accused of using AI to lure foreigners into Ukraine war - BBC",
+    "George W. Bush Presidential Center. . \"If Russia stops fighting, the war will end. If Ukraine stops fighting, Ukraine will come to an end,\" said David J. Kramer, Executive Director of the Bush Institute. \"The Ukrainian people, with their tremendous courage, resilience and innovation, deserve our military, political, and economic support.\"\n\nLearn why Putin is a bold-faced liar: https://www.bushcenter.org/publications/two-minute-take-g20-summit-putin-is-a-bald-faced-liar?utm_source=hootsuite - Facebook"
    ]
   },
   "today": [
