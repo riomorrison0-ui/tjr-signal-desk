@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T00:10:20.347483-05:00",
+ "updated": "2026-12-16T00:15:20.342768-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3689.55,
-   "feed": "real-time gold (PAXG, matched to spot +16.77)",
-   "time": "2026-12-16T00:05:00-05:00"
+   "price": 3693.11,
+   "feed": "real-time gold (PAXG, matched to spot +17.35)",
+   "time": "2026-12-16T00:10:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Is Zelensky resigning? He says he would step down if Russia ends the war, and Trump says 'let him do it' - Nacionale",
-    "Tech firms say they busted recruitment campaign for Russia\u2019s war in Ukraine - Al Jazeera",
-    "Japan's November oil import price in yen hits record as Iran war drags on - Reuters"
+    "Russian strikes on Kyiv kill seven, as prisoner exchange in Belarus underway - France 24",
+    "I believe Putin wants peace deal, Zelenskyy doesn't: US President Trump on Russia-Ukraine war - Open Magazine",
+    "Calling for an end to the war is not abandoning Ukrainians - The National Scot"
    ]
   },
   "today": [
