@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T03:00:20.363237-05:00",
+ "updated": "2026-12-16T03:05:20.373798-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3675.88,
-   "feed": "real-time gold (PAXG, matched to spot +13.49)",
-   "time": "2026-12-16T02:55:00-05:00"
+   "price": 3675.15,
+   "feed": "real-time gold (PAXG, matched to spot +13.52)",
+   "time": "2026-12-16T03:00:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Daily Update: Russia Loses 1,570 Troops, 563 Drones and 26 Armored Vehicles in One Day - UNITED24 Media",
-    "Zelenskyy says war must end without ceding Donbas and with security guarantees - UkrMedia News",
-    "Scottish football is waging a war on pyro it cannot win - is there another way? - The Herald"
+    "Zelenskyy says he will step down if Putin ends the war - POLITICO.eu",
+    "Saudi-led coalition says it intercepted Houthi cruise missile targeting Riyadh region - Anadolu Ajans\u0131",
+    "Trump claims US \u2018won the war\u2019 as his obscure Iran slang triggers confusion - The Independent"
    ]
   },
   "today": [
