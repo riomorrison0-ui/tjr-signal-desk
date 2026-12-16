@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T07:15:20.476050-05:00",
+ "updated": "2026-12-16T07:20:20.485923-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3659.34,
-   "feed": "real-time gold (PAXG, matched to spot +14.26)",
-   "time": "2026-12-16T07:10:00-05:00"
+   "price": 3657.35,
+   "feed": "real-time gold (PAXG, matched to spot +14.68)",
+   "time": "2026-12-16T07:15:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "US is giving 'a stage to a war criminal,' Kyiv School of Economics president says - Euronews",
-    "Witkoff and Kushner refuse to say Russia\u2019s invasion of Ukraine is illegal - The Independent",
-    "Zelensky says anti-ballistic missile deliveries have been delayed since September - Ukrinform"
+    "'If the price is me, I am ready': Zelenskyy 'ready to step down' if Putin ends Ukraine war - LBC",
+    "U.S. Envoys Decline to Call War in Ukraine an Invasion - WSJ",
+    "Inside Ukraine\u2019s Ambitious Timeline for the Freyja Anti-Ballistic Missile System - UNITED24 Media"
    ]
   },
   "today": [
