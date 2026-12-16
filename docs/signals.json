@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T08:45:20.443690-05:00",
+ "updated": "2026-12-16T08:50:20.482666-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3636.52,
-   "feed": "real-time gold (PAXG, matched to spot +12.84)",
-   "time": "2026-12-16T08:40:00-05:00"
+   "price": 3644.43,
+   "feed": "real-time gold (PAXG, matched to spot +12.27)",
+   "time": "2026-12-16T08:45:00-05:00"
   }
  },
  "stats": {
@@ -228,11 +228,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Spies Across Europe See Russia Wanting Chaos Without Wider War - Insurance Journal",
-    "Sanctions, Economic Pressure on Iran Destined to Fail: FM - Tasnim",
-    "\u2018This isn\u2019t what I want to be a part of\u2019: Air Force officer leaves military over Iran war - MS NOW"
+    "Oil futures: Crude off lows as tanker strikes fuel escalation fears - Quantum Commodity Intelligence",
+    "Ukraine: War and cold forced nearly 4 million to flee - UN News",
+    "Ukraine brings home 502 POWs on 2nd day of largest prisoner exchange of Russia's war - The Kyiv Independent"
    ]
   },
   "today": [
