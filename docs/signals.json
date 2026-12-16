@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T09:00:20.447826-05:00",
+ "updated": "2026-12-16T09:05:20.454947-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3642.89,
-   "feed": "real-time gold (PAXG, matched to spot +13.32)",
-   "time": "2026-12-16T08:55:00-05:00"
+   "price": 3641.72,
+   "feed": "real-time gold (PAXG, matched to spot +12.08)",
+   "time": "2026-12-16T09:00:00-05:00"
   }
  },
  "stats": {
@@ -206,9 +206,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Oil futures: Crude off lows as tanker strikes fuel escalation fears - Quantum Commodity Intelligence",
-    "Ukraine: War and cold forced nearly 4 million to flee - UN News",
-    "Ukraine brings home 502 POWs on 2nd day of largest prisoner exchange of Russia's war - The Kyiv Independent"
+    "North Korea fires ballistic missile into sea in third weapons test this week - NBC News",
+    "Why Kushner and Witkoff refuse to acknowledge the facts about Russia\u2019s invasion of Ukraine - MS NOW",
+    "A visit to the FSB Border Guards\u2019 war showroom in Nikel - The Barents Observer"
    ]
   },
   "today": [
