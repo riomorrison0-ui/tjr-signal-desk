@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-16T18:15:20.338897-05:00",
+ "updated": "2026-12-16T18:20:20.328917-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3665.25,
-   "feed": "real-time gold (PAXG, matched to spot +13.59)",
-   "time": "2026-12-16T18:10:00-05:00"
+   "price": 3669.7,
+   "feed": "real-time gold (PAXG, matched to spot +14.81)",
+   "time": "2026-12-16T18:15:00-05:00"
   }
  },
  "stats": {
-  "trades": 45,
+  "trades": 46,
   "wins": 27,
-  "win_rate": 60.0,
-  "total_r": -1.01,
-  "avg_r": -0.022,
-  "balance": 1992.08,
+  "win_rate": 58.7,
+  "total_r": -2.01,
+  "avg_r": -0.044,
+  "balance": 1965.71,
   "start_balance": 2000.0,
   "curve": [
    {
@@ -196,6 +196,10 @@
    {
     "t": "2026-12-15T14:35:00-05:00",
     "balance": 1992.08
+   },
+   {
+    "t": "2026-12-16T18:20:00-05:00",
+    "balance": 1965.71
    }
   ]
  },
@@ -206,9 +210,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "At guided missile factory, Kim Jong Un orders increased production in 2027 - NK News",
-    "Army Launches First Theater Resupply Autonomous Surface Vessel - U.S. Department of War (.gov)",
-    "White Sands Missile Launch Inspires the Next Generation of STEM Leaders - U.S. Department of War (.gov)"
+    "Israeli Forces Continue Gaza Ceasefire Violations, Killing One - - IMEMC News",
+    "Oil jumps, European gas falls: why the Gulf war premium has split in two - investingLive",
+    "At guided missile factory, Kim Jong Un orders increased production in 2027 - NK News"
    ]
   },
   "today": [
@@ -6946,12 +6950,14 @@
    "bias": "",
    "killzone": "",
    "valid_until": "2026-12-16T14:00:00-05:00",
-   "status": "open",
+   "status": "loss",
    "fill_time": "2026-12-16T14:00:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
+   "exit_time": "2026-12-16T18:20:00-05:00",
+   "exit_price": 3668.6,
+   "r": -1.0,
+   "notes": [
+    "legs: TP2 sl"
+   ],
    "strategy": "rsi2",
    "entry_type": "market",
    "hold_until": "2026-12-26T14:00:00-05:00",
@@ -6969,13 +6975,17 @@
      "tp": 3601.84,
      "r_mult": 1.0,
      "lots": 0.01,
-     "status": "open"
+     "status": "sl",
+     "exit_price": 3668.6,
+     "exit_time": "2026-12-16T18:20:00-05:00",
+     "r": -1.009
     }
    ],
    "news": {
     "risk": "high",
     "next": null
-   }
+   },
+   "pnl_gbp": -26.37
   },
   {
    "id": "XAUUSD-rsi2-20261216-0755-SELL",
