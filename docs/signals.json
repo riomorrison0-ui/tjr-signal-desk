@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T16:30:20.434065-05:00",
+ "updated": "2026-12-16T16:35:20.411091-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3658.61,
-   "feed": "real-time gold (PAXG, matched to spot +13.61)",
-   "time": "2026-12-16T16:25:00-05:00"
+   "price": 3660.26,
+   "feed": "real-time gold (PAXG, matched to spot +15.77)",
+   "time": "2026-12-16T16:30:00-05:00"
   }
  },
  "stats": {
@@ -206,8 +206,8 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Joint Statement Between Secretary of War Pete Hegseth and Republic of Korea Minister of Na - U.S. Department of War (.gov)",
     "Pentagon approves first conscientious objector discharge of the Iran war - Al Jazeera",
-    "The New Fast-Food War: McDonald\u2019s vs. Its Own Franchisees - WSJ",
     "Iran accuses Gulf countries of aiding war - Middle East Eye"
    ]
   },
