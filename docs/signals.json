@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T09:15:20.455548-05:00",
+ "updated": "2026-12-16T09:20:20.533172-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3635.24,
-   "feed": "real-time gold (PAXG, matched to spot +11.67)",
-   "time": "2026-12-16T09:10:00-05:00"
+   "price": 3639.27,
+   "feed": "real-time gold (PAXG, matched to spot +15.79)",
+   "time": "2026-12-16T09:15:00-05:00"
   }
  },
  "stats": {
@@ -206,9 +206,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "North Korea fires ballistic missile into sea in third weapons test this week - NBC News",
-    "Why Kushner and Witkoff refuse to acknowledge the facts about Russia\u2019s invasion of Ukraine - MS NOW",
-    "A visit to the FSB Border Guards\u2019 war showroom in Nikel - The Barents Observer"
+    "Hoylake\u2019s traditional Boxing Day Tug of War is back - The Guide Liverpool |",
+    "France's Macron says first Freyja missile test to take place in early 2027 - TVP World",
+    "Turkey's Erdogan says in talks with Indonesia, Russia over S-400 missile systems - Reuters"
    ]
   },
   "today": [
