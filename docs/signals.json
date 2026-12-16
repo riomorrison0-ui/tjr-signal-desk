@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T22:40:20.351159-05:00",
+ "updated": "2026-12-15T22:45:20.344511-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3682.72,
-   "feed": "real-time gold (PAXG, matched to spot +13.59)",
-   "time": "2026-12-15T22:35:00-05:00"
+   "price": 3684.3,
+   "feed": "real-time gold (PAXG, matched to spot +14.78)",
+   "time": "2026-12-15T22:40:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "DW News. . Multiple people were killed and more than 10 injured in a Russian missile attack on Kyiv, according to the city's mayor. The attack came as Ukraine and Russia were carrying out their largest prisoner exchange since the start of the full-scale war. #dwnews - Facebook",
     "US president, Qatari prime minister discuss regional de-escalation efforts on margins of G20 summit - Anadolu Ajans\u0131",
-    "Trump says Putin wants to end Ukraine war and Zelensky doesn\u2019t - The Washington Post",
-    "EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war - Reuters"
+    "Trump says Putin wants to end Ukraine war and Zelensky doesn\u2019t - The Washington Post"
    ]
   },
   "today": [
