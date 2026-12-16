@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T04:25:20.439380-05:00",
+ "updated": "2026-12-16T04:30:20.456820-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3657.46,
-   "feed": "real-time gold (PAXG, matched to spot +13.12)",
-   "time": "2026-12-16T04:20:00-05:00"
+   "price": 3657.98,
+   "feed": "real-time gold (PAXG, matched to spot +15.09)",
+   "time": "2026-12-16T04:25:00-05:00"
   }
  },
  "stats": {
@@ -220,12 +220,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "Frontline boss: US has waived sanctions on three tankers to join Hormuz shuttle - TradeWinds News",
-    "Symposium on Propaganda for War: Beyond the Talking Heads - Building Evidence of Propaganda-Related Crimes as a Coordinated System - Opinio Juris",
-    "Which War, for Whom? Lai Ching-te and the Memory Politics of the Second World War - Taiwan Insight"
+    "Ukraine and Russia swap prisoners ahead of ceasefire - NPR",
+    "Volodymyr Zelenskyy: 'I'll go yesterday if Putin stops the war' - Sky News",
+    "Trump says his 'gut' tells him Zelenskyy doesn't want deal to end war but Putin does - Euronews.com"
    ]
   },
   "today": [
