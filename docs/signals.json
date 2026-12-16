@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T08:15:20.443771-05:00",
+ "updated": "2026-12-16T08:20:20.450135-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3639.32,
-   "feed": "real-time gold (PAXG, matched to spot +10.45)",
-   "time": "2026-12-16T08:10:00-05:00"
+   "price": 3647.26,
+   "feed": "real-time gold (PAXG, matched to spot +19.23)",
+   "time": "2026-12-16T08:15:00-05:00"
   }
  },
  "stats": {
@@ -228,11 +228,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
     "\u2018This isn\u2019t what I want to be a part of\u2019: Air Force officer leaves military over Iran war - MS NOW",
     "Symposium on Propaganda for War: A View from Ukraine - How Propaganda Turns Children into Soldiers - Opinio Juris",
-    "Russia almost certainly does not want NATO war, CDS says - UK Defence Journal"
+    "France's Macron says first Freyja missile test to take place in early 2027 - Reuters"
    ]
   },
   "today": [
