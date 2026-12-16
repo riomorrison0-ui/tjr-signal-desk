@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T11:00:20.226208-05:00",
+ "updated": "2026-12-16T11:05:20.244361-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3620.49,
-   "feed": "real-time gold (PAXG, matched to spot +13.28)",
-   "time": "2026-12-16T10:55:00-05:00"
+   "price": 3622.3,
+   "feed": "real-time gold (PAXG, matched to spot +10.90)",
+   "time": "2026-12-16T11:00:00-05:00"
   }
  },
  "stats": {
@@ -206,9 +206,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Second World War bunker could be your home for \u00a3250k - The Telegraph",
-    "Trump is worse than just a war hawk. He is a \u2018phantom dove\u2019 - The Guardian",
-    "Tehran steps up efforts to protect economy amid US \u2018economic war,\u2019 says Iranian president - Anadolu Ajans\u0131"
+    "Wage War: \u201cYou can direct-quote this: I want to be Metallica!\u201d - Kerrang!",
+    "YEAR-ENDER - Global economy in 2026: War and inflation contrast with AI-driven growth - Anadolu Ajans\u0131",
+    "Associated Press: US Sanctions South Sudan\u2019s Vice President Over Abuses - https://thesentry.org/"
    ]
   },
   "today": [
