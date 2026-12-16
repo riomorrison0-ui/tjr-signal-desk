@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T14:50:20.250817-05:00",
+ "updated": "2026-12-16T14:55:20.263186-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3642.28,
-   "feed": "real-time gold (PAXG, matched to spot +13.69)",
-   "time": "2026-12-16T14:45:00-05:00"
+   "price": 3643.99,
+   "feed": "real-time gold (PAXG, matched to spot +13.99)",
+   "time": "2026-12-16T14:50:00-05:00"
   }
  },
  "stats": {
@@ -206,9 +206,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Ukraine Finds Radioactive Material in Russian R-60 Missile Debris in Sumy Region - UNITED24 Media",
     "Flamingo Missile Perm Strike: New 2,185 km Range Record - MiGFlug",
-    "The Debate - How to fight a hybrid war? What's the answer to Russian disinformation and sabotage? - France 24",
-    "Top US Senate Republican sees no path for Iran war restrictions in funding talks - Reuters"
+    "The Debate - How to fight a hybrid war? What's the answer to Russian disinformation and sabotage? - France 24"
    ]
   },
   "today": [
