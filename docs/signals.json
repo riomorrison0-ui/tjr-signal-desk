@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T01:45:20.408290-05:00",
+ "updated": "2026-12-16T01:50:20.431589-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3681.59,
-   "feed": "real-time gold (PAXG, matched to spot +14.86)",
-   "time": "2026-12-16T01:40:00-05:00"
+   "price": 3678.05,
+   "feed": "real-time gold (PAXG, matched to spot +14.02)",
+   "time": "2026-12-16T01:45:00-05:00"
   }
  },
  "stats": {
@@ -225,7 +225,7 @@
    "examples": [
     "UPDATES: US War on Iran, Day 293 \u2014 400,000+ Displaced in Yemen - EA WorldView",
     "Trump Hits Out at Zelensky as Ukraine War Divides G20 Leaders - ASHARQ AL-AWSAT English",
-    "Trump says his 'gut' tells him Zelenskyy doesn't want deal to end war but Putin does - Euronews.com"
+    "Report said Saudi escalation in Yemen caused 2,662 civilian casualties in 155 days - ABNA English"
    ]
   },
   "today": [
