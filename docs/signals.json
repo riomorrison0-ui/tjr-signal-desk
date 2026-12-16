@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T07:00:20.492665-05:00",
+ "updated": "2026-12-16T07:05:20.447741-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3659.61,
-   "feed": "real-time gold (PAXG, matched to spot +16.75)",
-   "time": "2026-12-16T06:55:00-05:00"
+   "price": 3654.3,
+   "feed": "real-time gold (PAXG, matched to spot +12.90)",
+   "time": "2026-12-16T07:00:00-05:00"
   }
  },
  "stats": {
@@ -220,9 +220,13 @@
    }
   ],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 6,
+   "examples": [
+    "US is giving 'a stage to a war criminal,' Kyiv School of Economics president says - Euronews",
+    "Witkoff and Kushner refuse to say Russia\u2019s invasion of Ukraine is illegal - The Independent",
+    "Zelensky says anti-ballistic missile deliveries have been delayed since September - Ukrinform"
+   ]
   },
   "today": [
    {
