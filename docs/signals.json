@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T10:40:20.260903-05:00",
+ "updated": "2026-12-16T10:45:20.271104-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3627.53,
-   "feed": "real-time gold (PAXG, matched to spot +11.47)",
-   "time": "2026-12-16T10:35:00-05:00"
+   "price": 3629.55,
+   "feed": "real-time gold (PAXG, matched to spot +13.34)",
+   "time": "2026-12-16T10:40:00-05:00"
   }
  },
  "stats": {
@@ -203,9 +203,13 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 6,
+   "examples": [
+    "Second World War bunker could be your home for \u00a3250k - The Telegraph",
+    "Trump is worse than just a war hawk. He is a \u2018phantom dove\u2019 - The Guardian",
+    "Tehran steps up efforts to protect economy amid US \u2018economic war,\u2019 says Iranian president - Anadolu Ajans\u0131"
+   ]
   },
   "today": [
    {
