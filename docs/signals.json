@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T01:15:20.345978-05:00",
+ "updated": "2026-12-16T01:20:20.349702-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3680.45,
-   "feed": "real-time gold (PAXG, matched to spot +16.36)",
-   "time": "2026-12-16T01:10:00-05:00"
+   "price": 3681.07,
+   "feed": "real-time gold (PAXG, matched to spot +16.56)",
+   "time": "2026-12-16T01:15:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "A Ukrainian artist\u2019s film opens the door on life in a war zone - Wallpaper*",
-    "Houthis Claim Six Attacks on Saudi Arabia as Regional Escalation Intensifies - Kurdistan24",
-    "Three killed in Russian drone and missile strikes on Sumy - UkrMedia News"
+    "Scottish football is waging a war on pyro it cannot win - The National Scot",
+    "Local elections and the chip war put Taiwan back in the spotlight - Al Majalla",
+    "Leak of UK ambassador\u2019s note on Trump could lead to criminal sanctions \u2013 Burnham - EDP24"
    ]
   },
   "today": [
