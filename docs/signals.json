@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T20:30:20.365569-05:00",
+ "updated": "2026-12-15T20:35:20.355000-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3686.98,
-   "feed": "real-time gold (PAXG, matched to spot +15.89)",
-   "time": "2026-12-15T20:25:00-05:00"
+   "price": 3685.99,
+   "feed": "real-time gold (PAXG, matched to spot +13.06)",
+   "time": "2026-12-15T20:30:00-05:00"
   }
  },
  "stats": {
@@ -221,11 +221,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 7,
    "examples": [
+    "Russia and Ukraine begin the biggest prisoner exchange of the war | BBC News - Modern Ghana",
     "An Australian targeting network for a missile-based maritime denial force - The Strategist | ASPI's analysis and commentary site",
-    "Trump says Putin wants to end Ukraine war and Zelensky doesn\u2019t - The Washington Post",
-    "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war - The Guardian"
+    "Trump says Putin wants to end Ukraine war and Zelensky doesn\u2019t - The Washington Post"
    ]
   },
   "today": [
