@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T14:35:20.278597-05:00",
+ "updated": "2026-12-16T14:40:20.268800-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3639.62,
-   "feed": "real-time gold (PAXG, matched to spot +13.16)",
-   "time": "2026-12-16T14:30:00-05:00"
+   "price": 3643.24,
+   "feed": "real-time gold (PAXG, matched to spot +15.92)",
+   "time": "2026-12-16T14:35:00-05:00"
   }
  },
  "stats": {
@@ -206,9 +206,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Top US Senate Republican sees no path for Iran war restrictions in funding talks - Reuters",
-    "Ukraine war latest: Ukraine returns 1002 POWs over 2 days in biggest prisoner exchange of Russia's war - The Kyiv Independent",
-    "Departing UN chief Guterres blames big powers for war-ridden world - Reuters"
+    "Flamingo Missile Perm Strike: New 2,185 km Range Record - MiGFlug",
+    "The Debate - How to fight a hybrid war? What's the answer to Russian disinformation and sabotage? - France 24",
+    "Top US Senate Republican sees no path for Iran war restrictions in funding talks - Reuters"
    ]
   },
   "today": [
