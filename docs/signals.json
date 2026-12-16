@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T00:45:20.348256-05:00",
+ "updated": "2026-12-16T00:50:20.400389-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3683.78,
-   "feed": "real-time gold (PAXG, matched to spot +17.45)",
-   "time": "2026-12-16T00:40:00-05:00"
+   "price": 3683.24,
+   "feed": "real-time gold (PAXG, matched to spot +19.39)",
+   "time": "2026-12-16T00:45:00-05:00"
   }
  },
  "stats": {
@@ -221,11 +221,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Zelenskiy willing to step down if it would end Russia's war against Ukraine - The Vibes",
-    "Russian strikes on Kyiv kill seven, as prisoner exchange in Belarus underway - France 24",
-    "I believe Putin wants peace deal, Zelenskyy doesn't: US President Trump on Russia-Ukraine war - Open Magazine"
+    "EU and UK issue fresh cyber sanctions - Risky Business Newsletters",
+    "What Trump says his \u2018gut\u2019 tells him about how the Ukraine war ends - The i Paper",
+    "Total War Aired a Special Show & Tell Livestream to Close Out 2026 - Bleeding Cool News"
    ]
   },
   "today": [
