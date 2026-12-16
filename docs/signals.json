@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15T21:50:20.309933-05:00",
+ "updated": "2026-12-15T21:54:48.785618-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3681.53,
-   "feed": "real-time gold (PAXG, matched to spot +12.77)",
+   "price": 3685.2,
+   "feed": "real-time gold (PAXG, matched to spot +16.44)",
    "time": "2026-12-15T21:45:00-05:00"
   }
  },
@@ -223,8 +223,8 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "US president, Qatari prime minister discuss regional de-escalation efforts on margins of G20 summit - Anadolu Ajans\u0131",
     "Trump says Putin wants to end Ukraine war and Zelensky doesn\u2019t - The Washington Post",
-    "As G20 Summit Ends, Trump Blames Zelensky for Ukraine War - The New York Times",
     "EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war - Reuters"
    ]
   },
