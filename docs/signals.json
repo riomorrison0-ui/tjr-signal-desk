@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T18:00:20.351326-05:00",
+ "updated": "2026-12-16T18:05:20.360978-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3656.85,
-   "feed": "real-time gold (PAXG, matched to spot +15.70)",
-   "time": "2026-12-16T17:55:00-05:00"
+   "price": 3660.32,
+   "feed": "real-time gold (PAXG, matched to spot +12.16)",
+   "time": "2026-12-16T18:00:00-05:00"
   }
  },
  "stats": {
@@ -206,9 +206,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "The New Fast-Food War: McDonald\u2019s vs. Its Own Franchisees - WSJ",
-    "Contracts for Dec. 16, 2026 - U.S. Department of War (.gov)",
-    "Dr Tarantino on AI-Based Patient Selection for Chemotherapy De-escalation in PHERGain and PHERGain-2 in HER2+ Early Breast Cancer - OncLive"
+    "At guided missile factory, Kim Jong Un orders increased production in 2027 - NK News",
+    "Army Launches First Theater Resupply Autonomous Surface Vessel - U.S. Department of War (.gov)",
+    "White Sands Missile Launch Inspires the Next Generation of STEM Leaders - U.S. Department of War (.gov)"
    ]
   },
   "today": [
