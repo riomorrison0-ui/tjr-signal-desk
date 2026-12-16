@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T17:00:20.820305-05:00",
+ "updated": "2026-12-16T17:05:20.379205-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3656.85,
-   "feed": "real-time gold (PAXG, matched to spot +13.10)",
-   "time": "2026-12-16T16:55:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +14.54)",
+   "time": "2026-12-16T17:00:00-05:00"
   }
  },
  "stats": {
@@ -206,8 +206,8 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Top general\u2019s promotion is derailed by Senate amid Iran war fallout, officials say - The Washington Post",
     "Lockheed Martin PrSM Increment 4 Missile Just Got Its First Flight Test - The National Interest",
-    "Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris - Sentinel Colorado",
     "Joint Statement Between Secretary of War Pete Hegseth and Republic of Korea Minister of Na - U.S. Department of War (.gov)"
    ]
   },
