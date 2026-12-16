@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T10:25:20.237137-05:00",
+ "updated": "2026-12-16T10:30:20.227994-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3630.36,
-   "feed": "real-time gold (PAXG, matched to spot +12.58)",
-   "time": "2026-12-16T10:20:00-05:00"
+   "price": 3632.64,
+   "feed": "real-time gold (PAXG, matched to spot +13.49)",
+   "time": "2026-12-16T10:25:00-05:00"
   }
  },
  "stats": {
@@ -203,13 +203,9 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 5,
-   "examples": [
-    "EU parliament calls for more Myanmar sanctions after genocide verdict - Arab News",
-    "Russia launches daytime missile, drone attacks on Kharkiv, killing at least 3, injuring over 20 - The Kyiv Independent",
-    "Macron rebukes Trump over his Ukraine remarks as Zelensky seeks missile defense help in Paris - Los Angeles Times"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
