@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T18:30:20.339459-05:00",
+ "updated": "2026-12-16T18:35:20.349007-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3671.87,
-   "feed": "real-time gold (PAXG, matched to spot +14.55)",
-   "time": "2026-12-16T18:25:00-05:00"
+   "price": 3668.41,
+   "feed": "real-time gold (PAXG, matched to spot +12.24)",
+   "time": "2026-12-16T18:30:00-05:00"
   }
  },
  "stats": {
@@ -210,9 +210,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Israeli Forces Continue Gaza Ceasefire Violations, Killing One - - IMEMC News",
-    "Oil jumps, European gas falls: why the Gulf war premium has split in two - investingLive",
-    "At guided missile factory, Kim Jong Un orders increased production in 2027 - NK News"
+    "US court case exposes how Iran taps into Turkey\u2019s corporate and financial sectors to evade sanctions - Nordic Monitor",
+    "Top general\u2019s promotion is derailed by Senate amid Iran war fallout, officials say - The Washington Post",
+    "Fact check: Russia did not deliver its Satan 2 missile to Burkina Faso - DNE Africa"
    ]
   },
   "today": [
