@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T04:10:20.437071-05:00",
+ "updated": "2026-12-16T04:15:20.463850-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3663.41,
-   "feed": "real-time gold (PAXG, matched to spot +12.45)",
-   "time": "2026-12-16T04:05:00-05:00"
+   "price": 3661.88,
+   "feed": "real-time gold (PAXG, matched to spot +12.17)",
+   "time": "2026-12-16T04:10:00-05:00"
   }
  },
  "stats": {
@@ -221,11 +221,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Decoder Replay: A civil war with worldwide impact - News Decoder",
-    "Five Ukraine-Russia war updates as Trump calls for Zelensky to quit - The Independent",
-    "Coalition air defenses intercept Houthi cruise missile headed towards Riyadh - Arab News"
+    "Frontline boss: US has waived sanctions on three tankers to join Hormuz shuttle - TradeWinds News",
+    "Symposium on Propaganda for War: Beyond the Talking Heads - Building Evidence of Propaganda-Related Crimes as a Coordinated System - Opinio Juris",
+    "Which War, for Whom? Lai Ching-te and the Memory Politics of the Second World War - Taiwan Insight"
    ]
   },
   "today": [
