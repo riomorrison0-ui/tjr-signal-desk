@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T11:30:20.231067-05:00",
+ "updated": "2026-12-16T11:35:20.295389-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3618.77,
-   "feed": "real-time gold (PAXG, matched to spot +12.90)",
-   "time": "2026-12-16T11:25:00-05:00"
+   "price": 3615.55,
+   "feed": "real-time gold (PAXG, matched to spot +13.10)",
+   "time": "2026-12-16T11:30:00-05:00"
   }
  },
  "stats": {
@@ -206,8 +206,8 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Russia Escalates War, Says UK at FSC - Mirage News",
     "German energy industry warns of rising household bills as Iran war costs filter through - Anadolu Ajans\u0131",
-    "Russia and Ukraine Launch Exchange of Over 3,400 Prisoners of War - caspiannews.com",
     "Fabiola Mart\u00ednez Rodr\u00edguez Traces Mexican Art's Influence in Cold War Europe : SLU - Saint Louis University"
    ]
   },
