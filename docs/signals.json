@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T07:30:20.485214-05:00",
+ "updated": "2026-12-16T07:35:20.436730-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3656.76,
-   "feed": "real-time gold (PAXG, matched to spot +13.18)",
-   "time": "2026-12-16T07:25:00-05:00"
+   "price": 3658.86,
+   "feed": "real-time gold (PAXG, matched to spot +14.65)",
+   "time": "2026-12-16T07:30:00-05:00"
   }
  },
  "stats": {
@@ -223,9 +223,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "'If the price is me, I am ready': Zelenskyy 'ready to step down' if Putin ends Ukraine war - LBC",
-    "U.S. Envoys Decline to Call War in Ukraine an Invasion - WSJ",
-    "Inside Ukraine\u2019s Ambitious Timeline for the Freyja Anti-Ballistic Missile System - UNITED24 Media"
+    "Andy Burnham threatens \u2018significant\u2019 sanctions against households that fail to pay his new \u00a3150 BBC tax - as Labour warned it faces revolt - www.lbc.co.uk",
+    "Russia and Ukraine Begin Largest Prisoner Exchange of the War, While G20 Leaders Critique Putin - commonspace.eu",
+    "Thanks given to Flitwick historian for highlighting heroic World War Two story - Bedford Today"
    ]
   },
   "today": [
