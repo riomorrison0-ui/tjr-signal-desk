@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T02:44:51.365811-05:00",
+ "updated": "2026-12-17T02:45:41.653185-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3685.95,
-   "feed": "real-time gold (PAXG, matched to spot +17.37)",
-   "time": "2026-12-17T02:35:00-05:00"
+   "price": 3686.35,
+   "feed": "real-time gold (PAXG, matched to spot +17.48)",
+   "time": "2026-12-17T02:40:00-05:00"
   }
  },
  "stats": {
@@ -210,8 +210,8 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "US War on Iran, Day 294: Israel Kills 4 UN Peacekeepers in Syria - EA WorldView",
     "Danish intelligence warned of a growing risk of escalation between Russia and NATO - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "Daily Update: Russia Loses 1,766 Troops, 19 Armored Vehicles and 51 Artillery Systems in One Day - UNITED24 Media",
     "German churches urge Israel arms export ban over Gaza war crimes | Daily Sabah - Daily Sabah"
    ]
   },
@@ -280,8 +280,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.06,
-  "gbpusd": 1.2766
+  "stop_cap_usd": 51.08,
+  "gbpusd": 1.27688
  },
  "backtest": {
   "portfolio": {
@@ -6911,59 +6911,6 @@
   "runtime_s": 3854
  },
  "signals": [
-  {
-   "id": "XAUUSD-rsi2-20261217-0225-SELL",
-   "instrument": "XAUUSD",
-   "side": "SELL",
-   "level_name": "rsi2",
-   "level": 3685.11,
-   "sweep_time": "2026-12-17T02:30:00-05:00",
-   "confirm_time": "2026-12-17T02:30:00-05:00",
-   "entry": 3685.11,
-   "stop": 3707.01,
-   "target": 3652.26,
-   "rr": 1.0,
-   "bias": "",
-   "killzone": "",
-   "valid_until": "2026-12-17T02:30:00-05:00",
-   "status": "open",
-   "fill_time": "2026-12-17T02:30:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
-   "strategy": "rsi2",
-   "entry_type": "market",
-   "hold_until": "2026-12-27T02:30:00-05:00",
-   "why": "Sharp rally (RSI(2) 86) against the 30min trend: fade it back to the 5-bar average",
-   "sent_at": "2026-12-17T02:30:20.233539-05:00",
-   "initial_status": "open",
-   "feed": "real-time gold (PAXG, matched to spot +16.49)",
-   "gbpusd": 1.2766,
-   "account_gbp": 1965.71,
-   "lots": 0.02,
-   "risk_pct": 2.0,
-   "legs": [
-    {
-     "n": 1,
-     "tp": 3674.16,
-     "r_mult": 0.5,
-     "lots": 0.01,
-     "status": "open"
-    },
-    {
-     "n": 3,
-     "tp": 3652.26,
-     "r_mult": 1.5,
-     "lots": 0.01,
-     "status": "open"
-    }
-   ],
-   "news": {
-    "risk": "high",
-    "next": null
-   }
-  },
   {
    "id": "XAUUSD-rsi2-20261216-1355-SELL",
    "instrument": "XAUUSD",
