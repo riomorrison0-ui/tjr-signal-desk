@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T10:15:20.687318-05:00",
+ "updated": "2026-12-17T10:20:21.137637-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3673.22,
-   "feed": "real-time gold (PAXG, matched to spot +14.58)",
-   "time": "2026-12-17T10:10:00-05:00"
+   "price": 3672.34,
+   "feed": "real-time gold (PAXG, matched to spot +12.22)",
+   "time": "2026-12-17T10:15:00-05:00"
   }
  },
  "stats": {
@@ -214,9 +214,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Congressional Leaders Should Make the Moral Case Against the Iran War - Foreign Policy",
-    "Iranian Army: Preparing for 'War Beyond the Region' on Supreme Leader\u2019s Orders - ASHARQ AL-AWSAT English",
-    "US Air Force officer first to be discharged for opposing Iran war - Al Jazeera"
+    "Umar Kremlev: EU sanctions Russian businessman who helped fund Trump Jr.\u2019s wedding celebration - CNN",
+    "ECB raises interest rates for third time in 2026 amid Iran war energy inflation - DW.com",
+    "Congressional Leaders Should Make the Moral Case Against the Iran War - Foreign Policy"
    ]
   },
   "today": [
