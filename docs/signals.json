@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T08:45:20.585305-05:00",
+ "updated": "2026-12-17T08:50:20.376574-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3679.23,
-   "feed": "real-time gold (PAXG, matched to spot +13.93)",
-   "time": "2026-12-17T08:40:00-05:00"
+   "price": 3676.18,
+   "feed": "real-time gold (PAXG, matched to spot +15.18)",
+   "time": "2026-12-17T08:45:00-05:00"
   }
  },
  "stats": {
@@ -210,9 +210,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Kremlin Accuses Europe of Long-Time \u2018Hybrid War\u2019 Against Russia - The Moscow Times",
-    "Amos Hochstein on the Iran war: We will be in a different place of calculus come January 3 - CNBC",
-    "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding - Reuters"
+    "Enhanced MBDA Scalp Cruise Missile Wins French Contract - Aviation Week",
+    "EU locks sanctions on Russia's war economy until 2029 and closes crypto loophole for first time - Euromaidan Press",
+    "Kremlin Accuses Europe of Long-Time \u2018Hybrid War\u2019 Against Russia - The Moscow Times"
    ]
   },
   "today": [
