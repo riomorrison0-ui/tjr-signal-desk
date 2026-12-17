@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T22:15:20.206232-05:00",
+ "updated": "2026-12-16T22:20:20.221412-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3678.95,
-   "feed": "real-time gold (PAXG, matched to spot +15.11)",
-   "time": "2026-12-16T22:10:00-05:00"
+   "price": 3680.93,
+   "feed": "real-time gold (PAXG, matched to spot +14.45)",
+   "time": "2026-12-16T22:15:00-05:00"
   }
  },
  "stats": {
@@ -210,9 +210,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "EU parliament seeks further Myanmar sanctions after genocide verdict - The Japan Times",
-    "Beyond the Headline: Iran\u2019s four-legged war heroes - The New Arab",
-    "Top general\u2019s promotion is derailed by Senate amid Iran war fallout, officials say - The Washington Post"
+    "U.S. endangered civilians by boarding troops at hotels amid Iran war, report says - The Washington Post",
+    "The War That Cannot Finish - Savage Minds | Substack",
+    "Poland\u2019s veto war: Tusk makes high-risk gambit to bypass president - POLITICO.eu"
    ]
   },
   "today": [
