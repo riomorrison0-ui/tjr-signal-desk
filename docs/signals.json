@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T06:05:20.237345-05:00",
+ "updated": "2026-12-17T06:10:20.190604-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3679.45,
-   "feed": "real-time gold (PAXG, matched to spot +16.42)",
-   "time": "2026-12-17T06:00:00-05:00"
+   "price": 3677.85,
+   "feed": "real-time gold (PAXG, matched to spot +15.36)",
+   "time": "2026-12-17T06:05:00-05:00"
   }
  },
  "stats": {
@@ -210,9 +210,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Starlink\u2019s Services Disruption in the Ukraine War: Direct Responsibility or Complicity of the State? - Opinio Juris",
     "Total War Show & Tell \u2013 End of Year 2026 \u2013 Recap - Total War",
-    "The EU adopted the 22nd package of sanctions against Russia and extended the measure for three years \u2014 who and what was affected - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "US sanctions 17 people, six firms, alleging ties to Bahamas drug ring - Reuters"
+    "The EU adopted the 22nd package of sanctions against Russia and extended the measure for three years \u2014 who and what was affected - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
    ]
   },
   "today": [
