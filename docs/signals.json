@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T10:50:20.371862-05:00",
+ "updated": "2026-12-17T10:56:14.988360-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3676.05,
-   "feed": "real-time gold (PAXG, matched to spot +17.21)",
-   "time": "2026-12-17T10:45:00-05:00"
+   "price": 3674.41,
+   "feed": "real-time gold (PAXG, matched to spot +14.99)",
+   "time": "2026-12-17T10:50:00-05:00"
   }
  },
  "stats": {
@@ -211,13 +211,9 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 7,
-   "examples": [
-    "\u2018Life\u2019s victory over death\u2019: the IVF children born after their fathers died in Ukraine war - The Guardian",
-    "KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds - The Block",
-    "European Central Bank raises interest rates as Israeli-US war on Iran fuels inflation - Middle East Eye"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
@@ -278,7 +274,7 @@
    }
   ],
   "ok_calendar": true,
-  "ok_headlines": true
+  "ok_headlines": false
  },
  "account": {
   "gbp": 2000.0,
