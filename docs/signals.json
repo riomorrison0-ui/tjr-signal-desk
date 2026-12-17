@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T08:25:20.238253-05:00",
+ "updated": "2026-12-17T08:30:20.231048-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3686.8,
-   "feed": "real-time gold (PAXG, matched to spot +14.47)",
-   "time": "2026-12-17T08:20:00-05:00"
+   "price": 3684.73,
+   "feed": "real-time gold (PAXG, matched to spot +9.95)",
+   "time": "2026-12-17T08:25:00-05:00"
   }
  },
  "stats": {
@@ -208,11 +208,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 5,
    "examples": [
-    "Gaza death toll rises to 74,908 as Israel continues attacks despite ceasefire - Middle East Eye",
-    "US Air Force officer receives 1st conscientious objector discharge amid Iran war - Anadolu Ajans\u0131",
-    "EU adopts new sanctions regime to combat organised crime - Valtioneuvosto"
+    "Amos Hochstein on the Iran war: We will be in a different place of calculus come January 3 - CNBC",
+    "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding - Reuters",
+    "Germany goes on year-end \u20ac20 billion military shopping spree: new Taurus missile and more Leopard tanks - Defense News"
    ]
   },
   "today": [
