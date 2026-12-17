@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T06:50:20.257710-05:00",
+ "updated": "2026-12-17T06:55:20.208034-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3681.59,
-   "feed": "real-time gold (PAXG, matched to spot +17.69)",
-   "time": "2026-12-17T06:45:00-05:00"
+   "price": 3679.85,
+   "feed": "real-time gold (PAXG, matched to spot +14.91)",
+   "time": "2026-12-17T06:50:00-05:00"
   }
  },
  "stats": {
@@ -210,9 +210,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Kremlin Says Holiday Ceasefire Excludes Black Sea - The Moscow Times",
     "Russia is escalating its war, not winding it down: UK statement to the FSC - Wired-Gov",
-    "To fight Ebola, pressure Rwanda, Uganda to end Congo war, Nobel laureate Mukwege says - Reuters",
-    "Black Sea excluded from proposed Christmas, New Year ceasefire, Kremlin claims - The Kyiv Independent"
+    "To fight Ebola, pressure Rwanda, Uganda to end Congo war, Nobel laureate Mukwege says - Reuters"
    ]
   },
   "today": [
