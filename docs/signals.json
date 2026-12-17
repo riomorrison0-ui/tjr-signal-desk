@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T03:30:20.228002-05:00",
+ "updated": "2026-12-17T03:35:20.241551-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3672.16,
-   "feed": "real-time gold (PAXG, matched to spot +16.41)",
-   "time": "2026-12-17T03:25:00-05:00"
+   "price": 3672.39,
+   "feed": "real-time gold (PAXG, matched to spot +15.86)",
+   "time": "2026-12-17T03:30:00-05:00"
   }
  },
  "stats": {
@@ -210,9 +210,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "YEAR-ENDER - From Iran war to trillion-dollar AI sell-offs, trading days that defined global markets in 2026 - Anadolu Ajans\u0131",
-    "More floods swamp displaced Palestinians in Gaza wrecked by Israel's genocidal war - TRT World",
-    "Great Britain\u2019s Civil War Breaks Out Over the BBC! - Blain's Morning Porridge"
+    "US removes North Korean national from sanctions blacklist in apparent first - NK News",
+    "Five Ukraine-Russia war updates as Zelensky rejects Trump\u2019s comments - The Independent",
+    "Ukraine War, Day 1,757: Zelensky and Europeans Coordinate Next Steps in Paris and Brussels - EA WorldView"
    ]
   },
   "today": [
