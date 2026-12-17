@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T23:30:20.228133-05:00",
+ "updated": "2026-12-16T23:35:20.248200-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3680.66,
-   "feed": "real-time gold (PAXG, matched to spot +16.07)",
-   "time": "2026-12-16T23:25:00-05:00"
+   "price": 3681.29,
+   "feed": "real-time gold (PAXG, matched to spot +15.58)",
+   "time": "2026-12-16T23:30:00-05:00"
   }
  },
  "stats": {
@@ -210,9 +210,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Zelenskiy ready to step down if Russia ends the war in Ukraine - Nation Thailand",
     "\u2018This isn\u2019t what I want to be a part of\u2019: Air Force officer leaves military over Iran war - MS NOW",
-    "Top general\u2019s promotion is derailed by Senate amid Iran war fallout, officials say - The Washington Post",
-    "Germany approves $7.5B missile deal with Israel's Elbit Systems - Anadolu Ajans\u0131"
+    "Top general\u2019s promotion is derailed by Senate amid Iran war fallout, officials say - The Washington Post"
    ]
   },
   "today": [
