@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T20:36:18.988891-05:00",
+ "updated": "2026-12-16T20:40:20.336672-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3671.86,
-   "feed": "real-time gold (PAXG, matched to spot +13.81)",
-   "time": "2026-12-16T20:30:00-05:00"
+   "price": 3673.07,
+   "feed": "real-time gold (PAXG, matched to spot +12.25)",
+   "time": "2026-12-16T20:35:00-05:00"
   }
  },
  "stats": {
@@ -210,8 +210,8 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "U.S. endangered civilians by boarding troops at hotels amid Iran war, report says - The Washington Post",
     "Treasury Sanctions Bahamas-Based Cocaine Smuggling Network - The Maritime Executive",
-    "North's Kim inspects munitions factory on day of missile launch - Korea JoongAng Daily",
     "Top general\u2019s promotion is derailed by Senate amid Iran war fallout, officials say - The Washington Post"
    ]
   },
