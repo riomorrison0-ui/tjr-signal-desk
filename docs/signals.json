@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T15:45:20.436520-05:00",
+ "updated": "2026-12-17T15:50:20.444129-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3709.68,
-   "feed": "real-time gold (PAXG, matched to spot +15.61)",
-   "time": "2026-12-17T15:40:00-05:00"
+   "price": 3703.76,
+   "feed": "real-time gold (PAXG, matched to spot +13.33)",
+   "time": "2026-12-17T15:45:00-05:00"
   }
  },
  "stats": {
@@ -216,11 +216,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "US \u2018most likely\u2019 broke war laws hiding troops in Gulf hotels: Report - Al Jazeera",
-    "EU sanctions Iranian cyber unit over attacks on French refrigeration and hydro systems - Techerati",
-    "Germany tasks Airbus, OHB with building GEO missile-warning satellites - SpaceNews"
+    "The Year in Sanctions, Risk, and Compliance: Experts dish on China export controls, Iran war, Nvidia, more - Kharon",
+    "Keith Richards urges war with Iraq in declassified 2003 letter - Paste Magazine",
+    "US \u2018most likely\u2019 broke war laws hiding troops in Gulf hotels: Report - Al Jazeera"
    ]
   },
   "today": [
