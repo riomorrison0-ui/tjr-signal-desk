@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T05:35:20.191402-05:00",
+ "updated": "2026-12-17T05:40:20.195974-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3677.64,
-   "feed": "real-time gold (PAXG, matched to spot +15.73)",
-   "time": "2026-12-17T05:30:00-05:00"
+   "price": 3678.17,
+   "feed": "real-time gold (PAXG, matched to spot +16.20)",
+   "time": "2026-12-17T05:35:00-05:00"
   }
  },
  "stats": {
@@ -207,12 +207,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Two arrested in \u20ac45 million birch plywood sanctions evasion investigation - Interior Daily",
-    "An airport drone attack's cause of loss could leave PV cover short - Insurance Business",
-    "Chay Bowes\u2019s wife says family income stopped as result of EU sanctions - The Irish Times"
+    "Ukraine Secures Largest Prisoner Exchange of the War as Hungary Lifts Veto on EU Accession Talks - commonspace.eu",
+    "Panavia Tornado F3: Britain\u2019s Long-Range Cold War Interceptor - MiGFlug",
+    "Denmark Signs Joint Strike Missile Deal to Arm Its F-35s - MiGFlug"
    ]
   },
   "today": [
