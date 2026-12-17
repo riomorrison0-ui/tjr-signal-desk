@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-17T09:00:20.357699-05:00",
+ "updated": "2026-12-17T09:05:20.375769-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3672.89,
-   "feed": "real-time gold (PAXG, matched to spot +11.65)",
-   "time": "2026-12-17T08:55:00-05:00"
+   "price": 3668.97,
+   "feed": "real-time gold (PAXG, matched to spot +15.66)",
+   "time": "2026-12-17T09:00:00-05:00"
   }
  },
  "stats": {
-  "trades": 46,
-  "wins": 27,
-  "win_rate": 58.7,
-  "total_r": -2.01,
-  "avg_r": -0.044,
-  "balance": 1965.71,
+  "trades": 47,
+  "wins": 28,
+  "win_rate": 59.6,
+  "total_r": -1.42,
+  "avg_r": -0.03,
+  "balance": 1984.43,
   "start_balance": 2000.0,
   "curve": [
    {
@@ -200,6 +200,10 @@
    {
     "t": "2026-12-16T18:20:00-05:00",
     "balance": 1965.71
+   },
+   {
+    "t": "2026-12-17T09:05:00-05:00",
+    "balance": 1984.43
    }
   ]
  },
@@ -208,11 +212,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Kremlin says holiday ceasefire does not cover Black Sea - Ukrinform",
     "Enhanced MBDA Scalp Cruise Missile Wins French Contract - Aviation Week",
-    "EU locks sanctions on Russia's war economy until 2029 and closes crypto loophole for first time - Euromaidan Press",
-    "Kremlin Accuses Europe of Long-Time \u2018Hybrid War\u2019 Against Russia - The Moscow Times"
+    "EU locks sanctions on Russia's war economy until 2029 and closes crypto loophole for first time - Euromaidan Press"
    ]
   },
   "today": [
@@ -6926,12 +6930,14 @@
    "bias": "",
    "killzone": "",
    "valid_until": "2026-12-17T07:30:00-05:00",
-   "status": "open",
+   "status": "win",
    "fill_time": "2026-12-17T07:30:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
+   "exit_time": "2026-12-17T09:05:00-05:00",
+   "exit_price": 3668.97,
+   "r": 0.588,
+   "notes": [
+    "legs: TP1 tp, TP3 early"
+   ],
    "strategy": "rsi2",
    "entry_type": "market",
    "hold_until": "2026-12-17T09:00:00-05:00",
@@ -6959,13 +6965,17 @@
      "tp": 3653.39,
      "r_mult": 1.5,
      "lots": 0.01,
-     "status": "open"
+     "status": "early",
+     "exit_price": 3668.97,
+     "exit_time": "2026-12-17T09:05:00-05:00",
+     "r": 0.708
     }
    ],
    "news": {
     "risk": "high",
     "next": null
-   }
+   },
+   "pnl_gbp": 18.72
   },
   {
    "id": "XAUUSD-rsi2-20261216-1355-SELL",
