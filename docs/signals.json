@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T09:45:20.355775-05:00",
+ "updated": "2026-12-17T09:50:20.377239-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3674.65,
-   "feed": "real-time gold (PAXG, matched to spot +14.55)",
-   "time": "2026-12-17T09:40:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +14.15)",
+   "time": "2026-12-17T09:45:00-05:00"
   }
  },
  "stats": {
@@ -214,9 +214,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Who Is Profiting from the War on Iran? - Center for International Policy",
-    "Labour's War on Local Government Transparency - The TaxPayers' Alliance",
-    "Zelensky seeks Irish help to secure ceasefire in Ukraine - RTE.ie"
+    "Russian-Insured Oil, LNG Tankers Face Services Ban in New EU Sanctions Package - Insurance Journal",
+    "KuCoin reacts to EU ban around Russia sanctions - FX News Group",
+    "UK names FSB Centre 16 in June energy-sector cyberattack and sanctions the unit - JD Supra"
    ]
   },
   "today": [
