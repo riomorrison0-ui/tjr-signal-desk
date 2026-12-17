@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T14:10:20.350503-05:00",
+ "updated": "2026-12-17T14:15:20.386584-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3705.22,
-   "feed": "real-time gold (PAXG, matched to spot +16.55)",
-   "time": "2026-12-17T14:05:00-05:00"
+   "price": 3710.05,
+   "feed": "real-time gold (PAXG, matched to spot +17.26)",
+   "time": "2026-12-17T14:10:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "EU sanctions Russian billionaire who helped fund Trump Jr.'s wedding - upi",
-    "European Union Hits Donald Trump Jr.\u2019s Wedding Benefactor With Sanctions - ProPublica",
-    "Burnham is right to declare war on the Lords - Democracy for Sale | Peter Geoghegan"
+    "\"The War Between the Land and the Sea\" Finally Coming To Disney+ - What's On Disney Plus",
+    "New Director Seeks to Build Upon War Media Agency's Information Advantage - U.S. Department of War (.gov)",
+    "US unlawfully hid troops in Gulf hotels, offices during Iran war, Amnesty says - Middle East Eye"
    ]
   },
   "today": [
