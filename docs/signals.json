@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T08:30:20.231048-05:00",
+ "updated": "2026-12-17T08:31:59.104671-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3684.73,
-   "feed": "real-time gold (PAXG, matched to spot +9.95)",
+   "price": 3680.74,
+   "feed": "real-time gold (PAXG, matched to spot +5.96)",
    "time": "2026-12-17T08:25:00-05:00"
   }
  },
@@ -208,11 +208,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
+    "Kremlin Accuses Europe of Long-Time \u2018Hybrid War\u2019 Against Russia - The Moscow Times",
     "Amos Hochstein on the Iran war: We will be in a different place of calculus come January 3 - CNBC",
-    "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding - Reuters",
-    "Germany goes on year-end \u20ac20 billion military shopping spree: new Taurus missile and more Leopard tanks - Defense News"
+    "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding - Reuters"
    ]
   },
   "today": [
@@ -280,8 +280,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.08,
-  "gbpusd": 1.27688
+  "stop_cap_usd": 51.12,
+  "gbpusd": 1.278
  },
  "backtest": {
   "portfolio": {
@@ -6949,7 +6949,10 @@
      "tp": 3673.43,
      "r_mult": 0.5,
      "lots": 0.01,
-     "status": "open"
+     "status": "tp",
+     "exit_price": 3673.43,
+     "exit_time": "2026-12-17T07:45:00-05:00",
+     "r": 0.485
     },
     {
      "n": 3,
