@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T07:20:20.213009-05:00",
+ "updated": "2026-12-17T07:25:20.235589-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3683.21,
-   "feed": "real-time gold (PAXG, matched to spot +15.43)",
-   "time": "2026-12-17T07:15:00-05:00"
+   "price": 3684.11,
+   "feed": "real-time gold (PAXG, matched to spot +15.84)",
+   "time": "2026-12-17T07:20:00-05:00"
   }
  },
  "stats": {
@@ -208,11 +208,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Ukraine Says It Struck Russian Missile Fuel Plant 1,500 km From Border - The Defense Post",
-    "EU Adopts 22nd Sanctions Package Against Russia - tovima.com",
-    "US 'broke law' hiding troops among Gulf civilians in Iran war - The New Arab"
+    "Bidding war as former doctors surgery in Brighton sold at auction - SussexWorld",
+    "EU sanctions Kyrgyzstan's biggest private bank over Russia sanctions evasion - TradingView",
+    "Ukraine Says It Struck Russian Missile Fuel Plant 1,500 km From Border - The Defense Post"
    ]
   },
   "today": [
