@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T00:20:20.216129-05:00",
+ "updated": "2026-12-17T00:25:20.211397-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3681.02,
-   "feed": "real-time gold (PAXG, matched to spot +16.07)",
-   "time": "2026-12-17T00:15:00-05:00"
+   "price": 3682.15,
+   "feed": "real-time gold (PAXG, matched to spot +17.57)",
+   "time": "2026-12-17T00:20:00-05:00"
   }
  },
  "stats": {
@@ -207,12 +207,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 4,
    "examples": [
+    "Russian shipowner fights to halt scrapping of VLCC after \u2018Economic Fury\u2019 sanctions - TradeWinds News",
     "Watch Former NATO Chief on War, Putin and Trump - Bloomberg.com",
-    "\u2018Life\u2019s victory over death\u2019: the IVF children born after their fathers died in Ukraine war - The Guardian",
-    "Ukraine war briefing: US envoys Witkoff and Kushner travel to Belarus to witness prisoner exchange - The Guardian"
+    "\u2018Life\u2019s victory over death\u2019: the IVF children born after their fathers died in Ukraine war - The Guardian"
    ]
   },
   "today": [
