@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T07:05:20.223430-05:00",
+ "updated": "2026-12-17T07:10:20.207646-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3678.01,
-   "feed": "real-time gold (PAXG, matched to spot +15.85)",
-   "time": "2026-12-17T07:00:00-05:00"
+   "price": 3680.2,
+   "feed": "real-time gold (PAXG, matched to spot +14.09)",
+   "time": "2026-12-17T07:05:00-05:00"
   }
  },
  "stats": {
@@ -208,11 +208,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Kremlin Says Holiday Ceasefire Excludes Black Sea - The Moscow Times",
-    "Russia is escalating its war, not winding it down: UK statement to the FSC - Wired-Gov",
-    "To fight Ebola, pressure Rwanda, Uganda to end Congo war, Nobel laureate Mukwege says - Reuters"
+    "Ukraine Says It Struck Russian Missile Fuel Plant 1,500 km From Border - The Defense Post",
+    "EU Adopts 22nd Sanctions Package Against Russia - tovima.com",
+    "US 'broke law' hiding troops among Gulf civilians in Iran war - The New Arab"
    ]
   },
   "today": [
