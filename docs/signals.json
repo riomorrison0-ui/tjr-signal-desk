@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T16:35:20.431435-05:00",
+ "updated": "2026-12-17T16:40:20.451150-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3696.95,
-   "feed": "real-time gold (PAXG, matched to spot +15.48)",
-   "time": "2026-12-17T16:30:00-05:00"
+   "price": 3694.12,
+   "feed": "real-time gold (PAXG, matched to spot +14.99)",
+   "time": "2026-12-17T16:35:00-05:00"
   }
  },
  "stats": {
@@ -216,11 +216,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Airbus To Lead German Missile Warning Satellite Program - Aviation Week",
-    "Putin Faces European Criticism Over Ukraine War at G20 Summit - caspiannews.com",
-    "The Year in Sanctions, Risk, and Compliance: Experts dish on China export controls, Iran war, Nvidia, more - Kharon"
+    "'Russia wants to keep the war going' \u2014 Peace talks should not be put off until April, Zelensky says - The Kyiv Independent",
+    "Russia Burns Over $22.6 Million an Hour as 2026 War Spending Hits Record 8% of GDP - UNITED24 Media",
+    "Airbus to Build 2 GEO Missile Warning Satellites for Germany - Via Satellite"
    ]
   },
   "today": [
