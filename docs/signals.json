@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T00:35:20.209820-05:00",
+ "updated": "2026-12-17T00:40:20.199346-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3675.51,
-   "feed": "real-time gold (PAXG, matched to spot +14.90)",
-   "time": "2026-12-17T00:30:00-05:00"
+   "price": 3678.68,
+   "feed": "real-time gold (PAXG, matched to spot +16.97)",
+   "time": "2026-12-17T00:35:00-05:00"
   }
  },
  "stats": {
@@ -210,9 +210,9 @@
    "level": "elevated",
    "count": 4,
    "examples": [
-    "Russian shipowner fights to halt scrapping of VLCC after \u2018Economic Fury\u2019 sanctions - TradeWinds News",
-    "Watch Former NATO Chief on War, Putin and Trump - Bloomberg.com",
-    "\u2018Life\u2019s victory over death\u2019: the IVF children born after their fathers died in Ukraine war - The Guardian"
+    "United to win: Belgium and Canada join Anti-Ballistic Missile Coalition \u2013 Rubryka - Rubryka",
+    "Ukraine-Russia war latest: Zelensky says Trump is \u2018taking Putin\u2019s side\u2019 and questions his role as mediator - Yahoo News New Zealand",
+    "ECB Will Hike Again to Tame Iran War Inflation: Decision Guide - Bloomberg.com"
    ]
   },
   "today": [
