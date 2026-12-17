@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T02:05:20.256392-05:00",
+ "updated": "2026-12-17T02:10:20.213271-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3682.95,
-   "feed": "real-time gold (PAXG, matched to spot +16.54)",
-   "time": "2026-12-17T02:00:00-05:00"
+   "price": 3682.43,
+   "feed": "real-time gold (PAXG, matched to spot +16.33)",
+   "time": "2026-12-17T02:05:00-05:00"
   }
  },
  "stats": {
@@ -210,9 +210,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Israel's economy shown 'remarkable resilience' through three years of war: Economist - CNBC",
-    "Trump: China\u2019s Xi Wants Iran War to End, No Nuclear Arms... - Jordan News",
-    "AN OPEN LETTER TO FUTURE ARMY WAR COLLEGE STUDENTS - War Room - U.S. Army War College"
+    "Europe Today: Zelenskyy seeks EU support as ceasefire talks intensify - Euronews.com",
+    "Denmark orders Joint Strike Missile in \u00a3185m contract - Calibre Defence",
+    "'He Is Taking Russia's Side': Zelenskyy Launches Outspoken Attack On Trump Over Ukraine War - HuffPost UK"
    ]
   },
   "today": [
