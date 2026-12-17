@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T07:40:20.227818-05:00",
+ "updated": "2026-12-17T07:45:20.238762-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3686.94,
-   "feed": "real-time gold (PAXG, matched to spot +14.72)",
-   "time": "2026-12-17T07:35:00-05:00"
+   "price": 3682.47,
+   "feed": "real-time gold (PAXG, matched to spot +14.70)",
+   "time": "2026-12-17T07:40:00-05:00"
   }
  },
  "stats": {
@@ -210,9 +210,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Bidding war as former doctors surgery in Brighton sold at auction - SussexWorld",
-    "EU sanctions Kyrgyzstan's biggest private bank over Russia sanctions evasion - TradingView",
-    "Ukraine Says It Struck Russian Missile Fuel Plant 1,500 km From Border - The Defense Post"
+    "Botswana\u2019s president asks Russia to stop recruiting citizens for war in Ukraine - Anadolu Ajans\u0131",
+    "Putin\u2019s Closest Ally Claims Russia, Ukraine and Europe Are Tired of War as Russian Invasion Continues - UNITED24 Media",
+    "Calling for an end to the war in Ukraine is not abandoning Ukraine - Stop the War"
    ]
   },
   "today": [
