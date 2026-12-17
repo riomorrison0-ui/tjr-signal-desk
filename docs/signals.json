@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T19:50:20.386571-05:00",
+ "updated": "2026-12-16T19:55:20.346635-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3659.62,
-   "feed": "real-time gold (PAXG, matched to spot +13.09)",
-   "time": "2026-12-16T19:45:00-05:00"
+   "price": 3658.93,
+   "feed": "real-time gold (PAXG, matched to spot +13.50)",
+   "time": "2026-12-16T19:50:00-05:00"
   }
  },
  "stats": {
@@ -210,9 +210,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Top general\u2019s promotion is derailed by Senate amid Iran war fallout, officials say - The Washington Post",
     "Ukraine war briefing: US envoys Witkoff and Kushner travel to Belarus to witness prisoner exchange - The Guardian",
-    "Canada's health-care system unprepared for major war, think-tank warns - CBC",
-    "UK War-Game of Rogue AI Shows Model Hitting Banks, Hospitals - Bloomberg"
+    "Canada's health-care system unprepared for major war, think-tank warns - CBC"
    ]
   },
   "today": [
