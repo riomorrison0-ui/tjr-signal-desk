@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T05:15:20.217071-05:00",
+ "updated": "2026-12-17T05:20:20.232398-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3683.14,
-   "feed": "real-time gold (PAXG, matched to spot +16.82)",
-   "time": "2026-12-17T05:10:00-05:00"
+   "price": 3687.03,
+   "feed": "real-time gold (PAXG, matched to spot +17.54)",
+   "time": "2026-12-17T05:15:00-05:00"
   }
  },
  "stats": {
@@ -207,12 +207,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "Fujairah Posts Best Monthly Bunker Sales Since Iran War Slump - Ship & Bunker",
-    "US war on Iran driving coal consumption to new high in 2026: IEA - The New Arab",
-    "Denmark acquires Joint Strike Missile - EDR Magazine - European Defence Review"
+    "Two arrested in \u20ac45 million birch plywood sanctions evasion investigation - Interior Daily",
+    "An airport drone attack's cause of loss could leave PV cover short - Insurance Business",
+    "Chay Bowes\u2019s wife says family income stopped as result of EU sanctions - The Irish Times"
    ]
   },
   "today": [
