@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T18:25:20.426668-05:00",
+ "updated": "2026-12-17T18:30:20.426067-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3690.01,
-   "feed": "real-time gold (PAXG, matched to spot +15.76)",
-   "time": "2026-12-17T18:20:00-05:00"
+   "price": 3688.97,
+   "feed": "real-time gold (PAXG, matched to spot +16.36)",
+   "time": "2026-12-17T18:25:00-05:00"
   }
  },
  "stats": {
@@ -215,8 +215,8 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
     "SABCS 2026 Takeaways: ADCs, De-escalation, and the Need for Navigation - Oncology Nursing News",
     "More than 400 incidents this year alone confirm: Russia is at war with Europe - Atlantic Council",
