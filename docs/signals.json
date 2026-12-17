@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T16:50:20.467007-05:00",
+ "updated": "2026-12-17T16:55:20.428772-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3696.38,
-   "feed": "real-time gold (PAXG, matched to spot +17.46)",
-   "time": "2026-12-17T16:45:00-05:00"
+   "price": 3694.64,
+   "feed": "real-time gold (PAXG, matched to spot +14.37)",
+   "time": "2026-12-17T16:50:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "'Russia wants to keep the war going' \u2014 Peace talks should not be put off until April, Zelensky says - The Kyiv Independent",
-    "Russia Burns Over $22.6 Million an Hour as 2026 War Spending Hits Record 8% of GDP - UNITED24 Media",
-    "Airbus to Build 2 GEO Missile Warning Satellites for Germany - Via Satellite"
+    "ExxonMobil-led venture sanctions $13.5B Papua LNG project - Offshore Magazine",
+    "Opinion | Ukraine Is Our War, Like It or Not - WSJ",
+    "Update on the Sentinel Missile Program - Cato Institute"
    ]
   },
   "today": [
