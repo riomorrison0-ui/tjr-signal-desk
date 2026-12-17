@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T13:40:20.354924-05:00",
+ "updated": "2026-12-17T13:45:20.468982-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3703.63,
-   "feed": "real-time gold (PAXG, matched to spot +17.79)",
-   "time": "2026-12-17T13:35:00-05:00"
+   "price": 3703.53,
+   "feed": "real-time gold (PAXG, matched to spot +17.48)",
+   "time": "2026-12-17T13:40:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "How the UK coped in the ultimate AI war game - Channel 4 News | Substack",
-    "EU passes new Russia sanctions package, but the system is showing signs of fatigue - The Kyiv Independent",
-    "EU court backs sanctions against Russian oligarchs, overturning earlier ruling - The Kyiv Independent"
+    "EU expands sanctions on Russian energy sector, shadow fleet - Oil & Gas Journal",
+    "Iranian Army: Preparing for 'War Beyond the Region' on Supreme Leader\u2019s Orders - ASHARQ AL-AWSAT English",
+    "EU bans services to Russian-insured tankers, targets Chilean P&I provider in 22nd sanctions package - Riviera Maritime Media"
    ]
   },
   "today": [
