@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T22:30:20.212389-05:00",
+ "updated": "2026-12-16T22:35:20.234590-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3678.57,
-   "feed": "real-time gold (PAXG, matched to spot +14.62)",
-   "time": "2026-12-16T22:25:00-05:00"
+   "price": 3675.81,
+   "feed": "real-time gold (PAXG, matched to spot +14.52)",
+   "time": "2026-12-16T22:30:00-05:00"
   }
  },
  "stats": {
@@ -208,7 +208,7 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
     "U.S. endangered civilians by boarding troops at hotels amid Iran war, report says - The Washington Post",
     "The War That Cannot Finish - Savage Minds | Substack",
