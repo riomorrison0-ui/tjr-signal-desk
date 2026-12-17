@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T09:15:20.367504-05:00",
+ "updated": "2026-12-17T09:20:20.629816-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3670.49,
-   "feed": "real-time gold (PAXG, matched to spot +16.28)",
-   "time": "2026-12-17T09:10:00-05:00"
+   "price": 3672.16,
+   "feed": "real-time gold (PAXG, matched to spot +16.20)",
+   "time": "2026-12-17T09:15:00-05:00"
   }
  },
  "stats": {
@@ -214,9 +214,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Kremlin says holiday ceasefire does not cover Black Sea - Ukrinform",
-    "Enhanced MBDA Scalp Cruise Missile Wins French Contract - Aviation Week",
-    "EU locks sanctions on Russia's war economy until 2029 and closes crypto loophole for first time - Euromaidan Press"
+    "EU approves 22nd package of sanctions against Russia - AzerNews",
+    "On the Beach Aliens Abandon Earth Invasion for a Package Holiday \u2014 LBB - LBB - Little Black Book",
+    "Trump\u2019s Iran War Has Been a Record Payday For Weapons Manufacturers - Mother Jones"
    ]
   },
   "today": [
