@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T15:00:20.490995-05:00",
+ "updated": "2026-12-17T15:05:20.445617-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3714.38,
-   "feed": "real-time gold (PAXG, matched to spot +17.62)",
-   "time": "2026-12-17T14:55:00-05:00"
+   "price": 3712.1,
+   "feed": "real-time gold (PAXG, matched to spot +16.25)",
+   "time": "2026-12-17T15:00:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Algeria\u2019s Russian Arms Links Put Sudan\u2019s War Under New Scrutiny - Modern Diplomacy",
     "Iran attacks most tankers in single day since start of war - Al Jazeera",
-    "EU Targets Sports, Crypto, and Ex-Combatants with 22nd Sanctions Package Against Russia - Kharon",
-    "Temporary Holiday Ceasefire Between Russia, Ukraine Will Include the Black Sea - Marine Link"
+    "EU Targets Sports, Crypto, and Ex-Combatants with 22nd Sanctions Package Against Russia - Kharon"
    ]
   },
   "today": [
