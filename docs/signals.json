@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T03:00:20.217989-05:00",
+ "updated": "2026-12-17T03:05:20.210310-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3678.57,
-   "feed": "real-time gold (PAXG, matched to spot +14.74)",
-   "time": "2026-12-17T02:55:00-05:00"
+   "price": 3672.3,
+   "feed": "real-time gold (PAXG, matched to spot +16.76)",
+   "time": "2026-12-17T03:00:00-05:00"
   }
  },
  "stats": {
@@ -210,9 +210,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "US War on Iran, Day 294: Israel Kills 4 UN Peacekeepers in Syria - EA WorldView",
-    "Danish intelligence warned of a growing risk of escalation between Russia and NATO - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "German churches urge Israel arms export ban over Gaza war crimes | Daily Sabah - Daily Sabah"
+    "More floods swamp displaced Palestinians in Gaza wrecked by Israel's genocidal war - TRT World",
+    "Great Britain\u2019s Civil War Breaks Out Over the BBC! - Blain's Morning Porridge",
+    "US War on Iran, Day 294: Israel Kills 4 UN Peacekeepers in Syria - EA WorldView"
    ]
   },
   "today": [
