@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T05:00:20.250957-05:00",
+ "updated": "2026-12-17T05:05:20.232297-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3678.51,
-   "feed": "real-time gold (PAXG, matched to spot +16.55)",
-   "time": "2026-12-17T04:55:00-05:00"
+   "price": 3681.31,
+   "feed": "real-time gold (PAXG, matched to spot +15.29)",
+   "time": "2026-12-17T05:00:00-05:00"
   }
  },
  "stats": {
@@ -208,11 +208,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Project Masam destroys 4,146 mines and war remnants in Yemen\u2019s Abyan - Arab News",
-    "Fish and chip shop war erupts between rivals in 'Chelsea-on-Sea' coastal town - Metro.co.uk",
-    "Dangerous, Russia says about Dutch involvement in Ukraine war; Minister not intimidated - NL Times"
+    "Fujairah Posts Best Monthly Bunker Sales Since Iran War Slump - Ship & Bunker",
+    "US war on Iran driving coal consumption to new high in 2026: IEA - The New Arab",
+    "Denmark acquires Joint Strike Missile - EDR Magazine - European Defence Review"
    ]
   },
   "today": [
