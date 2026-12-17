@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T10:00:20.345953-05:00",
+ "updated": "2026-12-17T10:05:20.638337-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3668.41,
-   "feed": "real-time gold (PAXG, matched to spot +13.84)",
-   "time": "2026-12-17T09:55:00-05:00"
+   "price": 3663.73,
+   "feed": "real-time gold (PAXG, matched to spot +14.38)",
+   "time": "2026-12-17T10:00:00-05:00"
   }
  },
  "stats": {
@@ -214,9 +214,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russian-Insured Oil, LNG Tankers Face Services Ban in New EU Sanctions Package - Insurance Journal",
-    "KuCoin reacts to EU ban around Russia sanctions - FX News Group",
-    "UK names FSB Centre 16 in June energy-sector cyberattack and sanctions the unit - JD Supra"
+    "Congressional Leaders Should Make the Moral Case Against the Iran War - Foreign Policy",
+    "Iranian Army: Preparing for 'War Beyond the Region' on Supreme Leader\u2019s Orders - ASHARQ AL-AWSAT English",
+    "US Air Force officer first to be discharged for opposing Iran war - Al Jazeera"
    ]
   },
   "today": [
