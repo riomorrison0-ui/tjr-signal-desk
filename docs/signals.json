@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T04:00:20.234534-05:00",
+ "updated": "2026-12-17T04:05:20.270473-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3678.95,
-   "feed": "real-time gold (PAXG, matched to spot +16.63)",
-   "time": "2026-12-17T03:55:00-05:00"
+   "price": 3676.86,
+   "feed": "real-time gold (PAXG, matched to spot +14.96)",
+   "time": "2026-12-17T04:00:00-05:00"
   }
  },
  "stats": {
@@ -207,12 +207,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Taiwan's Kinmen islands, a Cold War relic on the frontline with China - Reuters",
-    "From the Iran war to the Mecca Pact: The Middle East\u2019s year of strategic realignment - Breaking Defense",
-    "Collapse: A Global History of the Second World War, 1931-1941 - Washington Independent Review of Books"
+    "EA-Trump Report VideoCast: \"Echoing 1940\" - At G20, Trump Camp Support Russia's Invasion of Ukraine - EA WorldView",
+    "EU Welcomes Prospect of Christmas Ceasefire in Ukraine, Von der Leyen Says - Hungarian Conservative",
+    "From the Iran war to the Mecca Pact: The Middle East\u2019s year of strategic realignment - Breaking Defense"
    ]
   },
   "today": [
