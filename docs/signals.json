@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T04:30:20.232768-05:00",
+ "updated": "2026-12-17T04:35:20.210131-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3682.87,
-   "feed": "real-time gold (PAXG, matched to spot +14.29)",
-   "time": "2026-12-17T04:25:00-05:00"
+   "price": 3681.96,
+   "feed": "real-time gold (PAXG, matched to spot +16.24)",
+   "time": "2026-12-17T04:30:00-05:00"
   }
  },
  "stats": {
@@ -207,12 +207,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
     "Dangerous, Russia says about Dutch involvement in Ukraine war; Minister not intimidated - NL Times",
-    "An Even Bigger War in the Horn of Africa - Foreign Affairs",
-    "EU Welcomes Prospect of Christmas Ceasefire in Ukraine, Von der Leyen Says - Hungarian Conservative"
+    "EA-Trump Report VideoCast: \"Echoing 1940\" - At G20, Trump Camp Support Russia's Invasion of Ukraine - EA WorldView",
+    "An Even Bigger War in the Horn of Africa - Foreign Affairs"
    ]
   },
   "today": [
