@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T07:55:20.226499-05:00",
+ "updated": "2026-12-17T08:00:20.221357-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3685.18,
-   "feed": "real-time gold (PAXG, matched to spot +17.07)",
-   "time": "2026-12-17T07:50:00-05:00"
+   "price": 3688.82,
+   "feed": "real-time gold (PAXG, matched to spot +13.90)",
+   "time": "2026-12-17T07:55:00-05:00"
   }
  },
  "stats": {
@@ -210,9 +210,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Botswana\u2019s president asks Russia to stop recruiting citizens for war in Ukraine - Anadolu Ajans\u0131",
-    "Putin\u2019s Closest Ally Claims Russia, Ukraine and Europe Are Tired of War as Russian Invasion Continues - UNITED24 Media",
-    "Calling for an end to the war in Ukraine is not abandoning Ukraine - Stop the War"
+    "US Air Force officer receives 1st conscientious objector discharge amid Iran war - Anadolu Ajans\u0131",
+    "EU adopts new sanctions regime to combat organised crime - Valtioneuvosto",
+    "EU adopts 22nd package of sanctions against Russia - Anadolu Ajans\u0131"
    ]
   },
   "today": [
