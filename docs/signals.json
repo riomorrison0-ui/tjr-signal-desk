@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T18:10:20.427640-05:00",
+ "updated": "2026-12-17T18:15:20.455995-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3692.49,
-   "feed": "real-time gold (PAXG, matched to spot +15.57)",
-   "time": "2026-12-17T18:05:00-05:00"
+   "price": 3692.26,
+   "feed": "real-time gold (PAXG, matched to spot +17.18)",
+   "time": "2026-12-17T18:10:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "EU adopts new package of sanctions against Russia - EUbusiness.com",
-    "EU Adds Tankers, Ports, and Services to Russian Sanctions - The Maritime Executive",
-    "Iran War Threatens to Break 65-Year US Defense Bill Streak - \u0627\u0644\u062d\u0631\u0629"
+    "SABCS 2026 Takeaways: ADCs, De-escalation, and the Need for Navigation - Oncology Nursing News",
+    "More than 400 incidents this year alone confirm: Russia is at war with Europe - Atlantic Council",
+    "EU adopts new package of sanctions against Russia - EUbusiness.com"
    ]
   },
   "today": [
