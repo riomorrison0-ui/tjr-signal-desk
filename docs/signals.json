@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T03:45:20.212414-05:00",
+ "updated": "2026-12-17T03:50:20.214121-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3676.88,
-   "feed": "real-time gold (PAXG, matched to spot +16.01)",
-   "time": "2026-12-17T03:40:00-05:00"
+   "price": 3677.54,
+   "feed": "real-time gold (PAXG, matched to spot +15.56)",
+   "time": "2026-12-17T03:45:00-05:00"
   }
  },
  "stats": {
@@ -207,12 +207,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "US removes North Korean national from sanctions blacklist in apparent first - NK News",
-    "Five Ukraine-Russia war updates as Zelensky rejects Trump\u2019s comments - The Independent",
-    "Ukraine War, Day 1,757: Zelensky and Europeans Coordinate Next Steps in Paris and Brussels - EA WorldView"
+    "Taiwan's Kinmen islands, a Cold War relic on the frontline with China - Reuters",
+    "From the Iran war to the Mecca Pact: The Middle East\u2019s year of strategic realignment - Breaking Defense",
+    "Collapse: A Global History of the Second World War, 1931-1941 - Washington Independent Review of Books"
    ]
   },
   "today": [
