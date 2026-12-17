@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T15:30:20.485152-05:00",
+ "updated": "2026-12-17T15:35:20.453932-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3708.95,
-   "feed": "real-time gold (PAXG, matched to spot +17.75)",
-   "time": "2026-12-17T15:25:00-05:00"
+   "price": 3710.47,
+   "feed": "real-time gold (PAXG, matched to spot +16.99)",
+   "time": "2026-12-17T15:30:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "US \u2018most likely\u2019 broke war laws hiding troops in Gulf hotels: Report - Al Jazeera",
     "EU sanctions Iranian cyber unit over attacks on French refrigeration and hydro systems - Techerati",
-    "Germany tasks Airbus, OHB with building GEO missile-warning satellites - SpaceNews",
-    "Algeria\u2019s Russian Arms Links Put Sudan\u2019s War Under New Scrutiny - Modern Diplomacy"
+    "Germany tasks Airbus, OHB with building GEO missile-warning satellites - SpaceNews"
    ]
   },
   "today": [
