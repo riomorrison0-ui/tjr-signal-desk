@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T04:45:20.213650-05:00",
+ "updated": "2026-12-17T04:50:20.228245-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3682.74,
-   "feed": "real-time gold (PAXG, matched to spot +16.34)",
-   "time": "2026-12-17T04:40:00-05:00"
+   "price": 3682.18,
+   "feed": "real-time gold (PAXG, matched to spot +16.14)",
+   "time": "2026-12-17T04:45:00-05:00"
   }
  },
  "stats": {
@@ -207,12 +207,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Dangerous, Russia says about Dutch involvement in Ukraine war; Minister not intimidated - NL Times",
-    "EA-Trump Report VideoCast: \"Echoing 1940\" - At G20, Trump Camp Support Russia's Invasion of Ukraine - EA WorldView",
-    "An Even Bigger War in the Horn of Africa - Foreign Affairs"
+    "Project Masam destroys 4,146 mines and war remnants in Yemen\u2019s Abyan - Arab News",
+    "Fish and chip shop war erupts between rivals in 'Chelsea-on-Sea' coastal town - Metro.co.uk",
+    "Dangerous, Russia says about Dutch involvement in Ukraine war; Minister not intimidated - NL Times"
    ]
   },
   "today": [
