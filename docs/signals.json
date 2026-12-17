@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T06:35:20.199250-05:00",
+ "updated": "2026-12-17T06:40:20.221088-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3675.85,
-   "feed": "real-time gold (PAXG, matched to spot +16.11)",
-   "time": "2026-12-17T06:30:00-05:00"
+   "price": 3677.32,
+   "feed": "real-time gold (PAXG, matched to spot +15.85)",
+   "time": "2026-12-17T06:35:00-05:00"
   }
  },
  "stats": {
@@ -210,9 +210,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "US-Iran war drives global coal consumption to sixth consecutive record - Middle East Eye",
-    "Starlink\u2019s Services Disruption in the Ukraine War: Direct Responsibility or Complicity of the State? - Opinio Juris",
-    "Total War Show & Tell \u2013 End of Year 2026 \u2013 Recap - Total War"
+    "Russia is escalating its war, not winding it down: UK statement to the FSC - Wired-Gov",
+    "To fight Ebola, pressure Rwanda, Uganda to end Congo war, Nobel laureate Mukwege says - Reuters",
+    "Black Sea excluded from proposed Christmas, New Year ceasefire, Kremlin claims - The Kyiv Independent"
    ]
   },
   "today": [
