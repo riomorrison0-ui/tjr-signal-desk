@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T19:35:20.325809-05:00",
+ "updated": "2026-12-16T19:40:20.359046-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3664.3,
-   "feed": "real-time gold (PAXG, matched to spot +12.59)",
-   "time": "2026-12-16T19:30:00-05:00"
+   "price": 3664.07,
+   "feed": "real-time gold (PAXG, matched to spot +12.01)",
+   "time": "2026-12-16T19:35:00-05:00"
   }
  },
  "stats": {
@@ -208,11 +208,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "UK War-Game of Rogue AI Shows Model Hitting Banks, Hospitals - Bloomberg",
-    "Russia and Ukraine exchange prisoners in largest swap of war - NBC News",
-    "Documentary \u2018NAZA\u2019 examines the civilian casualties of Israel\u2019s war in Gaza - artscanvas.org"
+    "Ukraine war briefing: US envoys Witkoff and Kushner travel to Belarus to witness prisoner exchange - The Guardian",
+    "Canada's health-care system unprepared for major war, think-tank warns - CBC",
+    "UK War-Game of Rogue AI Shows Model Hitting Banks, Hospitals - Bloomberg"
    ]
   },
   "today": [
