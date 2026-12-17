@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T21:40:20.206165-05:00",
+ "updated": "2026-12-16T21:45:20.247440-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3682.07,
-   "feed": "real-time gold (PAXG, matched to spot +14.94)",
-   "time": "2026-12-16T21:35:00-05:00"
+   "price": 3682.97,
+   "feed": "real-time gold (PAXG, matched to spot +15.69)",
+   "time": "2026-12-16T21:40:00-05:00"
   }
  },
  "stats": {
@@ -212,7 +212,7 @@
    "examples": [
     "Top general\u2019s promotion is derailed by Senate amid Iran war fallout, officials say - The Washington Post",
     "We are not ready for war with Russia - The Spectator",
-    "Filmmaker Zvyagintsev, on adapting a French classic for a Russian war - France 24"
+    "Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war - The Hill"
    ]
   },
   "today": [
