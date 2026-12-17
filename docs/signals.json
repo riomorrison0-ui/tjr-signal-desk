@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T12:55:20.350502-05:00",
+ "updated": "2026-12-17T13:00:20.354384-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3709.11,
-   "feed": "real-time gold (PAXG, matched to spot +15.27)",
-   "time": "2026-12-17T12:50:00-05:00"
+   "price": 3709.84,
+   "feed": "real-time gold (PAXG, matched to spot +17.52)",
+   "time": "2026-12-17T12:55:00-05:00"
   }
  },
  "stats": {
@@ -215,9 +215,13 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 7,
+   "examples": [
+    "EU passes new Russia sanctions package, but the system is showing signs of fatigue - The Kyiv Independent",
+    "EU court backs sanctions against Russian oligarchs, overturning earlier ruling - The Kyiv Independent",
+    "EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package - Crude Oil Prices Today | OilPrice.com"
+   ]
   },
   "today": [
    {
@@ -278,7 +282,7 @@
    }
   ],
   "ok_calendar": true,
-  "ok_headlines": false
+  "ok_headlines": true
  },
  "account": {
   "gbp": 2000.0,
