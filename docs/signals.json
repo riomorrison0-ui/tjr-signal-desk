@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T20:20:20.537423-05:00",
+ "updated": "2026-12-16T20:25:20.331336-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3660.01,
-   "feed": "real-time gold (PAXG, matched to spot +11.99)",
-   "time": "2026-12-16T20:15:00-05:00"
+   "price": 3664.13,
+   "feed": "real-time gold (PAXG, matched to spot +13.65)",
+   "time": "2026-12-16T20:20:00-05:00"
   }
  },
  "stats": {
@@ -211,8 +211,8 @@
    "count": 6,
    "examples": [
     "Treasury Sanctions Bahamas-Based Cocaine Smuggling Network - The Maritime Executive",
-    "Top general\u2019s promotion is derailed by Senate amid Iran war fallout, officials say - The Washington Post",
-    "Ukraine war briefing: US envoys Witkoff and Kushner travel to Belarus to witness prisoner exchange - The Guardian"
+    "North's Kim inspects munitions factory on day of missile launch - Korea JoongAng Daily",
+    "Top general\u2019s promotion is derailed by Senate amid Iran war fallout, officials say - The Washington Post"
    ]
   },
   "today": [
