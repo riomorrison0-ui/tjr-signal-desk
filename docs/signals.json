@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T05:50:20.232363-05:00",
+ "updated": "2026-12-17T05:55:20.251412-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3678.01,
-   "feed": "real-time gold (PAXG, matched to spot +17.02)",
-   "time": "2026-12-17T05:45:00-05:00"
+   "price": 3676.78,
+   "feed": "real-time gold (PAXG, matched to spot +14.44)",
+   "time": "2026-12-17T05:50:00-05:00"
   }
  },
  "stats": {
@@ -208,11 +208,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Ukraine Secures Largest Prisoner Exchange of the War as Hungary Lifts Veto on EU Accession Talks - commonspace.eu",
-    "Panavia Tornado F3: Britain\u2019s Long-Range Cold War Interceptor - MiGFlug",
-    "Denmark Signs Joint Strike Missile Deal to Arm Its F-35s - MiGFlug"
+    "Total War Show & Tell \u2013 End of Year 2026 \u2013 Recap - Total War",
+    "The EU adopted the 22nd package of sanctions against Russia and extended the measure for three years \u2014 who and what was affected - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "US sanctions 17 people, six firms, alleging ties to Bahamas drug ring - Reuters"
    ]
   },
   "today": [
