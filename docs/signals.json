@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T22:45:20.219143-05:00",
+ "updated": "2026-12-16T22:50:20.224564-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3674.58,
-   "feed": "real-time gold (PAXG, matched to spot +13.97)",
-   "time": "2026-12-16T22:40:00-05:00"
+   "price": 3677.64,
+   "feed": "real-time gold (PAXG, matched to spot +14.27)",
+   "time": "2026-12-16T22:45:00-05:00"
   }
  },
  "stats": {
@@ -210,9 +210,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "U.S. endangered civilians by boarding troops at hotels amid Iran war, report says - The Washington Post",
-    "The War That Cannot Finish - Savage Minds | Substack",
-    "Poland\u2019s veto war: Tusk makes high-risk gambit to bypass president - POLITICO.eu"
+    "Germany approves $7.5B missile deal with Israel's Elbit Systems - Anadolu Ajans\u0131",
+    "EU reaffirms support for Ukraine, backs 22nd sanctions package against Russia - Anadolu Ajans\u0131",
+    "U.S. endangered civilians by boarding troops at hotels amid Iran war, report says - The Washington Post"
    ]
   },
   "today": [
