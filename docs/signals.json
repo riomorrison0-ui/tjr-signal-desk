@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T09:30:20.384365-05:00",
+ "updated": "2026-12-17T09:35:20.378435-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3666.53,
-   "feed": "real-time gold (PAXG, matched to spot +13.80)",
-   "time": "2026-12-17T09:25:00-05:00"
+   "price": 3668.76,
+   "feed": "real-time gold (PAXG, matched to spot +15.30)",
+   "time": "2026-12-17T09:30:00-05:00"
   }
  },
  "stats": {
@@ -212,11 +212,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "EU approves 22nd package of sanctions against Russia - AzerNews",
-    "On the Beach Aliens Abandon Earth Invasion for a Package Holiday \u2014 LBB - LBB - Little Black Book",
-    "Trump\u2019s Iran War Has Been a Record Payday For Weapons Manufacturers - Mother Jones"
+    "Who Is Profiting from the War on Iran? - Center for International Policy",
+    "Labour's War on Local Government Transparency - The TaxPayers' Alliance",
+    "Zelensky seeks Irish help to secure ceasefire in Ukraine - RTE.ie"
    ]
   },
   "today": [
