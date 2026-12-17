@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T01:05:20.225906-05:00",
+ "updated": "2026-12-17T01:10:20.221174-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3678.7,
-   "feed": "real-time gold (PAXG, matched to spot +15.80)",
-   "time": "2026-12-17T01:00:00-05:00"
+   "price": 3679.86,
+   "feed": "real-time gold (PAXG, matched to spot +17.03)",
+   "time": "2026-12-17T01:05:00-05:00"
   }
  },
  "stats": {
@@ -210,9 +210,9 @@
    "level": "elevated",
    "count": 4,
    "examples": [
+    "Iran War Pushed Global Coal Use to a Record High - The New York Times",
     "Hamas continues to receive financial support from Iran despite war: Senior official - Al Arabiya English",
-    "Ukraine-Russia war latest: Zelensky says Trump is \u2018taking Putin\u2019s side\u2019 and questions his role as mediator - Yahoo News New Zealand",
-    "ECB Will Hike Again to Tame Iran War Inflation: Decision Guide - Bloomberg.com"
+    "Ukraine-Russia war latest: Zelensky says Trump is \u2018taking Putin\u2019s side\u2019 and questions his role as mediator - Yahoo News New Zealand"
    ]
   },
   "today": [
