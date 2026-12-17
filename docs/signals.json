@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T02:35:20.225310-05:00",
+ "updated": "2026-12-17T02:40:20.219969-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3683.72,
-   "feed": "real-time gold (PAXG, matched to spot +16.59)",
-   "time": "2026-12-17T02:30:00-05:00"
+   "price": 3685.96,
+   "feed": "real-time gold (PAXG, matched to spot +17.38)",
+   "time": "2026-12-17T02:35:00-05:00"
   }
  },
  "stats": {
@@ -210,9 +210,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Europe Today: Zelenskyy seeks EU support as ceasefire talks intensify - Euronews.com",
-    "Denmark orders Joint Strike Missile in \u00a3185m contract - Calibre Defence",
-    "'He Is Taking Russia's Side': Zelenskyy Launches Outspoken Attack On Trump Over Ukraine War - HuffPost UK"
+    "Danish intelligence warned of a growing risk of escalation between Russia and NATO - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "Daily Update: Russia Loses 1,766 Troops, 19 Armored Vehicles and 51 Artillery Systems in One Day - UNITED24 Media",
+    "German churches urge Israel arms export ban over Gaza war crimes | Daily Sabah - Daily Sabah"
    ]
   },
   "today": [
