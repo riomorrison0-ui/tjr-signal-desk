@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T10:35:20.397417-05:00",
+ "updated": "2026-12-17T10:40:20.372375-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3669.43,
-   "feed": "real-time gold (PAXG, matched to spot +14.79)",
-   "time": "2026-12-17T10:30:00-05:00"
+   "price": 3668.61,
+   "feed": "real-time gold (PAXG, matched to spot +15.66)",
+   "time": "2026-12-17T10:35:00-05:00"
   }
  },
  "stats": {
@@ -212,11 +212,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
-    "Umar Kremlev: EU sanctions Russian businessman who helped fund Trump Jr.\u2019s wedding celebration - CNN",
-    "ECB raises interest rates for third time in 2026 amid Iran war energy inflation - DW.com",
-    "Congressional Leaders Should Make the Moral Case Against the Iran War - Foreign Policy"
+    "\u2018Life\u2019s victory over death\u2019: the IVF children born after their fathers died in Ukraine war - The Guardian",
+    "KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds - The Block",
+    "European Central Bank raises interest rates as Israeli-US war on Iran fuels inflation - Middle East Eye"
    ]
   },
   "today": [
