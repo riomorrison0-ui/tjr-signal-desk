@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T14:30:20.458012-05:00",
+ "updated": "2026-12-17T14:35:20.445143-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3708.97,
-   "feed": "real-time gold (PAXG, matched to spot +18.73)",
-   "time": "2026-12-17T14:25:00-05:00"
+   "price": 3708.49,
+   "feed": "real-time gold (PAXG, matched to spot +17.28)",
+   "time": "2026-12-17T14:30:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "\"The War Between the Land and the Sea\" Finally Coming To Disney+ - What's On Disney Plus",
-    "New Director Seeks to Build Upon War Media Agency's Information Advantage - U.S. Department of War (.gov)",
-    "US unlawfully hid troops in Gulf hotels, offices during Iran war, Amnesty says - Middle East Eye"
+    "EU Targets Sports, Crypto, and Ex-Combatants with 22nd Sanctions Package Against Russia - Kharon",
+    "Temporary Holiday Ceasefire Between Russia, Ukraine Will Include the Black Sea - Marine Link",
+    "RUSSIA: New European Union sanctions on Russia formally adopted and published, in direct conflict with the IOC\u2019s view of athlete rights - The Sports Examiner"
    ]
   },
   "today": [
