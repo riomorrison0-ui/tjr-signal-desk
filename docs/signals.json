@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T17:35:20.439597-05:00",
+ "updated": "2026-12-17T17:40:20.442737-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3694.64,
    "feed": "real-time gold (PAXG, matched to spot +14.22)",
-   "time": "2026-12-17T17:30:00-05:00"
+   "time": "2026-12-17T17:35:00-05:00"
   }
  },
  "stats": {
@@ -216,7 +216,7 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
     "EU Adds Tankers, Ports, and Services to Russian Sanctions - The Maritime Executive",
     "Iran War Threatens to Break 65-Year US Defense Bill Streak - \u0627\u0644\u062d\u0631\u0629",
