@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T23:00:20.210035-05:00",
+ "updated": "2026-12-16T23:05:20.243250-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3680.24,
-   "feed": "real-time gold (PAXG, matched to spot +16.69)",
-   "time": "2026-12-16T22:55:00-05:00"
+   "price": 3682.37,
+   "feed": "real-time gold (PAXG, matched to spot +16.95)",
+   "time": "2026-12-16T23:00:00-05:00"
   }
  },
  "stats": {
@@ -208,11 +208,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Germany approves $7.5B missile deal with Israel's Elbit Systems - Anadolu Ajans\u0131",
-    "EU reaffirms support for Ukraine, backs 22nd sanctions package against Russia - Anadolu Ajans\u0131",
-    "U.S. endangered civilians by boarding troops at hotels amid Iran war, report says - The Washington Post"
+    "Corruption, AI and the Russia-Ukraine war: These are the takeaways from the G20 summit - CNN",
+    "\u2018This isn\u2019t what I want to be a part of\u2019: Air Force officer leaves military over Iran war - MS NOW",
+    "Minab School War Crime: A Permanent Stain on the US Face - \u0627\u0633\u0644\u0627\u0645 \u062a\u0627\u064a\u0645\u0632"
    ]
   },
   "today": [
