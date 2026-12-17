@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T03:15:20.236652-05:00",
+ "updated": "2026-12-17T03:20:20.275881-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3674.16,
-   "feed": "real-time gold (PAXG, matched to spot +16.98)",
-   "time": "2026-12-17T03:10:00-05:00"
+   "price": 3673.34,
+   "feed": "real-time gold (PAXG, matched to spot +16.18)",
+   "time": "2026-12-17T03:15:00-05:00"
   }
  },
  "stats": {
@@ -210,9 +210,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "YEAR-ENDER - From Iran war to trillion-dollar AI sell-offs, trading days that defined global markets in 2026 - Anadolu Ajans\u0131",
     "More floods swamp displaced Palestinians in Gaza wrecked by Israel's genocidal war - TRT World",
-    "Great Britain\u2019s Civil War Breaks Out Over the BBC! - Blain's Morning Porridge",
-    "US War on Iran, Day 294: Israel Kills 4 UN Peacekeepers in Syria - EA WorldView"
+    "Great Britain\u2019s Civil War Breaks Out Over the BBC! - Blain's Morning Porridge"
    ]
   },
   "today": [
