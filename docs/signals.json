@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T02:15:20.387663-05:00",
+ "updated": "2026-12-18T02:20:20.423439-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3671.84,
-   "feed": "real-time gold (PAXG, matched to spot +18.84)",
-   "time": "2026-12-18T02:10:00-05:00"
+   "price": 3669.33,
+   "feed": "real-time gold (PAXG, matched to spot +18.18)",
+   "time": "2026-12-18T02:15:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Sanctions: New states of mind - kpmg.com",
     "The War That Cannot Finish: Washington\u2019s Strategic Bind in West Asia - CounterPunch.org",
-    "Ukraine War, Day 1,758: Kyiv Again Targets Putin\u2019s Kerch Bridge - EA WorldView",
-    "Japan moves upgraded Type 12 missile towards development completion - Janes Defence Intelligence"
+    "Ukraine War, Day 1,758: Kyiv Again Targets Putin\u2019s Kerch Bridge - EA WorldView"
    ]
   },
   "today": [
