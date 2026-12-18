@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T05:05:20.409392-05:00",
+ "updated": "2026-12-18T05:10:20.374751-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3649.26,
-   "feed": "real-time gold (PAXG, matched to spot +20.84)",
-   "time": "2026-12-18T05:00:00-05:00"
+   "price": 3647.59,
+   "feed": "real-time gold (PAXG, matched to spot +21.19)",
+   "time": "2026-12-18T05:05:00-05:00"
   }
  },
  "stats": {
@@ -216,11 +216,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
-    "Ukraine hits Crimea bridge to Russia with fresh strike - France 24",
-    "Why Europe Struggles to Stop Russia\u2019s Shadow War - The New York Times",
-    "War Fuels Surge in Drug Use Among Sudanese Youth - ASHARQ AL-AWSAT English"
+    "\u201cThe monstrous anger of the guns\u201d: The war poets\u2019 legacy - Revolutionary Communist Party",
+    "Israel and Germany sign \u00a34bn missile deal - The Jewish Chronicle",
+    "\u201cWe Are Killing Kids\u201d: Air Force Member Died by Suicide After Coming Home From Iran War - The Intercept"
    ]
   },
   "today": [
