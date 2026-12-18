@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T05:40:20.388321-05:00",
+ "updated": "2026-12-18T05:45:20.410635-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3648.01,
-   "feed": "real-time gold (PAXG, matched to spot +20.52)",
-   "time": "2026-12-18T05:35:00-05:00"
+   "price": 3647.68,
+   "feed": "real-time gold (PAXG, matched to spot +19.45)",
+   "time": "2026-12-18T05:40:00-05:00"
   }
  },
  "stats": {
@@ -216,11 +216,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "EU Sanctions on Russia Reach Financial Firms in Four Central Asian Countries - The Times Of Central Asia",
-    "The EU has adopted its 22nd sanctions package against Russia - EEAS",
-    "\u201cThe monstrous anger of the guns\u201d: The war poets\u2019 legacy - Revolutionary Communist Party"
+    "EU Court of Justice confirms sanctions against Russian businessmen Aven and Fridman - INSIGHT EU MONITORING",
+    "1000 Days to Get Ready for War - Defence Eye",
+    "Israeli forces wound 2 Palestinians in Gaza in latest ceasefire violations - Anadolu Ajans\u0131"
    ]
   },
   "today": [
