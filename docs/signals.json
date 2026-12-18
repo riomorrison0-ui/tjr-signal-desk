@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T03:20:20.409028-05:00",
+ "updated": "2026-12-18T03:25:20.424256-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3671.46,
-   "feed": "real-time gold (PAXG, matched to spot +19.62)",
-   "time": "2026-12-18T03:15:00-05:00"
+   "price": 3671.99,
+   "feed": "real-time gold (PAXG, matched to spot +19.96)",
+   "time": "2026-12-18T03:20:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Revenue surges at Hays Travel but profits impacted by Middle East war - Insider Media Ltd",
     "France Orders SCALP Mk II Cruise Missile for Rafale, Without Britain - MiGFlug",
-    "Time to rethink Labour\u2019s policy on Yemen - Stop the War",
-    "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm - Reuters"
+    "Japan in biggest military buildup since World War Two as fears grow over China\u2019s power - The Independent"
    ]
   },
   "today": [
