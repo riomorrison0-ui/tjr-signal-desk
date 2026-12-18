@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T04:50:20.394803-05:00",
+ "updated": "2026-12-18T04:55:20.382480-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3648.94,
-   "feed": "real-time gold (PAXG, matched to spot +19.55)",
-   "time": "2026-12-18T04:45:00-05:00"
+   "price": 3648.36,
+   "feed": "real-time gold (PAXG, matched to spot +21.03)",
+   "time": "2026-12-18T04:50:00-05:00"
   }
  },
  "stats": {
@@ -216,11 +216,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
-    "War Fuels Surge in Drug Use Among Sudanese Youth - ASHARQ AL-AWSAT English",
-    "Reporters - Ukraine: Raving in the face of war - France 24",
-    "Iran attacked eight oil tankers in 24 hours. The biggest escalation since the war broke out - Defence24.com"
+    "Ukraine hits Crimea bridge to Russia with fresh strike - France 24",
+    "Why Europe Struggles to Stop Russia\u2019s Shadow War - The New York Times",
+    "War Fuels Surge in Drug Use Among Sudanese Youth - ASHARQ AL-AWSAT English"
    ]
   },
   "today": [
