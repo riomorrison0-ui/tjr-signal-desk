@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T13:35:20.324373-05:00",
+ "updated": "2026-12-18T13:40:20.306556-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3656.52,
-   "feed": "real-time gold (PAXG, matched to spot +18.22)",
-   "time": "2026-12-18T13:30:00-05:00"
+   "price": 3658.66,
+   "feed": "real-time gold (PAXG, matched to spot +18.56)",
+   "time": "2026-12-18T13:35:00-05:00"
   }
  },
  "stats": {
@@ -216,11 +216,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "US issues Iran-related sanctions targeting petroleum and petrochemical products trade - Reuters",
-    "US Issues Iran-Related Sanctions Targeting Petroleum and Petrochemical Products Trade - U.S. News & World Report",
-    "Denmark Gets Freyja Anti-Ballistic Missile System Project Office - Aviation Week"
+    "European, regional powers call for immediate Black Sea grain ceasefire - Anadolu Ajans\u0131",
+    "Folio Society\u2019s \u2018War Of The Worlds\u2019 Invades Earth With Art By Spielberg Storyboard Artist (First Look) - Forbes",
+    "US issues Iran-related sanctions targeting petroleum and petrochemical products trade - Arab News"
    ]
   },
   "today": [
