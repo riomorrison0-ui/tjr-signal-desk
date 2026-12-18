@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T07:34:47.214589-05:00",
+ "updated": "2026-12-18T07:35:43.810975-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3654.99,
-   "feed": "real-time gold (PAXG, matched to spot +20.76)",
-   "time": "2026-12-18T07:25:00-05:00"
+   "price": 3657.9,
+   "feed": "real-time gold (PAXG, matched to spot +23.46)",
+   "time": "2026-12-18T07:30:00-05:00"
   }
  },
  "stats": {
@@ -216,11 +216,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Spokesman Demands Accountability for US War Crimes in Minab Massacre - Tasnim",
     "Welsh toymaker brings moments of joy to children living through war - Nation.Cymru",
-    "Kyiv\u2019s fifth war winter: better prepared, still exposed - Voxeurop",
-    "EU Targets Russian Starlink Rival, Defense Industry in Latest Sanctions Package - The Defense Post"
+    "Kyiv\u2019s fifth war winter: better prepared, still exposed - Voxeurop"
    ]
   },
   "today": [
@@ -264,8 +264,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.27,
-  "gbpusd": 1.28164
+  "stop_cap_usd": 51.18,
+  "gbpusd": 1.27961
  },
  "backtest": {
   "portfolio": {
