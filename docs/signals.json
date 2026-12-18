@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T04:05:25.401100-05:00",
+ "updated": "2026-12-18T04:10:20.462256-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3654.39,
-   "feed": "real-time gold (PAXG, matched to spot +17.98)",
-   "time": "2026-12-18T04:00:00-05:00"
+   "price": 3656.0,
+   "feed": "real-time gold (PAXG, matched to spot +19.63)",
+   "time": "2026-12-18T04:05:00-05:00"
   }
  },
  "stats": {
@@ -216,11 +216,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
-    "Involvement Without Commitment: China and the Gulf Amidst the Iran War - ORF Middle East",
-    "Iran war shifts bargaining power towards Asian oil buyers - Middle East Online",
-    "Daily Update: Russia Loses 1,526 Troops, Seven Tanks and 50 Artillery Systems in One Day - UNITED24 Media"
+    "Middle East war: Strait of Hormuz faces year-end as active flashpoint - www.engine.online",
+    "Asian refiners rethink Middle East oil contracts after Iran war - The Arab Weekly",
+    "Involvement Without Commitment: China and the Gulf Amidst the Iran War - ORF Middle East"
    ]
   },
   "today": [
