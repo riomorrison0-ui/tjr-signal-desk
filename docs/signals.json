@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T04:35:20.787523-05:00",
+ "updated": "2026-12-18T04:40:20.492630-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3652.22,
-   "feed": "real-time gold (PAXG, matched to spot +20.07)",
-   "time": "2026-12-18T04:30:00-05:00"
+   "price": 3651.85,
+   "feed": "real-time gold (PAXG, matched to spot +20.29)",
+   "time": "2026-12-18T04:35:00-05:00"
   }
  },
  "stats": {
@@ -216,11 +216,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
-    "Iran attacked eight oil tankers in 24 hours. The biggest escalation since the war broke out - Defence24.com",
-    "Guy Bordelon: The Navy\u2019s Only Korean War Ace Flew a Corsair at Night - MiGFlug",
-    "'Offered a job, not a war': Southeast Asians duped into Russia's fight - Yahoo News UK"
+    "War Fuels Surge in Drug Use Among Sudanese Youth - ASHARQ AL-AWSAT English",
+    "Reporters - Ukraine: Raving in the face of war - France 24",
+    "Iran attacked eight oil tankers in 24 hours. The biggest escalation since the war broke out - Defence24.com"
    ]
   },
   "today": [
