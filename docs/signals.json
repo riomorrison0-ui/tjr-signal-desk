@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T09:20:20.306133-05:00",
+ "updated": "2026-12-18T09:25:20.334425-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3640.47,
-   "feed": "real-time gold (PAXG, matched to spot +18.89)",
-   "time": "2026-12-18T09:15:00-05:00"
+   "price": 3642.94,
+   "feed": "real-time gold (PAXG, matched to spot +18.06)",
+   "time": "2026-12-18T09:20:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "EU 22nd Russia sanctions package hits KuCoin and crypto - The Paypers",
     "Precision Strike Missile buy approved by UK - UK Defence Journal",
-    "Folio Society\u2019s \u2018War Of The Worlds\u2019 Invades Earth With Art By Spielberg Storyboard Artist (First Look) - Forbes",
-    "RTX awards subcontract to GM for Tomahawk missile components - Reuters"
+    "Folio Society\u2019s \u2018War Of The Worlds\u2019 Invades Earth With Art By Spielberg Storyboard Artist (First Look) - Forbes"
    ]
   },
   "today": [
