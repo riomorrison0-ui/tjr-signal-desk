@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T06:10:20.377350-05:00",
+ "updated": "2026-12-18T06:15:20.388006-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3651.98,
-   "feed": "real-time gold (PAXG, matched to spot +19.32)",
-   "time": "2026-12-18T06:05:00-05:00"
+   "price": 3650.64,
+   "feed": "real-time gold (PAXG, matched to spot +20.76)",
+   "time": "2026-12-18T06:10:00-05:00"
   }
  },
  "stats": {
@@ -216,11 +216,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "HS Holdings says tougher EU sanctions on Solid Bank, including SWIFT exclusion, start 19 June 2027 - Tokyo Brief",
-    "\u2018Thatcher is war criminal\u2019 claims Argentine Falklands veteran as he rips up flag in parliament - The Independent",
-    "'Offered a job, not a war': Southeast Asians duped into Russia's fight - Reuters"
+    "Taiwan, Order of Malta sign MOU to help Ukrainian war amputees - Taipei Times",
+    "Putin Vows Russia Will Achieve All Its War Aims in Ukraine - The Defense Post",
+    "Ukrainian Drone Strike Halts Plant for Four Months\u2014Disrupting 250 Iskander-M and All Yars Orders - UNITED24 Media"
    ]
   },
   "today": [
