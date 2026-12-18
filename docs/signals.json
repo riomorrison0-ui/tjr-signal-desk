@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T19:10:20.430003-05:00",
+ "updated": "2026-12-17T19:15:20.442285-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3692.74,
-   "feed": "real-time gold (PAXG, matched to spot +17.91)",
-   "time": "2026-12-17T19:05:00-05:00"
+   "price": 3688.01,
+   "feed": "real-time gold (PAXG, matched to spot +16.28)",
+   "time": "2026-12-17T19:10:00-05:00"
   }
  },
  "stats": {
@@ -215,70 +215,46 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "The Iran War Cannot Be Separated from the Middle East\u2019s Numerous Conflicts - dawnmena.org",
-    "SABCS 2026 Takeaways: ADCs, De-escalation, and the Need for Navigation - Oncology Nursing News",
-    "More than 400 incidents this year alone confirm: Russia is at war with Europe - Atlantic Council"
+    "IEA: Iran war expected to drive up global coal demand in 2026 - BusinessGreen",
+    "Air Force officer says missile strike on Iran school led him to become first known conscientious objector to Iran war - CNN",
+    "The Iran War Cannot Be Separated from the Middle East\u2019s Numerous Conflicts - Democracy for the Arab World Now"
    ]
   },
   "today": [
    {
-    "title": "Philly Fed Manufacturing Index",
+    "title": "Current Account",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-18T13:30:00+00:00",
+    "forecast": "-328B",
+    "previous": "-246B"
+   },
+   {
+    "title": "Revised UoM Consumer Sentiment",
     "country": "USD",
     "impact": "Medium",
-    "time": "2026-12-17T13:30:00+00:00",
-    "forecast": "12.3",
-    "previous": "6.3"
+    "time": "2026-12-18T15:00:00+00:00",
+    "forecast": "55.8",
+    "previous": "55.7"
    },
    {
-    "title": "Building Permits",
+    "title": "Revised UoM Inflation Expectations",
     "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-17T13:30:00+00:00",
-    "forecast": "1.31M",
-    "previous": "1.30M"
+    "impact": "Medium",
+    "time": "2026-12-18T15:00:00+00:00",
+    "forecast": "",
+    "previous": "3.5%"
    },
    {
-    "title": "Housing Starts",
+    "title": "CB Leading Index m/m",
     "country": "USD",
     "impact": "Low",
-    "time": "2026-12-17T13:30:00+00:00",
-    "forecast": "1.26M",
-    "previous": "1.31M"
-   },
-   {
-    "title": "Import Prices m/m",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-17T13:30:00+00:00",
-    "forecast": "-0.4%",
-    "previous": "1.1%"
-   },
-   {
-    "title": "Unemployment Claims",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-17T13:30:00+00:00",
-    "forecast": "195K",
-    "previous": "193K"
-   },
-   {
-    "title": "Pending Home Sales m/m",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-17T15:00:00+00:00",
-    "forecast": "0.2%",
-    "previous": "-4.7%"
-   },
-   {
-    "title": "Natural Gas Storage",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-17T15:30:00+00:00",
-    "forecast": "-43B",
-    "previous": "-23B"
+    "time": "2026-12-18T15:00:00+00:00",
+    "forecast": "-0.1%",
+    "previous": "-0.3%"
    }
   ],
   "ok_calendar": true,
