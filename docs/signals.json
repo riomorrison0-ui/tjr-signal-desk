@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T12:40:20.335366-05:00",
+ "updated": "2026-12-18T12:45:20.321041-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3650.59,
-   "feed": "real-time gold (PAXG, matched to spot +17.81)",
-   "time": "2026-12-18T12:35:00-05:00"
+   "price": 3656.11,
+   "feed": "real-time gold (PAXG, matched to spot +18.34)",
+   "time": "2026-12-18T12:40:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "From the Cold War to the Arctic Frontier: The 18th Fighter Interceptor Squadron's Return to Homeland Defense - DVIDS",
     "OFAC Extends Authorization under Russian Sanctions for Certain Transactions Related to Civil Nuclear Energy - Thompson Hine",
-    "Germany signs $5bn missile procurement, production agreements with Israel - Army Technology",
-    "At least 200 ship attacks in Hormuz since start of war - The Times of Israel"
+    "Qatar gas production begins slow recovery after Iran war shock - The New Arab"
    ]
   },
   "today": [
