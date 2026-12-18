@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T16:15:20.388084-05:00",
+ "updated": "2026-12-18T16:20:20.300783-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3652.21,
-   "feed": "real-time gold (PAXG, matched to spot +18.92)",
-   "time": "2026-12-18T16:10:00-05:00"
+   "price": 3650.75,
+   "feed": "real-time gold (PAXG, matched to spot +19.05)",
+   "time": "2026-12-18T16:15:00-05:00"
   }
  },
  "stats": {
@@ -222,9 +222,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Partial Breast Irradiation, Radiation Omission, and Smarter De-escalation - CancerNetwork",
     "US sanctions ship managers, agent, customs broker and VLGC as Economic Fury continues - TradeWinds News",
-    "U.S. Sanctions Cuban Regime Financial Facilitators - Mirage News",
-    "Highlight Reel: From the ICC to Latin America: The Human Cost of U.S. Sanctions - Charity & Security Network"
+    "U.S. Sanctions Cuban Regime Financial Facilitators - Mirage News"
    ]
   },
   "today": [
