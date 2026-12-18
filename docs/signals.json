@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T12:10:20.346704-05:00",
+ "updated": "2026-12-18T12:15:20.356552-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3650.28,
-   "feed": "real-time gold (PAXG, matched to spot +16.40)",
-   "time": "2026-12-18T12:05:00-05:00"
+   "price": 3648.58,
+   "feed": "real-time gold (PAXG, matched to spot +16.46)",
+   "time": "2026-12-18T12:10:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "When the British Invasion Checked Into Las Vegas - The Strange Brew",
-    "UEFA impose unprecedented sanctions on Marseille - Goal.com",
-    "Frontline Update: The Stories That Defined Our Year - Institute for War & Peace Reporting - IWPR"
+    "Germany signs $5bn missile procurement, production agreements with Israel - Army Technology",
+    "At least 200 ship attacks in Hormuz since start of war - The Times of Israel",
+    "US issues Iran-related sanctions and general license - The Times of Israel"
    ]
   },
   "today": [
