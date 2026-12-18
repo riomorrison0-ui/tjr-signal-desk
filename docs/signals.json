@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T23:20:20.320449-05:00",
+ "updated": "2026-12-17T23:25:20.295911-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3675.03,
-   "feed": "real-time gold (PAXG, matched to spot +14.64)",
-   "time": "2026-12-17T23:15:00-05:00"
+   "price": 3673.36,
+   "feed": "real-time gold (PAXG, matched to spot +15.76)",
+   "time": "2026-12-17T23:20:00-05:00"
   }
  },
  "stats": {
@@ -216,10 +216,11 @@
   "next": [],
   "risk": {
    "level": "elevated",
-   "count": 2,
+   "count": 3,
    "examples": [
-    "How did slavery shape Kentucky before the American Civil War? - Britannica",
-    "Cocaine in President Noboa\u2019s banana exports and Trump\u2019s war on Ecuador\u2019s fishermen - World Socialist Web Site"
+    "Democrats join Republicans to demand escalation against China in Lutnick hearing - World Socialist Web Site",
+    "EU wheat slips on Black Sea ceasefire plan and euro bounce - Marine Link",
+    "Russia hikes crude exports despite sanctions; little change in G7 tankers\u2019 share - Cyprus Shipping News"
    ]
   },
   "today": [
