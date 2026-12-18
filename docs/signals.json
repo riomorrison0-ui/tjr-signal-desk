@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T09:50:20.359959-05:00",
+ "updated": "2026-12-18T09:55:20.309377-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3632.4,
-   "feed": "real-time gold (PAXG, matched to spot +16.61)",
-   "time": "2026-12-18T09:45:00-05:00"
+   "price": 3633.72,
+   "feed": "real-time gold (PAXG, matched to spot +18.10)",
+   "time": "2026-12-18T09:50:00-05:00"
   }
  },
  "stats": {
@@ -218,8 +218,8 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "UK foreign secretary calls for end to Iran war in early 2027 - Anadolu Ajans\u0131",
     "'Break from everything': GTA gives Iranian gamers respite from war - France 24",
-    "Ukraine will respond in kind to holiday ceasefire violations, Zelenskyy says - UkrMedia News",
     "Man City boss gives verdict on January transfer plans amid sanctions uncertainty - The Independent"
    ]
   },
