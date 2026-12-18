@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T12:25:20.349708-05:00",
+ "updated": "2026-12-18T12:30:20.313933-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3647.05,
-   "feed": "real-time gold (PAXG, matched to spot +19.00)",
-   "time": "2026-12-18T12:20:00-05:00"
+   "price": 3647.41,
+   "feed": "real-time gold (PAXG, matched to spot +19.10)",
+   "time": "2026-12-18T12:25:00-05:00"
   }
  },
  "stats": {
@@ -216,11 +216,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "OFAC Extends Authorization under Russian Sanctions for Certain Transactions Related to Civil Nuclear Energy - Thompson Hine",
     "Germany signs $5bn missile procurement, production agreements with Israel - Army Technology",
-    "At least 200 ship attacks in Hormuz since start of war - The Times of Israel",
-    "US issues Iran-related sanctions and general license - The Times of Israel"
+    "At least 200 ship attacks in Hormuz since start of war - The Times of Israel"
    ]
   },
   "today": [
