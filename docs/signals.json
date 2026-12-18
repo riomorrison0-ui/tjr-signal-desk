@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T10:35:20.345899-05:00",
+ "updated": "2026-12-18T10:40:20.392664-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3635.36,
-   "feed": "real-time gold (PAXG, matched to spot +17.32)",
-   "time": "2026-12-18T10:30:00-05:00"
+   "price": 3631.8,
+   "feed": "real-time gold (PAXG, matched to spot +15.32)",
+   "time": "2026-12-18T10:35:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine proposes extending holiday ceasefires with Russia to prevent war from resuming, Zelensky says - The Kyiv Independent",
-    "\u2018I will press the button\u2019: Putin\u2019s ally threatens missile strike on NATO as Kremlin vows military expansion - London Business News",
-    "Hormuz War Insurance Costs Rise After Latest Wave of Attacks - Bloomberg.com"
+    "The EU has imposed sanctions on services that Russians use to pay for Netflix, ChatGPT and Spotify - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "HS Holdings says tougher EU sanctions on Solid Bank, including SWIFT exclusion, start 19 June 2027 - Tokyo Brief",
+    "Ukraine proposes extending holiday ceasefires with Russia to prevent war from resuming, Zelensky says - The Kyiv Independent"
    ]
   },
   "today": [
