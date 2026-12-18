@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T20:02:33.569355-05:00",
+ "updated": "2026-12-17T20:04:02.539709-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3699.09,
-   "feed": "real-time gold (PAXG, matched to spot +16.10)",
+   "price": 3696.0,
+   "feed": "real-time gold (PAXG, matched to spot +13.01)",
    "time": "2026-12-17T19:55:00-05:00"
   }
  },
@@ -218,7 +218,7 @@
    "level": "elevated",
    "count": 3,
    "examples": [
-    "What has happened in the Iran war this year, and what might 2027 bring? | BBC News - Modern Ghana",
+    "Ukraine war briefing: Russia to roll out more AI on battlefield, Putin says - The Guardian",
     "IEA: Iran war expected to drive up global coal demand in 2026 - BusinessGreen",
     "The Iran War Cannot Be Separated from the Middle East\u2019s Numerous Conflicts - Democracy for the Arab World Now"
    ]
@@ -264,8 +264,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.13,
-  "gbpusd": 1.27818
+  "stop_cap_usd": 51.19,
+  "gbpusd": 1.27971
  },
  "backtest": {
   "portfolio": {
