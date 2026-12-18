@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T10:55:20.363005-05:00",
+ "updated": "2026-12-18T11:00:20.321810-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3635.17,
-   "feed": "real-time gold (PAXG, matched to spot +18.92)",
-   "time": "2026-12-18T10:50:00-05:00"
+   "price": 3639.8,
+   "feed": "real-time gold (PAXG, matched to spot +17.78)",
+   "time": "2026-12-18T10:55:00-05:00"
   }
  },
  "stats": {
@@ -218,8 +218,8 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "The EU has imposed sanctions on services that Russians use to pay for Netflix, ChatGPT and Spotify - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "HS Holdings says tougher EU sanctions on Solid Bank, including SWIFT exclusion, start 19 June 2027 - Tokyo Brief",
+    "Zelenskyy sees Christmas ceasefires as chance to end Russia-Ukraine war - TRT World",
+    "Belarus's Euro 2028 away ties in doubt amid EU sanctions - RTE.ie",
     "Ukraine proposes extending holiday ceasefires with Russia to prevent war from resuming, Zelensky says - The Kyiv Independent"
    ]
   },
