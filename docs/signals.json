@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T19:40:20.439464-05:00",
+ "updated": "2026-12-17T19:45:20.422081-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3687.95,
-   "feed": "real-time gold (PAXG, matched to spot +16.82)",
-   "time": "2026-12-17T19:35:00-05:00"
+   "price": 3689.77,
+   "feed": "real-time gold (PAXG, matched to spot +17.46)",
+   "time": "2026-12-17T19:40:00-05:00"
   }
  },
  "stats": {
@@ -218,8 +218,8 @@
    "level": "elevated",
    "count": 4,
    "examples": [
+    "What has happened in the Iran war this year, and what might 2027 bring? | BBC News - Modern Ghana",
     "IEA: Iran war expected to drive up global coal demand in 2026 - BusinessGreen",
-    "Air Force officer says missile strike on Iran school led him to become first known conscientious objector to Iran war - CNN",
     "The Iran War Cannot Be Separated from the Middle East\u2019s Numerous Conflicts - Democracy for the Arab World Now"
    ]
   },
