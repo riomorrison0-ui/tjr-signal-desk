@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T11:10:20.356648-05:00",
+ "updated": "2026-12-18T11:15:20.368915-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3639.71,
-   "feed": "real-time gold (PAXG, matched to spot +17.42)",
-   "time": "2026-12-18T11:05:00-05:00"
+   "price": 3642.5,
+   "feed": "real-time gold (PAXG, matched to spot +16.25)",
+   "time": "2026-12-18T11:10:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Zelenskyy sees Christmas ceasefires as chance to end Russia-Ukraine war - TRT World",
-    "Belarus's Euro 2028 away ties in doubt amid EU sanctions - RTE.ie",
-    "Ukraine proposes extending holiday ceasefires with Russia to prevent war from resuming, Zelensky says - The Kyiv Independent"
+    "Russia thrown out of women\u2019s World Cup tournament over new EU sanctions - The Independent",
+    "Ukraine proposes extending ceasefire beyond January 8, says Zelenskyy - UkrMedia News",
+    "Ukraine strikes Crimea\u2019s Kerch Bridge again as Zelensky urges an extended ceasefire - Los Angeles Times"
    ]
   },
   "today": [
