@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T05:55:20.389119-05:00",
+ "updated": "2026-12-18T06:00:20.421544-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3648.97,
-   "feed": "real-time gold (PAXG, matched to spot +19.90)",
-   "time": "2026-12-18T05:50:00-05:00"
+   "price": 3655.01,
+   "feed": "real-time gold (PAXG, matched to spot +21.01)",
+   "time": "2026-12-18T05:55:00-05:00"
   }
  },
  "stats": {
@@ -216,11 +216,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "EU Court of Justice confirms sanctions against Russian businessmen Aven and Fridman - INSIGHT EU MONITORING",
-    "1000 Days to Get Ready for War - Defence Eye",
-    "Israeli forces wound 2 Palestinians in Gaza in latest ceasefire violations - Anadolu Ajans\u0131"
+    "HS Holdings says tougher EU sanctions on Solid Bank, including SWIFT exclusion, start 19 June 2027 - Tokyo Brief",
+    "\u2018Thatcher is war criminal\u2019 claims Argentine Falklands veteran as he rips up flag in parliament - The Independent",
+    "'Offered a job, not a war': Southeast Asians duped into Russia's fight - Reuters"
    ]
   },
   "today": [
