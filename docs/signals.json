@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T08:35:20.348519-05:00",
+ "updated": "2026-12-18T08:40:20.290250-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3636.46,
-   "feed": "real-time gold (PAXG, matched to spot +18.55)",
-   "time": "2026-12-18T08:30:00-05:00"
+   "price": 3642.46,
+   "feed": "real-time gold (PAXG, matched to spot +20.52)",
+   "time": "2026-12-18T08:35:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Denmark to buy additional air defense systems, eyes missile production with France - Anadolu Ajans\u0131",
-    "Exclusive | GM to Make Tomahawk Missile Parts in Latest Defense Expansion - WSJ",
-    "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire - Reuters"
+    "From Bystanders to Participants: Sudan\u2019s Online Information War - The Tahrir Institute for Middle East Policy -",
+    "Celtic fan accused of assaulting Hearts player after pitch invasion - STV News",
+    "Denmark to buy additional air defense systems, eyes missile production with France - Anadolu Ajans\u0131"
    ]
   },
   "today": [
