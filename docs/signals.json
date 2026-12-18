@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T11:55:20.345452-05:00",
+ "updated": "2026-12-18T12:00:20.417793-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3651.28,
-   "feed": "real-time gold (PAXG, matched to spot +15.68)",
-   "time": "2026-12-18T11:50:00-05:00"
+   "price": 3649.24,
+   "feed": "real-time gold (PAXG, matched to spot +15.63)",
+   "time": "2026-12-18T11:55:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "When the British Invasion Checked Into Las Vegas - The Strange Brew",
     "UEFA impose unprecedented sanctions on Marseille - Goal.com",
-    "Frontline Update: The Stories That Defined Our Year - Institute for War & Peace Reporting - IWPR",
-    "Poland warns cyberattacks could rise tenfold in 2027 amid \u2018digital war\u2019 with Russia - Anadolu Ajans\u0131"
+    "Frontline Update: The Stories That Defined Our Year - Institute for War & Peace Reporting - IWPR"
    ]
   },
   "today": [
