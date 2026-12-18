@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T03:50:20.412820-05:00",
+ "updated": "2026-12-18T03:55:20.803176-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3666.09,
-   "feed": "real-time gold (PAXG, matched to spot +18.19)",
-   "time": "2026-12-18T03:45:00-05:00"
+   "price": 3668.91,
+   "feed": "real-time gold (PAXG, matched to spot +19.98)",
+   "time": "2026-12-18T03:50:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Involvement Without Commitment: China and the Gulf Amidst the Iran War - ORF Middle East",
     "Iran war shifts bargaining power towards Asian oil buyers - Middle East Online",
-    "North Korea\u2019s Emerging Drone-Enabled Way of War - War on the Rocks",
-    "Five updates from the Ukraine-Russia war as Crimean Bridge is struck again - The Independent"
+    "Daily Update: Russia Loses 1,526 Troops, Seven Tanks and 50 Artillery Systems in One Day - UNITED24 Media"
    ]
   },
   "today": [
