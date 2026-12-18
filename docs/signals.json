@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T09:05:20.296365-05:00",
+ "updated": "2026-12-18T09:10:20.297477-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3637.61,
-   "feed": "real-time gold (PAXG, matched to spot +18.11)",
-   "time": "2026-12-18T09:00:00-05:00"
+   "price": 3635.59,
+   "feed": "real-time gold (PAXG, matched to spot +18.20)",
+   "time": "2026-12-18T09:05:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "From weddings to war: A Ukrainian photographer's life behind the lens - Euronews.com",
-    "Why Iran is demanding compensation from five Arab countries over Iran war - Al Jazeera",
-    "Denmark to spend $1.1 billion on French-Italian air defence, eyes missile production at home - Firstpost"
+    "Precision Strike Missile buy approved by UK - UK Defence Journal",
+    "Folio Society\u2019s \u2018War Of The Worlds\u2019 Invades Earth With Art By Spielberg Storyboard Artist (First Look) - Forbes",
+    "RTX awards subcontract to GM for Tomahawk missile components - Reuters"
    ]
   },
   "today": [
