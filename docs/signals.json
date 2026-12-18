@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T04:20:20.367368-05:00",
+ "updated": "2026-12-18T04:25:20.416303-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3649.07,
-   "feed": "real-time gold (PAXG, matched to spot +19.83)",
-   "time": "2026-12-18T04:15:00-05:00"
+   "price": 3654.03,
+   "feed": "real-time gold (PAXG, matched to spot +19.50)",
+   "time": "2026-12-18T04:20:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Middle East war: Strait of Hormuz faces year-end as active flashpoint - www.engine.online",
-    "Asian refiners rethink Middle East oil contracts after Iran war - The Arab Weekly",
-    "Involvement Without Commitment: China and the Gulf Amidst the Iran War - ORF Middle East"
+    "Iran attacked eight oil tankers in 24 hours. The biggest escalation since the war broke out - Defence24.com",
+    "Guy Bordelon: The Navy\u2019s Only Korean War Ace Flew a Corsair at Night - MiGFlug",
+    "'Offered a job, not a war': Southeast Asians duped into Russia's fight - Yahoo News UK"
    ]
   },
   "today": [
