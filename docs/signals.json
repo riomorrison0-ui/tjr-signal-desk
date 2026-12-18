@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T10:05:20.350899-05:00",
+ "updated": "2026-12-18T10:10:20.322016-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3629.53,
-   "feed": "real-time gold (PAXG, matched to spot +18.02)",
-   "time": "2026-12-18T10:00:00-05:00"
+   "price": 3637.23,
+   "feed": "real-time gold (PAXG, matched to spot +17.23)",
+   "time": "2026-12-18T10:05:00-05:00"
   }
  },
  "stats": {
@@ -216,11 +216,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "UK foreign secretary calls for end to Iran war in early 2027 - Anadolu Ajans\u0131",
-    "'Break from everything': GTA gives Iranian gamers respite from war - France 24",
-    "Man City boss gives verdict on January transfer plans amid sanctions uncertainty - The Independent"
+    "\u2018I will press the button\u2019: Putin\u2019s ally threatens missile strike on NATO as Kremlin vows military expansion - London Business News",
+    "Hormuz War Insurance Costs Rise After Latest Wave of Attacks - Bloomberg.com",
+    "UK foreign secretary calls for end to Iran war in early 2027 - Anadolu Ajans\u0131"
    ]
   },
   "today": [
