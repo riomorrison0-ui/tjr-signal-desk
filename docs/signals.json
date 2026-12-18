@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-18T14:30:20.711431-05:00",
+ "updated": "2026-12-18T14:35:20.358510-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3651.3,
-   "feed": "real-time gold (PAXG, matched to spot +19.77)",
-   "time": "2026-12-18T14:25:00-05:00"
+   "price": 3652.96,
+   "feed": "real-time gold (PAXG, matched to spot +19.51)",
+   "time": "2026-12-18T14:30:00-05:00"
   }
  },
  "stats": {
-  "trades": 48,
+  "trades": 49,
   "wins": 28,
-  "win_rate": 58.3,
-  "total_r": -2.42,
-  "avg_r": -0.05,
-  "balance": 1962.61,
+  "win_rate": 57.1,
+  "total_r": -2.54,
+  "avg_r": -0.052,
+  "balance": 1958.11,
   "start_balance": 2000.0,
   "curve": [
    {
@@ -208,6 +208,10 @@
    {
     "t": "2026-12-17T12:40:00-05:00",
     "balance": 1962.61
+   },
+   {
+    "t": "2026-12-18T14:35:00-05:00",
+    "balance": 1958.11
    }
   ]
  },
@@ -6910,12 +6914,14 @@
    "bias": "",
    "killzone": "",
    "valid_until": "2026-12-18T11:30:00-05:00",
-   "status": "open",
+   "status": "loss",
    "fill_time": "2026-12-18T11:30:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
+   "exit_time": "2026-12-18T14:35:00-05:00",
+   "exit_price": 3652.96,
+   "r": -0.117,
+   "notes": [
+    "legs: TP1 early, TP3 early"
+   ],
    "strategy": "rsi2",
    "entry_type": "market",
    "hold_until": "2026-12-18T14:30:00-05:00",
@@ -6933,20 +6939,27 @@
      "tp": 3638.24,
      "r_mult": 0.5,
      "lots": 0.01,
-     "status": "open"
+     "status": "early",
+     "exit_price": 3652.96,
+     "exit_time": "2026-12-18T14:35:00-05:00",
+     "r": -0.119
     },
     {
      "n": 3,
      "tp": 3613.96,
      "r_mult": 1.5,
      "lots": 0.01,
-     "status": "open"
+     "status": "early",
+     "exit_price": 3652.96,
+     "exit_time": "2026-12-18T14:35:00-05:00",
+     "r": -0.119
     }
    ],
    "news": {
     "risk": "high",
     "next": null
-   }
+   },
+   "pnl_gbp": -4.5
   },
   {
    "id": "XAUUSD-rsi2-20261217-1125-SELL",
