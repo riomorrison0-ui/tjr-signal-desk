@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T01:10:20.288209-05:00",
+ "updated": "2026-12-18T01:15:20.275840-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3673.33,
-   "feed": "real-time gold (PAXG, matched to spot +15.81)",
-   "time": "2026-12-18T01:05:00-05:00"
+   "price": 3675.27,
+   "feed": "real-time gold (PAXG, matched to spot +16.53)",
+   "time": "2026-12-18T01:10:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Araqchi: Iran to Resist US Pressure Until It Accepts Dignified Deal to End War - Tasnim",
-    "Iran war caused $157M in damage to US diplomatic facilities in Iraq: Report - Anadolu Ajans\u0131",
-    "The Return of the Economics of War - Intereconomics | Review of European Economic Policy"
+    "Invasion of Ukraine - The Irish Times",
+    "Jus Post Bellum: Lessons from the 2003 Invasion of Iraq and de-Ba\u2019athification - Small Wars Journal",
+    "US Officer Lauded for Resigning in Protest against War on Iran - Tasnim"
    ]
   },
   "today": [
