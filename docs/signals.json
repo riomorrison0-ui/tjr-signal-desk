@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T15:55:20.291426-05:00",
+ "updated": "2026-12-18T16:00:20.423549-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3650.18,
-   "feed": "real-time gold (PAXG, matched to spot +19.60)",
-   "time": "2026-12-18T15:50:00-05:00"
+   "price": 3649.3,
+   "feed": "real-time gold (PAXG, matched to spot +22.90)",
+   "time": "2026-12-18T15:55:00-05:00"
   }
  },
  "stats": {
@@ -222,9 +222,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Highlight Reel: From the ICC to Latin America: The Human Cost of U.S. Sanctions - Charity & Security Network",
-    "Middle East de-escalation to support 2027 economic growth, Fitch forecasts - Anadolu Ajans\u0131",
-    "EU's 22nd Russia Sanctions Package: Key Business Impacts - Clark Hill"
+    "US sanctions ship managers, agent, customs broker and VLGC as Economic Fury continues - TradeWinds News",
+    "U.S. Sanctions Cuban Regime Financial Facilitators - Mirage News",
+    "Highlight Reel: From the ICC to Latin America: The Human Cost of U.S. Sanctions - Charity & Security Network"
    ]
   },
   "today": [
