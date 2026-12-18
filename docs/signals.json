@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T11:25:20.320256-05:00",
+ "updated": "2026-12-18T11:30:20.331693-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3651.24,
-   "feed": "real-time gold (PAXG, matched to spot +16.53)",
-   "time": "2026-12-18T11:20:00-05:00"
+   "price": 3650.38,
+   "feed": "real-time gold (PAXG, matched to spot +16.57)",
+   "time": "2026-12-18T11:25:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Amazon added to BDS Divestment Shortlist for role in Gaza war crimes, Quaker organization divests - American Friends Service Committee",
     "Russia thrown out of women\u2019s World Cup tournament over new EU sanctions - The Independent",
-    "Ukraine proposes extending ceasefire beyond January 8, says Zelenskyy - UkrMedia News",
-    "Ukraine strikes Crimea\u2019s Kerch Bridge again as Zelensky urges an extended ceasefire - Los Angeles Times"
+    "Ukraine proposes extending ceasefire beyond January 8, says Zelenskyy - UkrMedia News"
    ]
   },
   "today": [
@@ -6895,6 +6895,59 @@
   "runtime_s": 3854
  },
  "signals": [
+  {
+   "id": "XAUUSD-rsi2-20261218-1125-SELL",
+   "instrument": "XAUUSD",
+   "side": "SELL",
+   "level_name": "rsi2",
+   "level": 3650.38,
+   "sweep_time": "2026-12-18T11:30:00-05:00",
+   "confirm_time": "2026-12-18T11:30:00-05:00",
+   "entry": 3650.38,
+   "stop": 3674.66,
+   "target": 3613.96,
+   "rr": 1.0,
+   "bias": "",
+   "killzone": "",
+   "valid_until": "2026-12-18T11:30:00-05:00",
+   "status": "open",
+   "fill_time": "2026-12-18T11:30:00-05:00",
+   "exit_time": null,
+   "exit_price": null,
+   "r": null,
+   "notes": [],
+   "strategy": "rsi2",
+   "entry_type": "market",
+   "hold_until": "2026-12-28T11:30:00-05:00",
+   "why": "Sharp rally (RSI(2) 94) against the 30min trend: fade it back to the 5-bar average",
+   "sent_at": "2026-12-18T11:30:20.331693-05:00",
+   "initial_status": "open",
+   "feed": "real-time gold (PAXG, matched to spot +16.57)",
+   "gbpusd": 1.27961,
+   "account_gbp": 1962.61,
+   "lots": 0.02,
+   "risk_pct": 2.0,
+   "legs": [
+    {
+     "n": 1,
+     "tp": 3638.24,
+     "r_mult": 0.5,
+     "lots": 0.01,
+     "status": "open"
+    },
+    {
+     "n": 3,
+     "tp": 3613.96,
+     "r_mult": 1.5,
+     "lots": 0.01,
+     "status": "open"
+    }
+   ],
+   "news": {
+    "risk": "high",
+    "next": null
+   }
+  },
   {
    "id": "XAUUSD-rsi2-20261217-1125-SELL",
    "instrument": "XAUUSD",
