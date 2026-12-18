@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T23:55:20.273073-05:00",
+ "updated": "2026-12-18T00:00:20.301284-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3672.03,
-   "feed": "real-time gold (PAXG, matched to spot +16.05)",
-   "time": "2026-12-17T23:50:00-05:00"
+   "price": 3671.72,
+   "feed": "real-time gold (PAXG, matched to spot +15.25)",
+   "time": "2026-12-17T23:55:00-05:00"
   }
  },
  "stats": {
@@ -216,11 +216,11 @@
   "next": [],
   "risk": {
    "level": "elevated",
-   "count": 3,
+   "count": 4,
    "examples": [
-    "EU wheat slips on Black Sea ceasefire plan and euro bounce - Marine Link",
-    "Taiwan, Order of Malta sign MOU to help Ukrainian war amputees - Focus Taiwan",
-    "How did slavery shape Kentucky before the American Civil War? - Britannica"
+    "EU adopts 22nd sanctions package against Russia, extends economic restrictions through 2029 - \u5df4\u58eb\u7684\u5831",
+    "What war taught me about the limits of cynicism - The Strategist | ASPI's analysis and commentary site",
+    "EU wheat slips on Black Sea ceasefire plan and euro bounce - Marine Link"
    ]
   },
   "today": [
