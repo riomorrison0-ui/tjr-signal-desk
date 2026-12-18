@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T21:20:20.264015-05:00",
+ "updated": "2026-12-17T21:25:20.283933-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3695.99,
-   "feed": "real-time gold (PAXG, matched to spot +16.44)",
-   "time": "2026-12-17T21:15:00-05:00"
+   "price": 3694.38,
+   "feed": "real-time gold (PAXG, matched to spot +16.82)",
+   "time": "2026-12-17T21:20:00-05:00"
   }
  },
  "stats": {
@@ -216,10 +216,11 @@
   "next": [],
   "risk": {
    "level": "elevated",
-   "count": 2,
+   "count": 3,
    "examples": [
+    "Why did southern Tirol become part of Italy after World War I? - Britannica",
     "Ukraine war briefing: Russia to roll out more AI on battlefield, Putin says - The Guardian",
-    "What has happened in the Iran war this year, and what might 2027 bring? | BBC News - Modern Ghana"
+    "How did Louis Saint Laurent\u2019s government respond to the Korean War and the Suez Crisis? - Britannica"
    ]
   },
   "today": [
