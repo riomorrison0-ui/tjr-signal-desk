@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T14:05:20.306461-05:00",
+ "updated": "2026-12-18T14:10:20.294174-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3656.72,
-   "feed": "real-time gold (PAXG, matched to spot +18.60)",
-   "time": "2026-12-18T14:00:00-05:00"
+   "price": 3654.99,
+   "feed": "real-time gold (PAXG, matched to spot +18.38)",
+   "time": "2026-12-18T14:05:00-05:00"
   }
  },
  "stats": {
@@ -216,11 +216,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
+    "Bidding war brewing for London-listed F-35 supplier - The Telegraph",
     "Ukraine war latest: Dobropillia cleared of Russian troops despite being outnumbered 4 to 1, Ukraine says - The Kyiv Independent",
-    "European, regional powers call for immediate Black Sea grain ceasefire - Anadolu Ajans\u0131",
-    "Folio Society\u2019s \u2018War Of The Worlds\u2019 Invades Earth With Art By Spielberg Storyboard Artist (First Look) - Forbes"
+    "US issues new Iran-related sanctions targeting petroleum and petrochemical products trade - Middle East Eye"
    ]
   },
   "today": [
