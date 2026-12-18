@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T09:35:20.346857-05:00",
+ "updated": "2026-12-18T09:40:20.282119-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3636.46,
-   "feed": "real-time gold (PAXG, matched to spot +15.43)",
-   "time": "2026-12-18T09:30:00-05:00"
+   "price": 3634.77,
+   "feed": "real-time gold (PAXG, matched to spot +19.15)",
+   "time": "2026-12-18T09:35:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "EU 22nd Russia sanctions package hits KuCoin and crypto - The Paypers",
-    "Precision Strike Missile buy approved by UK - UK Defence Journal",
-    "Folio Society\u2019s \u2018War Of The Worlds\u2019 Invades Earth With Art By Spielberg Storyboard Artist (First Look) - Forbes"
+    "'Break from everything': GTA gives Iranian gamers respite from war - France 24",
+    "Ukraine will respond in kind to holiday ceasefire violations, Zelenskyy says - UkrMedia News",
+    "Man City boss gives verdict on January transfer plans amid sanctions uncertainty - The Independent"
    ]
   },
   "today": [
