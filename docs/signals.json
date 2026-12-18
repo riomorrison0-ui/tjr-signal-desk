@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T16:45:20.313289-05:00",
+ "updated": "2026-12-18T16:50:20.336632-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3657.38,
-   "feed": "real-time gold (PAXG, matched to spot +22.04)",
-   "time": "2026-12-18T16:40:00-05:00"
+   "price": 3657.36,
+   "feed": "real-time gold (PAXG, matched to spot +20.79)",
+   "time": "2026-12-18T16:45:00-05:00"
   }
  },
  "stats": {
@@ -222,9 +222,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "E4 and R4 ministers call for Black Sea grain ceasefire and secure Gulf navigation - INSIGHT EU MONITORING",
     "Cyberattack on Poland's Orlen \u2018almost certainly\u2019 Russian retaliation for sanctions - TVP World",
-    "Partial Breast Irradiation, Radiation Omission, and Smarter De-escalation - CancerNetwork",
-    "US sanctions ship managers, agent, customs broker and VLGC as Economic Fury continues - TradeWinds News"
+    "Partial Breast Irradiation, Radiation Omission, and Smarter De-escalation - CancerNetwork"
    ]
   },
   "today": [
