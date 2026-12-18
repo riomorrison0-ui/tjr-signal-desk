@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T00:40:20.277927-05:00",
+ "updated": "2026-12-18T00:45:20.300742-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3674.36,
-   "feed": "real-time gold (PAXG, matched to spot +15.87)",
-   "time": "2026-12-18T00:35:00-05:00"
+   "price": 3676.2,
+   "feed": "real-time gold (PAXG, matched to spot +15.78)",
+   "time": "2026-12-18T00:40:00-05:00"
   }
  },
  "stats": {
@@ -216,11 +216,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
+    "Iran war caused $157M in damage to US diplomatic facilities in Iraq: Report - Anadolu Ajans\u0131",
     "The Return of the Economics of War - Intereconomics | Review of European Economic Policy",
-    "The Iranian port city on the frontline of the war - Financial Times",
-    "Russia\u2019s War on Ukraine Is Now a War on Europe - Bloomberg.com"
+    "The Iranian port city on the frontline of the war - Financial Times"
    ]
   },
   "today": [
