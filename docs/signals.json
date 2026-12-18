@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T15:25:20.775114-05:00",
+ "updated": "2026-12-18T15:30:20.328653-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3653.74,
-   "feed": "real-time gold (PAXG, matched to spot +20.68)",
-   "time": "2026-12-18T15:20:00-05:00"
+   "price": 3655.1,
+   "feed": "real-time gold (PAXG, matched to spot +19.57)",
+   "time": "2026-12-18T15:25:00-05:00"
   }
  },
  "stats": {
@@ -222,9 +222,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Middle East de-escalation to support 2027 economic growth, Fitch forecasts - Anadolu Ajans\u0131",
     "EU's 22nd Russia Sanctions Package: Key Business Impacts - Clark Hill",
-    "Anto Cacace versus Nick Ball. The war of the plasterers who became world champs and undercard preview of O2 fight night - The Irish News",
-    "European and regional powers call for an immediate ceasefire on Black Sea grain trade - T\u00fcrkiye Today"
+    "Anto Cacace versus Nick Ball. The war of the plasterers who became world champs and undercard preview of O2 fight night - The Irish News"
    ]
   },
   "today": [
