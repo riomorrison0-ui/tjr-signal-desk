@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T07:10:20.590451-05:00",
+ "updated": "2026-12-18T07:15:20.404335-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3655.72,
-   "feed": "real-time gold (PAXG, matched to spot +22.09)",
-   "time": "2026-12-18T07:05:00-05:00"
+   "price": 3656.84,
+   "feed": "real-time gold (PAXG, matched to spot +21.51)",
+   "time": "2026-12-18T07:10:00-05:00"
   }
  },
  "stats": {
@@ -215,12 +215,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "elevated",
-   "count": 3,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Care in conflict: The care dimensions of the full-scale war in Ukraine - ReliefWeb",
-    "France\u2019s Yellow Vests denounce Paris protest march ban as \u2018declaration of war\u2019 - Anadolu Ajans\u0131",
-    "Sanctions, War and Economic Pressure: Why Iran Has Yet to Collapse - Modern Diplomacy"
+    "Keith Richards sent letter to Tony Blair encouraging Iraq invasion, declassified papers reveal - NME",
+    "Chilling WW3 fears erupt as Russia 'war in Europe' escalates - AOL.co.uk",
+    "Care in conflict: The care dimensions of the full-scale war in Ukraine - ReliefWeb"
    ]
   },
   "today": [
