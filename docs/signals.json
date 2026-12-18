@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T21:05:20.276224-05:00",
+ "updated": "2026-12-17T21:10:20.310600-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3706.99,
-   "feed": "real-time gold (PAXG, matched to spot +16.83)",
-   "time": "2026-12-17T21:00:00-05:00"
+   "price": 3701.93,
+   "feed": "real-time gold (PAXG, matched to spot +17.01)",
+   "time": "2026-12-17T21:05:00-05:00"
   }
  },
  "stats": {
@@ -215,12 +215,11 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 2,
    "examples": [
     "Ukraine war briefing: Russia to roll out more AI on battlefield, Putin says - The Guardian",
-    "What has happened in the Iran war this year, and what might 2027 bring? | BBC News - Modern Ghana",
-    "IEA: Iran war expected to drive up global coal demand in 2026 - BusinessGreen"
+    "What has happened in the Iran war this year, and what might 2027 bring? | BBC News - Modern Ghana"
    ]
   },
   "today": [
