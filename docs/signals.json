@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T06:55:20.976741-05:00",
+ "updated": "2026-12-18T07:00:20.612685-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3648.82,
-   "feed": "real-time gold (PAXG, matched to spot +19.79)",
-   "time": "2026-12-18T06:50:00-05:00"
+   "price": 3649.7,
+   "feed": "real-time gold (PAXG, matched to spot +19.71)",
+   "time": "2026-12-18T06:55:00-05:00"
   }
  },
  "stats": {
@@ -216,11 +216,11 @@
   "next": [],
   "risk": {
    "level": "elevated",
-   "count": 4,
+   "count": 3,
    "examples": [
-    "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire - Yahoo News UK",
-    "Heavy metals from war may contribute to increased antibiotic resistance - Medical Xpress",
-    "Former German chancellor Schroeder leaves Russian company board after EU sanctions - Reuters"
+    "Care in conflict: The care dimensions of the full-scale war in Ukraine - ReliefWeb",
+    "France\u2019s Yellow Vests denounce Paris protest march ban as \u2018declaration of war\u2019 - Anadolu Ajans\u0131",
+    "Sanctions, War and Economic Pressure: Why Iran Has Yet to Collapse - Modern Diplomacy"
    ]
   },
   "today": [
