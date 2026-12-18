@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T02:35:20.388692-05:00",
+ "updated": "2026-12-18T02:40:20.385091-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3669.86,
-   "feed": "real-time gold (PAXG, matched to spot +18.13)",
-   "time": "2026-12-18T02:30:00-05:00"
+   "price": 3670.9,
+   "feed": "real-time gold (PAXG, matched to spot +18.57)",
+   "time": "2026-12-18T02:35:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Sanctions: New states of mind - kpmg.com",
-    "The War That Cannot Finish: Washington\u2019s Strategic Bind in West Asia - CounterPunch.org",
-    "Ukraine War, Day 1,758: Kyiv Again Targets Putin\u2019s Kerch Bridge - EA WorldView"
+    "Miliband heads to Berlin to push diplomatic solution to Iran war - Middle East Online",
+    "Ukraine-Russia war latest: Crimea Bridge \u2018under attack again\u2019 as Kyiv targets Putin\u2019s prized structure - Yahoo News UK",
+    "Sanctions: New states of mind - kpmg.com"
    ]
   },
   "today": [
