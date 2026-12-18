@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T00:10:20.299804-05:00",
+ "updated": "2026-12-18T00:15:20.327104-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3674.86,
-   "feed": "real-time gold (PAXG, matched to spot +17.09)",
-   "time": "2026-12-18T00:05:00-05:00"
+   "price": 3675.23,
+   "feed": "real-time gold (PAXG, matched to spot +14.69)",
+   "time": "2026-12-18T00:10:00-05:00"
   }
  },
  "stats": {
@@ -215,12 +215,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "EU adopts 22nd sanctions package against Russia, extends economic restrictions through 2029 - \u5df4\u58eb\u7684\u5831",
-    "What war taught me about the limits of cynicism - The Strategist | ASPI's analysis and commentary site",
-    "EU wheat slips on Black Sea ceasefire plan and euro bounce - Marine Link"
+    "The Return of the Economics of War - Intereconomics | Review of European Economic Policy",
+    "The Iranian port city on the frontline of the war - Financial Times",
+    "Russia\u2019s War on Ukraine Is Now a War on Europe - Bloomberg.com"
    ]
   },
   "today": [
