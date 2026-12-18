@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T01:25:20.275632-05:00",
+ "updated": "2026-12-18T01:30:20.270129-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3675.71,
-   "feed": "real-time gold (PAXG, matched to spot +15.30)",
-   "time": "2026-12-18T01:20:00-05:00"
+   "price": 3672.59,
+   "feed": "real-time gold (PAXG, matched to spot +16.43)",
+   "time": "2026-12-18T01:25:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Invasion of Ukraine - The Irish Times",
+    "Urban Warfare Project Podcast: Christmas Wish List, 2026 Edition - Modern War Institute -",
     "Jus Post Bellum: Lessons from the 2003 Invasion of Iraq and de-Ba\u2019athification - Small Wars Journal",
-    "US Officer Lauded for Resigning in Protest against War on Iran - Tasnim"
+    "Iran war caused $157M in damage to US diplomatic facilities in Iraq - A News"
    ]
   },
   "today": [
