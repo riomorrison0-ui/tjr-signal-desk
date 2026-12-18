@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T14:20:20.304095-05:00",
+ "updated": "2026-12-18T14:25:20.720370-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3652.71,
-   "feed": "real-time gold (PAXG, matched to spot +18.23)",
-   "time": "2026-12-18T14:15:00-05:00"
+   "price": 3649.57,
+   "feed": "real-time gold (PAXG, matched to spot +19.01)",
+   "time": "2026-12-18T14:20:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "New US Sanctions Target Cuba\u2019s Reliance on Chinese Solar Panels - Bloomberg",
     "Bidding war brewing for London-listed F-35 supplier - The Telegraph",
-    "Ukraine war latest: Dobropillia cleared of Russian troops despite being outnumbered 4 to 1, Ukraine says - The Kyiv Independent",
-    "US issues new Iran-related sanctions targeting petroleum and petrochemical products trade - Middle East Eye"
+    "Ukraine war latest: Dobropillia cleared of Russian troops despite being outnumbered 4 to 1, Ukraine says - The Kyiv Independent"
    ]
   },
   "today": [
