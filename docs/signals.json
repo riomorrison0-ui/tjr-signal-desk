@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T18:55:20.508835-05:00",
+ "updated": "2026-12-17T19:00:20.466428-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3690.15,
-   "feed": "real-time gold (PAXG, matched to spot +14.93)",
-   "time": "2026-12-17T18:50:00-05:00"
+   "price": 3691.95,
+   "feed": "real-time gold (PAXG, matched to spot +18.58)",
+   "time": "2026-12-17T18:55:00-05:00"
   }
  },
  "stats": {
@@ -215,12 +215,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
+    "The Iran War Cannot Be Separated from the Middle East\u2019s Numerous Conflicts - dawnmena.org",
     "SABCS 2026 Takeaways: ADCs, De-escalation, and the Need for Navigation - Oncology Nursing News",
-    "More than 400 incidents this year alone confirm: Russia is at war with Europe - Atlantic Council",
-    "EU adopts new package of sanctions against Russia - EUbusiness.com"
+    "More than 400 incidents this year alone confirm: Russia is at war with Europe - Atlantic Council"
    ]
   },
   "today": [
