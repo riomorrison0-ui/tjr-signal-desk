@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T06:25:20.430135-05:00",
+ "updated": "2026-12-18T06:30:20.430925-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3650.97,
-   "feed": "real-time gold (PAXG, matched to spot +19.96)",
-   "time": "2026-12-18T06:20:00-05:00"
+   "price": 3651.57,
+   "feed": "real-time gold (PAXG, matched to spot +19.26)",
+   "time": "2026-12-18T06:25:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Taiwan, Order of Malta sign MOU to help Ukrainian war amputees - Taipei Times",
-    "Putin Vows Russia Will Achieve All Its War Aims in Ukraine - The Defense Post",
-    "Ukrainian Drone Strike Halts Plant for Four Months\u2014Disrupting 250 Iskander-M and All Yars Orders - UNITED24 Media"
+    "Heavy metals from war may contribute to increased antibiotic resistance - Medical Xpress",
+    "Former German chancellor Schroeder leaves Russian company board after EU sanctions - Reuters",
+    "Taiwan, Order of Malta sign MOU to help Ukrainian war amputees - Taipei Times"
    ]
   },
   "today": [
