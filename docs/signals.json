@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T06:40:20.432220-05:00",
+ "updated": "2026-12-18T06:45:20.389014-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3650.42,
-   "feed": "real-time gold (PAXG, matched to spot +19.67)",
-   "time": "2026-12-18T06:35:00-05:00"
+   "price": 3650.63,
+   "feed": "real-time gold (PAXG, matched to spot +20.82)",
+   "time": "2026-12-18T06:40:00-05:00"
   }
  },
  "stats": {
@@ -215,12 +215,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
+    "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire - Yahoo News UK",
     "Heavy metals from war may contribute to increased antibiotic resistance - Medical Xpress",
-    "Former German chancellor Schroeder leaves Russian company board after EU sanctions - Reuters",
-    "Taiwan, Order of Malta sign MOU to help Ukrainian war amputees - Taipei Times"
+    "Former German chancellor Schroeder leaves Russian company board after EU sanctions - Reuters"
    ]
   },
   "today": [
