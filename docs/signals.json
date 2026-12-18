@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T08:05:20.337426-05:00",
+ "updated": "2026-12-18T08:10:20.337285-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3656.68,
-   "feed": "real-time gold (PAXG, matched to spot +20.30)",
-   "time": "2026-12-18T08:00:00-05:00"
+   "price": 3654.4,
+   "feed": "real-time gold (PAXG, matched to spot +23.09)",
+   "time": "2026-12-18T08:05:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Israel arms Palestinian groups to fight Hamas, despite the risk of war crimes \u2013 Reuters - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "Putin\u2019s ally issues horror ballistic missile threat at NATO as WW3 fears skyrocket - Daily Express",
-    "Putin defends war. Days later, Ukraine hits his prized Crimea bridge - Al Jazeera"
+    "Denmark to buy additional air defense systems, eyes missile production with France - Anadolu Ajans\u0131",
+    "Two Palestinians Killed as Gaza Ceasefire Death Toll Reaches 1,788 - Palestine Chronicle",
+    "EU Adds 74 Vessels to Russian Shadow Fleet Sanctions List - Ship & Bunker"
    ]
   },
   "today": [
