@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T10:20:20.370135-05:00",
+ "updated": "2026-12-18T10:25:20.349464-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3638.04,
-   "feed": "real-time gold (PAXG, matched to spot +17.70)",
-   "time": "2026-12-18T10:15:00-05:00"
+   "price": 3637.86,
+   "feed": "real-time gold (PAXG, matched to spot +17.61)",
+   "time": "2026-12-18T10:20:00-05:00"
   }
  },
  "stats": {
@@ -216,11 +216,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
+    "Ukraine proposes extending holiday ceasefires with Russia to prevent war from resuming, Zelensky says - The Kyiv Independent",
     "\u2018I will press the button\u2019: Putin\u2019s ally threatens missile strike on NATO as Kremlin vows military expansion - London Business News",
-    "Hormuz War Insurance Costs Rise After Latest Wave of Attacks - Bloomberg.com",
-    "UK foreign secretary calls for end to Iran war in early 2027 - Anadolu Ajans\u0131"
+    "Hormuz War Insurance Costs Rise After Latest Wave of Attacks - Bloomberg.com"
    ]
   },
   "today": [
