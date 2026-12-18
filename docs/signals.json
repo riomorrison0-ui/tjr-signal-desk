@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T12:55:20.359933-05:00",
+ "updated": "2026-12-18T13:00:20.313490-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3653.45,
-   "feed": "real-time gold (PAXG, matched to spot +18.07)",
-   "time": "2026-12-18T12:50:00-05:00"
+   "price": 3656.61,
+   "feed": "real-time gold (PAXG, matched to spot +19.88)",
+   "time": "2026-12-18T12:55:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Denmark Gets Freyja Anti-Ballistic Missile System Project Office - Aviation Week",
     "From the Cold War to the Arctic Frontier: The 18th Fighter Interceptor Squadron's Return to Homeland Defense - DVIDS",
-    "OFAC Extends Authorization under Russian Sanctions for Certain Transactions Related to Civil Nuclear Energy - Thompson Hine",
-    "Qatar gas production begins slow recovery after Iran war shock - The New Arab"
+    "OFAC Extends Authorization under Russian Sanctions for Certain Transactions Related to Civil Nuclear Energy - Thompson Hine"
    ]
   },
   "today": [
