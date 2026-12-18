@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T11:40:20.298590-05:00",
+ "updated": "2026-12-18T11:45:20.383497-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3647.66,
-   "feed": "real-time gold (PAXG, matched to spot +15.25)",
-   "time": "2026-12-18T11:35:00-05:00"
+   "price": 3647.61,
+   "feed": "real-time gold (PAXG, matched to spot +16.54)",
+   "time": "2026-12-18T11:40:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Amazon added to BDS Divestment Shortlist for role in Gaza war crimes, Quaker organization divests - American Friends Service Committee",
-    "Russia thrown out of women\u2019s World Cup tournament over new EU sanctions - The Independent",
-    "Ukraine proposes extending ceasefire beyond January 8, says Zelenskyy - UkrMedia News"
+    "UEFA impose unprecedented sanctions on Marseille - Goal.com",
+    "Frontline Update: The Stories That Defined Our Year - Institute for War & Peace Reporting - IWPR",
+    "Poland warns cyberattacks could rise tenfold in 2027 amid \u2018digital war\u2019 with Russia - Anadolu Ajans\u0131"
    ]
   },
   "today": [
