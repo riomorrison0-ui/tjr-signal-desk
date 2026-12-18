@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T23:05:20.322958-05:00",
+ "updated": "2026-12-17T23:10:20.270208-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3673.51,
-   "feed": "real-time gold (PAXG, matched to spot +14.05)",
-   "time": "2026-12-17T23:00:00-05:00"
+   "price": 3675.36,
+   "feed": "real-time gold (PAXG, matched to spot +15.83)",
+   "time": "2026-12-17T23:05:00-05:00"
   }
  },
  "stats": {
@@ -215,9 +215,10 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "normal",
-   "count": 1,
+   "level": "elevated",
+   "count": 2,
    "examples": [
+    "How did slavery shape Kentucky before the American Civil War? - Britannica",
     "Cocaine in President Noboa\u2019s banana exports and Trump\u2019s war on Ecuador\u2019s fishermen - World Socialist Web Site"
    ]
   },
