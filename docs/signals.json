@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T14:55:20.331201-05:00",
+ "updated": "2026-12-18T15:00:20.540355-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3654.84,
-   "feed": "real-time gold (PAXG, matched to spot +21.02)",
-   "time": "2026-12-18T14:50:00-05:00"
+   "price": 3654.78,
+   "feed": "real-time gold (PAXG, matched to spot +20.12)",
+   "time": "2026-12-18T14:55:00-05:00"
   }
  },
  "stats": {
@@ -222,9 +222,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "European and regional powers call for an immediate ceasefire on Black Sea grain trade - T\u00fcrkiye Today",
     "New US Sanctions Target Cuba\u2019s Reliance on Chinese Solar Panels - Bloomberg",
-    "Bidding war brewing for London-listed F-35 supplier - The Telegraph",
-    "Missile Defense Lessons From the Iran War for the Pacific Theater - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+    "Bidding war brewing for London-listed F-35 supplier - The Telegraph"
    ]
   },
   "today": [
