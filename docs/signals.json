@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T02:00:20.408378-05:00",
+ "updated": "2026-12-18T02:05:20.386388-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3672.23,
-   "feed": "real-time gold (PAXG, matched to spot +17.74)",
-   "time": "2026-12-18T01:55:00-05:00"
+   "price": 3670.78,
+   "feed": "real-time gold (PAXG, matched to spot +18.12)",
+   "time": "2026-12-18T02:00:00-05:00"
   }
  },
  "stats": {
@@ -218,9 +218,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Urban Warfare Project Podcast: Christmas Wish List, 2026 Edition - Modern War Institute -",
-    "Jus Post Bellum: Lessons from the 2003 Invasion of Iraq and de-Ba\u2019athification - Small Wars Journal",
-    "Iran war caused $157M in damage to US diplomatic facilities in Iraq - A News"
+    "The War That Cannot Finish: Washington\u2019s Strategic Bind in West Asia - CounterPunch.org",
+    "Ukraine War, Day 1,758: Kyiv Again Targets Putin\u2019s Kerch Bridge - EA WorldView",
+    "Japan moves upgraded Type 12 missile towards development completion - Janes Defence Intelligence"
    ]
   },
   "today": [
