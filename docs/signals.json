@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T07:50:20.324713-05:00",
+ "updated": "2026-12-18T07:55:20.330112-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3657.61,
-   "feed": "real-time gold (PAXG, matched to spot +21.11)",
-   "time": "2026-12-18T07:45:00-05:00"
+   "price": 3656.51,
+   "feed": "real-time gold (PAXG, matched to spot +22.01)",
+   "time": "2026-12-18T07:50:00-05:00"
   }
  },
  "stats": {
@@ -216,11 +216,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Spokesman Demands Accountability for US War Crimes in Minab Massacre - Tasnim",
-    "Welsh toymaker brings moments of joy to children living through war - Nation.Cymru",
-    "Kyiv\u2019s fifth war winter: better prepared, still exposed - Voxeurop"
+    "Israel arms Palestinian groups to fight Hamas, despite the risk of war crimes \u2013 Reuters - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "Putin\u2019s ally issues horror ballistic missile threat at NATO as WW3 fears skyrocket - Daily Express",
+    "Putin defends war. Days later, Ukraine hits his prized Crimea bridge - Al Jazeera"
    ]
   },
   "today": [
