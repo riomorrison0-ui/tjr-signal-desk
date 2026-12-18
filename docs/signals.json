@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T03:05:20.421813-05:00",
+ "updated": "2026-12-18T03:10:20.408673-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3673.73,
+   "price": 3673.11,
    "feed": "real-time gold (PAXG, matched to spot +18.12)",
-   "time": "2026-12-18T03:00:00-05:00"
+   "time": "2026-12-18T03:05:00-05:00"
   }
  },
  "stats": {
@@ -216,11 +216,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "The holiday islands bracing for war with China - The Telegraph",
-    "Miliband heads to Berlin to push diplomatic solution to Iran war - Middle East Online",
-    "Ukraine-Russia war latest: Crimea Bridge \u2018under attack again\u2019 as Kyiv targets Putin\u2019s prized structure - Yahoo News UK"
+    "France Orders SCALP Mk II Cruise Missile for Rafale, Without Britain - MiGFlug",
+    "Time to rethink Labour\u2019s policy on Yemen - Stop the War",
+    "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm - Reuters"
    ]
   },
   "today": [
