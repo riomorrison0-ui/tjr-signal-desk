@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T13:20:20.318744-05:00",
+ "updated": "2026-12-18T13:21:50.028137-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3658.8,
-   "feed": "real-time gold (PAXG, matched to spot +19.55)",
+   "price": 3658.22,
+   "feed": "real-time gold (PAXG, matched to spot +18.97)",
    "time": "2026-12-18T13:15:00-05:00"
   }
  },
@@ -216,11 +216,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Denmark Gets Freyja Anti-Ballistic Missile System Project Office - Aviation Week",
-    "From the Cold War to the Arctic Frontier: The 18th Fighter Interceptor Squadron's Return to Homeland Defense - DVIDS",
-    "OFAC Extends Authorization under Russian Sanctions for Certain Transactions Related to Civil Nuclear Energy - Thompson Hine"
+    "US issues Iran-related sanctions targeting petroleum and petrochemical products trade - Reuters",
+    "US Issues Iran-Related Sanctions Targeting Petroleum and Petrochemical Products Trade - U.S. News & World Report",
+    "Denmark Gets Freyja Anti-Ballistic Missile System Project Office - Aviation Week"
    ]
   },
   "today": [
@@ -264,8 +264,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.18,
-  "gbpusd": 1.27961
+  "stop_cap_usd": 51.14,
+  "gbpusd": 1.27838
  },
  "backtest": {
   "portfolio": {
