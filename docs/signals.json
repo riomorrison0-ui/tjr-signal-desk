@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T21:50:20.279938-05:00",
+ "updated": "2026-12-17T21:55:20.284164-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3682.24,
-   "feed": "real-time gold (PAXG, matched to spot +15.16)",
-   "time": "2026-12-17T21:45:00-05:00"
+   "price": 3680.68,
+   "feed": "real-time gold (PAXG, matched to spot +13.62)",
+   "time": "2026-12-17T21:50:00-05:00"
   }
  },
  "stats": {
@@ -215,12 +215,10 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "normal",
+   "count": 1,
    "examples": [
-    "Cocaine in President Noboa\u2019s banana exports and Trump\u2019s war on Ecuador\u2019s fishermen - World Socialist Web Site",
-    "Why did southern Tirol become part of Italy after World War I? - Britannica",
-    "Ukraine war briefing: Russia to roll out more AI on battlefield, Putin says - The Guardian"
+    "Cocaine in President Noboa\u2019s banana exports and Trump\u2019s war on Ecuador\u2019s fishermen - World Socialist Web Site"
    ]
   },
   "today": [
