@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T06:38:37.626012-05:00",
+ "updated": "2026-12-19T12:24:51.019042-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3657.85,
-   "feed": "real-time gold (PAXG, matched to spot +19.00)",
-   "time": "2026-12-19T06:30:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +19.53)",
+   "time": "2026-12-19T12:15:00-05:00"
   }
  },
  "stats": {
@@ -220,11 +220,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Hamas accuses Eisenkot of \u2018blatant disregard\u2019 for Gaza ceasefire - The Times of Israel",
-    "1760 Days of russia-Ukraine War \u2013 russian Casualties in Ukraine - Defense Express",
-    "Hamas accuses new Israeli Prime Minister Eisenkot of 'disregard' for Gaza ceasefire - Middle East Eye"
+    "From Monitoring to Escalation: How APPs Are Navigating Modern CLL Care - Oncology Nursing News",
+    "Sudan tops aid group's crisis watch list for fourth straight year as 34 million people need help - DW.com",
+    "Exiled russian dissident Oleg Orlov: 'Although I oppose Putin, as a Russian citizen, I bear my share of responsibility for the atrocious war against Ukraine' - Le Monde.fr"
    ]
   },
   "today": [],
