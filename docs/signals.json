@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T18:30:20.366641-05:00",
+ "updated": "2026-12-20T18:35:20.568483-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3669.05,
-   "feed": "real-time gold (PAXG, matched to spot +23.42)",
-   "time": "2026-12-20T18:25:00-05:00"
+   "price": 3668.19,
+   "feed": "real-time gold (PAXG, matched to spot +21.93)",
+   "time": "2026-12-20T18:30:00-05:00"
   }
  },
  "stats": {
@@ -236,8 +236,8 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 3,
    "examples": [
     "ICE HOCKEY: IIHF cheers close review of Court of Arbitration decision by Swiss Federal Tribunal as EU sanctions take hold - The Sports Examiner",
     "In Britain, local residents thought a Russian invasion had begun and called the military police: what happened - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
