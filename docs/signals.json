@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T11:28:38.867018-05:00",
+ "updated": "2026-12-20T17:15:20.347679-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3657.85,
-   "feed": "real-time gold (PAXG, matched to spot +25.93)",
-   "time": "2026-12-20T11:20:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +24.92)",
+   "time": "2026-12-20T17:10:00-05:00"
   }
  },
  "stats": {
@@ -239,9 +239,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Prepare for possibility of war, top NATO official warns companies across alliance - Sky News",
-    "Russia\u2019s Path to Escalation - Seva Gunitsky | Substack",
-    "\"May it open the way to a definitive ceasefire\" - Pope Leo reacted to the holiday truce between Ukraine and the Russian Federation - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
+    "Macron visits Lebanon amid Hezbollah escalation - Middle East Online",
+    "Russia intercepts Ukrainian-modified S-200 ballistic missile targeting Moscow - TRT World",
+    "The Navy directed all commands to report on any injuries from the Iran war - Task & Purpose"
    ]
   },
   "today": [],
