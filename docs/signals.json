@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T19:20:20.349915-05:00",
+ "updated": "2026-12-20T19:25:20.361029-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3678.39,
-   "feed": "real-time gold (PAXG, matched to spot +22.63)",
-   "time": "2026-12-20T19:15:00-05:00"
+   "price": 3683.78,
+   "feed": "real-time gold (PAXG, matched to spot +24.19)",
+   "time": "2026-12-20T19:20:00-05:00"
   }
  },
  "stats": {
@@ -236,12 +236,11 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 2,
    "examples": [
-    "Iran War Day 296: Iranian Officials Discuss Plan to Withstand American Blockade - The American Conservative",
-    "Eight countries call for Black Sea ceasefire to restore grain exports. - Ukraine Business News",
-    "Ukraine war: latest strikes on Kerch Bridge 'completely halt' rail traffic, officials say - BBC"
+    "Sharing Singapore's war stories - China Daily",
+    "Iran War Day 296: Iranian Officials Discuss Plan to Withstand American Blockade - The American Conservative"
    ]
   },
   "today": [],
