@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T01:00:20.253190-05:00",
+ "updated": "2026-12-21T01:05:20.207755-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3659.2,
-   "feed": "real-time gold (PAXG, matched to spot +23.18)",
-   "time": "2026-12-21T00:55:00-05:00"
+   "price": 3655.03,
+   "feed": "real-time gold (PAXG, matched to spot +23.89)",
+   "time": "2026-12-21T01:00:00-05:00"
   }
  },
  "stats": {
@@ -237,11 +237,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Recap 2026: Gulf war nearly triples LNG bunker prices before late-year retreat - www.engine.online",
     "Mapping every ship to cross the Strait of Hormuz since the Iran war began - Al Jazeera",
-    "E4-R4: Italy joins diplomatic push for Middle East de-escalation and maritime security - Decode39",
-    "China Becomes Even More Dependent on US Ethane Due to Iran War - Energy Connects"
+    "E4-R4: Italy joins diplomatic push for Middle East de-escalation and maritime security - Decode39"
    ]
   },
   "today": [],
