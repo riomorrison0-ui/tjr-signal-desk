@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T08:25:20.219829-05:00",
+ "updated": "2026-12-21T08:30:20.239065-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3641.59,
-   "feed": "real-time gold (PAXG, matched to spot +20.93)",
-   "time": "2026-12-21T08:20:00-05:00"
+   "price": 3641.28,
+   "feed": "real-time gold (PAXG, matched to spot +21.06)",
+   "time": "2026-12-21T08:25:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "EHF blocks Russia's return over EU sanctions - Inside The Games",
-    "Von der Leyen: Christmas ceasefire should cover all waters and shores of the Black Sea - EU NEIGHBOURS east",
-    "OJ: Nine actions brought against the Council over Ukraine-related sanctions - EU Law Live"
+    "Cricket: The New Theater of the India-Pakistan Proxy War - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+    "If The World Is At War We Better Not Be (Lyric Video) - U2.com",
+    "The Role of De-escalation in CSPC - Pharmacy Times"
    ]
   },
   "today": [],
