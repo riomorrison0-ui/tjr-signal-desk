@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T03:40:20.224525-05:00",
+ "updated": "2026-12-21T03:45:20.225963-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3642.61,
-   "feed": "real-time gold (PAXG, matched to spot +22.20)",
-   "time": "2026-12-21T03:35:00-05:00"
+   "price": 3642.24,
+   "feed": "real-time gold (PAXG, matched to spot +23.93)",
+   "time": "2026-12-21T03:40:00-05:00"
   }
  },
  "stats": {
@@ -237,11 +237,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 5,
    "examples": [
-    "God of War Laufey is the most pre-ordered PlayStation game scheduled for 2027 - Instant Gaming News",
-    "Gaza Christians mark another Christmas scarred by Israel's genocidal war - TRT World",
-    "France\u2019s Barrot enters Gaza briefly, first for a foreign minister since war - Arab News"
+    "Iran War Deepens China's Dependence on U.S. Ethane - Crude Oil Prices Today | OilPrice.com",
+    "Five updates from the Ukraine-Russia war as Kerch Bridge is targeted again - The Independent",
+    "God of War Laufey is the most pre-ordered PlayStation game scheduled for 2027 - Instant Gaming News"
    ]
   },
   "today": [],
