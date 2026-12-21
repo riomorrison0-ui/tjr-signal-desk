@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T09:25:20.199861-05:00",
+ "updated": "2026-12-21T09:30:20.258031-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3622.04,
-   "feed": "real-time gold (PAXG, matched to spot +17.94)",
-   "time": "2026-12-21T09:20:00-05:00"
+   "price": 3626.7,
+   "feed": "real-time gold (PAXG, matched to spot +19.89)",
+   "time": "2026-12-21T09:25:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "The return of war games - Is the UK ready for a military confrontation? - www.thenationalnews.com",
-    "Egyptian president urges Israel to honor Gaza ceasefire plan, allow aid delivery - Anadolu Ajans\u0131",
-    "Footage Shows Unknown New Air-Launched Missile Equipping China\u2019s Heaviest Fighters: J-16\u2019s Arsenal Continues to Grow - Military Watch Magazine"
+    "EU sanctions Kyrgyzstan's MBank and crypto entities - The Paypers",
+    "The return of war games - Is the UK ready for a military confrontation? - The National",
+    "Cricket: The New Theater of the India-Pakistan Proxy War - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
    ]
   },
   "today": [],
