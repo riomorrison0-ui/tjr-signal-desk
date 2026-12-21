@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T07:20:20.205284-05:00",
+ "updated": "2026-12-21T07:25:20.211127-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3639.25,
-   "feed": "real-time gold (PAXG, matched to spot +21.72)",
-   "time": "2026-12-21T07:15:00-05:00"
+   "price": 3639.31,
+   "feed": "real-time gold (PAXG, matched to spot +22.54)",
+   "time": "2026-12-21T07:20:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Our Favorite Military Essays - The War Horse",
-    "Former Chelsea FC owner linked to Kremlin-backed sanctions-evasion scheme - TVP World",
-    "NATO urges businesses: Prepare for the possibility of war - Defence24.com"
+    "Germany Reportedly Excludes France From U.K. Long-Range Missile Project - ClashReport",
+    "North Korea\u2019s growing nuclear and missile arsenal, visualised - Al Jazeera",
+    "Ukraine Turns Battlefield Data Into War Crimes Evidence - The Defense Post"
    ]
   },
   "today": [],
