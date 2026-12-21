@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T21:05:20.563053-05:00",
+ "updated": "2026-12-20T21:10:20.357894-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3663.73,
-   "feed": "real-time gold (PAXG, matched to spot +20.55)",
-   "time": "2026-12-20T21:00:00-05:00"
+   "price": 3662.3,
+   "feed": "real-time gold (PAXG, matched to spot +22.92)",
+   "time": "2026-12-20T21:05:00-05:00"
   }
  },
  "stats": {
@@ -239,9 +239,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Strike on Crimean Bridge as seen from missile's perspective: video of possible \"Flamingo\" strike surfaces online - ukranews",
     "Terminal #6 Preview: The Hidden Cost of Superhuman War - Bleeding Cool News",
-    "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce - The Guardian",
-    "Weekly Recap: Adani agrees to $275 million sanctions payment and NCD bids top target - TradingView"
+    "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce - The Guardian"
    ]
   },
   "today": [],
