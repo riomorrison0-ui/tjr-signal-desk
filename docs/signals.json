@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T20:05:20.791507-05:00",
+ "updated": "2026-12-20T20:10:20.369651-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3677.2,
-   "feed": "real-time gold (PAXG, matched to spot +20.86)",
-   "time": "2026-12-20T20:00:00-05:00"
+   "price": 3675.26,
+   "feed": "real-time gold (PAXG, matched to spot +23.39)",
+   "time": "2026-12-20T20:05:00-05:00"
   }
  },
  "stats": {
@@ -237,11 +237,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
+    "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce - The Guardian",
     "Hyperliquid Crypto Blocks KuCoin-Linked Wallets After EU Sanctions - CryptoRank",
-    "Sharing Singapore's war stories - China Daily",
-    "US targets Cuban banks, manufacturers and energy companies in new sanctions - Caribbean National Weekly"
+    "VIDEO: Missile attack on Crimea bridge - ABC News & Headlines \u2013 Australian Broadcasting Corporation"
    ]
   },
   "today": [],
