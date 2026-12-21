@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T04:25:20.233094-05:00",
+ "updated": "2026-12-21T04:30:20.246388-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3642.8,
-   "feed": "real-time gold (PAXG, matched to spot +21.15)",
-   "time": "2026-12-21T04:20:00-05:00"
+   "price": 3644.03,
+   "feed": "real-time gold (PAXG, matched to spot +21.31)",
+   "time": "2026-12-21T04:25:00-05:00"
   }
  },
  "stats": {
@@ -237,11 +237,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Middle East war: Strait of Hormuz set to close 2026 under fire - www.engine.online",
-    "Putin\u2019s shadow war is getting deadlier. This is what happens next - The i Paper",
-    "The war that cannot finish: Washington\u2019s strategic bind in West Asia - thenational.co.za"
+    "Australia Brings Forward Precision Strike Missile Production to 2028 - The Defense Post",
+    "Drones Target Stavropol and North Ossetia as Moscow Acknowledges Ballistic Missile Threat - The Moscow Times",
+    "Ukraine strikes Crimea bridge again - France 24"
    ]
   },
   "today": [],
