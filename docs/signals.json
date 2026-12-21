@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T07:35:20.223500-05:00",
+ "updated": "2026-12-21T07:40:20.218236-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3637.72,
-   "feed": "real-time gold (PAXG, matched to spot +22.12)",
-   "time": "2026-12-21T07:30:00-05:00"
+   "price": 3635.82,
+   "feed": "real-time gold (PAXG, matched to spot +20.46)",
+   "time": "2026-12-21T07:35:00-05:00"
   }
  },
  "stats": {
@@ -241,11 +241,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Germany Reportedly Excludes France From U.K. Long-Range Missile Project - ClashReport",
-    "North Korea\u2019s growing nuclear and missile arsenal, visualised - Al Jazeera",
-    "Ukraine Turns Battlefield Data Into War Crimes Evidence - The Defense Post"
+    "Opinion | Christmas Day truce set for Ukraine war but will both sides play ball? - South China Morning Post",
+    "Eisenkot holds talks with Sisi on Egypt-Israel ties, Gaza war - The New Arab",
+    "Abramovich Denies Role in Russia\u2019s A7 Sanctions-Evasion Network - EU Today"
    ]
   },
   "today": [],
