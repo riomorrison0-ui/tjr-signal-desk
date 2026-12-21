@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T01:35:20.221358-05:00",
+ "updated": "2026-12-21T01:40:20.211902-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3655.77,
-   "feed": "real-time gold (PAXG, matched to spot +21.80)",
-   "time": "2026-12-21T01:30:00-05:00"
+   "price": 3656.95,
+   "feed": "real-time gold (PAXG, matched to spot +24.37)",
+   "time": "2026-12-21T01:35:00-05:00"
   }
  },
  "stats": {
@@ -236,12 +236,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
+    "\u2018So much horror\u2019: Sudanese seek refuge from war, famine in Chad - Arab News PK",
     "The Kremlin\u2019s \u20ac7 Billion War for Minds: Europe\u2019s Overlooked Front - EU Today",
-    "Recap 2026: Gulf war nearly triples LNG bunker prices before late-year retreat - www.engine.online",
-    "A New God Of War Game Starring Kratos Has Been Officially Confirmed - ScreenRant"
+    "Araghchi vows Iran won't kneel as blockade, sanctions bite - T\u00fcrkiye Today"
    ]
   },
   "today": [],
