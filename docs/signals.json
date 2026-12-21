@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T00:45:20.258086-05:00",
+ "updated": "2026-12-21T00:50:20.214229-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3657.87,
-   "feed": "real-time gold (PAXG, matched to spot +24.06)",
-   "time": "2026-12-21T00:40:00-05:00"
+   "price": 3659.44,
+   "feed": "real-time gold (PAXG, matched to spot +23.97)",
+   "time": "2026-12-21T00:45:00-05:00"
   }
  },
  "stats": {
@@ -239,9 +239,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Mapping every ship to cross the Strait of Hormuz since the Iran war began - Al Jazeera",
     "E4-R4: Italy joins diplomatic push for Middle East de-escalation and maritime security - Decode39",
-    "China Becomes Even More Dependent on US Ethane Due to Iran War - Energy Connects",
-    "Red Sea deal: China eases Houthi missile flow for tanker passage - Escudo Digital"
+    "China Becomes Even More Dependent on US Ethane Due to Iran War - Energy Connects"
    ]
   },
   "today": [],
