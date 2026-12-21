@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T16:00:20.322981-05:00",
+ "updated": "2026-12-21T16:05:20.368001-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3617.95,
-   "feed": "real-time gold (PAXG, matched to spot +20.59)",
-   "time": "2026-12-21T15:55:00-05:00"
+   "price": 3619.21,
+   "feed": "real-time gold (PAXG, matched to spot +19.59)",
+   "time": "2026-12-21T16:00:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Putin could be forced into ceasefire talks next spring: ex-US envoy - TVP World",
     "On \u201cFox News Sunday,\u201d Gallego Calls for Reining In the War in Iran, Urges Action to Address Affordability Crisis in Next Congress - U.S. Senate (.gov)",
-    "Watch Historian Adam Tooze: Are We on the Brink of Another World War? - Bloomberg.com",
-    "LEBANON: Six Months into Ceasefire, 95,000 Children Still Displaced - Save the Children charity"
+    "Watch Historian Adam Tooze: Are We on the Brink of Another World War? - Bloomberg.com"
    ]
   },
   "today": [],
