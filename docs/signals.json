@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T01:51:23.611263-05:00",
+ "updated": "2026-12-21T01:55:20.212253-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3653.86,
-   "feed": "real-time gold (PAXG, matched to spot +23.59)",
-   "time": "2026-12-21T01:45:00-05:00"
+   "price": 3653.15,
+   "feed": "real-time gold (PAXG, matched to spot +22.86)",
+   "time": "2026-12-21T01:50:00-05:00"
   }
  },
  "stats": {
@@ -237,11 +237,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "\u2018So much horror\u2019: Sudanese seek refuge from war, famine in Chad - Arab News PK",
-    "The Kremlin\u2019s \u20ac7 Billion War for Minds: Europe\u2019s Overlooked Front - EU Today",
-    "Araghchi vows Iran won't kneel as blockade, sanctions bite - T\u00fcrkiye Today"
+    "Traffic suspended on Crimea bridge after fresh Ukrainian drone and missile strike - AOL.co.uk",
+    "The enduring love of a Ukrainian war amputee and his wife - Yahoo News UK",
+    "\u2018So much horror\u2019: Sudanese seek refuge from war, famine in Chad - Arab News"
    ]
   },
   "today": [],
