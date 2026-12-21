@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T02:20:20.255389-05:00",
+ "updated": "2026-12-21T02:25:20.219186-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3649.18,
-   "feed": "real-time gold (PAXG, matched to spot +22.12)",
-   "time": "2026-12-21T02:15:00-05:00"
+   "price": 3650.1,
+   "feed": "real-time gold (PAXG, matched to spot +22.68)",
+   "time": "2026-12-21T02:20:00-05:00"
   }
  },
  "stats": {
@@ -237,11 +237,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "3 Palestinians in Gaza killed, 5 injured in fresh Israeli attacks amid ceasefire violations - Anadolu Ajans\u0131",
+    "'No more funding' for Iran war, US senator says as defense bill stalls - T\u00fcrkiye Today",
     "Yemeni Children Caught Between Acute Malnutrition and Houthi Military Escalation - ASHARQ AL-AWSAT English",
-    "Turkey Unveils first \"Hybrid\" Missile - \u0627\u0633\u0644\u0627\u0645 \u062a\u0627\u064a\u0645\u0632"
+    "3 Palestinians in Gaza killed, 5 injured in fresh Israeli attacks amid ceasefire violations - Anadolu Ajans\u0131"
    ]
   },
   "today": [],
