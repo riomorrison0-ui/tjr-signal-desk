@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T00:00:20.241891-05:00",
+ "updated": "2026-12-21T00:05:20.218890-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3666.92,
-   "feed": "real-time gold (PAXG, matched to spot +22.46)",
-   "time": "2026-12-20T23:55:00-05:00"
+   "price": 3665.6,
+   "feed": "real-time gold (PAXG, matched to spot +22.68)",
+   "time": "2026-12-21T00:00:00-05:00"
   }
  },
  "stats": {
@@ -239,9 +239,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Ukraine-Russia war latest: Putin\u2019s prized Crimea bridge hit for second time with 200 drones and missiles - Yahoo News UK",
-    "Cancer treatment restored in Sudan after years of war disruption - A News",
-    "Russian Offensive Campaign Assessment, December 20, 2026 - Institute for the Study of War"
+    "Monday\u2019s Headlines: The 165 Years War Edition - Streetsblog New York City",
+    "Abramovich helped Kremlin build sanctions-busting network, say insiders - Financial Times",
+    "DW News. . Ukraine launched more than 200 drone and missile strikes on a key Crimean Bridge, disrupting rail links between Russia and the occupied peninsula for the second time in three days. #dwnews - Facebook"
    ]
   },
   "today": [],
