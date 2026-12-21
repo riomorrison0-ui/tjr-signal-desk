@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T19:05:20.375481-05:00",
+ "updated": "2026-12-20T19:10:20.433649-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3671.45,
-   "feed": "real-time gold (PAXG, matched to spot +20.87)",
-   "time": "2026-12-20T19:00:00-05:00"
+   "price": 3673.0,
+   "feed": "real-time gold (PAXG, matched to spot +22.08)",
+   "time": "2026-12-20T19:05:00-05:00"
   }
  },
  "stats": {
@@ -236,12 +236,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 3,
+   "level": "high",
+   "count": 6,
    "examples": [
-    "ICE HOCKEY: IIHF cheers close review of Court of Arbitration decision by Swiss Federal Tribunal as EU sanctions take hold - The Sports Examiner",
-    "In Britain, local residents thought a Russian invasion had begun and called the military police: what happened - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "Trump vows 'no truce until victory' over Iran & holds crunch talks in 'war room' - The Sun"
+    "Iran War Day 296: Iranian Officials Discuss Plan to Withstand American Blockade - The American Conservative",
+    "Eight countries call for Black Sea ceasefire to restore grain exports. - Ukraine Business News",
+    "Ukraine war: latest strikes on Kerch Bridge 'completely halt' rail traffic, officials say - BBC"
    ]
   },
   "today": [],
