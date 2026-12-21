@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T05:15:20.217597-05:00",
+ "updated": "2026-12-21T05:20:20.207108-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3645.34,
-   "feed": "real-time gold (PAXG, matched to spot +22.64)",
-   "time": "2026-12-21T05:10:00-05:00"
+   "price": 3646.35,
+   "feed": "real-time gold (PAXG, matched to spot +21.33)",
+   "time": "2026-12-21T05:15:00-05:00"
   }
  },
  "stats": {
@@ -237,11 +237,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Iran War Pulls 19,000 Pacific Troops as Missile Stocks Run Low, Top Admiral Says - Military.com",
-    "In 2026, Ukraine \u2018Brought the War Home\u2019 to Russia. Will That Change Anything? - The Moscow Times",
-    "EU widens Russia sanctions to banks, crypto, and energy infrastructure in 22nd package - Trade Finance Global"
+    "Footage Shows Unknown New Air-Launched Missile Equipping China\u2019s Heaviest Fighters: J-16\u2019s Arsenal Continues to Grow - Military Watch Magazine",
+    "Ukrainian Intelligence Unveils Russia\u2019s Dan-T Cruise Missile - Oj - Odessa Journal",
+    "Iran War Pulls 19,000 Pacific Troops as Missile Stocks Run Low, Top Admiral Says - Military.com"
    ]
   },
   "today": [],
