@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T12:50:20.315515-05:00",
+ "updated": "2026-12-21T12:55:20.344122-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3623.0,
-   "feed": "real-time gold (PAXG, matched to spot +17.98)",
-   "time": "2026-12-21T12:45:00-05:00"
+   "price": 3622.32,
+   "feed": "real-time gold (PAXG, matched to spot +17.37)",
+   "time": "2026-12-21T12:50:00-05:00"
   }
  },
  "stats": {
@@ -241,11 +241,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "War makes infectious disease outbreaks more likely, but harder to spot - Medical Xpress",
-    "The stars of \u2018Coward\u2019 say their gay war film could save lives - Xtra Magazine",
-    "Drones have transformed the war in Sudan, bringing death and destruction to civilians far beyond the conflict\u2019s front lines: UK statement at the UN Security Council - GOV.UK"
+    "Opinion | The Iran War Will Raise Your Grocery Bill - WSJ",
+    "Iran War 2026: What The Year Changed And What It Left Open - Forbes",
+    "Mubadala sanctions first deepwater gas project offshore Indonesia - Offshore Magazine"
    ]
   },
   "today": [],
