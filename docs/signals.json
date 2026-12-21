@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T22:05:20.378671-05:00",
+ "updated": "2026-12-20T22:10:20.431077-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3649.78,
-   "feed": "real-time gold (PAXG, matched to spot +21.39)",
-   "time": "2026-12-20T22:00:00-05:00"
+   "price": 3648.75,
+   "feed": "real-time gold (PAXG, matched to spot +22.13)",
+   "time": "2026-12-20T22:05:00-05:00"
   }
  },
  "stats": {
@@ -239,9 +239,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "The USSR built an underground base in Balaklava for nuclear war, and now the Russians are trying to bring it back to life - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
     "Saudi-led coalition releases video of Houthi missile interceptions - Al Jazeera",
-    "When the threat of renewed war in the Persian Gulf was hanging over the United Arab Emirates about two months ago, the Guggenheim Abu Dhabi pressed ahead with plans to open in early December. https://nytimes.visitlink.me/oxQy37 - Facebook",
-    "Strike on Crimean Bridge as seen from missile's perspective: video of possible \"Flamingo\" strike surfaces online - ukranews"
+    "When the threat of renewed war in the Persian Gulf was hanging over the United Arab Emirates about two months ago, the Guggenheim Abu Dhabi pressed ahead with plans to open in early December. https://nytimes.visitlink.me/oxQy37 - Facebook"
    ]
   },
   "today": [],
