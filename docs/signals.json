@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T02:35:20.227852-05:00",
+ "updated": "2026-12-21T02:40:20.236282-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3653.8,
-   "feed": "real-time gold (PAXG, matched to spot +22.65)",
-   "time": "2026-12-21T02:30:00-05:00"
+   "price": 3652.57,
+   "feed": "real-time gold (PAXG, matched to spot +22.87)",
+   "time": "2026-12-21T02:35:00-05:00"
   }
  },
  "stats": {
@@ -237,11 +237,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "'No more funding' for Iran war, US senator says as defense bill stalls - T\u00fcrkiye Today",
-    "Yemeni Children Caught Between Acute Malnutrition and Houthi Military Escalation - ASHARQ AL-AWSAT English",
-    "3 Palestinians in Gaza killed, 5 injured in fresh Israeli attacks amid ceasefire violations - Anadolu Ajans\u0131"
+    "Three killed in Israeli strikes on Gaza City - Middle East Online",
+    "Daily Update: Russia Loses 1,950 Troops, 25 Artillery Systems and 972 Drones in One Day - UNITED24 Media",
+    "Bidding war looms for GKN Aerospace owner Melrose as MTU eyes rival offer - TheBusinessDesk.com"
    ]
   },
   "today": [],
