@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T05:50:20.213136-05:00",
+ "updated": "2026-12-21T05:55:20.205014-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3643.3,
-   "feed": "real-time gold (PAXG, matched to spot +21.76)",
-   "time": "2026-12-21T05:45:00-05:00"
+   "price": 3643.31,
+   "feed": "real-time gold (PAXG, matched to spot +21.88)",
+   "time": "2026-12-21T05:50:00-05:00"
   }
  },
  "stats": {
@@ -239,9 +239,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Beneath Greenland\u2019s Ice, a Forgotten Cold War Sample Reveals an Ancient Landscape - Arctic Portal",
     "EU 22nd Sanctions Package Targets Russian Crypto Pipelines & Designated Kyrgyzstan Exchanges - FF News",
-    "Iran says UAE must answer for official's remarks on war attacks - T\u00fcrkiye Today",
-    "EU adopts 22nd sanctions package targeting 74 more shadow fleet vessels - safety4sea"
+    "Wisbech-born First World War officer honoured in Bury St Edmunds exhibition - Cambs Times"
    ]
   },
   "today": [],
