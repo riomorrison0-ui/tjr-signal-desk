@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T06:50:20.223946-05:00",
+ "updated": "2026-12-21T06:55:20.211443-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3641.65,
-   "feed": "real-time gold (PAXG, matched to spot +22.88)",
-   "time": "2026-12-21T06:45:00-05:00"
+   "price": 3641.18,
+   "feed": "real-time gold (PAXG, matched to spot +22.09)",
+   "time": "2026-12-21T06:50:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Is Netanyahu pushing Israel towards civil war to regain power? - The New Arab",
-    "YEAR-ENDER - 2026 brings renewed war and deeper humanitarian pain to Yemen - Anadolu Ajans\u0131",
-    "Russia's new Dan-T missile runs on Chinese parts, Swiss microcontrollers, and US transceivers, Ukraine's intelligence says - Euromaidan Press"
+    "NATO urges businesses: Prepare for the possibility of war - Defence24.com",
+    "Russia and Ukraine up attacks despite Christmas ceasefire agreement - Semafor",
+    "Is Netanyahu pushing Israel towards civil war to regain power? - The New Arab"
    ]
   },
   "today": [],
