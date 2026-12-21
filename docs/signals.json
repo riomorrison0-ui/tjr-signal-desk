@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T19:50:20.404254-05:00",
+ "updated": "2026-12-20T19:55:20.362852-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3684.99,
-   "feed": "real-time gold (PAXG, matched to spot +22.53)",
-   "time": "2026-12-20T19:45:00-05:00"
+   "price": 3681.78,
+   "feed": "real-time gold (PAXG, matched to spot +22.46)",
+   "time": "2026-12-20T19:50:00-05:00"
   }
  },
  "stats": {
@@ -236,12 +236,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
+    "Hyperliquid Crypto Blocks KuCoin-Linked Wallets After EU Sanctions - CryptoRank",
     "Sharing Singapore's war stories - China Daily",
-    "US targets Cuban banks, manufacturers and energy companies in new sanctions - Caribbean National Weekly",
-    "Iran War Day 296: Iranian Officials Discuss Plan to Withstand American Blockade - The American Conservative"
+    "US targets Cuban banks, manufacturers and energy companies in new sanctions - Caribbean National Weekly"
    ]
   },
   "today": [],
