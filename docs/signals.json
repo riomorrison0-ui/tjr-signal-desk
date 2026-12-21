@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T03:20:20.247710-05:00",
+ "updated": "2026-12-21T03:25:20.241304-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3644.34,
-   "feed": "real-time gold (PAXG, matched to spot +22.34)",
-   "time": "2026-12-21T03:15:00-05:00"
+   "price": 3643.9,
+   "feed": "real-time gold (PAXG, matched to spot +22.24)",
+   "time": "2026-12-21T03:20:00-05:00"
   }
  },
  "stats": {
@@ -239,9 +239,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Drones strike major Russian missile and artillery depot in North Ossetia - The New Voice of Ukraine",
-    "Build a war chest: As government tells households to prepare for three days survival, how to ready your business for a worst case scenario - Insider Media Ltd",
-    "Australia Accelerates Missile Production as Iran and Ukraine Wars Deplete Global Supplies - Kurdistan24"
+    "God of War Laufey is the most pre-ordered PlayStation game scheduled for 2027 - Instant Gaming News",
+    "Gaza Christians mark another Christmas scarred by Israel's genocidal war - TRT World",
+    "France\u2019s Barrot enters Gaza briefly, first for a foreign minister since war - Arab News"
    ]
   },
   "today": [],
