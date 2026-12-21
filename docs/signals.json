@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T06:35:20.200913-05:00",
+ "updated": "2026-12-21T06:40:20.215401-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3647.57,
-   "feed": "real-time gold (PAXG, matched to spot +21.82)",
-   "time": "2026-12-21T06:30:00-05:00"
+   "price": 3644.45,
+   "feed": "real-time gold (PAXG, matched to spot +22.66)",
+   "time": "2026-12-21T06:35:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Is Netanyahu pushing Israel towards civil war to regain power? - The New Arab",
     "YEAR-ENDER - 2026 brings renewed war and deeper humanitarian pain to Yemen - Anadolu Ajans\u0131",
-    "Russia's new Dan-T missile runs on Chinese parts, Swiss microcontrollers, and US transceivers, Ukraine's intelligence says - Euromaidan Press",
-    "Imagine living in a war zone and not being able to flee because you have a disability - Belfast Media Group"
+    "Russia's new Dan-T missile runs on Chinese parts, Swiss microcontrollers, and US transceivers, Ukraine's intelligence says - Euromaidan Press"
    ]
   },
   "today": [],
