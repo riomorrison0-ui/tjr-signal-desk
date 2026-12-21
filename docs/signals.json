@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T11:20:20.319561-05:00",
+ "updated": "2026-12-21T11:25:20.316011-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3627.32,
-   "feed": "real-time gold (PAXG, matched to spot +18.76)",
-   "time": "2026-12-21T11:15:00-05:00"
+   "price": 3627.21,
+   "feed": "real-time gold (PAXG, matched to spot +17.99)",
+   "time": "2026-12-21T11:20:00-05:00"
   }
  },
  "stats": {
@@ -241,11 +241,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "War and Civil Liberties - Foreign Policy in Focus",
-    "\u2018It\u2019s a hard war\u2019: One Ukrainian Mother\u2019s Journey to Safety - USA for UNHCR",
-    "English court confirms UK sanctions can target overseas traders in Russian oil - ICLG"
+    "Ben Stokes named captain of Kolkata Knight Riders for 2027 season following bidding war at IPL auction - Sky Sports",
+    "The Twilight of Europe\u2019s Post-War Compact is Here - The Globalist",
+    "War and Civil Liberties - Foreign Policy in Focus"
    ]
   },
   "today": [],
