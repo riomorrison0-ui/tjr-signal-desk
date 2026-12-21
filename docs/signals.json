@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T13:55:20.747355-05:00",
+ "updated": "2026-12-21T14:00:20.314730-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3620.93,
-   "feed": "real-time gold (PAXG, matched to spot +18.68)",
-   "time": "2026-12-21T13:50:00-05:00"
+   "price": 3617.61,
+   "feed": "real-time gold (PAXG, matched to spot +17.87)",
+   "time": "2026-12-21T13:55:00-05:00"
   }
  },
  "stats": {
@@ -241,7 +241,7 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
     "UK: ECJU updates 43 OGELs and SIEL public performance targets - Global Sanctions and Export Controls Blog",
     "Zelenskyy approved new long-range operations in the war with Russia - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
