@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T17:20:20.266097-05:00",
+ "updated": "2026-12-21T17:25:20.334977-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3618.41,
-   "feed": "real-time gold (PAXG, matched to spot +17.19)",
-   "time": "2026-12-21T17:15:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +16.79)",
+   "time": "2026-12-21T17:20:00-05:00"
   }
  },
  "stats": {
@@ -241,11 +241,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
-    "In Iran, war and U.S. sanctions lead to medicine shortages - NPR",
-    "2026 Year in Review: How the Iran war plunged the Middle East into prolonged instability - Arab News",
-    "Zelensky Warns Russia Is Preparing New Missile Strikes Ahead of Christmas - Kyiv Post"
+    "Kuwait under missile and drone attack hours after reported US strike in Iraq - Ynetnews",
+    "Kuwait\u2019s army says it is responding to hostile drone and missile threats - Internazionale",
+    "In Iran, war and U.S. sanctions lead to medicine shortages - NPR"
    ]
   },
   "today": [],
