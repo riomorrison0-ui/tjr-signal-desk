@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T09:10:20.204031-05:00",
+ "updated": "2026-12-21T09:15:20.233986-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3625.76,
-   "feed": "real-time gold (PAXG, matched to spot +19.46)",
-   "time": "2026-12-21T09:05:00-05:00"
+   "price": 3623.35,
+   "feed": "real-time gold (PAXG, matched to spot +19.00)",
+   "time": "2026-12-21T09:10:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "France's Barrot steps into Gaza to deliver aid in first for a foreign minister since war - France 24",
-    "Gears of War creator Cliff Bleszinski says \"vast majority\" of devs are using AI, though \"nobody's willing to admit they're doing it\" - GamesIndustry.biz",
-    "Syria expects positive outcome on lifting remaining EU sanctions: Foreign minister - Anadolu Ajans\u0131"
+    "The return of war games - Is the UK ready for a military confrontation? - www.thenationalnews.com",
+    "Egyptian president urges Israel to honor Gaza ceasefire plan, allow aid delivery - Anadolu Ajans\u0131",
+    "Footage Shows Unknown New Air-Launched Missile Equipping China\u2019s Heaviest Fighters: J-16\u2019s Arsenal Continues to Grow - Military Watch Magazine"
    ]
   },
   "today": [],
