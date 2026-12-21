@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T00:30:20.232444-05:00",
+ "updated": "2026-12-21T00:35:20.232523-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3662.11,
-   "feed": "real-time gold (PAXG, matched to spot +23.04)",
-   "time": "2026-12-21T00:25:00-05:00"
+   "price": 3656.97,
+   "feed": "real-time gold (PAXG, matched to spot +23.31)",
+   "time": "2026-12-21T00:30:00-05:00"
   }
  },
  "stats": {
@@ -239,9 +239,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "E4-R4: Italy joins diplomatic push for Middle East de-escalation and maritime security - Decode39",
     "China Becomes Even More Dependent on US Ethane Due to Iran War - Energy Connects",
-    "53T6 Interceptor From A-135 Amur Could Form Basis for New Kamerton Missile System: What We Know About This Weapon - Defense Express",
-    "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue - CNBC"
+    "Red Sea deal: China eases Houthi missile flow for tanker passage - Escudo Digital"
    ]
   },
   "today": [],
