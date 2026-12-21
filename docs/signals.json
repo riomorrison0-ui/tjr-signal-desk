@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T12:05:20.328697-05:00",
+ "updated": "2026-12-21T12:10:20.611923-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3624.76,
-   "feed": "real-time gold (PAXG, matched to spot +19.62)",
-   "time": "2026-12-21T12:00:00-05:00"
+   "price": 3621.3,
+   "feed": "real-time gold (PAXG, matched to spot +19.30)",
+   "time": "2026-12-21T12:05:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Department of War Launches Defense Industrial Base to Industrial & Production Security in - U.S. Department of War (.gov)",
-    "The EU\u2019s 22nd Sanctions Package: The Battle for Effectiveness - Riddle Russia",
-    "Historic Ukrainian church burns down ahead of Christmas ceasefire - Premier Christian News"
+    "Iran's war on shipping has spread beyond Hormuz to Djibouti - qz.com",
+    "Realism about Baltic war risk - The Kyiv Independent",
+    "Russia\u2019s Crimea crisis: How is Ukraine striking the Kerch Bridge again? - Al Jazeera"
    ]
   },
   "today": [],
