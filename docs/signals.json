@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T23:30:20.225136-05:00",
+ "updated": "2026-12-20T23:35:20.234000-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3656.97,
-   "feed": "real-time gold (PAXG, matched to spot +23.26)",
-   "time": "2026-12-20T23:25:00-05:00"
+   "price": 3660.98,
+   "feed": "real-time gold (PAXG, matched to spot +23.97)",
+   "time": "2026-12-20T23:30:00-05:00"
   }
  },
  "stats": {
@@ -237,11 +237,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
     "Cancer treatment restored in Sudan after years of war disruption - A News",
-    "Real Costs of War are Much Higher than Commonly Realized - Countercurrents",
-    "Sanctions sink two supertrawlers as Russian pollock giant launches last vessel - IntraFish"
+    "How I restored a World War II diary restored with AI - IOL",
+    "Real Costs of War are Much Higher than Commonly Realized - Countercurrents"
    ]
   },
   "today": [],
