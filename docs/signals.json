@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T18:35:20.237086-05:00",
+ "updated": "2026-12-21T18:40:20.232140-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3623.89,
-   "feed": "real-time gold (PAXG, matched to spot +18.50)",
-   "time": "2026-12-21T18:30:00-05:00"
+   "price": 3623.09,
+   "feed": "real-time gold (PAXG, matched to spot +18.14)",
+   "time": "2026-12-21T18:35:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "\u2018Big fat MISTAKE\u2019: Even loyal Trump allies BAIL on Iran war disaster - MS NOW",
-    "35 Years of Support for Israel\u2019s War Widows and Orphans - The Times of Israel",
-    "For the United Socialist States of Europe! Against imperialist war, austerity and fascism! - World Socialist Web Site"
+    "Iran says it targeted Patriot missile defense system at Kuwaiti air base - Anadolu Ajans\u0131",
+    "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster' - BBC",
+    "US okays possible sale to Saudi Arabia of missile warning, satellite comms system for $12 billion - The Times of Israel"
    ]
   },
   "today": [],
