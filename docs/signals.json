@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T13:10:20.312009-05:00",
+ "updated": "2026-12-21T13:15:20.315123-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3616.91,
-   "feed": "real-time gold (PAXG, matched to spot +17.90)",
-   "time": "2026-12-21T13:05:00-05:00"
+   "price": 3615.16,
+   "feed": "real-time gold (PAXG, matched to spot +17.16)",
+   "time": "2026-12-21T13:10:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Art Collector Roman Abramovich Accused of Helping Russia Evade Western Sanctions - ARTnews.com",
     "Opinion | The Iran War Will Raise Your Grocery Bill - WSJ",
-    "Iran War 2026: What The Year Changed And What It Left Open - Forbes",
-    "Mubadala sanctions first deepwater gas project offshore Indonesia - Offshore Magazine"
+    "Iran War 2026: What The Year Changed And What It Left Open - Forbes"
    ]
   },
   "today": [],
