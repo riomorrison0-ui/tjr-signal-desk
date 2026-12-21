@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T14:40:20.303145-05:00",
+ "updated": "2026-12-21T14:45:20.761866-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3619.19,
-   "feed": "real-time gold (PAXG, matched to spot +17.12)",
-   "time": "2026-12-21T14:35:00-05:00"
+   "price": 3617.26,
+   "feed": "real-time gold (PAXG, matched to spot +17.26)",
+   "time": "2026-12-21T14:40:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "A Ceasefire Gaza Still Can\u2019t Feel \u2013 and What the New Congress Can Do - Just Security",
-    "China Demands U.S. Halt Cuba Threats, Sanctions Over Solar Venture - ClashReport",
-    "Zelenskyy Approves New Long-Range Operations After Strikes on Russian Missile Plants - UNITED24 Media"
+    "US House adopts ban on prediction markets for war and terrorism - Reuters",
+    "Global Diesel Exports Rebound in October After War Disruptions - DatamarNews",
+    "The War Room newsletter: Your questions answered - The Economist"
    ]
   },
   "today": [],
