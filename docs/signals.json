@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T10:10:20.230176-05:00",
+ "updated": "2026-12-21T10:15:20.250709-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3620.59,
-   "feed": "real-time gold (PAXG, matched to spot +20.58)",
-   "time": "2026-12-21T10:05:00-05:00"
+   "price": 3621.33,
+   "feed": "real-time gold (PAXG, matched to spot +19.22)",
+   "time": "2026-12-21T10:10:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "MUSIC BOOKS OF THE YEAR 2026 - Louder Than War",
-    "The United Kingdom is closing a loophole for Russian oil and tightening gas sanctions - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "Security Council LIVE: Drones, displacement and a widening war in Sudan - UN News"
+    "Footage Shows Unknown New Air-Launched Missile Equipping China\u2019s Heaviest Fighters: J-16\u2019s Arsenal Continues to Grow - Military Watch Magazine",
+    "John McEntee turns Trump\u2019s own words against him on Iran war \u2014 and rips JD Vance - The Independent",
+    "MUSIC BOOKS OF THE YEAR 2026 - Louder Than War"
    ]
   },
   "today": [],
