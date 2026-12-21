@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T21:35:20.357318-05:00",
+ "updated": "2026-12-20T21:40:20.397973-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3650.93,
-   "feed": "real-time gold (PAXG, matched to spot +20.58)",
-   "time": "2026-12-20T21:30:00-05:00"
+   "price": 3649.78,
+   "feed": "real-time gold (PAXG, matched to spot +20.41)",
+   "time": "2026-12-20T21:35:00-05:00"
   }
  },
  "stats": {
@@ -237,11 +237,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Saudi-led coalition releases video of Houthi missile interceptions - Al Jazeera",
     "When the threat of renewed war in the Persian Gulf was hanging over the United Arab Emirates about two months ago, the Guggenheim Abu Dhabi pressed ahead with plans to open in early December. https://nytimes.visitlink.me/oxQy37 - Facebook",
-    "Strike on Crimean Bridge as seen from missile's perspective: video of possible \"Flamingo\" strike surfaces online - ukranews",
-    "Terminal #6 Preview: The Hidden Cost of Superhuman War - Bleeding Cool News"
+    "Strike on Crimean Bridge as seen from missile's perspective: video of possible \"Flamingo\" strike surfaces online - ukranews"
    ]
   },
   "today": [],
