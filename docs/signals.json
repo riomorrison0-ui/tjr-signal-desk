@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T00:15:20.231824-05:00",
+ "updated": "2026-12-21T00:20:20.242314-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3664.43,
-   "feed": "real-time gold (PAXG, matched to spot +23.91)",
-   "time": "2026-12-21T00:10:00-05:00"
+   "price": 3661.61,
+   "feed": "real-time gold (PAXG, matched to spot +23.20)",
+   "time": "2026-12-21T00:15:00-05:00"
   }
  },
  "stats": {
@@ -237,11 +237,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Monday\u2019s Headlines: The 165 Years War Edition - Streetsblog New York City",
-    "Abramovich helped Kremlin build sanctions-busting network, say insiders - Financial Times",
-    "DW News. . Ukraine launched more than 200 drone and missile strikes on a key Crimean Bridge, disrupting rail links between Russia and the occupied peninsula for the second time in three days. #dwnews - Facebook"
+    "China Becomes Even More Dependent on US Ethane Due to Iran War - Energy Connects",
+    "53T6 Interceptor From A-135 Amur Could Form Basis for New Kamerton Missile System: What We Know About This Weapon - Defense Express",
+    "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue - CNBC"
    ]
   },
   "today": [],
