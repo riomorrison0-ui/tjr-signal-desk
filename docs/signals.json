@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T13:40:20.317965-05:00",
+ "updated": "2026-12-21T13:45:20.332787-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3620.82,
-   "feed": "real-time gold (PAXG, matched to spot +18.09)",
-   "time": "2026-12-21T13:35:00-05:00"
+   "price": 3625.47,
+   "feed": "real-time gold (PAXG, matched to spot +18.47)",
+   "time": "2026-12-21T13:40:00-05:00"
   }
  },
  "stats": {
@@ -241,11 +241,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Congress Passes \u2018Death Bets\u2019 Bill Prohibiting Wagers on War and Terrorism - www.washingtonsun.com",
-    "Art Collector Roman Abramovich Accused of Helping Russia Evade Western Sanctions - ARTnews.com",
-    "Opinion | The Iran War Will Raise Your Grocery Bill - WSJ"
+    "UK: ECJU updates 43 OGELs and SIEL public performance targets - Global Sanctions and Export Controls Blog",
+    "Zelenskyy approved new long-range operations in the war with Russia - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "Iran to purse UAE in UN Security Council over role in US war - Middle East Eye"
    ]
   },
   "today": [],
