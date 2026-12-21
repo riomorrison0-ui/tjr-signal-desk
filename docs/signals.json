@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T12:20:20.358889-05:00",
+ "updated": "2026-12-21T12:25:20.611739-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3622.48,
-   "feed": "real-time gold (PAXG, matched to spot +18.72)",
-   "time": "2026-12-21T12:15:00-05:00"
+   "price": 3621.24,
+   "feed": "real-time gold (PAXG, matched to spot +18.58)",
+   "time": "2026-12-21T12:20:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Iran's war on shipping has spread beyond Hormuz to Djibouti - qz.com",
-    "Realism about Baltic war risk - The Kyiv Independent",
-    "Russia\u2019s Crimea crisis: How is Ukraine striking the Kerch Bridge again? - Al Jazeera"
+    "The stars of \u2018Coward\u2019 say their gay war film could save lives - Xtra Magazine",
+    "Drones have transformed the war in Sudan, bringing death and destruction to civilians far beyond the conflict\u2019s front lines: UK statement at the UN Security Council - GOV.UK",
+    "Iran war clashes leave fate of massive defense bill uncertain heading into 2027 - NBC News"
    ]
   },
   "today": [],
