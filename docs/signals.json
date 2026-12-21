@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T07:05:20.206323-05:00",
+ "updated": "2026-12-21T07:10:20.205347-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3639.39,
-   "feed": "real-time gold (PAXG, matched to spot +21.60)",
-   "time": "2026-12-21T07:00:00-05:00"
+   "price": 3639.86,
+   "feed": "real-time gold (PAXG, matched to spot +21.72)",
+   "time": "2026-12-21T07:05:00-05:00"
   }
  },
  "stats": {
@@ -241,11 +241,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "NATO urges businesses: Prepare for the possibility of war - Defence24.com",
-    "Russia and Ukraine up attacks despite Christmas ceasefire agreement - Semafor",
-    "Is Netanyahu pushing Israel towards civil war to regain power? - The New Arab"
+    "Our Favorite Military Essays - The War Horse",
+    "Former Chelsea FC owner linked to Kremlin-backed sanctions-evasion scheme - TVP World",
+    "NATO urges businesses: Prepare for the possibility of war - Defence24.com"
    ]
   },
   "today": [],
