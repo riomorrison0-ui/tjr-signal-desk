@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T05:00:20.211261-05:00",
+ "updated": "2026-12-21T05:05:20.206563-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3649.93,
-   "feed": "real-time gold (PAXG, matched to spot +22.27)",
-   "time": "2026-12-21T04:55:00-05:00"
+   "price": 3647.19,
+   "feed": "real-time gold (PAXG, matched to spot +21.53)",
+   "time": "2026-12-21T05:00:00-05:00"
   }
  },
  "stats": {
@@ -237,11 +237,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Trump and Eisenkot: Will UNRWA be the price of war with Iran? - The Arab Weekly",
-    "Turkiye Tests F1 Ballistic Missile With a Hybrid Engine Built by the Space Company Behind a 200 km Altitude Record - Defense Express",
-    "For Iranians, winter solstice symbolizes triumph of light over darkness amid war - NPR"
+    "Iran War Pulls 19,000 Pacific Troops as Missile Stocks Run Low, Top Admiral Says - Military.com",
+    "In 2026, Ukraine \u2018Brought the War Home\u2019 to Russia. Will That Change Anything? - The Moscow Times",
+    "EU widens Russia sanctions to banks, crypto, and energy infrastructure in 22nd package - Trade Finance Global"
    ]
   },
   "today": [],
