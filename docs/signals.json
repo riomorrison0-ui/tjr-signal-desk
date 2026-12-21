@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T06:05:20.200481-05:00",
+ "updated": "2026-12-21T06:10:20.222941-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3645.01,
-   "feed": "real-time gold (PAXG, matched to spot +23.02)",
-   "time": "2026-12-21T06:00:00-05:00"
+   "price": 3647.86,
+   "feed": "real-time gold (PAXG, matched to spot +22.47)",
+   "time": "2026-12-21T06:05:00-05:00"
   }
  },
  "stats": {
-  "trades": 49,
-  "wins": 28,
-  "win_rate": 57.1,
-  "total_r": -2.54,
-  "avg_r": -0.052,
-  "balance": 1958.11,
+  "trades": 50,
+  "wins": 29,
+  "win_rate": 58.0,
+  "total_r": -2.27,
+  "avg_r": -0.045,
+  "balance": 1966.2,
   "start_balance": 2000.0,
   "curve": [
    {
@@ -212,6 +212,10 @@
    {
     "t": "2026-12-18T14:35:00-05:00",
     "balance": 1958.11
+   },
+   {
+    "t": "2026-12-21T06:05:00-05:00",
+    "balance": 1966.2
    }
   ]
  },
@@ -239,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Beneath Greenland\u2019s Ice, a Forgotten Cold War Sample Reveals an Ancient Landscape - Arctic Portal",
-    "EU 22nd Sanctions Package Targets Russian Crypto Pipelines & Designated Kyrgyzstan Exchanges - FF News",
-    "Wisbech-born First World War officer honoured in Bury St Edmunds exhibition - Cambs Times"
+    "EU Eyes New-Generation Short-Range Air-To-Air Missile - Aviation Week",
+    "Neither at war nor at peace, NATO weighs security needs on its eastern flank amid new Russia threats - Los Angeles Times",
+    "Man who kicked Celtic fan during mass pitch invasion jailed for 12 months - BBC"
    ]
   },
   "today": [],
@@ -6898,12 +6902,14 @@
    "bias": "",
    "killzone": "",
    "valid_until": "2026-12-21T05:00:00-05:00",
-   "status": "open",
+   "status": "win",
    "fill_time": "2026-12-21T05:00:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
+   "exit_time": "2026-12-21T06:05:00-05:00",
+   "exit_price": 3644.46,
+   "r": 0.263,
+   "notes": [
+    "legs: TP1 early, TP3 early"
+   ],
    "strategy": "rsi2",
    "entry_type": "market",
    "hold_until": "2026-12-21T06:00:00-05:00",
@@ -6921,14 +6927,20 @@
      "tp": 3640.25,
      "r_mult": 0.5,
      "lots": 0.01,
-     "status": "open"
+     "status": "early",
+     "exit_price": 3644.46,
+     "exit_time": "2026-12-21T06:05:00-05:00",
+     "r": 0.267
     },
     {
      "n": 3,
      "tp": 3620.9,
      "r_mult": 1.5,
      "lots": 0.01,
-     "status": "open"
+     "status": "early",
+     "exit_price": 3644.46,
+     "exit_time": "2026-12-21T06:05:00-05:00",
+     "r": 0.267
     }
    ],
    "news": {
@@ -6941,7 +6953,8 @@
      "forecast": "0.2%",
      "previous": "0.3%"
     }
-   }
+   },
+   "pnl_gbp": 8.09
   },
   {
    "id": "XAUUSD-rsi2-20261218-1125-SELL",
