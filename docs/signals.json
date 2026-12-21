@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T02:50:20.213038-05:00",
+ "updated": "2026-12-21T02:55:20.214530-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3652.73,
-   "feed": "real-time gold (PAXG, matched to spot +23.56)",
-   "time": "2026-12-21T02:45:00-05:00"
+   "price": 3652.48,
+   "feed": "real-time gold (PAXG, matched to spot +23.11)",
+   "time": "2026-12-21T02:50:00-05:00"
   }
  },
  "stats": {
@@ -237,11 +237,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
-    "Three killed in Israeli strikes on Gaza City - Middle East Online",
-    "Daily Update: Russia Loses 1,950 Troops, 25 Artillery Systems and 972 Drones in One Day - UNITED24 Media",
-    "Bidding war looms for GKN Aerospace owner Melrose as MTU eyes rival offer - TheBusinessDesk.com"
+    "Enduring Love of Ukrainian War Amputee and His Wife - Kyiv Post",
+    "Iran Releases First Footage of Emirati Fighter Jet Interception during US-Israeli War - Tasnim",
+    "Vitalii Kim Decides to Join Ukraine\u2019s Armed Forces as War Drags On - ClashReport"
    ]
   },
   "today": [],
