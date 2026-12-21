@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T01:15:20.225172-05:00",
+ "updated": "2026-12-21T01:20:20.224512-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3659.5,
-   "feed": "real-time gold (PAXG, matched to spot +23.80)",
-   "time": "2026-12-21T01:10:00-05:00"
+   "price": 3658.55,
+   "feed": "real-time gold (PAXG, matched to spot +22.62)",
+   "time": "2026-12-21T01:15:00-05:00"
   }
  },
  "stats": {
@@ -236,12 +236,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
+    "The Kremlin\u2019s \u20ac7 Billion War for Minds: Europe\u2019s Overlooked Front - EU Today",
     "Recap 2026: Gulf war nearly triples LNG bunker prices before late-year retreat - www.engine.online",
-    "Mapping every ship to cross the Strait of Hormuz since the Iran war began - Al Jazeera",
-    "E4-R4: Italy joins diplomatic push for Middle East de-escalation and maritime security - Decode39"
+    "A New God Of War Game Starring Kratos Has Been Officially Confirmed - ScreenRant"
    ]
   },
   "today": [],
