@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T08:05:20.208190-05:00",
+ "updated": "2026-12-21T08:10:20.229924-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3642.07,
-   "feed": "real-time gold (PAXG, matched to spot +20.21)",
-   "time": "2026-12-21T08:00:00-05:00"
+   "price": 3643.32,
+   "feed": "real-time gold (PAXG, matched to spot +22.57)",
+   "time": "2026-12-21T08:05:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Opinion | Christmas Day truce set for Ukraine war but will both sides play ball? - South China Morning Post",
-    "Eisenkot holds talks with Sisi on Egypt-Israel ties, Gaza war - The New Arab",
-    "Abramovich Denies Role in Russia\u2019s A7 Sanctions-Evasion Network - EU Today"
+    "EHF blocks Russia's return over EU sanctions - Inside The Games",
+    "Von der Leyen: Christmas ceasefire should cover all waters and shores of the Black Sea - EU NEIGHBOURS east",
+    "OJ: Nine actions brought against the Council over Ukraine-related sanctions - EU Law Live"
    ]
   },
   "today": [],
