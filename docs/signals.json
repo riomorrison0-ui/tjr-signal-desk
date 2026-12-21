@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T05:30:20.217125-05:00",
+ "updated": "2026-12-21T05:35:20.241328-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3647.64,
-   "feed": "real-time gold (PAXG, matched to spot +23.69)",
-   "time": "2026-12-21T05:25:00-05:00"
+   "price": 3646.16,
+   "feed": "real-time gold (PAXG, matched to spot +22.76)",
+   "time": "2026-12-21T05:30:00-05:00"
   }
  },
  "stats": {
@@ -239,9 +239,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Footage Shows Unknown New Air-Launched Missile Equipping China\u2019s Heaviest Fighters: J-16\u2019s Arsenal Continues to Grow - Military Watch Magazine",
-    "Ukrainian Intelligence Unveils Russia\u2019s Dan-T Cruise Missile - Oj - Odessa Journal",
-    "Iran War Pulls 19,000 Pacific Troops as Missile Stocks Run Low, Top Admiral Says - Military.com"
+    "EU 22nd Sanctions Package Targets Russian Crypto Pipelines & Designated Kyrgyzstan Exchanges - FF News",
+    "Iran says UAE must answer for official's remarks on war attacks - T\u00fcrkiye Today",
+    "EU adopts 22nd sanctions package targeting 74 more shadow fleet vessels - safety4sea"
    ]
   },
   "today": [],
