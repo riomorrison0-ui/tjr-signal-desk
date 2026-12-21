@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T23:15:20.222807-05:00",
+ "updated": "2026-12-20T23:20:20.249105-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3655.34,
-   "feed": "real-time gold (PAXG, matched to spot +23.52)",
-   "time": "2026-12-20T23:10:00-05:00"
+   "price": 3653.65,
+   "feed": "real-time gold (PAXG, matched to spot +23.94)",
+   "time": "2026-12-20T23:15:00-05:00"
   }
  },
  "stats": {
@@ -239,9 +239,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Cancer treatment restored in Sudan after years of war disruption - A News",
     "Real Costs of War are Much Higher than Commonly Realized - Countercurrents",
-    "Sanctions sink two supertrawlers as Russian pollock giant launches last vessel - IntraFish",
-    "Hecklers shout 'end the war' as JD Vance speaks at conservative conference - The National"
+    "Sanctions sink two supertrawlers as Russian pollock giant launches last vessel - IntraFish"
    ]
   },
   "today": [],
