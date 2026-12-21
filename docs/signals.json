@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T08:55:20.212192-05:00",
+ "updated": "2026-12-21T09:00:20.213553-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3629.01,
-   "feed": "real-time gold (PAXG, matched to spot +20.41)",
-   "time": "2026-12-21T08:50:00-05:00"
+   "price": 3629.33,
+   "feed": "real-time gold (PAXG, matched to spot +20.72)",
+   "time": "2026-12-21T08:55:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Syria expects positive outcome on lifting remaining EU sanctions: Foreign minister - Anadolu Ajans\u0131",
-    "Fire Point Releases Missile Launch Footage Amid Kerch Bridge Strike - ClashReport",
-    "Iranian teen becomes symbol of defiance after pitch invasion - France 24"
+    "France's Barrot steps into Gaza to deliver aid in first for a foreign minister since war - France 24",
+    "Gears of War creator Cliff Bleszinski says \"vast majority\" of devs are using AI, though \"nobody's willing to admit they're doing it\" - GamesIndustry.biz",
+    "Syria expects positive outcome on lifting remaining EU sanctions: Foreign minister - Anadolu Ajans\u0131"
    ]
   },
   "today": [],
