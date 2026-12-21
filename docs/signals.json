@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T11:00:20.319774-05:00",
+ "updated": "2026-12-21T11:05:20.367596-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3629.48,
-   "feed": "real-time gold (PAXG, matched to spot +18.81)",
-   "time": "2026-12-21T10:55:00-05:00"
+   "price": 3627.05,
+   "feed": "real-time gold (PAXG, matched to spot +18.58)",
+   "time": "2026-12-21T11:00:00-05:00"
   }
  },
  "stats": {
@@ -241,11 +241,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "English court confirms UK sanctions can target overseas traders in Russian oil - ICLG",
-    "OPEC output seen falling to 21% of oil market as war reshapes quotas - Marine Link",
-    "The Outer War: How Sudan\u2019s Conflict Became a Regional System - Geopolitical Monitor"
+    "War and Civil Liberties - Foreign Policy in Focus",
+    "\u2018It\u2019s a hard war\u2019: One Ukrainian Mother\u2019s Journey to Safety - USA for UNHCR",
+    "English court confirms UK sanctions can target overseas traders in Russian oil - ICLG"
    ]
   },
   "today": [],
