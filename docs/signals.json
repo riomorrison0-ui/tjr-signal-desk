@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T16:35:20.235386-05:00",
+ "updated": "2026-12-21T16:40:20.233681-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3616.75,
-   "feed": "real-time gold (PAXG, matched to spot +19.41)",
-   "time": "2026-12-21T16:30:00-05:00"
+   "price": 3615.97,
+   "feed": "real-time gold (PAXG, matched to spot +18.58)",
+   "time": "2026-12-21T16:35:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Chile leader urges 'exemplary sanctions' over copper mine spill - AFP.com",
-    "Putin could be forced into ceasefire talks next spring: ex-US envoy - TVP World",
-    "On \u201cFox News Sunday,\u201d Gallego Calls for Reining In the War in Iran, Urges Action to Address Affordability Crisis in Next Congress - U.S. Senate (.gov)"
+    "Airbus wins German deal for space-based missile detection satellites - Asia Pacific Defence Reporter",
+    "Congress moves to stop prediction market bets on war and terrorism - The Independent",
+    "Zelensky warned of preparations for new Russian missile strikes on Ukraine - Ukrinform"
    ]
   },
   "today": [],
