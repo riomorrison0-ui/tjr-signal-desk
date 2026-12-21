@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T04:10:20.252504-05:00",
+ "updated": "2026-12-21T04:15:20.224170-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3645.99,
-   "feed": "real-time gold (PAXG, matched to spot +21.98)",
-   "time": "2026-12-21T04:05:00-05:00"
+   "price": 3646.24,
+   "feed": "real-time gold (PAXG, matched to spot +21.71)",
+   "time": "2026-12-21T04:10:00-05:00"
   }
  },
  "stats": {
@@ -236,12 +236,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 3,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Ukrainian Writers on Navigating Language in Times of War - Literary Hub",
-    "Iran War Deepens China's Dependence on U.S. Ethane - Crude Oil Prices Today | OilPrice.com",
-    "Five updates from the Ukraine-Russia war as Kerch Bridge is targeted again - The Independent"
+    "Middle East war: Strait of Hormuz set to close 2026 under fire - www.engine.online",
+    "Putin\u2019s shadow war is getting deadlier. This is what happens next - The i Paper",
+    "The war that cannot finish: Washington\u2019s strategic bind in West Asia - thenational.co.za"
    ]
   },
   "today": [],
