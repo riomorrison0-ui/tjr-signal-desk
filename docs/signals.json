@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T10:33:41.750022-05:00",
+ "updated": "2026-12-21T10:36:20.898895-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3620.36,
-   "feed": "real-time gold (PAXG, matched to spot +21.36)",
-   "time": "2026-12-21T10:25:00-05:00"
+   "price": 3620.62,
+   "feed": "real-time gold (PAXG, matched to spot +18.83)",
+   "time": "2026-12-21T10:30:00-05:00"
   }
  },
  "stats": {
@@ -245,7 +245,7 @@
    "examples": [
     "The Waterside at War: Talk & Afternoon Tea - Lymington.com",
     "EU sanctions Kyrgyzstan's MBank and crypto entities - The Paypers",
-    "John McEntee turns Trump\u2019s own words against him on Iran war \u2014 and rips JD Vance - The Independent"
+    "Escalating US threats against Cuba raise fears of surprise attack - The Guardian"
    ]
   },
   "today": [],
@@ -256,8 +256,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.11,
-  "gbpusd": 1.27776
+  "stop_cap_usd": 51.14,
+  "gbpusd": 1.27853
  },
  "backtest": {
   "portfolio": {
