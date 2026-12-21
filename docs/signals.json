@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T15:15:20.326262-05:00",
+ "updated": "2026-12-21T15:20:20.294476-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3613.65,
-   "feed": "real-time gold (PAXG, matched to spot +17.50)",
-   "time": "2026-12-21T15:10:00-05:00"
+   "price": 3613.78,
+   "feed": "real-time gold (PAXG, matched to spot +18.13)",
+   "time": "2026-12-21T15:15:00-05:00"
   }
  },
  "stats": {
@@ -240,9 +240,13 @@
    }
   ],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 6,
+   "examples": [
+    "LEBANON: Six Months into Ceasefire, 95,000 Children Still Displaced - Save the Children charity",
+    "Latvia Urges Stores to Drop Russian and Belarusian Goods, Saying Profits Help Fund War - UNITED24 Media",
+    "Hamas calls mediators to act as ceasefire violations increase under Eisenkot - Middle East Eye"
+   ]
   },
   "today": [],
   "ok_calendar": true,
