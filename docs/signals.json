@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T03:15:20.365981-05:00",
+ "updated": "2026-12-22T03:20:20.387040-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3594.59,
-   "feed": "real-time gold (PAXG, matched to spot +15.37)",
-   "time": "2026-12-22T03:10:00-05:00"
+   "price": 3594.45,
+   "feed": "real-time gold (PAXG, matched to spot +14.71)",
+   "time": "2026-12-22T03:15:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine War, Day 1,762: Kyiv \u2014 We Liberated 400 Square Kilometers in East - EA WorldView",
-    "It\u2019s not too late for Bangladesh to avoid civil war - Asia Times",
-    "IDF Chief at War Investigation Conference: 'We Are Still in Battle, All Fronts Are Open' - Ynetnews"
+    "Boris Giltburg review \u2013 masterly renderings of Prokofiev\u2019s War Sonatas at Wigmore Hall - musicOMH",
+    "Ethiopia\u2013Eritrea: Why is Asmara preparing for a war Abiy says he does not want? - The Africa Report",
+    "The UK is not at war with Russia yet - this is what it would look like - The i Paper"
    ]
   },
   "today": [
