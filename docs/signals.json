@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T19:55:20.249845-05:00",
+ "updated": "2026-12-21T20:00:20.237435-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3615.09,
-   "feed": "real-time gold (PAXG, matched to spot +17.27)",
-   "time": "2026-12-21T19:50:00-05:00"
+   "price": 3612.86,
+   "feed": "real-time gold (PAXG, matched to spot +14.65)",
+   "time": "2026-12-21T19:55:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Ukraine war briefing: Kyiv says 100 sq km of frontline territory reclaimed across eastern Donbas - The Guardian",
     "Coalition hits Houthis in Taiz, knocks down missile, drones targeting Saudi Arabia - Arab News",
-    "Sudan War Threatens to Spread as Regional States Clash at UN - Mirage News",
-    "U.S. airstrike kills Iranians - NBC News"
+    "Sudan War Threatens to Spread as Regional States Clash at UN - Mirage News"
    ]
   },
   "today": [
