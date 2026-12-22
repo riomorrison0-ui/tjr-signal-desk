@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T05:05:20.406490-05:00",
+ "updated": "2026-12-22T05:10:20.388442-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3589.16,
-   "feed": "real-time gold (PAXG, matched to spot +16.31)",
-   "time": "2026-12-22T05:00:00-05:00"
+   "price": 3586.52,
+   "feed": "real-time gold (PAXG, matched to spot +16.71)",
+   "time": "2026-12-22T05:05:00-05:00"
   }
  },
  "stats": {
@@ -245,11 +245,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Britain holds firm on Israel sanctions as France signals diplomatic retreat - The National",
-    "Zelensky: Ukraine\u2019s Own FP-7 Ballistic Missile Scores First \u2018100% Effective\u2019 Strike on Russian Troops - Kyiv Post",
-    "Russia shows its small Filin cruise missile launching from a trailer\u2014but only as an animation - Euromaidan Press"
+    "New EU sanctions against Russia hit financial firms in Central Asia - commonspace.eu",
+    "The Year in Conflict: War in Iran and Ukraine Battered Heritage Sites and Upended Art Fairs - ARTnews.com",
+    "Ukraine blasts Russian target in first ballistic missile strike - '100% effective' - AOL.co.uk"
    ]
   },
   "today": [
