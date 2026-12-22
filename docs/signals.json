@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T13:25:20.263630-05:00",
+ "updated": "2026-12-22T13:30:20.257026-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3589.86,
-   "feed": "real-time gold (PAXG, matched to spot +16.72)",
-   "time": "2026-12-22T13:20:00-05:00"
+   "price": 3590.95,
+   "feed": "real-time gold (PAXG, matched to spot +17.68)",
+   "time": "2026-12-22T13:25:00-05:00"
   }
  },
  "stats": {
@@ -249,11 +249,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Poland\u2019s president vetoes bill to toughen penalties for evading Russia sanctions over free speech concerns - theins.press",
-    "Alleged Serbian war criminal from Bedford to be extradited - BBC",
-    "From the Archives: First-Years Analyze the Nez Perce War - Bowdoin College"
+    "Hegseth summoned to Congress for Iran War questioning - The Telegraph",
+    "Shirley Williams: one of the greats of post-war British politics (LDN#217) - Mark Pack",
+    "Pentagon chief Hegseth summoned to testify before US Senate on Iran war - The Times of Israel"
    ]
   },
   "today": [
