@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T05:25:20.353980-05:00",
+ "updated": "2026-12-22T05:30:20.360178-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3586.91,
-   "feed": "real-time gold (PAXG, matched to spot +18.60)",
-   "time": "2026-12-22T05:20:00-05:00"
+   "price": 3586.49,
+   "feed": "real-time gold (PAXG, matched to spot +16.76)",
+   "time": "2026-12-22T05:25:00-05:00"
   }
  },
  "stats": {
@@ -245,11 +245,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "New EU sanctions against Russia hit financial firms in Central Asia - commonspace.eu",
-    "The Year in Conflict: War in Iran and Ukraine Battered Heritage Sites and Upended Art Fairs - ARTnews.com",
-    "Ukraine blasts Russian target in first ballistic missile strike - '100% effective' - AOL.co.uk"
+    "Iran to refer UAE to UN Security Council over official\u2019s claim on strikes - Al Jazeera",
+    "UPDATES: US War on Iran, Day 298 \u2014 2 Iranian Scientists Assassinated Near Tehran - EA WorldView",
+    "This Is What Ukraine\u2019s FP-7 Ballistic Missile May Have Targeted in Its First Successful Strike - UNITED24 Media"
    ]
   },
   "today": [
