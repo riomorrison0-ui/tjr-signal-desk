@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T21:30:20.224748-05:00",
+ "updated": "2026-12-21T21:35:20.232107-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3615.8,
-   "feed": "real-time gold (PAXG, matched to spot +15.90)",
-   "time": "2026-12-21T21:25:00-05:00"
+   "price": 3616.43,
+   "feed": "real-time gold (PAXG, matched to spot +15.56)",
+   "time": "2026-12-21T21:30:00-05:00"
   }
  },
  "stats": {
@@ -241,11 +241,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
-    "US approves possible sale of ballistic missile warning, satellite communications system to Saudi Arabia - Anadolu Ajans\u0131",
-    "LEBANON: Six Months into Ceasefire, 95,000 Children Still Displaced - Save the Children charity",
-    "Saudi Arabia Escalates War on Yemen with 124 Airstrikes in One Day - Palestine Chronicle"
+    "Nippon Life May Top Up Its \u00a54 Trillion Deal War Chest - Finimize",
+    "Iran says it struck US Patriot missile site at Kuwait military base - Geo News",
+    "US approves possible sale of ballistic missile warning, satellite communications system to Saudi Arabia - Anadolu Ajans\u0131"
    ]
   },
   "today": [
