@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T16:55:20.365037-05:00",
+ "updated": "2026-12-22T17:00:20.367474-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3599.38,
-   "feed": "real-time gold (PAXG, matched to spot +13.30)",
-   "time": "2026-12-22T16:50:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +13.10)",
+   "time": "2026-12-22T16:55:00-05:00"
   }
  },
  "stats": {
@@ -249,11 +249,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "What we know about Ukraine's new ballistic missile - BBC",
-    "Ukraine says its ballistic missile scored a first successful strike - www.dukagjini.com",
-    "Navy's MQ-25A Stingray Aircraft Makes Historic Flight - U.S. Department of War (.gov)"
+    "KuCoin Global Rejects EU Sanctions Inclusion and Vows Legal Challenge Over Transaction Ban - FF News",
+    "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire - BBC",
+    "What we know about Ukraine's new ballistic missile - BBC"
    ]
   },
   "today": [
