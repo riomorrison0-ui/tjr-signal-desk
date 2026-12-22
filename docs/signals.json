@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T02:55:20.361111-05:00",
+ "updated": "2026-12-22T03:00:20.403032-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3593.45,
-   "feed": "real-time gold (PAXG, matched to spot +15.24)",
-   "time": "2026-12-22T02:50:00-05:00"
+   "price": 3593.39,
+   "feed": "real-time gold (PAXG, matched to spot +12.92)",
+   "time": "2026-12-22T02:55:00-05:00"
   }
  },
  "stats": {
@@ -244,8 +244,8 @@
    "count": 6,
    "examples": [
     "Ukraine War, Day 1,762: Kyiv \u2014 We Liberated 400 Square Kilometers in East - EA WorldView",
-    "IDF Chief at War Investigation Conference: 'We Are Still in Battle, All Fronts Are Open' - Ynetnews",
-    "Daily Update: Russia Loses 1,899 Troops, 82 Armored Vehicles and 410 Drones in One Day - UNITED24 Media"
+    "It\u2019s not too late for Bangladesh to avoid civil war - Asia Times",
+    "IDF Chief at War Investigation Conference: 'We Are Still in Battle, All Fronts Are Open' - Ynetnews"
    ]
   },
   "today": [
