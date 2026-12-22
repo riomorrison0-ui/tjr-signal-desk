@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T01:40:20.757819-05:00",
+ "updated": "2026-12-22T01:45:20.391501-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3597.57,
-   "feed": "real-time gold (PAXG, matched to spot +16.57)",
-   "time": "2026-12-22T01:35:00-05:00"
+   "price": 3595.89,
+   "feed": "real-time gold (PAXG, matched to spot +14.90)",
+   "time": "2026-12-22T01:40:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "\u2018We joke about dying while dancing\u2019: How Kyiv\u2019s techno scene helps Daryna live with war - France 24",
-    "IRGC Responds to US Aggression: Patriot System in Kuwait Targeted in Missile Strike - Tasnim",
-    "US okays $12B Saudi missile warning, satellite deal - AzerNews"
+    "Yemen\u2019s children paying highest price of military escalation: UNICEF - Anadolu Ajans\u0131",
+    "Saudi-led coalition strikes Houthi positions in Taiz, intercepts missile and drones - Al Arabiya English",
+    "\u2018We joke about dying while dancing\u2019: How Kyiv\u2019s techno scene helps Daryna live with war - France 24"
    ]
   },
   "today": [
