@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T20:40:20.231883-05:00",
+ "updated": "2026-12-21T20:45:20.237995-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3620.43,
-   "feed": "real-time gold (PAXG, matched to spot +19.00)",
-   "time": "2026-12-21T20:35:00-05:00"
+   "price": 3613.69,
+   "feed": "real-time gold (PAXG, matched to spot +15.32)",
+   "time": "2026-12-21T20:40:00-05:00"
   }
  },
  "stats": {
@@ -241,10 +241,10 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
+    "Warhammer 40,000: Dawn of War IV Releases Its Original Soundtrack - Bleeding Cool News",
     "US Approves $12 Billion Missile Warning System Sale to Saudi Arabia - ClashReport",
-    "US approves possible sale to Saudi Arabia of ballistic missile warning, satellite communications system - Ynetnews",
     "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o - CNBC"
    ]
   },
