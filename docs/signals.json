@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T01:10:20.383639-05:00",
+ "updated": "2026-12-22T01:15:20.337889-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3605.68,
-   "feed": "real-time gold (PAXG, matched to spot +17.43)",
-   "time": "2026-12-22T01:05:00-05:00"
+   "price": 3603.73,
+   "feed": "real-time gold (PAXG, matched to spot +17.15)",
+   "time": "2026-12-22T01:10:00-05:00"
   }
  },
  "stats": {
@@ -241,11 +241,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "After the attack in Crimea, a new escalation of the \"war of the bridges\" between Ukraine and Russia? - Le Temps",
-    "Kuwait Intercepts Missile Attack as Iran\u2019s Guards Say Targeted Patriot System - ASHARQ AL-AWSAT English",
-    "Kuwait has come under a new missile attack \u2013 Iran said it had struck an American Patriot system - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
+    "US okays $12B Saudi missile warning, satellite deal - AzerNews",
+    "Russia\u2019s invasion of Ukraine - The Irish Times",
+    "London urged to prepare for war with air raid shelters in new build developments - My London"
    ]
   },
   "today": [
