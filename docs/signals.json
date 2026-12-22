@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T16:10:20.472431-05:00",
+ "updated": "2026-12-22T16:15:20.299329-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3598.86,
-   "feed": "real-time gold (PAXG, matched to spot +15.56)",
-   "time": "2026-12-22T16:05:00-05:00"
+   "price": 3599.88,
+   "feed": "real-time gold (PAXG, matched to spot +14.76)",
+   "time": "2026-12-22T16:10:00-05:00"
   }
  },
  "stats": {
@@ -249,11 +249,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "\u2019Tis the season to remember the costs of war - National Catholic Reporter",
-    "Could the Christmas truce between Russian and Ukraine lead to a longer ceasefire? - dw.com",
-    "Dzhamaldin Pashaev Nominated for Russian War Medal, NYT Reports - ClashReport"
+    "Air Force officer discharged over objections to Iran war as more service members question military service - Scripps News",
+    "Hegseth summoned to answer for Iran war when Democrats take Senate control - Al Jazeera",
+    "OPEC Loses Its Grip on Oil Markets After Iran War - Crude Oil Prices Today | OilPrice.com"
    ]
   },
   "today": [
