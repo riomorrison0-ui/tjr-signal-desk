@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T14:00:20.228713-05:00",
+ "updated": "2026-12-22T14:05:20.244341-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3590.4,
-   "feed": "real-time gold (PAXG, matched to spot +16.63)",
-   "time": "2026-12-22T13:55:00-05:00"
+   "price": 3592.15,
+   "feed": "real-time gold (PAXG, matched to spot +17.90)",
+   "time": "2026-12-22T14:00:00-05:00"
   }
  },
  "stats": {
@@ -248,13 +248,9 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
-   "examples": [
-    "Hegseth summoned to Congress for Iran War questioning - The Telegraph",
-    "Ukraine says it has carried out first successful strike with domestically produced FP-7 ballistic missile - Nacionale",
-    "Shirley Williams: one of the greats of post-war British politics (LDN#217) - Mark Pack"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
