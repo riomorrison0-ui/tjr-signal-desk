@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T15:55:20.295935-05:00",
+ "updated": "2026-12-22T16:00:20.643326-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3599.12,
-   "feed": "real-time gold (PAXG, matched to spot +15.95)",
-   "time": "2026-12-22T15:50:00-05:00"
+   "price": 3600.15,
+   "feed": "real-time gold (PAXG, matched to spot +17.21)",
+   "time": "2026-12-22T15:55:00-05:00"
   }
  },
  "stats": {
@@ -249,11 +249,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Dzhamaldin Pashaev Nominated for Russian War Medal, NYT Reports - ClashReport",
-    "Will strongman\u2019s successor mean civil war or a reunited Libya? - The Times",
-    "Fencing events moved from Europe over EU sanctions on Russia - Arab News"
+    "\u2019Tis the season to remember the costs of war - National Catholic Reporter",
+    "Could the Christmas truce between Russian and Ukraine lead to a longer ceasefire? - dw.com",
+    "Dzhamaldin Pashaev Nominated for Russian War Medal, NYT Reports - ClashReport"
    ]
   },
   "today": [
