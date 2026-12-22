@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T06:40:20.327761-05:00",
+ "updated": "2026-12-22T06:45:20.372640-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3586.71,
-   "feed": "real-time gold (PAXG, matched to spot +17.18)",
-   "time": "2026-12-22T06:35:00-05:00"
+   "price": 3586.47,
+   "feed": "real-time gold (PAXG, matched to spot +16.52)",
+   "time": "2026-12-22T06:40:00-05:00"
   }
  },
  "stats": {
@@ -247,9 +247,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Why Proposed Date for Man City Sanctions Could Be Wrong - Sports Illustrated",
-    "'Netanyahu's Intifada': Lieberman says ex-PM wants civil war in Israel and 'blood in the streets' - Middle East Eye",
-    "US Clears $12 Billion Sale of Missile Warning Systems to Saudi Arabia - Bloomberg.com"
+    "Gaza death toll from Israeli war nears 75,000 as 9 more Palestinians killed - Anadolu Ajans\u0131",
+    "Kuwait Intercepts Missile Attack as Iran\u2019s Guards Say Targeted Patriot System - ASHARQ AL-AWSAT English",
+    "Ukraine\u2019s FP-7 Ballistic Missile Strike: Claims vs. Evidence So Far - ClashReport"
    ]
   },
   "today": [
