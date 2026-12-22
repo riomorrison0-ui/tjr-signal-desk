@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T01:25:20.346317-05:00",
+ "updated": "2026-12-22T01:30:20.344470-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3601.23,
-   "feed": "real-time gold (PAXG, matched to spot +18.73)",
-   "time": "2026-12-22T01:20:00-05:00"
+   "price": 3598.83,
+   "feed": "real-time gold (PAXG, matched to spot +16.76)",
+   "time": "2026-12-22T01:25:00-05:00"
   }
  },
  "stats": {
@@ -241,11 +241,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "US okays $12B Saudi missile warning, satellite deal - AzerNews",
-    "Russia\u2019s invasion of Ukraine - The Irish Times",
-    "London urged to prepare for war with air raid shelters in new build developments - My London"
+    "\u2018We joke about dying while dancing\u2019: How Kyiv\u2019s techno scene helps Daryna live with war - France 24",
+    "IRGC Responds to US Aggression: Patriot System in Kuwait Targeted in Missile Strike - Tasnim",
+    "US okays $12B Saudi missile warning, satellite deal - AzerNews"
    ]
   },
   "today": [
