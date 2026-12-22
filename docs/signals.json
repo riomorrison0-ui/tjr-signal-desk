@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T11:25:20.242123-05:00",
+ "updated": "2026-12-22T11:30:20.266002-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3596.24,
-   "feed": "real-time gold (PAXG, matched to spot +18.41)",
-   "time": "2026-12-22T11:20:00-05:00"
+   "price": 3594.28,
+   "feed": "real-time gold (PAXG, matched to spot +17.98)",
+   "time": "2026-12-22T11:25:00-05:00"
   }
  },
  "stats": {
@@ -251,9 +251,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Rangers issue pyro warning after club hit with immediate ticket sanctions - STV News",
-    "US lifts sanctions on UAE-based tanker manager Babylon Navigation after 15-month probe - TradeWinds News",
-    "'Nuts not to invest' \u2014 Estonian banker on why his fintech entered Ukraine during war - The Kyiv Independent"
+    "FP-7 missile: How much of a game changer is Ukraine's new weapon? - DW.com",
+    "Ukraine claims first successful FP-7 ballistic missile strike - Arab News",
+    "From Soft Power to Sanctions Evasion: Russia Builds a New Infrastructure for Economic and Intelligence Expansion in Africa - Robert Lansing Institute"
    ]
   },
   "today": [
