@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T00:55:20.765716-05:00",
+ "updated": "2026-12-22T01:00:20.623376-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3603.36,
-   "feed": "real-time gold (PAXG, matched to spot +17.27)",
-   "time": "2026-12-22T00:50:00-05:00"
+   "price": 3609.26,
+   "feed": "real-time gold (PAXG, matched to spot +18.29)",
+   "time": "2026-12-22T00:55:00-05:00"
   }
  },
  "stats": {
@@ -241,11 +241,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Kuwait has come under a new missile attack \u2013 Iran said it had struck an American Patriot system - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "Ukraine-Russia war latest: Zelensky claims Putin preparing new missile strikes ahead of Christmas ceasefire - Yahoo News UK",
-    "Iran says it attacked US missile defense system at military base in Kuwait - The Copenhagen Post"
+    "After the attack in Crimea, a new escalation of the \"war of the bridges\" between Ukraine and Russia? - Le Temps",
+    "Kuwait Intercepts Missile Attack as Iran\u2019s Guards Say Targeted Patriot System - ASHARQ AL-AWSAT English",
+    "Kuwait has come under a new missile attack \u2013 Iran said it had struck an American Patriot system - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
    ]
   },
   "today": [
