@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T09:50:20.250425-05:00",
+ "updated": "2026-12-22T09:55:20.217337-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3613.8,
-   "feed": "real-time gold (PAXG, matched to spot +15.50)",
-   "time": "2026-12-22T09:45:00-05:00"
+   "price": 3604.97,
+   "feed": "real-time gold (PAXG, matched to spot +13.38)",
+   "time": "2026-12-22T09:50:00-05:00"
   }
  },
  "stats": {
@@ -248,12 +248,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "UK sanctions push second Iranian bank to brink of collapse - www.thenationalnews.com",
-    "Several tankers hit off Iraq and UAE in latest Gulf escalation - Reuters",
-    "Houthis claim 3 attacks on Saudi Arabia amid escalation - Anadolu Ajans\u0131"
+    "US-Iran 2027: Another round of war or a Trump deal? - Middle East Eye",
+    "UK sanctions push second Iranian bank to brink of collapse - The National",
+    "US defense chief Hegseth summoned to testify on Iran war in January | Daily Sabah - Daily Sabah"
    ]
   },
   "today": [
