@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T02:25:20.352234-05:00",
+ "updated": "2026-12-22T02:30:20.384518-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3597.41,
-   "feed": "real-time gold (PAXG, matched to spot +14.56)",
-   "time": "2026-12-22T02:20:00-05:00"
+   "price": 3597.03,
+   "feed": "real-time gold (PAXG, matched to spot +15.78)",
+   "time": "2026-12-22T02:25:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Israel wants to establish a missile corps, but there's one problem it must solve - Israel Hayom",
-    "Heavy metals from Ukraine war may increase antibiotic resistance - healthcare-in-europe.com",
-    "'Excellent' war drama based on real life fans say is 'hard to shake' now on Netflix - Daily Express"
+    "Israel\u2019s War: A Cost for Ukraine, a Lifeline for Russia - Politics Today",
+    "Israel's missile corps is an industrial test, not just a military one - Israel Hayom",
+    "Heavy metals from Ukraine war may increase antibiotic resistance - healthcare-in-europe.com"
    ]
   },
   "today": [
