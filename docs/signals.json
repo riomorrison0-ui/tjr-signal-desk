@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T09:37:34.303324-05:00",
+ "updated": "2026-12-22T09:39:08.022066-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3592.31,
-   "feed": "real-time gold (PAXG, matched to spot +10.40)",
+   "price": 3594.15,
+   "feed": "real-time gold (PAXG, matched to spot +12.24)",
    "time": "2026-12-22T09:30:00-05:00"
   }
  },
@@ -248,7 +248,7 @@
    "count": 6,
    "examples": [
     "UK sanctions push second Iranian bank to brink of collapse - www.thenationalnews.com",
-    "\u200bWhat Did Ukraine's FP-7 Ballistic Missile Hit in Its First Confirmed Strike? - Defense Express",
+    "Several tankers hit off Iraq and UAE in latest Gulf escalation - Reuters",
     "Houthis claim 3 attacks on Saudi Arabia amid escalation - Anadolu Ajans\u0131"
    ]
   },
@@ -293,8 +293,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.09,
-  "gbpusd": 1.27717
+  "stop_cap_usd": 51.19,
+  "gbpusd": 1.27972
  },
  "backtest": {
   "portfolio": {
