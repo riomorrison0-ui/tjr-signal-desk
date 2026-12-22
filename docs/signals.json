@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T09:20:20.314058-05:00",
+ "updated": "2026-12-22T09:25:20.532475-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3592.34,
-   "feed": "real-time gold (PAXG, matched to spot +12.89)",
-   "time": "2026-12-22T09:15:00-05:00"
+   "price": 3592.89,
+   "feed": "real-time gold (PAXG, matched to spot +15.07)",
+   "time": "2026-12-22T09:20:00-05:00"
   }
  },
  "stats": {
@@ -247,9 +247,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Alleged Serbian war criminal extradited for \u2018abduction and violent assaults\u2019 - Bedford Today",
     "Reinvention Blueprint No. 8: A Sanctions Authority That Is Accountable, Limited, and Humane - Just Security",
-    "A troubled trainer, a \u2018very near-sighted\u2019 jet and Iran war losses: 2026 in review - Breaking Defense",
-    "Colombia\u2019s President Is Waging an Unsustainable War - World Politics Review"
+    "Gaza's ceasefire process stalls as disputes over Hamas' disarmament and Israeli withdrawal persist - DW.com"
    ]
   },
   "today": [
