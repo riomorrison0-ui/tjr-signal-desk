@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T19:25:20.220946-05:00",
+ "updated": "2026-12-21T19:30:20.217126-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3624.41,
-   "feed": "real-time gold (PAXG, matched to spot +18.73)",
-   "time": "2026-12-21T19:20:00-05:00"
+   "price": 3622.45,
+   "feed": "real-time gold (PAXG, matched to spot +17.38)",
+   "time": "2026-12-21T19:25:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Iran on a tightrope between war and no war - Middle East Online",
-    "US okays possible sale to Saudi Arabia of missile warning, satellite comms system for $12 billion - The Times of Israel",
-    "Iran says it targeted Patriot missile defense system at Kuwaiti air base - Anadolu Ajans\u0131"
+    "Sudan War Threatens to Spread as Regional States Clash at UN - Mirage News",
+    "U.S. airstrike kills Iranians - NBC News",
+    "Coalition hits Houthis in Taiz, knocks down missile, drones targeting Saudi Arabia - Arab News"
    ]
   },
   "today": [
