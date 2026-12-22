@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T20:55:20.219665-05:00",
+ "updated": "2026-12-21T21:00:20.235632-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3615.95,
-   "feed": "real-time gold (PAXG, matched to spot +18.15)",
-   "time": "2026-12-21T20:50:00-05:00"
+   "price": 3612.06,
+   "feed": "real-time gold (PAXG, matched to spot +16.32)",
+   "time": "2026-12-21T20:55:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 7,
    "examples": [
+    "Japan ramps up military spending in new 5-year war plan - World Socialist Web Site",
     "Warhammer 40,000: Dawn of War IV Releases Its Original Soundtrack - Bleeding Cool News",
-    "US Approves $12 Billion Missile Warning System Sale to Saudi Arabia - ClashReport",
-    "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o - CNBC"
+    "US Approves $12 Billion Missile Warning System Sale to Saudi Arabia - ClashReport"
    ]
   },
   "today": [
