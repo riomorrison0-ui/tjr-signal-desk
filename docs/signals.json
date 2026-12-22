@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T17:10:20.339435-05:00",
+ "updated": "2026-12-22T17:15:20.626731-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3599.38,
-   "feed": "real-time gold (PAXG, matched to spot +9.31)",
-   "time": "2026-12-22T17:05:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +9.73)",
+   "time": "2026-12-22T17:10:00-05:00"
   }
  },
  "stats": {
@@ -251,9 +251,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "KuCoin Global Rejects EU Sanctions Inclusion and Vows Legal Challenge Over Transaction Ban - FF News",
-    "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire - BBC",
-    "What we know about Ukraine's new ballistic missile - BBC"
+    "Sanctions in a Snap: Developments in Sanctions November 2026 - JD Supra",
+    "Russia strikes Kyiv ahead of Christmas ceasefire \u2014 mayor - dw.com",
+    "Ukraine\u2019s war-hero ambassador to U.K. resigns, reopening political wounds - The Washington Post"
    ]
   },
   "today": [
