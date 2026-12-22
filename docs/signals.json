@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T07:45:20.751992-05:00",
+ "updated": "2026-12-22T07:50:20.481299-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3584.03,
-   "feed": "real-time gold (PAXG, matched to spot +15.15)",
-   "time": "2026-12-22T07:40:00-05:00"
+   "price": 3579.64,
+   "feed": "real-time gold (PAXG, matched to spot +15.65)",
+   "time": "2026-12-22T07:45:00-05:00"
   }
  },
  "stats": {
@@ -244,9 +244,13 @@
    }
   ],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "elevated",
+   "count": 4,
+   "examples": [
+    "Zelensky warns Putin is prepping new missile strikes on Ukraine as Christmas ceasefire looms - The Independent",
+    "Ukraine\u2019s own ballistic missile scores first combat hit - The Times",
+    "Ukraine\u2019s home-grown missile marks turning point in battle to reduce reliance on Western weapons - London Business News"
+   ]
   },
   "today": [
    {
