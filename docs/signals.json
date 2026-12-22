@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T00:40:20.341576-05:00",
+ "updated": "2026-12-22T00:45:20.345001-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3600.24,
-   "feed": "real-time gold (PAXG, matched to spot +17.26)",
-   "time": "2026-12-22T00:35:00-05:00"
+   "price": 3604.32,
+   "feed": "real-time gold (PAXG, matched to spot +18.58)",
+   "time": "2026-12-22T00:40:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Iran says it attacked US missile defense system at military base in Kuwait - The Copenhagen Post",
-    "Iran claims missile strike on US Patriot system in Kuwait after 'failed' American attack - Saudi Gazette",
-    "Saudi-Led Coalition Intercepts Houthi Missile and Drones as It Strikes Taiz - ClashReport"
+    "Kuwait has come under a new missile attack \u2013 Iran said it had struck an American Patriot system - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "Ukraine-Russia war latest: Zelensky claims Putin preparing new missile strikes ahead of Christmas ceasefire - Yahoo News UK",
+    "Iran says it attacked US missile defense system at military base in Kuwait - The Copenhagen Post"
    ]
   },
   "today": [
