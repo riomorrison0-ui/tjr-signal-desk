@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T06:55:20.627726-05:00",
+ "updated": "2026-12-22T07:00:20.608219-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3590.01,
-   "feed": "real-time gold (PAXG, matched to spot +16.29)",
-   "time": "2026-12-22T06:50:00-05:00"
+   "price": 3590.14,
+   "feed": "real-time gold (PAXG, matched to spot +16.17)",
+   "time": "2026-12-22T06:55:00-05:00"
   }
  },
  "stats": {
@@ -247,9 +247,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Gaza death toll from Israeli war nears 75,000 as 9 more Palestinians killed - Anadolu Ajans\u0131",
-    "Kuwait Intercepts Missile Attack as Iran\u2019s Guards Say Targeted Patriot System - ASHARQ AL-AWSAT English",
-    "Ukraine\u2019s FP-7 Ballistic Missile Strike: Claims vs. Evidence So Far - ClashReport"
+    "Zelenskyy claims first strike on Russian target using own FP-7 missile - Euronews.com",
+    "Zelensky claims first successful strike using Ukrainian-made ballistic missile - Times & Star",
+    "Ukraine must win the war with Europe's support - Le Monde.fr"
    ]
   },
   "today": [
