@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T16:40:20.651952-05:00",
+ "updated": "2026-12-22T16:45:20.331348-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3597.03,
-   "feed": "real-time gold (PAXG, matched to spot +13.76)",
-   "time": "2026-12-22T16:35:00-05:00"
+   "price": 3597.95,
+   "feed": "real-time gold (PAXG, matched to spot +14.41)",
+   "time": "2026-12-22T16:40:00-05:00"
   }
  },
  "stats": {
@@ -251,9 +251,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Key Takeaways from Russia\u2019s War in Ukraine in 2026 - Institute for the Study of War",
-    "Air Force officer discharged over objections to Iran war as more service members question military service - Scripps News",
-    "A Bill to Ban Prediction Market Bets on Death and War Awaits Trump\u2019s Signature - Gizmodo"
+    "What we know about Ukraine's new ballistic missile - BBC",
+    "Ukraine says its ballistic missile scored a first successful strike - www.dukagjini.com",
+    "Navy's MQ-25A Stingray Aircraft Makes Historic Flight - U.S. Department of War (.gov)"
    ]
   },
   "today": [
