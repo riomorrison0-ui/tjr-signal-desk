@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T04:50:20.634830-05:00",
+ "updated": "2026-12-22T04:55:20.606506-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3589.08,
-   "feed": "real-time gold (PAXG, matched to spot +16.07)",
-   "time": "2026-12-22T04:45:00-05:00"
+   "price": 3588.64,
+   "feed": "real-time gold (PAXG, matched to spot +16.24)",
+   "time": "2026-12-22T04:50:00-05:00"
   }
  },
  "stats": {
@@ -247,9 +247,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Russia shows its small Filin cruise missile launching from a trailer\u2014but only as an animation - Euromaidan Press",
-    "BREAKING: Ukraine hits Russian target with new ballistic missile as Zelensky hails 'warriors' behind strike - AOL.co.uk",
-    "Ukraine Successfully Strikes Russian Military Target With Its Own FP-7 Ballistic Missile for First Time - UNITED24 Media"
+    "Britain holds firm on Israel sanctions as France signals diplomatic retreat - The National",
+    "Zelensky: Ukraine\u2019s Own FP-7 Ballistic Missile Scores First \u2018100% Effective\u2019 Strike on Russian Troops - Kyiv Post",
+    "Russia shows its small Filin cruise missile launching from a trailer\u2014but only as an animation - Euromaidan Press"
    ]
   },
   "today": [
