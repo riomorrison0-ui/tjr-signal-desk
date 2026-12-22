@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T21:45:20.251791-05:00",
+ "updated": "2026-12-21T21:50:20.202253-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3613.62,
-   "feed": "real-time gold (PAXG, matched to spot +15.49)",
-   "time": "2026-12-21T21:40:00-05:00"
+   "price": 3613.47,
+   "feed": "real-time gold (PAXG, matched to spot +16.29)",
+   "time": "2026-12-21T21:45:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "UN warns of Sudan war drawing in neighbouring countries as fighting intensifies - The National",
     "Nippon Life May Top Up Its \u00a54 Trillion Deal War Chest - Finimize",
-    "Iran says it struck US Patriot missile site at Kuwait military base - Geo News",
-    "US approves possible sale of ballistic missile warning, satellite communications system to Saudi Arabia - Anadolu Ajans\u0131"
+    "Iran says it struck US Patriot missile site at Kuwait military base - Geo News"
    ]
   },
   "today": [
