@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T17:25:20.356171-05:00",
+ "updated": "2026-12-22T17:30:20.522969-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3599.38,
-   "feed": "real-time gold (PAXG, matched to spot +8.66)",
-   "time": "2026-12-22T17:20:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +9.68)",
+   "time": "2026-12-22T17:25:00-05:00"
   }
  },
  "stats": {
@@ -252,7 +252,7 @@
    "count": 6,
    "examples": [
     "Sanctions in a Snap: Developments in Sanctions November 2026 - JD Supra",
-    "Russia strikes Kyiv ahead of Christmas ceasefire \u2014 mayor - dw.com",
+    "Damage from ballistic missile attack reported in Kyiv, mayor says - ABC News - Breaking News, Latest News and Videos",
     "Ukraine\u2019s war-hero ambassador to U.K. resigns, reopening political wounds - The Washington Post"
    ]
   },
