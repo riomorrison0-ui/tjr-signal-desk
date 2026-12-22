@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T12:40:20.261834-05:00",
+ "updated": "2026-12-22T12:45:20.221370-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3587.27,
-   "feed": "real-time gold (PAXG, matched to spot +16.72)",
-   "time": "2026-12-22T12:35:00-05:00"
+   "price": 3589.18,
+   "feed": "real-time gold (PAXG, matched to spot +16.26)",
+   "time": "2026-12-22T12:40:00-05:00"
   }
  },
  "stats": {
@@ -251,9 +251,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Hamas moneyman killed in central Gaza airstrike, says IDF - The Times of Israel",
-    "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears - UN News",
-    "Billionaire Roman Abramovich Accused of Helping Russia Skirt Sanctions - Artforum"
+    "From the Archives: First-Years Analyze the Nez Perce War - Bowdoin College",
+    "Ukraine\u2019s war-hero ambassador to U.K. resigns, reopening political wounds - The Washington Post",
+    "Department of War Completes Exercise to Bolster U.S. Government Preparedness to Attribute Nuclear Attacks - U.S. Department of War (.gov)"
    ]
   },
   "today": [
