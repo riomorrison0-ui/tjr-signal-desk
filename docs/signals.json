@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T07:10:20.577502-05:00",
+ "updated": "2026-12-22T07:15:20.511742-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3590.84,
-   "feed": "real-time gold (PAXG, matched to spot +14.16)",
-   "time": "2026-12-22T07:05:00-05:00"
+   "price": 3590.07,
+   "feed": "real-time gold (PAXG, matched to spot +12.79)",
+   "time": "2026-12-22T07:10:00-05:00"
   }
  },
  "stats": {
@@ -245,11 +245,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 5,
    "examples": [
-    "Zelenskyy claims first strike on Russian target using own FP-7 missile - Euronews.com",
-    "Zelensky claims first successful strike using Ukrainian-made ballistic missile - Times & Star",
-    "Ukraine must win the war with Europe's support - Le Monde.fr"
+    "Macron says \u2018return to war\u2019 with Iran is not solution ahead of Trump-Eisenkot meeting - Anadolu Ajans\u0131",
+    "CAML: The US Army\u2019s Autonomous Missile Launcher Explained - The Defense Post",
+    "Zelenskyy claims first strike on Russian target using own FP-7 missile - Euronews.com"
    ]
   },
   "today": [
