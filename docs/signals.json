@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T04:35:20.502872-05:00",
+ "updated": "2026-12-22T04:40:21.952655-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3590.64,
-   "feed": "real-time gold (PAXG, matched to spot +16.42)",
-   "time": "2026-12-22T04:30:00-05:00"
+   "price": 3588.99,
+   "feed": "real-time gold (PAXG, matched to spot +17.15)",
+   "time": "2026-12-22T04:35:00-05:00"
   }
  },
  "stats": {
@@ -245,11 +245,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "US approves sale to Saudi Arabia of $12 billion missile warning, satellite systems - The Arab Weekly",
-    "Britain cleared for new MK41 missile launchers for warships - UK Defence Journal",
-    "Ukraine successfully strikes target with FP-7 ballistic missile for first time, Zelenskyy says - UkrMedia News"
+    "Russia shows its small Filin cruise missile launching from a trailer\u2014but only as an animation - Euromaidan Press",
+    "BREAKING: Ukraine hits Russian target with new ballistic missile as Zelensky hails 'warriors' behind strike - AOL.co.uk",
+    "Ukraine Successfully Strikes Russian Military Target With Its Own FP-7 Ballistic Missile for First Time - UNITED24 Media"
    ]
   },
   "today": [
