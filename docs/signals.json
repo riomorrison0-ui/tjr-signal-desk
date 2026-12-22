@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T04:05:20.472595-05:00",
+ "updated": "2026-12-22T04:10:20.320149-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3598.65,
-   "feed": "real-time gold (PAXG, matched to spot +16.00)",
-   "time": "2026-12-22T04:00:00-05:00"
+   "price": 3596.07,
+   "feed": "real-time gold (PAXG, matched to spot +16.02)",
+   "time": "2026-12-22T04:05:00-05:00"
   }
  },
  "stats": {
@@ -240,9 +240,13 @@
    }
   ],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 6,
+   "examples": [
+    "Finland to join NATO\u2019s permanent air, missile defense surveillance operations - Anadolu Ajans\u0131",
+    "Then Foreign Secretary Straw warned of Afghan civil war - UK Defence Journal",
+    "Germany integrating Ukrainian instructors into Bundeswehr to learn lessons from war with Russia - Forces News"
+   ]
   },
   "today": [
    {
