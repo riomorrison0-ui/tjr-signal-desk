@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T12:55:20.235815-05:00",
+ "updated": "2026-12-22T13:00:20.233667-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3587.74,
-   "feed": "real-time gold (PAXG, matched to spot +16.92)",
-   "time": "2026-12-22T12:50:00-05:00"
+   "price": 3587.68,
+   "feed": "real-time gold (PAXG, matched to spot +17.31)",
+   "time": "2026-12-22T12:55:00-05:00"
   }
  },
  "stats": {
@@ -249,11 +249,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Poland\u2019s president vetoes bill to toughen penalties for evading Russia sanctions over free speech concerns - theins.press",
     "From the Archives: First-Years Analyze the Nez Perce War - Bowdoin College",
-    "Ukraine\u2019s war-hero ambassador to U.K. resigns, reopening political wounds - The Washington Post",
-    "Department of War Completes Exercise to Bolster U.S. Government Preparedness to Attribute Nuclear Attacks - U.S. Department of War (.gov)"
+    "Pentagon chief summoned to testify before US senate on Iran war - Al Arabiya English"
    ]
   },
   "today": [
