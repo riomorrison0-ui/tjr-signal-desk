@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T19:40:20.235175-05:00",
+ "updated": "2026-12-21T19:45:20.224809-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3616.76,
-   "feed": "real-time gold (PAXG, matched to spot +16.16)",
-   "time": "2026-12-21T19:35:00-05:00"
+   "price": 3616.85,
+   "feed": "real-time gold (PAXG, matched to spot +17.01)",
+   "time": "2026-12-21T19:40:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Coalition hits Houthis in Taiz, knocks down missile, drones targeting Saudi Arabia - Arab News",
     "Sudan War Threatens to Spread as Regional States Clash at UN - Mirage News",
-    "U.S. airstrike kills Iranians - NBC News",
-    "Coalition hits Houthis in Taiz, knocks down missile, drones targeting Saudi Arabia - Arab News"
+    "U.S. airstrike kills Iranians - NBC News"
    ]
   },
   "today": [
