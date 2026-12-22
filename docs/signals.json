@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T12:10:20.267015-05:00",
+ "updated": "2026-12-22T12:15:20.232577-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3594.91,
-   "feed": "real-time gold (PAXG, matched to spot +17.26)",
-   "time": "2026-12-22T12:05:00-05:00"
+   "price": 3593.53,
+   "feed": "real-time gold (PAXG, matched to spot +18.38)",
+   "time": "2026-12-22T12:10:00-05:00"
   }
  },
  "stats": {
@@ -248,12 +248,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "President Connolly abhors normalisation of war in her Christmas address - Hotpress",
-    "Pentagon Chief Summoned to Testify Before US Senate on Iran War - ASHARQ AL-AWSAT English",
-    "Iran scientist's killing hints at return to Israeli shadow war - The New Arab"
+    "Billionaire Roman Abramovich Accused of Helping Russia Skirt Sanctions - Artforum",
+    "Threat of renewed US-China chip war hits stocks - AFP.com",
+    "Is Ukraine\u2019s missile passing its combat test? Zelenskyy shows footage of the strike - Defence24.com"
    ]
   },
   "today": [
