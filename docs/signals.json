@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T11:40:20.244156-05:00",
+ "updated": "2026-12-22T11:45:20.263105-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3597.06,
-   "feed": "real-time gold (PAXG, matched to spot +17.73)",
-   "time": "2026-12-22T11:35:00-05:00"
+   "price": 3595.76,
+   "feed": "real-time gold (PAXG, matched to spot +16.96)",
+   "time": "2026-12-22T11:40:00-05:00"
   }
  },
  "stats": {
@@ -251,9 +251,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "FP-7 missile: How much of a game changer is Ukraine's new weapon? - DW.com",
-    "Ukraine claims first successful FP-7 ballistic missile strike - Arab News",
-    "From Soft Power to Sanctions Evasion: Russia Builds a New Infrastructure for Economic and Intelligence Expansion in Africa - Robert Lansing Institute"
+    "Senate Democrats Summon Hegseth for a Hearing on the Iran War - NOTUS",
+    "Iran scientist's killing hints at return to Israeli shadow war - The New Arab",
+    "Bedford man, 66, extradited to Croatia to stand trial for war crimes - Yahoo News UK"
    ]
   },
   "today": [
