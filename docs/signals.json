@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T11:10:20.227936-05:00",
+ "updated": "2026-12-22T11:15:20.285672-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3599.64,
-   "feed": "real-time gold (PAXG, matched to spot +16.72)",
-   "time": "2026-12-22T11:05:00-05:00"
+   "price": 3601.64,
+   "feed": "real-time gold (PAXG, matched to spot +17.93)",
+   "time": "2026-12-22T11:10:00-05:00"
   }
  },
  "stats": {
@@ -251,9 +251,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ceferin: If Russian athlete told Putin to end the war, it would end badly - The Telegraph",
-    "Missile War Monitor: Ukrainian drones shut the Henichesk bridge, Russia's back road into Crimea - IntelliNews",
-    "Rangers hit with immediate ticket sanctions after pyro use - BBC"
+    "Rangers issue pyro warning after club hit with immediate ticket sanctions - STV News",
+    "US lifts sanctions on UAE-based tanker manager Babylon Navigation after 15-month probe - TradeWinds News",
+    "'Nuts not to invest' \u2014 Estonian banker on why his fintech entered Ukraine during war - The Kyiv Independent"
    ]
   },
   "today": [
