@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T02:40:20.350032-05:00",
+ "updated": "2026-12-22T02:45:20.399294-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3594.95,
-   "feed": "real-time gold (PAXG, matched to spot +15.85)",
-   "time": "2026-12-22T02:35:00-05:00"
+   "price": 3593.69,
+   "feed": "real-time gold (PAXG, matched to spot +15.05)",
+   "time": "2026-12-22T02:40:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Israel\u2019s War: A Cost for Ukraine, a Lifeline for Russia - Politics Today",
-    "Israel's missile corps is an industrial test, not just a military one - Israel Hayom",
-    "Heavy metals from Ukraine war may increase antibiotic resistance - healthcare-in-europe.com"
+    "Ukraine War, Day 1,762: Kyiv \u2014 We Liberated 400 Square Kilometers in East - EA WorldView",
+    "IDF Chief at War Investigation Conference: 'We Are Still in Battle, All Fronts Are Open' - Ynetnews",
+    "Daily Update: Russia Loses 1,899 Troops, 82 Armored Vehicles and 410 Drones in One Day - UNITED24 Media"
    ]
   },
   "today": [
