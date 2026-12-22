@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T23:20:20.368292-05:00",
+ "updated": "2026-12-21T23:25:20.339207-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3602.41,
-   "feed": "real-time gold (PAXG, matched to spot +14.64)",
-   "time": "2026-12-21T23:15:00-05:00"
+   "price": 3604.01,
+   "feed": "real-time gold (PAXG, matched to spot +15.65)",
+   "time": "2026-12-21T23:20:00-05:00"
   }
  },
  "stats": {
@@ -224,11 +224,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Jan. 1, 2027: A dilemma for EU climate policy + War and climate: Kabul is drying up + A seal boom - Table.Briefings",
     "Unilateral Sanctions: China opposes US sanctions on Chinese firm over Cuba trade - CGTN",
-    "IRGC claims missile strike on US military base in Kuwait - \u5df4\u58eb\u7684\u5831",
-    "Iran\u2019s IRGC says it struck US Patriot missile defense system at Kuwait airbase - The Times of Israel"
+    "IRGC claims missile strike on US military base in Kuwait - \u5df4\u58eb\u7684\u5831"
    ]
   },
   "today": null,
