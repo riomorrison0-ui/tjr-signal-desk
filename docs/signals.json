@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T18:45:20.721978-05:00",
+ "updated": "2026-12-22T18:50:20.331304-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3603.27,
-   "feed": "real-time gold (PAXG, matched to spot +13.07)",
-   "time": "2026-12-22T18:40:00-05:00"
+   "price": 3603.05,
+   "feed": "real-time gold (PAXG, matched to spot +13.93)",
+   "time": "2026-12-22T18:45:00-05:00"
   }
  },
  "stats": {
@@ -249,11 +249,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "New US chip bill threatens to widen tech war pain to suppliers, allies - Reuters",
-    "Chile threatens sanctions over mining spill - Semafor",
-    "Russia Hits Kyiv Infrastructure Ahead of Holiday Ceasefire - www.dukagjini.com"
+    "Fantasies and Double Standards Produced the War on Iran - Democracy for the Arab World Now",
+    "Senate Armed Services Committee announces hearings focused on the war in Iran - NPR",
+    "Ukraine\u2019s war-hero ambassador to U.K. resigns, reopening political wounds - The Washington Post"
    ]
   },
   "today": [
