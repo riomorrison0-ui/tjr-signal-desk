@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T20:25:20.263026-05:00",
+ "updated": "2026-12-21T20:30:20.214045-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3608.26,
-   "feed": "real-time gold (PAXG, matched to spot +17.02)",
-   "time": "2026-12-21T20:20:00-05:00"
+   "price": 3605.68,
+   "feed": "real-time gold (PAXG, matched to spot +14.69)",
+   "time": "2026-12-21T20:25:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine war briefing: Kyiv says 100 sq km of frontline territory reclaimed across eastern Donbas - The Guardian",
-    "Ukrainian Intelligence Reveals russian Dan-T Cruise Missile Design and Foreign Components - Defense Express",
-    "Coalition hits Houthis in Taiz, knocks down missile, drones targeting Saudi Arabia - Arab News"
+    "US Approves $12 Billion Missile Warning System Sale to Saudi Arabia - ClashReport",
+    "US approves possible sale to Saudi Arabia of ballistic missile warning, satellite communications system - Ynetnews",
+    "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o - CNBC"
    ]
   },
   "today": [
