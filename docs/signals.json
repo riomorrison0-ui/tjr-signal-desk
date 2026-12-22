@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T18:55:20.213959-05:00",
+ "updated": "2026-12-21T19:00:20.223869-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3626.97,
-   "feed": "real-time gold (PAXG, matched to spot +17.84)",
-   "time": "2026-12-21T18:50:00-05:00"
+   "price": 3624.09,
+   "feed": "real-time gold (PAXG, matched to spot +16.93)",
+   "time": "2026-12-21T18:55:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Iran says it targeted Patriot missile defense system at Kuwaiti air base - Anadolu Ajans\u0131",
-    "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster' - BBC",
-    "US okays possible sale to Saudi Arabia of missile warning, satellite comms system for $12 billion - The Times of Israel"
+    "Iran on a tightrope between war and no war - Middle East Online",
+    "US okays possible sale to Saudi Arabia of missile warning, satellite comms system for $12 billion - The Times of Israel",
+    "Iran says it targeted Patriot missile defense system at Kuwaiti air base - Anadolu Ajans\u0131"
    ]
   },
   "today": [],
