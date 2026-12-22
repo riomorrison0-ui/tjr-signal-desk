@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T00:10:20.365601-05:00",
+ "updated": "2026-12-22T00:15:20.366914-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3599.36,
-   "feed": "real-time gold (PAXG, matched to spot +17.94)",
-   "time": "2026-12-22T00:05:00-05:00"
+   "price": 3604.1,
+   "feed": "real-time gold (PAXG, matched to spot +16.23)",
+   "time": "2026-12-22T00:10:00-05:00"
   }
  },
  "stats": {
@@ -241,11 +241,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "One Nation tells members of $16m war chest ahead of next federal election - The Guardian",
-    "Macron Proposes Ukraine Holiday Ceasefire Through Jan. 8 at Sea - ClashReport",
-    "U.S. Navy Receives Its First Stealth Hypersonic Missile Destroyer: USS Zumwalt\u2019s Cost Approaches $10 Billion - Military Watch Magazine"
+    "Coalition hits Houthis in Taiz, knocks down missile, drones targeting Saudi Arabia - \u30a2\u30e9\u30d6\u30cb\u30e5\u30fc\u30b9",
+    "Analysis: Russia\u2019s combat losses may be shocking. After five years of war, don\u2019t expect Putin to waver - CNN",
+    "Russia's Conventional Long-Range Strike Forces at the end of 2026 - Missile Matters \u2014 with Fabian Hoffmann"
    ]
   },
   "today": [
