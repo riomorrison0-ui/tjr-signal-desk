@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T05:55:20.308909-05:00",
+ "updated": "2026-12-22T06:00:20.309935-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3591.14,
-   "feed": "real-time gold (PAXG, matched to spot +17.45)",
-   "time": "2026-12-22T05:50:00-05:00"
+   "price": 3590.47,
+   "feed": "real-time gold (PAXG, matched to spot +17.92)",
+   "time": "2026-12-22T05:55:00-05:00"
   }
  },
  "stats": {
@@ -244,12 +244,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 6,
    "examples": [
-    "Zelensky says Ukraine\u2019s FP-7 ballistic missile hit a target successfully for the first time - Meduza",
-    "Iran to refer UAE to UN Security Council over official\u2019s claim on strikes - Al Jazeera",
-    "UPDATES: US War on Iran, Day 298 \u2014 2 Iranian Scientists Assassinated Near Tehran - EA WorldView"
+    "How Turkey's new hybrid missile could give it an edge in the space race - Middle East Eye",
+    "Ukraine FP-7 Ballistic Missile Hits Russian Target, Zelensky Says - ClashReport",
+    "America can\u2019t end Sudan\u2019s war, but it can deport its survivors - The Arab Weekly"
    ]
   },
   "today": [
