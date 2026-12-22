@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T02:10:20.346610-05:00",
+ "updated": "2026-12-22T02:15:20.349891-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3595.91,
-   "feed": "real-time gold (PAXG, matched to spot +15.57)",
-   "time": "2026-12-22T02:05:00-05:00"
+   "price": 3599.34,
+   "feed": "real-time gold (PAXG, matched to spot +14.61)",
+   "time": "2026-12-22T02:10:00-05:00"
   }
  },
  "stats": {
@@ -243,9 +243,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "China\u2019s Wine Market in 2026: Recovery Brings A New Price War - Vino Joy News",
-    "Croatia in 2026: Ripple Effects of War Crimes Still Felt 35 Years Later - Balkan Insight",
-    "Yemen\u2019s children paying highest price of military escalation: UNICEF - Anadolu Ajans\u0131"
+    "Israel wants to establish a missile corps, but there's one problem it must solve - Israel Hayom",
+    "Heavy metals from Ukraine war may increase antibiotic resistance - healthcare-in-europe.com",
+    "'Excellent' war drama based on real life fans say is 'hard to shake' now on Netflix - Daily Express"
    ]
   },
   "today": [
