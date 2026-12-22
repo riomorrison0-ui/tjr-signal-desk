@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T06:10:20.308618-05:00",
+ "updated": "2026-12-22T06:15:20.309474-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3589.27,
-   "feed": "real-time gold (PAXG, matched to spot +17.38)",
-   "time": "2026-12-22T06:05:00-05:00"
+   "price": 3590.48,
+   "feed": "real-time gold (PAXG, matched to spot +16.89)",
+   "time": "2026-12-22T06:10:00-05:00"
   }
  },
  "stats": {
@@ -245,11 +245,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
-    "How Turkey's new hybrid missile could give it an edge in the space race - Middle East Eye",
-    "Ukraine FP-7 Ballistic Missile Hits Russian Target, Zelensky Says - ClashReport",
-    "America can\u2019t end Sudan\u2019s war, but it can deport its survivors - The Arab Weekly"
+    "Recap 2026: Hormuz war reshaped East of Suez bunker markets - www.engine.online",
+    "London urged to prepare for war with air raid shelters in new build developments - My London",
+    "Russia Claims Serial Production of Kamerton Hypersonic Missile Based on Amur System - Howl.link"
    ]
   },
   "today": [
