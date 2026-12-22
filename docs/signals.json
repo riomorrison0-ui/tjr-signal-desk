@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T14:45:20.230694-05:00",
+ "updated": "2026-12-22T14:50:20.221743-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3596.85,
-   "feed": "real-time gold (PAXG, matched to spot +17.24)",
-   "time": "2026-12-22T14:40:00-05:00"
+   "price": 3595.7,
+   "feed": "real-time gold (PAXG, matched to spot +16.78)",
+   "time": "2026-12-22T14:45:00-05:00"
   }
  },
  "stats": {
@@ -248,12 +248,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "EXCLUSIVE: States must act 'right now' to protect ICC from US sanctions, top court official says - Reuters",
-    "Christmas in Ukraine: Welcoming the newborn Messiah amidst missile and drone blasts - World Council of Churches",
-    "Top ICC official says states must act \u2018now\u2019 to protect against US sanctions - Al Jazeera"
+    "Can the war in Sudan widen into a regional conflict? - Al Jazeera",
+    "Saudi Arabia to purchase ballistic missile early warning system amid Houthi attacks - Middle East Eye",
+    "Nigeria Sanctions Committee sanction seven pipo and four organizations ova terrorism: Who dem be and wetin e mean to dey sanctioned - BBC"
    ]
   },
   "today": [
