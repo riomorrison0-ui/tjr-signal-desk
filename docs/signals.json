@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T23:30:20.271226-05:00",
+ "updated": "2026-12-22T23:35:20.280497-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3590.53,
-   "feed": "real-time gold (PAXG, matched to spot +15.28)",
-   "time": "2026-12-22T23:25:00-05:00"
+   "price": 3591.11,
+   "feed": "real-time gold (PAXG, matched to spot +15.41)",
+   "time": "2026-12-22T23:30:00-05:00"
   }
  },
  "stats": {
@@ -255,9 +255,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire - BBC",
-    "Russia strikes Kyiv just hours before temp ceasefire expected to begin - CNN",
-    "War in Ukraine: Inside the workshops where the Ukrainian army turns its armored vehicles into drone-resistant 'hedgehogs' - Le Monde.fr"
+    "Ukraine-Russia war latest: Kyiv launches attack with first locally-made ballistic missile ahead of Christmas ceasefire - Yahoo News UK",
+    "Bank of Korea staff vow \u2018all-out war\u2019 as government confirms relocation plan - Financial Times",
+    "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire - BBC"
    ]
   },
   "today": [
