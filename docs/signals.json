@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T08:10:20.473816-05:00",
+ "updated": "2026-12-23T08:15:20.444361-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3600.97,
-   "feed": "real-time gold (PAXG, matched to spot +15.59)",
-   "time": "2026-12-23T08:05:00-05:00"
+   "price": 3598.07,
+   "feed": "real-time gold (PAXG, matched to spot +16.87)",
+   "time": "2026-12-23T08:10:00-05:00"
   }
  },
  "stats": {
@@ -266,9 +266,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Thailand seeks Russia\u2019s help tracing 39 Thais reportedly lured into Ukraine war - The Independent",
-    "Kremlin says Russia will stick to holiday ceasefire - Reuters",
-    "Poland's president just vetoed a law against Russia's sanctions cheats, and a minister says he picked the wrong side - Euromaidan Press"
+    "\u2018Prevent a New Full-Scale War\u2019: Lavrov Says Moscow Ready to Broker Iran-Gulf Dialogue - Palestine Chronicle",
+    "Russia seeks to prevent full-scale war in Gulf through dialogue - TRT World",
+    "US war with Iran puts migrant workers\u2019 rights in the firing line - The New Arab"
    ]
   },
   "today": [
