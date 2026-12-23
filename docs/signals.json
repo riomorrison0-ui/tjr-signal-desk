@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23T10:50:20.442464-05:00",
+ "updated": "2026-12-23T10:52:14.311554-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3582.32,
-   "feed": "real-time gold (PAXG, matched to spot +16.35)",
+   "price": 3581.42,
+   "feed": "real-time gold (PAXG, matched to spot +15.45)",
    "time": "2026-12-23T10:45:00-05:00"
   }
  },
@@ -242,9 +242,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Finnish Air Force Shoots Down Drone or Missile Near Pihtipudas - MiGFlug",
-    "Putin\u2019s intelligence chief raises spectre of World War III as Europe accelerates rearmament - London Business News",
-    "Russian strikes kill 17 and wound dozens in Ukraine ahead of Christmas ceasefire - www.eastkilbridetoday.co.uk"
+    "Myanmar military announces Christmas ceasefire - DW.com",
+    "Finnish fighter jets shoot down suspected drone or missile in country\u2019s airspace - Los Angeles Times",
+    "Iran's new oil minister wins record backing as war, blockade squeeze revenues - Amwaj.media"
    ]
   },
   "today": [
@@ -344,8 +344,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.07,
-  "gbpusd": 1.27685
+  "stop_cap_usd": 50.94,
+  "gbpusd": 1.27358
  },
  "backtest": {
   "portfolio": {
