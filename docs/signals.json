@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T11:05:21.278958-05:00",
+ "updated": "2026-12-23T11:10:20.688359-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3578.36,
-   "feed": "real-time gold (PAXG, matched to spot +16.32)",
-   "time": "2026-12-23T11:00:00-05:00"
+   "price": 3579.79,
+   "feed": "real-time gold (PAXG, matched to spot +16.80)",
+   "time": "2026-12-23T11:05:00-05:00"
   }
  },
  "stats": {
@@ -242,9 +242,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Myanmar military announces Christmas ceasefire - DW.com",
-    "Finnish fighter jets shoot down suspected drone or missile in country\u2019s airspace - Los Angeles Times",
-    "Iran's new oil minister wins record backing as war, blockade squeeze revenues - Amwaj.media"
+    "Fighter jets shoot down suspected drone or missile in Finland\u2019s airspace - Wimbledon Guardian",
+    "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine - Los Angeles Times",
+    "Ceferin: Russian children should not be punished for war - TVP World"
    ]
   },
   "today": [
