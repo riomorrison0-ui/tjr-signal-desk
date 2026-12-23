@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T21:25:20.474977-05:00",
+ "updated": "2026-12-22T21:30:20.534312-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3606.97,
-   "feed": "real-time gold (PAXG, matched to spot +16.26)",
-   "time": "2026-12-22T21:20:00-05:00"
+   "price": 3607.1,
+   "feed": "real-time gold (PAXG, matched to spot +16.58)",
+   "time": "2026-12-22T21:25:00-05:00"
   }
  },
  "stats": {
@@ -255,9 +255,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russian ballistic missiles batter Kyiv ahead of an announced ceasefire, killing at least one - CNN",
-    "Zelenskyy, Trump discuss holiday ceasefire, prisoner swap - CGTN",
-    "Under pressure: Clock is ticking for Trump as Iran war heats up again - SMH.com.au"
+    "North Korean labor in Russia and the diplomatic cost of European sanctions - NK News",
+    "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt - The Guardian",
+    "Russian ballistic missiles batter Kyiv ahead of an announced ceasefire, killing at least one - CNN"
    ]
   },
   "today": [
