@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T04:55:20.294026-05:00",
+ "updated": "2026-12-23T05:00:20.299309-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3604.39,
-   "feed": "real-time gold (PAXG, matched to spot +16.49)",
-   "time": "2026-12-23T04:50:00-05:00"
+   "price": 3603.8,
+   "feed": "real-time gold (PAXG, matched to spot +18.02)",
+   "time": "2026-12-23T04:55:00-05:00"
   }
  },
  "stats": {
@@ -259,9 +259,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "A City Under Siege in a War the World Barely Sees - DER SPIEGEL - The German View",
-    "Russia Intensifies Missile Attacks on Ukraine Ahead of Christmas Ceasefire - Modern Diplomacy",
-    "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire - France 24"
+    "Fencing events relocate from Europe amid sanctions on Russian athletes - European Interest",
+    "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire - LBC",
+    "Christmas ceasefire cannot conceal Putin\u2019s campaign to break Ukraine through cold and darkness - London Business News"
    ]
   },
   "today": [
