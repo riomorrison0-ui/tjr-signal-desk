@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T12:20:20.465711-05:00",
+ "updated": "2026-12-23T12:25:20.363555-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3601.9,
-   "feed": "real-time gold (PAXG, matched to spot +18.13)",
-   "time": "2026-12-23T12:15:00-05:00"
+   "price": 3603.24,
+   "feed": "real-time gold (PAXG, matched to spot +17.25)",
+   "time": "2026-12-23T12:20:00-05:00"
   }
  },
  "stats": {
@@ -239,12 +239,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
+    "US House passes bill banning prediction market bets on war and death - Jurist.org",
     "\u201cThe Hybrid War Is Entering a New Level\u201d: Europe Warns of Growing Russian Threats in 2027 - UNITED24 Media",
-    "Russia strikes Ukraine ahead of Christmas ceasefire. What happened to Donald Trump\u2019s promise of peace? - Open Magazine",
-    "Cheaper gas for Europe or more money for Russia's war? Ukrainian energy expert weighs Trump envoy Jared Kushner's plan to restart transit through Ukraine - Euromaidan Press"
+    "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire - BBC"
    ]
   },
   "today": [
