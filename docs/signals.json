@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T05:50:20.457287-05:00",
+ "updated": "2026-12-23T05:55:20.443386-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3606.23,
-   "feed": "real-time gold (PAXG, matched to spot +17.79)",
-   "time": "2026-12-23T05:45:00-05:00"
+   "price": 3605.57,
+   "feed": "real-time gold (PAXG, matched to spot +17.49)",
+   "time": "2026-12-23T05:50:00-05:00"
   }
  },
  "stats": {
@@ -259,9 +259,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russian strikes kill civilians in Ukrainian cities on eve of Christmas ceasefire - Alloa Advertiser",
-    "Israeli warplanes carry out 2 airstrikes in eastern Lebanon despite ceasefire - Anadolu Ajans\u0131",
-    "Sweden Signs Agreement To Acquire Taurus NEO Missile - Aviation Week"
+    "US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume - Euronews",
+    "Man City to suggest their own punishment in any potential sanctions hearing - talkSPORT",
+    "IDF confirms strike on underground Hezbollah missile plant deep inside Lebanon - The Times of Israel"
    ]
   },
   "today": [
