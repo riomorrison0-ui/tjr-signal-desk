@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T00:35:20.304587-05:00",
+ "updated": "2026-12-23T00:40:20.280010-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3593.43,
-   "feed": "real-time gold (PAXG, matched to spot +17.45)",
-   "time": "2026-12-23T00:30:00-05:00"
+   "price": 3592.68,
+   "feed": "real-time gold (PAXG, matched to spot +16.98)",
+   "time": "2026-12-23T00:35:00-05:00"
   }
  },
  "stats": {
@@ -252,12 +252,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
+    "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
     "Woking bomb disposal hero who lost arm in Falklands War receives Christmas gift - Woking News and Mail",
-    "European People\u2019s Party calls for EU sanctions against those persecuting Christians - The Catholic Thing",
-    "The U.S. Hit Adversaries With 20,000 Sanctions\u2014but They\u2019re Not Working Anymore - tovima.com"
+    "European People\u2019s Party calls for EU sanctions against those persecuting Christians - The Catholic Thing"
    ]
   },
   "today": [
