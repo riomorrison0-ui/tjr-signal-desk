@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T00:50:20.297675-05:00",
+ "updated": "2026-12-23T00:55:20.274856-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3593.14,
-   "feed": "real-time gold (PAXG, matched to spot +18.48)",
-   "time": "2026-12-23T00:45:00-05:00"
+   "price": 3597.44,
+   "feed": "real-time gold (PAXG, matched to spot +17.44)",
+   "time": "2026-12-23T00:50:00-05:00"
   }
  },
  "stats": {
@@ -253,11 +253,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
-    "Woking bomb disposal hero who lost arm in Falklands War receives Christmas gift - Woking News and Mail",
-    "European People\u2019s Party calls for EU sanctions against those persecuting Christians - The Catholic Thing"
+    "US, Israel have \u2018no immediate plan\u2019 for return to war with Iran: Trump - The New Region",
+    "IMF clears $1.6B for Ukraine as war dims growth outlook - Anadolu Ajans\u0131",
+    "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters"
    ]
   },
   "today": [
