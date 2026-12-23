@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T12:55:20.373910-05:00",
+ "updated": "2026-12-23T13:00:20.403032-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3608.94,
-   "feed": "real-time gold (PAXG, matched to spot +20.61)",
-   "time": "2026-12-23T12:50:00-05:00"
+   "price": 3608.85,
+   "feed": "real-time gold (PAXG, matched to spot +18.14)",
+   "time": "2026-12-23T12:55:00-05:00"
   }
  },
  "stats": {
@@ -244,11 +244,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Israeli army kills 8 Gazans in new violation of ceasefire - Anadolu Ajans\u0131",
+    "Pope Leo speaks with Zelensky and expresses hope for a lasting ceasefire - Vatican News",
     "US House passes bill banning prediction market bets on war and death - Jurist.org",
-    "Pre-ceasefire attacks: Russia's 'words mean nothing' Ukrainians say - DW.com"
+    "Israeli army kills 8 Gazans in new violation of ceasefire - Anadolu Ajans\u0131"
    ]
   },
   "today": [
