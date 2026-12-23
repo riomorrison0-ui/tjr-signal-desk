@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T11:50:20.419922-05:00",
+ "updated": "2026-12-23T11:55:20.677752-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3588.91,
-   "feed": "real-time gold (PAXG, matched to spot +19.61)",
-   "time": "2026-12-23T11:45:00-05:00"
+   "price": 3589.35,
+   "feed": "real-time gold (PAXG, matched to spot +18.26)",
+   "time": "2026-12-23T11:50:00-05:00"
   }
  },
  "stats": {
@@ -240,11 +240,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Canada\u2019s UAE Deal and Its Complicity in Sudan\u2019s War - African Arguments",
     "Nigeria sanctions individuals and firms suspected of financing Ansaru, Iswap and Ipob terror groups - BBC",
-    "Christmas ceasefire to begin at 11:01 p.m. Kyiv time as Russia's mass attack continues - The Kyiv Independent",
-    "Zelensky condemns \u2018senseless evil\u2019 of missile attacks on Ukraine ahead of Christmas ceasefire - The Independent"
+    "Christmas ceasefire to begin at 11:01 p.m. Kyiv time as Russia's mass attack continues - The Kyiv Independent"
    ]
   },
   "today": [
