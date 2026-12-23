@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T13:25:20.350821-05:00",
+ "updated": "2026-12-23T13:30:20.547142-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3605.32,
-   "feed": "real-time gold (PAXG, matched to spot +19.29)",
-   "time": "2026-12-23T13:20:00-05:00"
+   "price": 3602.89,
+   "feed": "real-time gold (PAXG, matched to spot +17.20)",
+   "time": "2026-12-23T13:25:00-05:00"
   }
  },
  "stats": {
@@ -246,9 +246,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Trump and Eisenkot meet to discuss war in the Middle East - World Socialist Web Site",
-    "17 killed in hourslong Russian barrage on Ukraine ahead of Christmas ceasefire - The Times of Israel",
-    "Persia Internat'l Bank Administrators Given Sanctions License - Law360"
+    "In a first, Royal Navy is recycling a Cold War-era nuclear submarine - Popular Science",
+    "Hezbollah plans further escalation amid Israeli warnings - Euronews.com",
+    "\"A brief lull could become the basis for de-escalation\" \u2014 Zelenskyy discussed a ceasefire over the holidays with Pope Leo - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
    ]
   },
   "today": [
