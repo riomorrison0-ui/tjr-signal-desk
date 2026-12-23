@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T20:30:20.350536-05:00",
+ "updated": "2026-12-22T20:35:20.400651-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3599.47,
-   "feed": "real-time gold (PAXG, matched to spot +14.45)",
-   "time": "2026-12-22T20:25:00-05:00"
+   "price": 3598.11,
+   "feed": "real-time gold (PAXG, matched to spot +14.16)",
+   "time": "2026-12-22T20:30:00-05:00"
   }
  },
  "stats": {
@@ -255,9 +255,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Under pressure: Clock is ticking for Trump as Iran war heats up again - SMH.com.au",
     "France contracts MBDA for upgraded SCALP Mk2 cruise missile - FlightGlobal",
-    "Ukraine\u2019s war-hero ambassador to U.K. resigns, reopening political wounds - The Washington Post",
-    "BP, Flush With War-Driven Profits, Funds Last Deepwater Horizon Claims - WSJ"
+    "Ukraine\u2019s war-hero ambassador to U.K. resigns, reopening political wounds - The Washington Post"
    ]
   },
   "today": [
