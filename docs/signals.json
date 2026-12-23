@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T15:00:20.475350-05:00",
+ "updated": "2026-12-23T15:05:20.635734-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3611.31,
-   "feed": "real-time gold (PAXG, matched to spot +21.08)",
-   "time": "2026-12-23T14:55:00-05:00"
+   "price": 3611.02,
+   "feed": "real-time gold (PAXG, matched to spot +20.60)",
+   "time": "2026-12-23T15:00:00-05:00"
   }
  },
  "stats": {
@@ -246,9 +246,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine's drone chief on record Russian losses, isolating Crimea, and the future of war - The Kyiv Independent",
-    "Exclusive: Zelensky says he warned Trump hours before massive Russian attack - Axios",
-    "Shield\u2019s Hivemind fires first missile from an Air Force Collaborative Combat Aircraft - shield.ai"
+    "Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios - Reuters",
+    "Winter Gas Crunch Squeezes Iran\u2019s War-Strained Economy - Energy Intelligence",
+    "Ukraine's drone chief on record Russian losses, isolating Crimea, and the future of war - The Kyiv Independent"
    ]
   },
   "today": [
