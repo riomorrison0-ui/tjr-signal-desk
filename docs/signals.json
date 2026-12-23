@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T22:45:20.452225-05:00",
+ "updated": "2026-12-22T22:50:20.656319-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3598.15,
-   "feed": "real-time gold (PAXG, matched to spot +14.72)",
-   "time": "2026-12-22T22:40:00-05:00"
+   "price": 3600.0,
+   "feed": "real-time gold (PAXG, matched to spot +17.28)",
+   "time": "2026-12-22T22:45:00-05:00"
   }
  },
  "stats": {
@@ -255,9 +255,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "War in Ukraine: Inside the workshops where the Ukrainian army turns its armored vehicles into drone-resistant 'hedgehogs' - Le Monde.fr",
     "Pakistani airstrike in Afghanistan kills 12, Taliban government says - Reuters",
-    "How Iran war redrew world's energy map in 2026 - The National",
-    "Italy reopens a murky Cold War cold case: The murder of filmmaker Pasolini - POLITICO.eu"
+    "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces - The Guardian"
    ]
   },
   "today": [
