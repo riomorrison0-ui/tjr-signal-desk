@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T07:25:20.467456-05:00",
+ "updated": "2026-12-23T07:30:20.473893-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3603.38,
-   "feed": "real-time gold (PAXG, matched to spot +18.23)",
-   "time": "2026-12-23T07:20:00-05:00"
+   "price": 3598.85,
+   "feed": "real-time gold (PAXG, matched to spot +17.07)",
+   "time": "2026-12-23T07:25:00-05:00"
   }
  },
  "stats": {
@@ -257,11 +257,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Germany downbeat on Ukraine peace talk prospects despite ceasefire agreement - Anadolu Ajans\u0131",
     "Family seeks Swansea captain\u2019s missing sextant and two First World War medals - Herald.Wales",
-    "Ukraine hit by \u2018massive\u2019 Russian attack before Christmas ceasefire - POLITICO.eu",
-    "Russia attacks Ukraine with missiles and drones hours before Christmas ceasefire - The Irish Times"
+    "Fencing relocates World Cup events away from EU nations after Russia sanctions - The New York Times"
    ]
   },
   "today": [
