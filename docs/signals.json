@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T14:10:20.388347-05:00",
+ "updated": "2026-12-23T14:15:20.373973-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3607.55,
-   "feed": "real-time gold (PAXG, matched to spot +19.20)",
-   "time": "2026-12-23T14:05:00-05:00"
+   "price": 3607.19,
+   "feed": "real-time gold (PAXG, matched to spot +19.36)",
+   "time": "2026-12-23T14:10:00-05:00"
   }
  },
  "stats": {
@@ -246,9 +246,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russia rains missiles on Ukraine ahead of \u2018Christmas ceasefire\u2019 - Channel 4",
-    "UK Lifts Sanctions on Syrian Telecom Operator Syriatel - Enab Baladi - Enab Baladi",
-    "West can convince Putin that war doesn\u2019t pay - The Times"
+    "Shield\u2019s Hivemind fires first missile from an Air Force Collaborative Combat Aircraft - shield.ai",
+    "Russia kills two civilians and injures 20 more in missile barrage of Ukraine on eve of Christmas ceasefire - Morning Star | The People\u2019s Daily | Morning Star",
+    "Russia rains missiles on Ukraine ahead of \u2018Christmas ceasefire\u2019 - Channel 4"
    ]
   },
   "today": [
