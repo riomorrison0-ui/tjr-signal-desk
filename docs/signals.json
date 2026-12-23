@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T09:30:20.442689-05:00",
+ "updated": "2026-12-23T09:35:20.437234-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3578.99,
-   "feed": "real-time gold (PAXG, matched to spot +15.66)",
-   "time": "2026-12-23T09:25:00-05:00"
+   "price": 3586.11,
+   "feed": "real-time gold (PAXG, matched to spot +15.00)",
+   "time": "2026-12-23T09:30:00-05:00"
   }
  },
  "stats": {
@@ -242,9 +242,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russian Strikes Kill At Least 10 In Ukraine On Eve Of Christmas Ceasefire - BBC",
-    "Iran's Oil Blockade Could Reignite the War, DBS Warns - Crude Oil Prices Today | OilPrice.com",
-    "Russia ready to honour holiday ceasefire if Ukraine reciprocates as deadly strikes continue - TRT World"
+    "'Ukraine ceasefire predictably ends in bloodbath as Russia aims to cause maximum damage before deadlines' - The Mirror",
+    "Russia Launches Six Waves of Missile Attacks in an Attempt to Cripple Ukraine\u2019s Critical Infrastructure - UNITED24 Media",
+    "Deadly Russian strike on Kyiv damages residential buildings and a school - BBC"
    ]
   },
   "today": [
