@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T09:00:20.458944-05:00",
+ "updated": "2026-12-23T09:05:20.480439-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3577.22,
-   "feed": "real-time gold (PAXG, matched to spot +14.33)",
-   "time": "2026-12-23T08:55:00-05:00"
+   "price": 3581.45,
+   "feed": "real-time gold (PAXG, matched to spot +15.50)",
+   "time": "2026-12-23T09:00:00-05:00"
   }
  },
  "stats": {
@@ -242,9 +242,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Beyond \u201cSecurity First\u201d: Reconstruction Considerations for a Lebanon Still at War - The Tahrir Institute for Middle East Policy -",
-    "John Fredriksen, the Tanker War and a well-earned gin and tonic: A Lloyd\u2019s underwriter tells the inside story - TradeWinds News",
-    "Germany\u2019s incoming military chief warns Putin\u2019s war machine has a \u2018fatal weakness\u2019 - London Business News"
+    "Russian Strikes Kill At Least 10 In Ukraine On Eve Of Christmas Ceasefire - BBC",
+    "Russia ready to honour holiday ceasefire if Ukraine reciprocates as deadly strikes continue - TRT World",
+    "Beyond \u201cSecurity First\u201d: Reconstruction Considerations for a Lebanon Still at War - The Tahrir Institute for Middle East Policy -"
    ]
   },
   "today": [
