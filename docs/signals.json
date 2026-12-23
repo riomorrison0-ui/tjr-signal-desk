@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T04:10:20.333096-05:00",
+ "updated": "2026-12-23T04:15:20.263705-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3607.61,
-   "feed": "real-time gold (PAXG, matched to spot +14.62)",
-   "time": "2026-12-23T04:05:00-05:00"
+   "price": 3606.32,
+   "feed": "real-time gold (PAXG, matched to spot +12.66)",
+   "time": "2026-12-23T04:10:00-05:00"
   }
  },
  "stats": {
@@ -253,11 +253,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Book Aid International on the importance of books in face of war and aid cuts - The Bookseller",
-    "Weakness as a Driver of Escalation? Russia\u2019s Covert Campaign in Europe - www.inss.org.il",
-    "Five updates from the Ukraine-Russia war as nine people killed in strikes - The Independent"
+    "North Korea\u2019s powerful KN-30 missile used in Ukraine as early as 2024: Report - NK News",
+    "Russia mounts ferocious attack on Kyiv a day before ceasefire - www.thenationalnews.com",
+    "Book Aid International on the importance of books in face of war and aid cuts - The Bookseller"
    ]
   },
   "today": [
