@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T22:10:20.428623-05:00",
+ "updated": "2026-12-22T22:15:20.473540-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3605.3,
-   "feed": "real-time gold (PAXG, matched to spot +15.78)",
-   "time": "2026-12-22T22:05:00-05:00"
+   "price": 3603.53,
+   "feed": "real-time gold (PAXG, matched to spot +16.69)",
+   "time": "2026-12-22T22:10:00-05:00"
   }
  },
  "stats": {
@@ -255,9 +255,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt - The Guardian",
-    "North Korean labor in Russia and the diplomatic cost of European sanctions - NK News",
-    "Russian ballistic missiles batter Kyiv ahead of an announced ceasefire, killing at least one - CNN"
+    "How Iran war redrew world's energy map in 2026 - The National",
+    "Italy reopens a murky Cold War cold case: The murder of filmmaker Pasolini - POLITICO.eu",
+    "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt - The Guardian"
    ]
   },
   "today": [
