@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T20:00:20.326791-05:00",
+ "updated": "2026-12-22T20:05:20.724769-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3604.32,
-   "feed": "real-time gold (PAXG, matched to spot +13.59)",
-   "time": "2026-12-22T19:55:00-05:00"
+   "price": 3603.3,
+   "feed": "real-time gold (PAXG, matched to spot +12.40)",
+   "time": "2026-12-22T20:00:00-05:00"
   }
  },
  "stats": {
@@ -253,11 +253,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Russian energy sanctions licences expire - Solicitors Journal",
-    "Russia pounds Ukraine\u2019s Kyiv, Zaporizhzhia ahead of Christmas ceasefire - Al Jazeera",
-    "International Fencing Federation moves tournaments out of EU over Russia sanctions - The Kyiv Independent"
+    "Ukraine\u2019s war-hero ambassador to U.K. resigns, reopening political wounds - The Washington Post",
+    "BP, Flush With War-Driven Profits, Funds Last Deepwater Horizon Claims - WSJ",
+    "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on - Arab News"
    ]
   },
   "today": [
