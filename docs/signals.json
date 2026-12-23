@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T06:05:20.446783-05:00",
+ "updated": "2026-12-23T06:10:20.441011-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3606.99,
-   "feed": "real-time gold (PAXG, matched to spot +18.19)",
-   "time": "2026-12-23T06:00:00-05:00"
+   "price": 3606.98,
+   "feed": "real-time gold (PAXG, matched to spot +17.19)",
+   "time": "2026-12-23T06:05:00-05:00"
   }
  },
  "stats": {
@@ -259,9 +259,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume - Euronews",
-    "Man City to suggest their own punishment in any potential sanctions hearing - talkSPORT",
-    "IDF confirms strike on underground Hezbollah missile plant deep inside Lebanon - The Times of Israel"
+    "Statins linked to lower glaucoma risk and less treatment escalation - Ophthalmology Times",
+    "Denmark becomes seventh nation to buy Joint Strike Missile - UK Defence Journal",
+    "Putin\u2019s War in Ukraine Shows No Sign of Ending Despite Holiday Halts - Bloomberg"
    ]
   },
   "today": [
