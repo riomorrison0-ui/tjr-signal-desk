@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T01:05:20.288921-05:00",
+ "updated": "2026-12-23T01:10:20.285254-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3592.42,
-   "feed": "real-time gold (PAXG, matched to spot +15.96)",
-   "time": "2026-12-23T01:00:00-05:00"
+   "price": 3592.61,
+   "feed": "real-time gold (PAXG, matched to spot +16.58)",
+   "time": "2026-12-23T01:05:00-05:00"
   }
  },
  "stats": {
@@ -253,11 +253,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "US, Israel have \u2018no immediate plan\u2019 for return to war with Iran: Trump - The New Region",
-    "IMF clears $1.6B for Ukraine as war dims growth outlook - Anadolu Ajans\u0131",
-    "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters"
+    "Democrats Should Be Cautious About Ending the Iran War - The Dispatch",
+    "I live in Moscow. This is what Russians really think of Putin\u2019s war - The i Paper",
+    "Amid horrific Ukraine War casualties, Christmas brings a message of peace \u2013 Murdo Fraser - The Scotsman"
    ]
   },
   "today": [
