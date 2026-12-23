@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T19:15:20.306218-05:00",
+ "updated": "2026-12-22T19:20:20.339313-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3602.36,
-   "feed": "real-time gold (PAXG, matched to spot +11.64)",
-   "time": "2026-12-22T19:10:00-05:00"
+   "price": 3600.19,
+   "feed": "real-time gold (PAXG, matched to spot +12.34)",
+   "time": "2026-12-22T19:15:00-05:00"
   }
  },
  "stats": {
@@ -249,11 +249,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Ukraine\u2019s war-hero ambassador to U.K. resigns, reopening political wounds - The Washington Post",
-    "UNSC Sanctions Committee Amends Entity on 1533 List 23 December - Mirage News",
-    "Fantasies and Double Standards Produced the War on Iran - Democracy for the Arab World Now"
+    "International Fencing Federation moves tournaments out of EU over Russia sanctions - The Kyiv Independent",
+    "How storms foiled French invasion of Ireland 230 years ago - The Times",
+    "Ukraine\u2019s war-hero ambassador to U.K. resigns, reopening political wounds - The Washington Post"
    ]
   },
   "today": [
