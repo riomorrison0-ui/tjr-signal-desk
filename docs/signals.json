@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T08:25:20.453914-05:00",
+ "updated": "2026-12-23T08:30:20.470692-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3600.96,
-   "feed": "real-time gold (PAXG, matched to spot +18.01)",
-   "time": "2026-12-23T08:20:00-05:00"
+   "price": 3598.21,
+   "feed": "real-time gold (PAXG, matched to spot +12.43)",
+   "time": "2026-12-23T08:25:00-05:00"
   }
  },
  "stats": {
@@ -266,9 +266,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "\u2018Prevent a New Full-Scale War\u2019: Lavrov Says Moscow Ready to Broker Iran-Gulf Dialogue - Palestine Chronicle",
-    "Russia seeks to prevent full-scale war in Gulf through dialogue - TRT World",
-    "US war with Iran puts migrant workers\u2019 rights in the firing line - The New Arab"
+    "Beyond \u201cSecurity First\u201d: Reconstruction Considerations for a Lebanon Still at War - The Tahrir Institute for Middle East Policy -",
+    "John Fredriksen, the Tanker War and a well-earned gin and tonic: A Lloyd\u2019s underwriter tells the inside story - TradeWinds News",
+    "Germany\u2019s incoming military chief warns Putin\u2019s war machine has a \u2018fatal weakness\u2019 - London Business News"
    ]
   },
   "today": [
