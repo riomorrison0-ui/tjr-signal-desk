@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T01:20:20.269860-05:00",
+ "updated": "2026-12-23T01:25:20.260012-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3594.14,
-   "feed": "real-time gold (PAXG, matched to spot +17.07)",
-   "time": "2026-12-23T01:15:00-05:00"
+   "price": 3591.01,
+   "feed": "real-time gold (PAXG, matched to spot +16.89)",
+   "time": "2026-12-23T01:20:00-05:00"
   }
  },
  "stats": {
@@ -255,9 +255,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Zelenskyi: Ukraine successfully uses FP-7 ballistic missile against Russian military target for first time - \u0420\u0443\u0431\u0440\u0438\u043a\u0430",
     "Democrats Should Be Cautious About Ending the Iran War - The Dispatch",
-    "I live in Moscow. This is what Russians really think of Putin\u2019s war - The i Paper",
-    "Amid horrific Ukraine War casualties, Christmas brings a message of peace \u2013 Murdo Fraser - The Scotsman"
+    "I live in Moscow. This is what Russians really think of Putin\u2019s war - The i Paper"
    ]
   },
   "today": [
