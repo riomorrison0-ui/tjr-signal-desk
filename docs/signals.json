@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T07:55:20.446734-05:00",
+ "updated": "2026-12-23T08:00:20.448541-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3599.16,
-   "feed": "real-time gold (PAXG, matched to spot +17.16)",
-   "time": "2026-12-23T07:50:00-05:00"
+   "price": 3600.49,
+   "feed": "real-time gold (PAXG, matched to spot +16.55)",
+   "time": "2026-12-23T07:55:00-05:00"
   }
  },
  "stats": {
@@ -236,7 +236,14 @@
   ]
  },
  "news": {
-  "blackout": null,
+  "blackout": {
+   "title": "Core PCE Price Index m/m",
+   "country": "USD",
+   "impact": "High",
+   "time": "2026-12-23T13:30:00+00:00",
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
   "next": [
    {
     "title": "Core PCE Price Index m/m",
@@ -257,11 +264,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Poland's president just vetoed a law against Russia's sanctions cheats, and a minister says he picked the wrong side - Euromaidan Press",
-    "Russian strikes hit Ukraine hours before Christmas ceasefire - Sky News",
-    "Sudan: 380,000 people now displaced by the escalation amid \u2018colossal\u2019 needs - UN News"
+    "Thailand seeks Russia\u2019s help tracing 39 Thais reportedly lured into Ukraine war - The Independent",
+    "Kremlin says Russia will stick to holiday ceasefire - Reuters",
+    "Poland's president just vetoed a law against Russia's sanctions cheats, and a minister says he picked the wrong side - Euromaidan Press"
    ]
   },
   "today": [
