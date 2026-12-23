@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T04:25:20.304988-05:00",
+ "updated": "2026-12-23T04:30:20.278102-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3603.14,
-   "feed": "real-time gold (PAXG, matched to spot +16.88)",
-   "time": "2026-12-23T04:20:00-05:00"
+   "price": 3603.59,
+   "feed": "real-time gold (PAXG, matched to spot +16.59)",
+   "time": "2026-12-23T04:25:00-05:00"
   }
  },
  "stats": {
@@ -255,9 +255,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "North Korea\u2019s powerful KN-30 missile used in Ukraine as early as 2024: Report - NK News",
-    "Russia mounts ferocious attack on Kyiv a day before ceasefire - www.thenationalnews.com",
-    "Book Aid International on the importance of books in face of war and aid cuts - The Bookseller"
+    "Sweden Joins Germany to Develop and Buy Taurus Neo Cruise Missile - The Defense Post",
+    "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire - Al Jazeera",
+    "IEA chief warns US-Iran war as ushered in 'new energy world' - Middle East Online"
    ]
   },
   "today": [
@@ -7003,7 +7003,7 @@
    "notes": [],
    "strategy": "rsi2",
    "entry_type": "market",
-   "hold_until": "2027-01-02T02:30:00-05:00",
+   "hold_until": "2026-12-23T04:30:00-05:00",
    "why": "Sharp rally (RSI(2) 87) against the 30min trend: fade it back to the 5-bar average",
    "sent_at": "2026-12-23T02:30:20.273963-05:00",
    "initial_status": "open",
