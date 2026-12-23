@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T01:35:20.290996-05:00",
+ "updated": "2026-12-23T01:40:20.263779-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3592.34,
-   "feed": "real-time gold (PAXG, matched to spot +17.65)",
-   "time": "2026-12-23T01:30:00-05:00"
+   "price": 3594.7,
+   "feed": "real-time gold (PAXG, matched to spot +17.29)",
+   "time": "2026-12-23T01:35:00-05:00"
   }
  },
  "stats": {
@@ -255,9 +255,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Poland\u2019s Nawrocki Vetoes Russia Sanctions Bill Over Free Speech - ClashReport",
     "Zelenskyi: Ukraine successfully uses FP-7 ballistic missile against Russian military target for first time - \u0420\u0443\u0431\u0440\u0438\u043a\u0430",
-    "Democrats Should Be Cautious About Ending the Iran War - The Dispatch",
-    "I live in Moscow. This is what Russians really think of Putin\u2019s war - The i Paper"
+    "Democrats Should Be Cautious About Ending the Iran War - The Dispatch"
    ]
   },
   "today": [
