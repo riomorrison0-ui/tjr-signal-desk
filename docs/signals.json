@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T17:35:20.436297-05:00",
+ "updated": "2026-12-23T17:40:20.454589-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3624.01,
-   "feed": "real-time gold (PAXG, matched to spot +22.81)",
-   "time": "2026-12-23T17:30:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +22.87)",
+   "time": "2026-12-23T17:35:00-05:00"
   }
  },
  "stats": {
@@ -243,12 +243,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "From Outlaw to Iraq War Opponent: How Clint Eastwood Changed His View of Heroism - \u0627\u0644\u062d\u0631\u0629",
-    "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks - UN News",
-    "An hours-long Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine - Los Angeles Times"
+    "US judge rules part of Trump's ICC sanctions violates First Amendment - Anadolu Ajans\u0131",
+    "Russia unleashed strikes on Ukraine ahead of a Christmas ceasefire - NPR",
+    "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine - AP News"
    ]
   },
   "today": [
