@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T07:10:20.429007-05:00",
+ "updated": "2026-12-23T07:15:20.433166-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3603.9,
-   "feed": "real-time gold (PAXG, matched to spot +17.61)",
-   "time": "2026-12-23T07:05:00-05:00"
+   "price": 3602.8,
+   "feed": "real-time gold (PAXG, matched to spot +18.01)",
+   "time": "2026-12-23T07:10:00-05:00"
   }
  },
  "stats": {
@@ -259,9 +259,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "EU Introduces 22nd Sanctions Package Against Russia - Legal 500",
-    "\u2018I declare a thumb war\u2019: Trump mocked for 36-second handshake with Israel\u2019s new PM - The Independent",
-    "China just fired a missile from orbit\u2014beating the US to a Key \u2018Golden Dome\u2019 tech - Aerospace Global News"
+    "Family seeks Swansea captain\u2019s missing sextant and two First World War medals - Herald.Wales",
+    "Ukraine hit by \u2018massive\u2019 Russian attack before Christmas ceasefire - POLITICO.eu",
+    "Russia attacks Ukraine with missiles and drones hours before Christmas ceasefire - The Irish Times"
    ]
   },
   "today": [
