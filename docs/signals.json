@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T15:15:20.347666-05:00",
+ "updated": "2026-12-23T15:20:20.362862-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3613.35,
-   "feed": "real-time gold (PAXG, matched to spot +20.42)",
-   "time": "2026-12-23T15:10:00-05:00"
+   "price": 3616.89,
+   "feed": "real-time gold (PAXG, matched to spot +21.27)",
+   "time": "2026-12-23T15:15:00-05:00"
   }
  },
  "stats": {
@@ -246,9 +246,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios - Reuters",
-    "Winter Gas Crunch Squeezes Iran\u2019s War-Strained Economy - Energy Intelligence",
-    "Ukraine's drone chief on record Russian losses, isolating Crimea, and the future of war - The Kyiv Independent"
+    "How Iraq\u2019s new strongman is gaining from America\u2019s war with Iran - The Economist",
+    "Finnish fighter jets shoot down suspected drone or missile in country\u2019s airspace - NBC News",
+    "Hind Rajab Foundation seeks probe into Israeli soldier over war crimes in Lebanon - Anadolu Ajans\u0131"
    ]
   },
   "today": [
