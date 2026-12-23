@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T16:30:20.345957-05:00",
+ "updated": "2026-12-23T16:35:20.409458-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3623.1,
-   "feed": "real-time gold (PAXG, matched to spot +20.22)",
-   "time": "2026-12-23T16:25:00-05:00"
+   "price": 3622.97,
+   "feed": "real-time gold (PAXG, matched to spot +20.38)",
+   "time": "2026-12-23T16:30:00-05:00"
   }
  },
  "stats": {
@@ -246,9 +246,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Russian strikes kill 17 and wound dozens in Ukraine ahead of Christmas ceasefire - Radio News Hub",
     "Christmas ceasefire between Russia, Ukraine goes into effect - Anadolu Ajans\u0131",
-    "A Christmas shadowed by war, far from home | Daily Sabah - Daily Sabah",
-    "Russia and Ukraine begin first phase of Christmas ceasefire as Kyiv warns it will 'respond to violations' - LBC"
+    "A Christmas shadowed by war, far from home | Daily Sabah - Daily Sabah"
    ]
   },
   "today": [
