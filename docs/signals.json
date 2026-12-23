@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T05:35:20.464418-05:00",
+ "updated": "2026-12-23T05:40:20.446839-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3605.97,
-   "feed": "real-time gold (PAXG, matched to spot +17.62)",
-   "time": "2026-12-23T05:30:00-05:00"
+   "price": 3608.01,
+   "feed": "real-time gold (PAXG, matched to spot +18.13)",
+   "time": "2026-12-23T05:35:00-05:00"
   }
  },
  "stats": {
@@ -259,9 +259,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "When war reaches supermarket shelves | Daily Sabah - Daily Sabah",
-    "Russian strikes kill civilians in Ukrainian cities on eve of Christmas ceasefire - Surrey Comet",
-    "Are the US and Israel shifting strategy in the war on Iran? - Al Jazeera"
+    "Russian strikes kill civilians in Ukrainian cities on eve of Christmas ceasefire - Alloa Advertiser",
+    "Israeli warplanes carry out 2 airstrikes in eastern Lebanon despite ceasefire - Anadolu Ajans\u0131",
+    "Sweden Signs Agreement To Acquire Taurus NEO Missile - Aviation Week"
    ]
   },
   "today": [
