@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T02:35:20.259537-05:00",
+ "updated": "2026-12-23T02:40:20.285896-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3601.12,
-   "feed": "real-time gold (PAXG, matched to spot +14.81)",
-   "time": "2026-12-23T02:30:00-05:00"
+   "price": 3603.93,
+   "feed": "real-time gold (PAXG, matched to spot +15.50)",
+   "time": "2026-12-23T02:35:00-05:00"
   }
  },
  "stats": {
@@ -253,11 +253,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "\u2018Mom, I\u2019m hungry\u2019: War displaces families in Yemen\u2019s Taiz as blockade worsens suffering - Anadolu Ajans\u0131",
-    "Ukraine War, Day 1,763: Russia Murders 9+ Civilians in Kyiv and Zaporizhzhia - EA WorldView",
-    "IEA chief expects Iran war to have lasting impact on energy market - EnergyWatch"
+    "After a Brief Overnight Reprieve, Ukrainians Wake to Another Russian Ballistic Missile Attack - UNITED24 Media",
+    "Deadly Russian attacks hit Ukraine ahead of promised ceasefire - TVP World",
+    "\u2018Mom, I\u2019m hungry\u2019: War displaces families in Yemen\u2019s Taiz as blockade worsens suffering - Anadolu Ajans\u0131"
    ]
   },
   "today": [
