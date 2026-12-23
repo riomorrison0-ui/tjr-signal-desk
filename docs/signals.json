@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T10:00:20.455131-05:00",
+ "updated": "2026-12-23T10:05:20.446246-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3582.14,
-   "feed": "real-time gold (PAXG, matched to spot +17.11)",
-   "time": "2026-12-23T09:55:00-05:00"
+   "price": 3575.62,
+   "feed": "real-time gold (PAXG, matched to spot +17.55)",
+   "time": "2026-12-23T10:00:00-05:00"
   }
  },
  "stats": {
@@ -240,11 +240,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Trump fires off 2 am text warning the media that Congress\u2019 AI chip bill could trigger trade war - The Independent",
-    "The ceasefire is due to begin today at 23:00 - Arakhamia - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "Russian missile, drone barrage kills 16 in Ukraine ahead of Christmas ceasefire - Firstpost"
+    "Chilling effects of Trump\u2019s war on free speech extend far beyond campuses - Middle Tennessee State University",
+    "An Hourslong Russian Barrage on the Eve of a Christmas Ceasefire Kills 16 in Ukraine - Military.com",
+    "Trump fires off 2 am text warning the media that Congress\u2019 AI chip bill could trigger trade war - The Independent"
    ]
   },
   "today": [
