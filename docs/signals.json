@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T18:05:22.837923-05:00",
+ "updated": "2026-12-23T18:10:20.366360-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3623.07,
-   "feed": "real-time gold (PAXG, matched to spot +21.68)",
-   "time": "2026-12-23T18:00:00-05:00"
+   "price": 3625.07,
+   "feed": "real-time gold (PAXG, matched to spot +21.04)",
+   "time": "2026-12-23T18:05:00-05:00"
   }
  },
  "stats": {
@@ -244,11 +244,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "US judge rules part of Trump's ICC sanctions violates First Amendment - Anadolu Ajans\u0131",
-    "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire - Al Jazeera",
-    "Voters Want an End to the Iran War. Why Are Democrats So Focused on China? - Truthout"
+    "A soldier\u2019s viewpoint ahead of the planned Ukraine-Russia ceasefire - NBC News",
+    "SpaceX Admits Starlink Curbs That Hamper Ukraine's War Effort As Kyiv Challenges Their Legality - Radio Free Europe/Radio Liberty",
+    "US judge rules part of Trump's ICC sanctions violates First Amendment - Anadolu Ajans\u0131"
    ]
   },
   "today": [
