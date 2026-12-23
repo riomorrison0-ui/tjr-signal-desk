@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T06:35:20.460277-05:00",
+ "updated": "2026-12-23T06:40:20.480266-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3605.2,
-   "feed": "real-time gold (PAXG, matched to spot +17.89)",
-   "time": "2026-12-23T06:30:00-05:00"
+   "price": 3603.57,
+   "feed": "real-time gold (PAXG, matched to spot +17.00)",
+   "time": "2026-12-23T06:35:00-05:00"
   }
  },
  "stats": {
@@ -259,9 +259,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "U.S. Economic Sanctions Haven\u2019t Fazed Its Global Adversaries - WSJ",
     "Fertilizer maker CF faces dimmer outlook after Iran war windfall - Reuters",
-    "Statins linked to lower glaucoma risk and less treatment escalation - Ophthalmology Times",
-    "New US chip bill threatens to widen tech war pain to suppliers, allies - Reuters"
+    "Statins linked to lower glaucoma risk and less treatment escalation - Ophthalmology Times"
    ]
   },
   "today": [
