@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T15:30:20.372522-05:00",
+ "updated": "2026-12-23T15:35:20.350869-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3616.73,
-   "feed": "real-time gold (PAXG, matched to spot +21.70)",
-   "time": "2026-12-23T15:25:00-05:00"
+   "price": 3619.89,
+   "feed": "real-time gold (PAXG, matched to spot +19.82)",
+   "time": "2026-12-23T15:30:00-05:00"
   }
  },
  "stats": {
@@ -246,9 +246,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Cold War Covert Operations and Christian Realism - providencemag.com",
     "How Iraq\u2019s new strongman is gaining from America\u2019s war with Iran - The Economist",
-    "Finnish fighter jets shoot down suspected drone or missile in country\u2019s airspace - NBC News",
-    "Hind Rajab Foundation seeks probe into Israeli soldier over war crimes in Lebanon - Anadolu Ajans\u0131"
+    "Finnish fighter jets shoot down suspected drone or missile in country\u2019s airspace - NBC News"
    ]
   },
   "today": [
