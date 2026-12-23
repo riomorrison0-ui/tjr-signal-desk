@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T19:00:20.642213-05:00",
+ "updated": "2026-12-22T19:05:20.533984-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3605.86,
-   "feed": "real-time gold (PAXG, matched to spot +13.13)",
-   "time": "2026-12-22T18:55:00-05:00"
+   "price": 3604.97,
+   "feed": "real-time gold (PAXG, matched to spot +13.45)",
+   "time": "2026-12-22T19:00:00-05:00"
   }
  },
  "stats": {
@@ -251,43 +251,91 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Fantasies and Double Standards Produced the War on Iran - Democracy for the Arab World Now",
-    "Senate Armed Services Committee announces hearings focused on the war in Iran - NPR",
-    "Ukraine\u2019s war-hero ambassador to U.K. resigns, reopening political wounds - The Washington Post"
+    "Ukraine\u2019s war-hero ambassador to U.K. resigns, reopening political wounds - The Washington Post",
+    "UNSC Sanctions Committee Amends Entity on 1533 List 23 December - Mirage News",
+    "Fantasies and Double Standards Produced the War on Iran - Democracy for the Arab World Now"
    ]
   },
   "today": [
    {
-    "title": "ADP Weekly Employment Change",
+    "title": "Core PCE Price Index m/m",
     "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-22T13:15:00+00:00",
-    "forecast": "",
-    "previous": "1.3K"
+    "impact": "High",
+    "time": "2026-12-23T13:30:00+00:00",
+    "forecast": "0.2%",
+    "previous": "0.3%"
    },
    {
-    "title": "CB Consumer Confidence",
+    "title": "Final GDP q/q",
+    "country": "USD",
+    "impact": "High",
+    "time": "2026-12-23T13:30:00+00:00",
+    "forecast": "4.3%",
+    "previous": "4.3%"
+   },
+   {
+    "title": "Final GDP Price Index q/q",
     "country": "USD",
     "impact": "Medium",
-    "time": "2026-12-22T15:00:00+00:00",
-    "forecast": "101.6",
-    "previous": "103.3"
+    "time": "2026-12-23T13:30:00+00:00",
+    "forecast": "1.9%",
+    "previous": "1.9%"
    },
    {
-    "title": "Richmond Manufacturing Index",
+    "title": "Core Durable Goods Orders m/m",
     "country": "USD",
     "impact": "Low",
-    "time": "2026-12-22T15:00:00+00:00",
-    "forecast": "4",
-    "previous": "3"
+    "time": "2026-12-23T13:30:00+00:00",
+    "forecast": "0.4%",
+    "previous": "0.5%"
    },
    {
-    "title": "API Weekly Statistical Bulletin",
+    "title": "Durable Goods Orders m/m",
     "country": "USD",
     "impact": "Low",
-    "time": "2026-12-22T21:30:00+00:00",
-    "forecast": "",
-    "previous": ""
+    "time": "2026-12-23T13:30:00+00:00",
+    "forecast": "-0.7%",
+    "previous": "0.2%"
+   },
+   {
+    "title": "Personal Income m/m",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-23T13:30:00+00:00",
+    "forecast": "0.3%",
+    "previous": "0.7%"
+   },
+   {
+    "title": "Personal Spending m/m",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-23T13:30:00+00:00",
+    "forecast": "0.3%",
+    "previous": "0.3%"
+   },
+   {
+    "title": "New Home Sales",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-23T15:00:00+00:00",
+    "forecast": "655K",
+    "previous": "701K"
+   },
+   {
+    "title": "Crude Oil Inventories",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-23T15:30:00+00:00",
+    "forecast": "-0.9M",
+    "previous": "-2.1M"
+   },
+   {
+    "title": "Natural Gas Storage",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-23T17:00:00+00:00",
+    "forecast": "-100B",
+    "previous": "-55B"
    }
   ],
   "ok_calendar": true,
