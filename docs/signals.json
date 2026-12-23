@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T03:25:20.303746-05:00",
+ "updated": "2026-12-23T03:30:20.303554-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3603.86,
-   "feed": "real-time gold (PAXG, matched to spot +15.96)",
-   "time": "2026-12-23T03:20:00-05:00"
+   "price": 3604.98,
+   "feed": "real-time gold (PAXG, matched to spot +15.98)",
+   "time": "2026-12-23T03:25:00-05:00"
   }
  },
  "stats": {
@@ -255,9 +255,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "US War on Iran, Day 299: Israel\u2019s Eisenkot Visits Trump - EA WorldView",
-    "Missile War Monitor: Russia pounds Kyiv's power and water on the eve of the Christmas truce - IntelliNews",
-    "Russia pummels Ukraine hours before Christmas ceasefire - The Telegraph"
+    "Banks, Ships And Board Seats: What Is In The EU\u2019s Proposed 22nd Sanctions Package? - Legal 500",
+    "Israeli army kills 3 Gazans in new violation of ceasefire - Anadolu Ajans\u0131",
+    "From sanctions to cooperation: EU offers Israel a diplomatic reset - Ynetnews"
    ]
   },
   "today": [
