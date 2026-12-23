@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T14:40:20.426616-05:00",
+ "updated": "2026-12-23T14:45:20.582549-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3606.85,
-   "feed": "real-time gold (PAXG, matched to spot +19.65)",
-   "time": "2026-12-23T14:35:00-05:00"
+   "price": 3607.35,
+   "feed": "real-time gold (PAXG, matched to spot +20.35)",
+   "time": "2026-12-23T14:40:00-05:00"
   }
  },
  "stats": {
@@ -246,9 +246,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Shield\u2019s Hivemind fires first missile from an Air Force Collaborative Combat Aircraft - shield.ai",
-    "Russia kills two civilians and injures 20 more in missile barrage of Ukraine on eve of Christmas ceasefire - Morning Star | The People\u2019s Daily | Morning Star",
-    "Russia rains missiles on Ukraine ahead of \u2018Christmas ceasefire\u2019 - Channel 4"
+    "Ukraine's drone chief on record Russian losses, isolating Crimea, and the future of war - The Kyiv Independent",
+    "Exclusive: Zelensky says he warned Trump hours before massive Russian attack - Axios",
+    "Shield\u2019s Hivemind fires first missile from an Air Force Collaborative Combat Aircraft - shield.ai"
    ]
   },
   "today": [
