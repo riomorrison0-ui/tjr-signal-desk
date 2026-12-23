@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-22T19:30:20.372028-05:00",
+ "updated": "2026-12-22T19:35:20.334778-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3603.58,
-   "feed": "real-time gold (PAXG, matched to spot +15.01)",
-   "time": "2026-12-22T19:25:00-05:00"
+   "price": 3603.8,
+   "feed": "real-time gold (PAXG, matched to spot +15.71)",
+   "time": "2026-12-22T19:30:00-05:00"
   }
  },
  "stats": {
-  "trades": 52,
+  "trades": 53,
   "wins": 30,
-  "win_rate": 57.7,
-  "total_r": -2.88,
-  "avg_r": -0.055,
-  "balance": 1936.09,
+  "win_rate": 56.6,
+  "total_r": -3.28,
+  "avg_r": -0.062,
+  "balance": 1927.24,
   "start_balance": 2000.0,
   "curve": [
    {
@@ -224,6 +224,10 @@
    {
     "t": "2026-12-22T09:50:00-05:00",
     "balance": 1936.09
+   },
+   {
+    "t": "2026-12-22T19:35:00-05:00",
+    "balance": 1927.24
    }
   ]
  },
@@ -249,11 +253,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "International Fencing Federation moves tournaments out of EU over Russia sanctions - The Kyiv Independent",
-    "How storms foiled French invasion of Ireland 230 years ago - The Times",
-    "Ukraine\u2019s war-hero ambassador to U.K. resigns, reopening political wounds - The Washington Post"
+    "Russian energy sanctions licences expire - Solicitors Journal",
+    "U.S. Pressure Needed To Prevent Expansion of War in Sudan - The Foundation for Defense of Democracies",
+    "Russia pounds Ukraine\u2019s Kyiv, Zaporizhzhia ahead of Christmas ceasefire - Al Jazeera"
    ]
   },
   "today": [
@@ -6991,12 +6995,14 @@
    "bias": "",
    "killzone": "",
    "valid_until": "2026-12-22T14:30:00-05:00",
-   "status": "open",
+   "status": "loss",
    "fill_time": "2026-12-22T14:30:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
+   "exit_time": "2026-12-22T19:35:00-05:00",
+   "exit_price": 3603.8,
+   "r": -0.398,
+   "notes": [
+    "legs: TP2 early"
+   ],
    "strategy": "rsi2",
    "entry_type": "market",
    "hold_until": "2026-12-22T19:30:00-05:00",
@@ -7014,7 +7020,10 @@
      "tp": 3564.62,
      "r_mult": 1.0,
      "lots": 0.01,
-     "status": "open"
+     "status": "early",
+     "exit_price": 3603.8,
+     "exit_time": "2026-12-22T19:35:00-05:00",
+     "r": -0.402
     }
    ],
    "news": {
@@ -7027,7 +7036,8 @@
      "forecast": "0.2%",
      "previous": "0.3%"
     }
-   }
+   },
+   "pnl_gbp": -8.85
   },
   {
    "id": "XAUUSD-rsi2-20261222-0925-SELL",
