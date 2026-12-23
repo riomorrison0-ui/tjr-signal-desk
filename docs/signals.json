@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T10:30:20.466849-05:00",
+ "updated": "2026-12-23T10:35:20.493291-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3577.23,
-   "feed": "real-time gold (PAXG, matched to spot +15.38)",
-   "time": "2026-12-23T10:25:00-05:00"
+   "price": 3577.13,
+   "feed": "real-time gold (PAXG, matched to spot +13.91)",
+   "time": "2026-12-23T10:30:00-05:00"
   }
  },
  "stats": {
@@ -240,11 +240,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Russia steps up attacks on Ukrainian cities before Christmas ceasefire; Italy reportedly to donate Eurofighters(Ukraine Battlefield update, day 1,762) - EUobserver",
-    "At Suez War Memorial, Herzog Says Military Victory Is Not Enough, Katz Sounds Alarm Over Iran\u2019s Nuclear Threat - The Media Line",
-    "UN chief: \u2018Choose peace\u2019 as millions face war this holiday season - UN News"
+    "Finnish Air Force Shoots Down Drone or Missile Near Pihtipudas - MiGFlug",
+    "Putin\u2019s intelligence chief raises spectre of World War III as Europe accelerates rearmament - London Business News",
+    "Russian strikes kill 17 and wound dozens in Ukraine ahead of Christmas ceasefire - www.eastkilbridetoday.co.uk"
    ]
   },
   "today": [
