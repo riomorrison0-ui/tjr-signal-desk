@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T12:05:20.368104-05:00",
+ "updated": "2026-12-23T12:10:20.343546-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3595.99,
-   "feed": "real-time gold (PAXG, matched to spot +17.87)",
-   "time": "2026-12-23T12:00:00-05:00"
+   "price": 3595.53,
+   "feed": "real-time gold (PAXG, matched to spot +18.75)",
+   "time": "2026-12-23T12:05:00-05:00"
   }
  },
  "stats": {
@@ -242,9 +242,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Canada\u2019s UAE Deal and Its Complicity in Sudan\u2019s War - African Arguments",
-    "Nigeria sanctions individuals and firms suspected of financing Ansaru, Iswap and Ipob terror groups - BBC",
-    "Christmas ceasefire to begin at 11:01 p.m. Kyiv time as Russia's mass attack continues - The Kyiv Independent"
+    "\u201cThe Hybrid War Is Entering a New Level\u201d: Europe Warns of Growing Russian Threats in 2027 - UNITED24 Media",
+    "Russia strikes Ukraine ahead of Christmas ceasefire. What happened to Donald Trump\u2019s promise of peace? - Open Magazine",
+    "Cheaper gas for Europe or more money for Russia's war? Ukrainian energy expert weighs Trump envoy Jared Kushner's plan to restart transit through Ukraine - Euromaidan Press"
    ]
   },
   "today": [
