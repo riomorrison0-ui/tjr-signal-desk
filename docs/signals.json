@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T12:35:20.402738-05:00",
+ "updated": "2026-12-23T12:40:20.816421-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3602.77,
-   "feed": "real-time gold (PAXG, matched to spot +19.25)",
-   "time": "2026-12-23T12:30:00-05:00"
+   "price": 3605.02,
+   "feed": "real-time gold (PAXG, matched to spot +18.60)",
+   "time": "2026-12-23T12:35:00-05:00"
   }
  },
  "stats": {
@@ -239,12 +239,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 6,
    "examples": [
+    "Israeli army kills 8 Gazans in new violation of ceasefire - Anadolu Ajans\u0131",
     "US House passes bill banning prediction market bets on war and death - Jurist.org",
-    "\u201cThe Hybrid War Is Entering a New Level\u201d: Europe Warns of Growing Russian Threats in 2027 - UNITED24 Media",
-    "Russian strikes kill at least 14 in Ukraine on eve of Christmas ceasefire - BBC"
+    "Pre-ceasefire attacks: Russia's 'words mean nothing' Ukrainians say - DW.com"
    ]
   },
   "today": [
