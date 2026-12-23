@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T04:40:20.306907-05:00",
+ "updated": "2026-12-23T04:45:20.268792-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3606.63,
-   "feed": "real-time gold (PAXG, matched to spot +17.24)",
-   "time": "2026-12-23T04:35:00-05:00"
+   "price": 3605.47,
+   "feed": "real-time gold (PAXG, matched to spot +17.23)",
+   "time": "2026-12-23T04:40:00-05:00"
   }
  },
  "stats": {
@@ -259,9 +259,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Sweden Joins Germany to Develop and Buy Taurus Neo Cruise Missile - The Defense Post",
-    "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire - Al Jazeera",
-    "IEA chief warns US-Iran war as ushered in 'new energy world' - Middle East Online"
+    "A City Under Siege in a War the World Barely Sees - DER SPIEGEL - The German View",
+    "Russia Intensifies Missile Attacks on Ukraine Ahead of Christmas Ceasefire - Modern Diplomacy",
+    "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire - France 24"
    ]
   },
   "today": [
