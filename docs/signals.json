@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T03:55:20.300654-05:00",
+ "updated": "2026-12-23T04:00:20.287698-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3608.38,
-   "feed": "real-time gold (PAXG, matched to spot +17.38)",
-   "time": "2026-12-23T03:50:00-05:00"
+   "price": 3608.36,
+   "feed": "real-time gold (PAXG, matched to spot +15.84)",
+   "time": "2026-12-23T03:55:00-05:00"
   }
  },
  "stats": {
@@ -255,9 +255,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Five updates from the Ukraine-Russia war as nine people killed in strikes - The Independent",
-    "Banks, Ships And Board Seats: What Is In The EU\u2019s Proposed 22nd Sanctions Package? - Legal 500",
-    "Israeli army kills 3 Gazans in new violation of ceasefire - Anadolu Ajans\u0131"
+    "Book Aid International on the importance of books in face of war and aid cuts - The Bookseller",
+    "Weakness as a Driver of Escalation? Russia\u2019s Covert Campaign in Europe - www.inss.org.il",
+    "Five updates from the Ukraine-Russia war as nine people killed in strikes - The Independent"
    ]
   },
   "today": [
