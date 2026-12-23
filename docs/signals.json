@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T02:25:20.284408-05:00",
+ "updated": "2026-12-23T02:30:20.273963-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3602.64,
-   "feed": "real-time gold (PAXG, matched to spot +15.98)",
-   "time": "2026-12-23T02:20:00-05:00"
+   "price": 3602.07,
+   "feed": "real-time gold (PAXG, matched to spot +16.70)",
+   "time": "2026-12-23T02:25:00-05:00"
   }
  },
  "stats": {
@@ -6980,6 +6980,66 @@
   "runtime_s": 3530
  },
  "signals": [
+  {
+   "id": "XAUUSD-rsi2-20261223-0225-SELL",
+   "instrument": "XAUUSD",
+   "side": "SELL",
+   "level_name": "rsi2",
+   "level": 3602.07,
+   "sweep_time": "2026-12-23T02:30:00-05:00",
+   "confirm_time": "2026-12-23T02:30:00-05:00",
+   "entry": 3602.07,
+   "stop": 3624.22,
+   "target": 3568.85,
+   "rr": 1.0,
+   "bias": "",
+   "killzone": "",
+   "valid_until": "2026-12-23T02:30:00-05:00",
+   "status": "open",
+   "fill_time": "2026-12-23T02:30:00-05:00",
+   "exit_time": null,
+   "exit_price": null,
+   "r": null,
+   "notes": [],
+   "strategy": "rsi2",
+   "entry_type": "market",
+   "hold_until": "2027-01-02T02:30:00-05:00",
+   "why": "Sharp rally (RSI(2) 87) against the 30min trend: fade it back to the 5-bar average",
+   "sent_at": "2026-12-23T02:30:20.273963-05:00",
+   "initial_status": "open",
+   "feed": "real-time gold (PAXG, matched to spot +16.70)",
+   "gbpusd": 1.27676,
+   "account_gbp": 1927.24,
+   "lots": 0.02,
+   "risk_pct": 2.0,
+   "legs": [
+    {
+     "n": 1,
+     "tp": 3591.0,
+     "r_mult": 0.5,
+     "lots": 0.01,
+     "status": "open"
+    },
+    {
+     "n": 3,
+     "tp": 3568.85,
+     "r_mult": 1.5,
+     "lots": 0.01,
+     "status": "open"
+    }
+   ],
+   "news": {
+    "risk": "high",
+    "next": {
+     "title": "Core PCE Price Index m/m",
+     "country": "USD",
+     "impact": "High",
+     "time": "2026-12-23T13:30:00+00:00",
+     "forecast": "0.2%",
+     "previous": "0.3%"
+    }
+   }
+  },
   {
    "id": "XAUUSD-rsi2-20261222-1425-SELL",
    "instrument": "XAUUSD",
