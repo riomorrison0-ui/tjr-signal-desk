@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T16:50:20.403729-05:00",
+ "updated": "2026-12-23T16:55:20.399599-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3624.59,
-   "feed": "real-time gold (PAXG, matched to spot +21.22)",
-   "time": "2026-12-23T16:45:00-05:00"
+   "price": 3624.01,
+   "feed": "real-time gold (PAXG, matched to spot +19.95)",
+   "time": "2026-12-23T16:50:00-05:00"
   }
  },
  "stats": {
@@ -246,9 +246,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "From Outlaw to Iraq War Opponent: How Clint Eastwood Changed His View of Heroism - \u0627\u0644\u062d\u0631\u0629",
     "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks - UN News",
-    "Russia unleashes deadly missile attacks on Ukraine just hours before Christmas ceasefire - ITVX",
-    "Russian strikes kill 17 and wound dozens in Ukraine ahead of Christmas ceasefire - Radio News Hub"
+    "Russia unleashes deadly missile attacks on Ukraine just hours before Christmas ceasefire - ITVX"
    ]
   },
   "today": [
