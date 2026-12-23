@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T11:20:20.626749-05:00",
+ "updated": "2026-12-23T11:25:20.361601-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3580.61,
-   "feed": "real-time gold (PAXG, matched to spot +16.68)",
-   "time": "2026-12-23T11:15:00-05:00"
+   "price": 3583.58,
+   "feed": "real-time gold (PAXG, matched to spot +17.88)",
+   "time": "2026-12-23T11:20:00-05:00"
   }
  },
  "stats": {
@@ -242,9 +242,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Fighter jets shoot down suspected drone or missile in Finland\u2019s airspace - Wimbledon Guardian",
-    "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine - Los Angeles Times",
-    "Ceferin: Russian children should not be punished for war - TVP World"
+    "Zelensky condemns \u2018senseless evil\u2019 of missile attacks on Ukraine ahead of Christmas ceasefire - The Independent",
+    "How the War in Ukraine Changed in 2026, in Seven Charts - Council on Foreign Relations",
+    "Ex-defence minister Al Carns has war medals stolen from home - The Independent"
    ]
   },
   "today": [
