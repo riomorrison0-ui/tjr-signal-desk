@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T23:00:20.442424-05:00",
+ "updated": "2026-12-22T23:05:20.457249-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3595.28,
-   "feed": "real-time gold (PAXG, matched to spot +16.58)",
-   "time": "2026-12-22T22:55:00-05:00"
+   "price": 3596.05,
+   "feed": "real-time gold (PAXG, matched to spot +17.03)",
+   "time": "2026-12-22T23:00:00-05:00"
   }
  },
  "stats": {
@@ -255,9 +255,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "War in Ukraine: Inside the workshops where the Ukrainian army turns its armored vehicles into drone-resistant 'hedgehogs' - Le Monde.fr",
-    "Pakistani airstrike in Afghanistan kills 12, Taliban government says - Reuters",
-    "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces - The Guardian"
+    "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire - BBC",
+    "Russia strikes Kyiv just hours before temp ceasefire expected to begin - CNN",
+    "War in Ukraine: Inside the workshops where the Ukrainian army turns its armored vehicles into drone-resistant 'hedgehogs' - Le Monde.fr"
    ]
   },
   "today": [
