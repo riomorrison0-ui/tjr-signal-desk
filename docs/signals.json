@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T10:15:20.439601-05:00",
+ "updated": "2026-12-23T10:20:20.486014-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3576.67,
-   "feed": "real-time gold (PAXG, matched to spot +15.58)",
-   "time": "2026-12-23T10:10:00-05:00"
+   "price": 3571.44,
+   "feed": "real-time gold (PAXG, matched to spot +14.83)",
+   "time": "2026-12-23T10:15:00-05:00"
   }
  },
  "stats": {
@@ -242,9 +242,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Chilling effects of Trump\u2019s war on free speech extend far beyond campuses - Middle Tennessee State University",
-    "An Hourslong Russian Barrage on the Eve of a Christmas Ceasefire Kills 16 in Ukraine - Military.com",
-    "Trump fires off 2 am text warning the media that Congress\u2019 AI chip bill could trigger trade war - The Independent"
+    "Russia steps up attacks on Ukrainian cities before Christmas ceasefire; Italy reportedly to donate Eurofighters(Ukraine Battlefield update, day 1,762) - EUobserver",
+    "At Suez War Memorial, Herzog Says Military Victory Is Not Enough, Katz Sounds Alarm Over Iran\u2019s Nuclear Threat - The Media Line",
+    "UN chief: \u2018Choose peace\u2019 as millions face war this holiday season - UN News"
    ]
   },
   "today": [
