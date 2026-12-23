@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T02:05:20.292848-05:00",
+ "updated": "2026-12-23T02:10:20.289119-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3594.83,
-   "feed": "real-time gold (PAXG, matched to spot +16.78)",
-   "time": "2026-12-23T02:00:00-05:00"
+   "price": 3593.97,
+   "feed": "real-time gold (PAXG, matched to spot +16.23)",
+   "time": "2026-12-23T02:05:00-05:00"
   }
  },
  "stats": {
@@ -255,9 +255,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "War remnants inside wood-burning stove injure family - ANHA",
-    "Thailand Presses Russia Over Thais Believed Recruited for War - Bloomberg.com",
-    "Poland\u2019s Nawrocki Vetoes Russia Sanctions Bill Over Free Speech - ClashReport"
+    "Ukraine claims ballistic missile breakthrough as IMF warns of mounting debt - Free Press Kashmir",
+    "Israeli Strikes Hit Southern Lebanon Despite Ceasefire | Middle East News - Yeni Safak English",
+    "War remnants inside wood-burning stove injure family - ANHA"
    ]
   },
   "today": [
