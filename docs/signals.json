@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T02:55:20.251632-05:00",
+ "updated": "2026-12-23T03:00:20.283766-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3608.74,
-   "feed": "real-time gold (PAXG, matched to spot +15.24)",
-   "time": "2026-12-23T02:50:00-05:00"
+   "price": 3608.93,
+   "feed": "real-time gold (PAXG, matched to spot +14.21)",
+   "time": "2026-12-23T02:55:00-05:00"
   }
  },
  "stats": {
@@ -252,12 +252,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "After a Brief Overnight Reprieve, Ukrainians Wake to Another Russian Ballistic Missile Attack - UNITED24 Media",
-    "Deadly Russian attacks hit Ukraine ahead of promised ceasefire - TVP World",
-    "\u2018Mom, I\u2019m hungry\u2019: War displaces families in Yemen\u2019s Taiz as blockade worsens suffering - Anadolu Ajans\u0131"
+    "Who Pays for the War? Russia\u2019s Regions in 2027 - Riddle Russia",
+    "Russian strikes kill at least 10 in Ukraine ahead of Christmas ceasefire - T\u00fcrkiye Today",
+    "Plexus hit by lower North Sea activity and MidEast war - Daily Business"
    ]
   },
   "today": [
