@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T16:15:20.351052-05:00",
+ "updated": "2026-12-23T16:20:20.384355-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3621.68,
-   "feed": "real-time gold (PAXG, matched to spot +19.76)",
-   "time": "2026-12-23T16:10:00-05:00"
+   "price": 3621.77,
+   "feed": "real-time gold (PAXG, matched to spot +21.08)",
+   "time": "2026-12-23T16:15:00-05:00"
   }
  },
  "stats": {
@@ -246,9 +246,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Pope Leo on War and Peace, and Artificial Intelligence - Providence Magazine",
-    "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire - Al Jazeera",
-    "Cold War Covert Operations and Christian Realism - providencemag.com"
+    "Christmas ceasefire between Russia, Ukraine goes into effect - Anadolu Ajans\u0131",
+    "A Christmas shadowed by war, far from home | Daily Sabah - Daily Sabah",
+    "Russia and Ukraine begin first phase of Christmas ceasefire as Kyiv warns it will 'respond to violations' - LBC"
    ]
   },
   "today": [
