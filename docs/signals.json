@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T21:55:20.442849-05:00",
+ "updated": "2026-12-22T22:00:20.431516-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3606.55,
-   "feed": "real-time gold (PAXG, matched to spot +14.91)",
-   "time": "2026-12-22T21:50:00-05:00"
+   "price": 3606.19,
+   "feed": "real-time gold (PAXG, matched to spot +14.38)",
+   "time": "2026-12-22T21:55:00-05:00"
   }
  },
  "stats": {
@@ -255,8 +255,8 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "North Korean labor in Russia and the diplomatic cost of European sanctions - NK News",
     "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt - The Guardian",
+    "North Korean labor in Russia and the diplomatic cost of European sanctions - NK News",
     "Russian ballistic missiles batter Kyiv ahead of an announced ceasefire, killing at least one - CNN"
    ]
   },
