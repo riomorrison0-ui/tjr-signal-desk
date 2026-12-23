@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23T16:36:27.667162-05:00",
+ "updated": "2026-12-23T16:38:02.895851-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3622.78,
-   "feed": "real-time gold (PAXG, matched to spot +20.19)",
+   "price": 3622.39,
+   "feed": "real-time gold (PAXG, matched to spot +19.80)",
    "time": "2026-12-23T16:30:00-05:00"
   }
  },
@@ -244,11 +244,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Russian strikes kill 17 and wound dozens in Ukraine ahead of Christmas ceasefire - Radio News Hub",
-    "Christmas ceasefire between Russia, Ukraine goes into effect - Anadolu Ajans\u0131",
-    "A Christmas shadowed by war, far from home | Daily Sabah - Daily Sabah"
+    "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks - UN News",
+    "Russia unleashes deadly missile attacks on Ukraine just hours before Christmas ceasefire - ITVX",
+    "Russian strikes kill 17 and wound dozens in Ukraine ahead of Christmas ceasefire - Radio News Hub"
    ]
   },
   "today": [
@@ -348,8 +348,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 50.94,
-  "gbpusd": 1.27358
+  "stop_cap_usd": 51.02,
+  "gbpusd": 1.27541
  },
  "backtest": {
   "portfolio": {
