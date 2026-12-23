@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T05:20:20.443910-05:00",
+ "updated": "2026-12-23T05:25:20.429040-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3607.0,
-   "feed": "real-time gold (PAXG, matched to spot +16.37)",
-   "time": "2026-12-23T05:15:00-05:00"
+   "price": 3605.57,
+   "feed": "real-time gold (PAXG, matched to spot +17.88)",
+   "time": "2026-12-23T05:20:00-05:00"
   }
  },
  "stats": {
@@ -259,9 +259,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Fencing events relocate from Europe amid sanctions on Russian athletes - European Interest",
-    "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire - LBC",
-    "Christmas ceasefire cannot conceal Putin\u2019s campaign to break Ukraine through cold and darkness - London Business News"
+    "When war reaches supermarket shelves | Daily Sabah - Daily Sabah",
+    "Russian strikes kill civilians in Ukrainian cities on eve of Christmas ceasefire - Surrey Comet",
+    "Are the US and Israel shifting strategy in the war on Iran? - Al Jazeera"
    ]
   },
   "today": [
