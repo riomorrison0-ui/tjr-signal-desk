@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T13:10:20.395464-05:00",
+ "updated": "2026-12-23T13:15:20.387365-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3602.69,
-   "feed": "real-time gold (PAXG, matched to spot +19.01)",
-   "time": "2026-12-23T13:05:00-05:00"
+   "price": 3604.46,
+   "feed": "real-time gold (PAXG, matched to spot +20.18)",
+   "time": "2026-12-23T13:10:00-05:00"
   }
  },
  "stats": {
@@ -244,11 +244,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Pope Leo speaks with Zelensky and expresses hope for a lasting ceasefire - Vatican News",
-    "US House passes bill banning prediction market bets on war and death - Jurist.org",
-    "Israeli army kills 8 Gazans in new violation of ceasefire - Anadolu Ajans\u0131"
+    "Trump and Eisenkot meet to discuss war in the Middle East - World Socialist Web Site",
+    "17 killed in hourslong Russian barrage on Ukraine ahead of Christmas ceasefire - The Times of Israel",
+    "Persia Internat'l Bank Administrators Given Sanctions License - Law360"
    ]
   },
   "today": [
