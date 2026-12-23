@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T21:09:45.611176-05:00",
+ "updated": "2026-12-22T21:10:48.275485-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3605.95,
-   "feed": "real-time gold (PAXG, matched to spot +21.83)",
-   "time": "2026-12-22T21:00:00-05:00"
+   "price": 3605.47,
+   "feed": "real-time gold (PAXG, matched to spot +14.03)",
+   "time": "2026-12-22T21:05:00-05:00"
   }
  },
  "stats": {
@@ -255,9 +255,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Russian ballistic missiles batter Kyiv ahead of an announced ceasefire, killing at least one - CNN",
     "Zelenskyy, Trump discuss holiday ceasefire, prisoner swap - CGTN",
-    "Under pressure: Clock is ticking for Trump as Iran war heats up again - SMH.com.au",
-    "France contracts MBDA for upgraded SCALP Mk2 cruise missile - FlightGlobal"
+    "Under pressure: Clock is ticking for Trump as Iran war heats up again - SMH.com.au"
    ]
   },
   "today": [
@@ -349,8 +349,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.18,
-  "gbpusd": 1.27946
+  "stop_cap_usd": 51.14,
+  "gbpusd": 1.27851
  },
  "backtest": {
   "portfolio": {
