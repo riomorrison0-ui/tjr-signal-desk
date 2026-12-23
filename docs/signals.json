@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T13:55:20.388334-05:00",
+ "updated": "2026-12-23T14:00:20.376951-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3606.71,
-   "feed": "real-time gold (PAXG, matched to spot +18.53)",
-   "time": "2026-12-23T13:50:00-05:00"
+   "price": 3607.46,
+   "feed": "real-time gold (PAXG, matched to spot +19.89)",
+   "time": "2026-12-23T13:55:00-05:00"
   }
  },
  "stats": {
@@ -246,9 +246,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "West can convince Putin that war doesn\u2019t pay - The Times",
-    "Russian Skating Union holds talks with ISU over EU sanctions - Inside The Games",
-    "Highlight Reel: Risky Business? Financial Exclusion, Humanitarian Action & Sanctions - Charity & Security Network"
+    "Russia rains missiles on Ukraine ahead of \u2018Christmas ceasefire\u2019 - Channel 4",
+    "UK Lifts Sanctions on Syrian Telecom Operator Syriatel - Enab Baladi - Enab Baladi",
+    "West can convince Putin that war doesn\u2019t pay - The Times"
    ]
   },
   "today": [
