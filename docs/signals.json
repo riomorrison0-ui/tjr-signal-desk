@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T15:55:20.228975-05:00",
+ "updated": "2026-12-24T16:00:20.266680-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
    "feed": "real-time gold (PAXG, matched to spot +23.43)",
-   "time": "2026-12-24T15:50:00-05:00"
+   "time": "2026-12-24T15:55:00-05:00"
   }
  },
  "stats": {
@@ -251,12 +251,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
+    "Ukraine and Russia say Christmas ceasefire largely holding - The Times",
     "Bethlehem celebrates Christmas with hopes for brighter post-war future - Al-Monitor",
-    "Airstrike reportedly targets vehicles linked to Iran-backed Kataib Hezbollah in Iraq - Anadolu Ajans\u0131",
-    "No Christmas Ceasefire in ICE\u2019s War on Immigrants - Austin Kocher | Substack"
+    "Airstrike reportedly targets vehicles linked to Iran-backed Kataib Hezbollah in Iraq - Anadolu Ajans\u0131"
    ]
   },
   "today": [],
