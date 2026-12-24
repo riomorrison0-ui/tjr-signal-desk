@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T07:40:20.241199-05:00",
+ "updated": "2026-12-24T07:45:20.251192-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3639.09,
-   "feed": "real-time gold (PAXG, matched to spot +22.63)",
-   "time": "2026-12-24T07:35:00-05:00"
+   "price": 3638.77,
+   "feed": "real-time gold (PAXG, matched to spot +22.12)",
+   "time": "2026-12-24T07:40:00-05:00"
   }
  },
  "stats": {
@@ -246,9 +246,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Stand up for peace this Christmas - Stop the War",
-    "Ukrainians relieved as 48-hour Christmas ceasefire begins - BBC",
-    "Ukraine Christmas ceasefire chance for lasting peace, say European leaders - STV News"
+    "Ceasefire largely holds as Ukrainian cities work to recover from missile attack - The Northern Echo",
+    "Russia, Ukraine trade accusations of violating Christmas ceasefire - Anadolu Ajans\u0131",
+    "When Christmas Carols Were Class War - Jacobin"
    ]
   },
   "today": [],
