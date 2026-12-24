@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T03:15:20.307825-05:00",
+ "updated": "2026-12-24T03:20:20.325550-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3652.81,
-   "feed": "real-time gold (PAXG, matched to spot +23.90)",
-   "time": "2026-12-24T03:10:00-05:00"
+   "price": 3652.05,
+   "feed": "real-time gold (PAXG, matched to spot +24.13)",
+   "time": "2026-12-24T03:15:00-05:00"
   }
  },
  "stats": {
@@ -243,12 +243,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 4,
    "examples": [
+    "Missile War Monitor: Christmas truce takes hold after Russian missiles hit Kyiv's bridges and Red Cross office - IntelliNews",
     "Coalition: Ballistic Missile Launched by Houthis Toward Eastern Saudi Arabia Intercepted and Destroyed - Fana News -",
-    "US and China extend trade war truce by six months - Belga Share",
-    "Putin defies Trump by launching deadly pre-Christmas ceasefire strike on bridge - Metro.co.uk"
+    "Saudi-led coalition intercepts Houthi ballistic missile - Middle East Online"
    ]
   },
   "today": [],
