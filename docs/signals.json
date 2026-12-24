@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T10:10:20.369278-05:00",
+ "updated": "2026-12-24T10:15:20.752640-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3647.11,
-   "feed": "real-time gold (PAXG, matched to spot +23.51)",
-   "time": "2026-12-24T10:05:00-05:00"
+   "price": 3648.7,
+   "feed": "real-time gold (PAXG, matched to spot +23.76)",
+   "time": "2026-12-24T10:10:00-05:00"
   }
  },
  "stats": {
@@ -247,9 +247,13 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 5,
+   "examples": [
+    "Russia, Ukraine trade accusations over Christmas ceasefire violations, exchange fallen soldiers - TRT World",
+    "A fragile Christmas truce in Myanmar, still ravaged by war - Vatican News",
+    "Bethlehem celebrates Christmas with hopes for brighter post-war future - Al-Monitor"
+   ]
   },
   "today": [],
   "ok_calendar": true,
