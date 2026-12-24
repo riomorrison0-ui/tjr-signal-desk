@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T13:15:20.384065-05:00",
+ "updated": "2026-12-24T13:20:20.341968-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3632.89,
-   "feed": "real-time gold (PAXG, matched to spot +23.07)",
-   "time": "2026-12-24T13:10:00-05:00"
+   "price": 3634.18,
+   "feed": "real-time gold (PAXG, matched to spot +23.69)",
+   "time": "2026-12-24T13:15:00-05:00"
   }
  },
  "stats": {
@@ -250,9 +250,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Ukraine and Russia accuse each other of violating Christmas ceasefire - Al Jazeera",
     "Eisenkot Says Israel\u2019s War Objectives Remain Unmet After Three Years - ClashReport",
-    "Yemen\u2019s children take on the burden of feeding families as war rages - Al Jazeera",
-    "Western oil firms\u2019 profits likely to top $200bn this year amid Iran war - The Guardian"
+    "Turkiye begins transfer of Russian S-400 missile systems - Al Jazeera"
    ]
   },
   "today": [],
