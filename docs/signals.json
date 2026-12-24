@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T02:40:20.341942-05:00",
+ "updated": "2026-12-24T02:45:20.330667-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3651.9,
-   "feed": "real-time gold (PAXG, matched to spot +22.35)",
-   "time": "2026-12-24T02:35:00-05:00"
+   "price": 3652.8,
+   "feed": "real-time gold (PAXG, matched to spot +23.83)",
+   "time": "2026-12-24T02:40:00-05:00"
   }
  },
  "stats": {
@@ -246,9 +246,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Ukraine\u2019s Fire Point FP-7 Missile Scores First Confirmed Hit - Envanter Medya",
     "\u00a350,000 reward after Al Carns\u2019 war medals stolen during Aberdeen visit - Aberdeen & Grampian Chamber of Commerce",
-    "The World in Brief: America and China extend trade truce; Russia and Ukraine start Christmas ceasefire - The Economist",
-    "New Prison Sanctions for Contempt of Court Under 2026 Regulations - Solicitor News"
+    "The World in Brief: America and China extend trade truce; Russia and Ukraine start Christmas ceasefire - The Economist"
    ]
   },
   "today": [],
