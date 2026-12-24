@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T16:55:20.237089-05:00",
+ "updated": "2026-12-24T17:00:20.228038-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +23.86)",
-   "time": "2026-12-24T16:50:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +24.59)",
+   "time": "2026-12-24T16:55:00-05:00"
   }
  },
  "stats": {
@@ -251,12 +251,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "What Japan Must Do in Energy Policy After the Iran War: The \u201cAsia Shock\u201d Triggered by the Iran War - Nippon.com",
-    "Ukraine and Russia say Christmas ceasefire largely holding - The Times",
-    "Bethlehem celebrates Christmas with hopes for brighter post-war future - Al-Monitor"
+    "Pope Leo speaks with Zelensky and expresses hope for a lasting ceasefire - Vatican News",
+    "Bethlehem celebrates Christmas in the shadow of war - The Brussels Times",
+    "What Japan Must Do in Energy Policy After the Iran War: The \u201cAsia Shock\u201d Triggered by the Iran War - Nippon.com"
    ]
   },
   "today": [],
