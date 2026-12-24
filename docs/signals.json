@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T11:25:20.333642-05:00",
+ "updated": "2026-12-24T11:30:20.351041-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3634.2,
-   "feed": "real-time gold (PAXG, matched to spot +22.77)",
-   "time": "2026-12-24T11:20:00-05:00"
+   "price": 3636.84,
+   "feed": "real-time gold (PAXG, matched to spot +26.02)",
+   "time": "2026-12-24T11:25:00-05:00"
   }
  },
  "stats": {
@@ -250,9 +250,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Turkey Moves to Give Up Russian S-400 Missile Systems in Major Defence Policy Shift - Modern Diplomacy",
     "Ukraine Russia Christmas ceasefire appears to hold as Europe calls for extension - Channel 4",
-    "Bethlehem celebrates Christmas, hoping \u2018peace will prevail\u2019 after years of war - The Times of Israel",
-    "Tactical Lessons from the Gaza War: 2023\u20132026 - Modern War Institute -"
+    "Bethlehem celebrates Christmas, hoping \u2018peace will prevail\u2019 after years of war - The Times of Israel"
    ]
   },
   "today": [],
