@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T03:30:20.305275-05:00",
+ "updated": "2026-12-24T03:35:20.309780-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3655.95,
-   "feed": "real-time gold (PAXG, matched to spot +23.42)",
-   "time": "2026-12-24T03:25:00-05:00"
+   "price": 3655.11,
+   "feed": "real-time gold (PAXG, matched to spot +23.63)",
+   "time": "2026-12-24T03:30:00-05:00"
   }
  },
  "stats": {
@@ -243,12 +243,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Missile War Monitor: Christmas truce takes hold after Russian missiles hit Kyiv's bridges and Red Cross office - IntelliNews",
-    "Coalition: Ballistic Missile Launched by Houthis Toward Eastern Saudi Arabia Intercepted and Destroyed - Fana News -",
-    "Saudi-led coalition intercepts Houthi ballistic missile - Middle East Online"
+    "EA-War and Politics 24 VideoCast: Summarizing 2026 \u2014 \u201cUkraine Still Stands\u201d - EA WorldView",
+    "Is Saudi Arabia Facing a New Houthi Missile Threat to Its Oil Infrastructure? - Modern Diplomacy",
+    "US to monitor Christmas ceasefire in Ukraine - A News"
    ]
   },
   "today": [],
