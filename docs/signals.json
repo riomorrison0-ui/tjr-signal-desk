@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T07:25:20.241005-05:00",
+ "updated": "2026-12-24T07:30:20.236979-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3638.86,
-   "feed": "real-time gold (PAXG, matched to spot +23.50)",
-   "time": "2026-12-24T07:20:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +23.14)",
+   "time": "2026-12-24T07:25:00-05:00"
   }
  },
  "stats": {
@@ -244,11 +244,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Stormy Christmas Eve snarls travel plans and Russia-Ukraine holiday ceasefire begins: Morning Rundown - NBC News",
-    "Russia May Have Struck Zaporizhzhia and Kramatorsk on First Day of Christmas Ceasefire - UNITED24 Media",
-    "Russian strikes on Ukraine kill dozens hours before Christmas ceasefire - Semafor"
+    "Stand up for peace this Christmas - Stop the War",
+    "Ukrainians relieved as 48-hour Christmas ceasefire begins - BBC",
+    "Ukraine Christmas ceasefire chance for lasting peace, say European leaders - STV News"
    ]
   },
   "today": [],
