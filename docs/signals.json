@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:40:20.351029-05:00",
+ "updated": "2026-12-24T15:41:52.693391-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
@@ -267,8 +267,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.19,
-  "gbpusd": 1.27977
+  "stop_cap_usd": 51.16,
+  "gbpusd": 1.279
  },
  "backtest": {
   "portfolio": {
