@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T02:25:20.314109-05:00",
+ "updated": "2026-12-24T02:30:20.313726-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3654.2,
-   "feed": "real-time gold (PAXG, matched to spot +22.43)",
-   "time": "2026-12-24T02:20:00-05:00"
+   "price": 3652.09,
+   "feed": "real-time gold (PAXG, matched to spot +22.87)",
+   "time": "2026-12-24T02:25:00-05:00"
   }
  },
  "stats": {
@@ -244,11 +244,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Prison Sanctions Regulations 2026: New Court Powers - Solicitor News",
-    "Russia says Ukrainian drone strikes kill 2 as Christmas ceasefire takes effect - Anadolu Ajans\u0131",
-    "Watch The Impact of the Ukraine War on European Defense - Bloomberg.com"
+    "\u00a350,000 reward after Al Carns\u2019 war medals stolen during Aberdeen visit - Aberdeen & Grampian Chamber of Commerce",
+    "The World in Brief: America and China extend trade truce; Russia and Ukraine start Christmas ceasefire - The Economist",
+    "New Prison Sanctions for Contempt of Court Under 2026 Regulations - Solicitor News"
    ]
   },
   "today": [],
