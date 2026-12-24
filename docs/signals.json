@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T09:30:20.241520-05:00",
+ "updated": "2026-12-24T09:35:20.262812-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3636.46,
-   "feed": "real-time gold (PAXG, matched to spot +20.18)",
-   "time": "2026-12-24T09:25:00-05:00"
+   "price": 3633.13,
+   "feed": "real-time gold (PAXG, matched to spot +22.35)",
+   "time": "2026-12-24T09:30:00-05:00"
   }
  },
  "stats": {
@@ -250,9 +250,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Bethlehem celebrates Christmas with hopes for brighter post-war future - AFP.com",
+    "Bethlehem celebrates Christmas with hopes for brighter post-war future - Al-Monitor",
     "EU Adopts Broad 22nd Sanctions Package and Extends Validity of Sanctions Through 2029 - Morgan Lewis",
-    "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire - The Detroit News"
+    "Ukraine, Russia both allege Christmas ceasefire violations as truce begins - ABC News - Breaking News, Latest News and Videos"
    ]
   },
   "today": [],
