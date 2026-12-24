@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T20:10:20.397861-05:00",
+ "updated": "2026-12-23T20:15:20.398506-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3612.28,
-   "feed": "real-time gold (PAXG, matched to spot +20.84)",
-   "time": "2026-12-23T20:05:00-05:00"
+   "price": 3613.62,
+   "feed": "real-time gold (PAXG, matched to spot +21.25)",
+   "time": "2026-12-23T20:10:00-05:00"
   }
  },
  "stats": {
@@ -246,9 +246,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "The First US-China Trade War - E-International Relations",
     "Hourslong Russian barrage on eve of Christmas ceasefire kills 17 in Ukraine - Spectrum News",
-    "Ukraine and Russia begin Christmas ceasefire after deadly barrage - NBC News",
-    "Iran\u2019s tanker war threatens its neighbors\u2019 energy lifelines - Iran International"
+    "Ukraine and Russia begin Christmas ceasefire after deadly barrage - NBC News"
    ]
   },
   "today": [],
