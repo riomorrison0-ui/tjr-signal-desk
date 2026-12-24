@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T19:10:20.374853-05:00",
+ "updated": "2026-12-23T19:15:20.367546-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3619.15,
-   "feed": "real-time gold (PAXG, matched to spot +19.98)",
-   "time": "2026-12-23T19:05:00-05:00"
+   "price": 3618.02,
+   "feed": "real-time gold (PAXG, matched to spot +21.90)",
+   "time": "2026-12-23T19:10:00-05:00"
   }
  },
  "stats": {
@@ -246,101 +246,12 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russia bombards Ukraine ahead of Christmas ceasefire - PBS",
-    "Putin\u2019s War Could Expand NATO Again\u2014This Time Without A New Member - Forbes",
-    "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire - Reuters"
+    "Russia unleashes massive attack on Ukraine hours before Christmas ceasefire - Daily Finland",
+    "The latest headlines - as Russia and Ukraine begin first phase of Christmas ceasefire - ITVX",
+    "Wes Streeting: How my grandfather rescued his brother in Second World War - The Times"
    ]
   },
-  "today": [
-   {
-    "title": "Core PCE Price Index m/m",
-    "country": "USD",
-    "impact": "High",
-    "time": "2026-12-23T13:30:00+00:00",
-    "forecast": "0.2%",
-    "previous": "0.3%"
-   },
-   {
-    "title": "Final GDP q/q",
-    "country": "USD",
-    "impact": "High",
-    "time": "2026-12-23T13:30:00+00:00",
-    "forecast": "4.3%",
-    "previous": "4.3%"
-   },
-   {
-    "title": "Final GDP Price Index q/q",
-    "country": "USD",
-    "impact": "Medium",
-    "time": "2026-12-23T13:30:00+00:00",
-    "forecast": "1.9%",
-    "previous": "1.9%"
-   },
-   {
-    "title": "Core Durable Goods Orders m/m",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-23T13:30:00+00:00",
-    "forecast": "0.4%",
-    "previous": "0.5%"
-   },
-   {
-    "title": "Durable Goods Orders m/m",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-23T13:30:00+00:00",
-    "forecast": "-0.7%",
-    "previous": "0.2%"
-   },
-   {
-    "title": "Personal Income m/m",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-23T13:30:00+00:00",
-    "forecast": "0.3%",
-    "previous": "0.7%"
-   },
-   {
-    "title": "Personal Spending m/m",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-23T13:30:00+00:00",
-    "forecast": "0.3%",
-    "previous": "0.3%"
-   },
-   {
-    "title": "Unemployment Claims",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-23T13:30:00+00:00",
-    "forecast": "190K",
-    "previous": "181K"
-   },
-   {
-    "title": "New Home Sales",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-23T15:00:00+00:00",
-    "forecast": "655K",
-    "previous": "701K"
-   },
-   {
-    "title": "Crude Oil Inventories",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-23T15:30:00+00:00",
-    "forecast": "-0.9M",
-    "previous": "-2.1M"
-   },
-   {
-    "title": "Natural Gas Storage",
-    "country": "USD",
-    "impact": "Low",
-    "time": "2026-12-23T17:00:00+00:00",
-    "forecast": "-100B",
-    "previous": "-55B"
-   }
-  ],
+  "today": [],
   "ok_calendar": true,
   "ok_headlines": true
  },
