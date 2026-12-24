@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T21:30:20.377421-05:00",
+ "updated": "2026-12-23T21:35:20.368115-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3625.27,
-   "feed": "real-time gold (PAXG, matched to spot +18.87)",
-   "time": "2026-12-23T21:25:00-05:00"
+   "price": 3620.89,
+   "feed": "real-time gold (PAXG, matched to spot +18.60)",
+   "time": "2026-12-23T21:30:00-05:00"
   }
  },
  "stats": {
@@ -246,9 +246,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations - Radio Royal",
-    "Saudi-led coalition intercepts Houthi ballistic missile targeting eastern Saudi Arabia - Anadolu Ajans\u0131",
-    "Massive Russian strikes across Ukraine kill at least 17 before Christmas ceasefire begins - CBS News"
+    "Ukraine war briefing: \u2018Reprehensible\u2019 Russian strikes condemned as Christmas truce takes effect - The Guardian",
+    "EXPLAINED | Russia-Ukraine two-day Christmas ceasefire begins. Will the war resume on December 26? - Open Magazine",
+    "Saudi-led coalition intercepts Houthi ballistic missile targeting eastern Saudi Arabia - Anadolu Ajans\u0131"
    ]
   },
   "today": [],
