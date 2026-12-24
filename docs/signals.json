@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T16:25:20.229514-05:00",
+ "updated": "2026-12-24T16:30:20.234439-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +23.80)",
-   "time": "2026-12-24T16:20:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +23.44)",
+   "time": "2026-12-24T16:25:00-05:00"
   }
  },
  "stats": {
@@ -254,7 +254,7 @@
    "level": "elevated",
    "count": 4,
    "examples": [
-    "'We're on constant combat alert': Uneasy Christmas in Ukraine as ceasefire takes hold - BBC",
+    "What Japan Must Do in Energy Policy After the Iran War: The \u201cAsia Shock\u201d Triggered by the Iran War - Nippon.com",
     "Ukraine and Russia say Christmas ceasefire largely holding - The Times",
     "Bethlehem celebrates Christmas with hopes for brighter post-war future - Al-Monitor"
    ]
