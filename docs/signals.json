@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T08:15:20.234352-05:00",
+ "updated": "2026-12-24T08:20:20.253261-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3641.49,
-   "feed": "real-time gold (PAXG, matched to spot +22.22)",
-   "time": "2026-12-24T08:10:00-05:00"
+   "price": 3639.36,
+   "feed": "real-time gold (PAXG, matched to spot +18.89)",
+   "time": "2026-12-24T08:15:00-05:00"
   }
  },
  "stats": {
@@ -250,9 +250,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Fitch Says EU Sanctions Pose Limited Risk to Turkmen State Bank - The Times Of Central Asia",
-    "European leaders call for extended Ukraine holiday ceasefire - A News",
-    "Ceasefire largely holds as Ukrainian cities work to recover from missile attack - Halstead Gazette"
+    "Russia and Ukraine accuse each other of violating two-day Christmas ceasefire - www.lbc.co.uk",
+    "Bethlehem celebrates Christmas with hopes for post-war future - France 24",
+    "Russia War Risks Expanding, Clouding Trump\u2019s Second Term - Bloomberg.com"
    ]
   },
   "today": [],
