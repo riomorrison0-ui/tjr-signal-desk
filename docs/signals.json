@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T12:10:20.340016-05:00",
+ "updated": "2026-12-24T12:15:20.346264-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3632.28,
-   "feed": "real-time gold (PAXG, matched to spot +23.21)",
-   "time": "2026-12-24T12:05:00-05:00"
+   "price": 3633.97,
+   "feed": "real-time gold (PAXG, matched to spot +24.12)",
+   "time": "2026-12-24T12:10:00-05:00"
   }
  },
  "stats": {
@@ -250,9 +250,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Christmas ceasefire with Ukraine generally 'being observed by both sides': Putin - Anadolu Ajans\u0131",
-    "Bethlehem brings back Christmas cheer despite Israeli war - Anadolu Ajans\u0131",
-    "'Who cares \u2014 it won't withstand a missile': Law enforcement uncovers alleged corruption in energy protection projects - The Kyiv Independent"
+    "Britain wants to prepare 100,000 veterans for war. Only 17,000 have responded - Defence24.com",
+    "Ukraine and Russia observe a Christmas ceasefire - WBUR",
+    "Christmas ceasefire with Ukraine generally 'being observed by both sides': Putin - Anadolu Ajans\u0131"
    ]
   },
   "today": [],
