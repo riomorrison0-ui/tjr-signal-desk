@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T02:10:20.322442-05:00",
+ "updated": "2026-12-24T02:15:20.297931-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3650.61,
-   "feed": "real-time gold (PAXG, matched to spot +23.17)",
-   "time": "2026-12-24T02:05:00-05:00"
+   "price": 3650.27,
+   "feed": "real-time gold (PAXG, matched to spot +23.96)",
+   "time": "2026-12-24T02:10:00-05:00"
   }
  },
  "stats": {
@@ -246,9 +246,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine War, Day 1,764: SpaceX \u2014 We Are Restricting Starshield for Ukraine\u2019s Military - EA WorldView",
-    "Saudi air defenses intercept Houthi ballistic missile, four drones - Al Arabiya English",
-    "US President Expresses Hope Russian-Ukrainian Ceasefire Will Pave the Way to End the War - Fana News -"
+    "Prison Sanctions Regulations 2026: New Court Powers - Solicitor News",
+    "Russia says Ukrainian drone strikes kill 2 as Christmas ceasefire takes effect - Anadolu Ajans\u0131",
+    "Watch The Impact of the Ukraine War on European Defense - Bloomberg.com"
    ]
   },
   "today": [],
