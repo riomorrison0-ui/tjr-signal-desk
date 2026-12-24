@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T10:25:20.814764-05:00",
+ "updated": "2026-12-24T10:30:20.362465-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3646.95,
-   "feed": "real-time gold (PAXG, matched to spot +22.23)",
-   "time": "2026-12-24T10:20:00-05:00"
+   "price": 3642.66,
+   "feed": "real-time gold (PAXG, matched to spot +21.60)",
+   "time": "2026-12-24T10:25:00-05:00"
   }
  },
  "stats": {
@@ -251,8 +251,8 @@
    "count": 5,
    "examples": [
     "Russia, Ukraine trade accusations over Christmas ceasefire violations, exchange fallen soldiers - TRT World",
-    "A fragile Christmas truce in Myanmar, still ravaged by war - Vatican News",
-    "Bethlehem celebrates Christmas with hopes for brighter post-war future - Al-Monitor"
+    "Russia and Ukraine accuse each other of violating Christmas ceasefire - WXXI News",
+    "A fragile Christmas truce in Myanmar, still ravaged by war - Vatican News"
    ]
   },
   "today": [],
