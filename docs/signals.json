@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T23:35:20.299315-05:00",
+ "updated": "2026-12-23T23:40:20.304681-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3638.39,
-   "feed": "real-time gold (PAXG, matched to spot +21.34)",
-   "time": "2026-12-23T23:30:00-05:00"
+   "price": 3638.47,
+   "feed": "real-time gold (PAXG, matched to spot +22.37)",
+   "time": "2026-12-23T23:35:00-05:00"
   }
  },
  "stats": {
@@ -246,9 +246,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire - Reuters",
-    "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations - Sky News",
-    "Defence Insider Live: Ready or not? Britain and the threat of war - Sky News"
+    "Disney+\u2019s 2-Season Sci-Fi Masterpiece Is Everything \u2018Secret Invasion\u2019 Should Have Been - Collider",
+    "Trump, Kushner, Witkoff commemorate start of first Russia-Ukraine holiday ceasefire - The Hill",
+    "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire - Reuters"
    ]
   },
   "today": [],
