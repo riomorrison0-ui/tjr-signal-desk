@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T23:20:20.316653-05:00",
+ "updated": "2026-12-23T23:25:20.295197-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3638.86,
-   "feed": "real-time gold (PAXG, matched to spot +21.99)",
-   "time": "2026-12-23T23:15:00-05:00"
+   "price": 3639.16,
+   "feed": "real-time gold (PAXG, matched to spot +20.86)",
+   "time": "2026-12-23T23:20:00-05:00"
   }
  },
  "stats": {
@@ -244,7 +244,7 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
     "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire - Reuters",
     "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations - Sky News",
