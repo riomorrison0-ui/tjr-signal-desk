@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T09:00:20.256601-05:00",
+ "updated": "2026-12-24T09:05:20.250181-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3641.19,
-   "feed": "real-time gold (PAXG, matched to spot +20.47)",
-   "time": "2026-12-24T08:55:00-05:00"
+   "price": 3638.08,
+   "feed": "real-time gold (PAXG, matched to spot +22.78)",
+   "time": "2026-12-24T09:00:00-05:00"
   }
  },
  "stats": {
@@ -250,9 +250,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Kremlin \u201cKnows Nothing\u201d About US Ceasefire Monitoring Despite Reported Russian Participation - UNITED24 Media",
-    "Ceasefire Between Russia and Ukraine Enters Into Force - Fana News -",
-    "Russia and Ukraine begin Christmas ceasefire after deadly wave of Russian strikes - National News Desk"
+    "Ukraine, Russia both allege Christmas ceasefire violations as truce begins - ABC News - Breaking News, Latest News and Videos",
+    "Trump's Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks - The Kyiv Independent",
+    "War Books: MWI\u2019s 2026 Holiday Reading List - Modern War Institute -"
    ]
   },
   "today": [],
