@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T00:10:20.305607-05:00",
+ "updated": "2026-12-24T00:15:20.376921-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3642.89,
-   "feed": "real-time gold (PAXG, matched to spot +20.88)",
-   "time": "2026-12-24T00:05:00-05:00"
+   "price": 3643.93,
+   "feed": "real-time gold (PAXG, matched to spot +21.92)",
+   "time": "2026-12-24T00:10:00-05:00"
   }
  },
  "stats": {
@@ -244,11 +244,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Saudi forces down missile, drones as Houthis claim hits on energy sites - Al Jazeera",
-    "Ukraine-Russia war latest: Christmas ceasefire begins but both sides warn they would \u2018respond\u2019 to violations - Yahoo News UK",
-    "Russia, Ukraine vow to uphold ceasefire, reserve right to respond - \u5df4\u58eb\u7684\u5831"
+    "Turkish government imposes poverty wage and war budget as union confederations block opposition - World Socialist Web Site",
+    "Trump-brokered Christmas ceasefire holds through first night - EUalive",
+    "China\u2019s export curbs on mini jet engines punish Ukraine\u2019s war effort - Financial Times"
    ]
   },
   "today": [],
