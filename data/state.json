@@ -3376,12 +3376,14 @@
    "bias": "",
    "killzone": "",
    "valid_until": "2026-12-24T05:00:00-05:00",
-   "status": "open",
+   "status": "loss",
    "fill_time": "2026-12-24T05:00:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
+   "exit_time": "2026-12-24T07:55:00-05:00",
+   "exit_price": 3637.05,
+   "r": -1.0,
+   "notes": [
+    "legs: TP1 sl, TP3 sl"
+   ],
    "strategy": "rsi2",
    "entry_type": "market",
    "hold_until": "2027-01-03T05:00:00-05:00",
@@ -3399,24 +3401,31 @@
      "tp": 3662.61,
      "r_mult": 0.5,
      "lots": 0.01,
-     "status": "open"
+     "status": "sl",
+     "exit_price": 3637.05,
+     "exit_time": "2026-12-24T07:55:00-05:00",
+     "r": -1.018
     },
     {
      "n": 3,
      "tp": 3679.65,
      "r_mult": 1.5,
      "lots": 0.01,
-     "status": "open"
+     "status": "sl",
+     "exit_price": 3637.05,
+     "exit_time": "2026-12-24T07:55:00-05:00",
+     "r": -1.018
     }
    ],
    "news": {
     "risk": "high",
     "next": null
-   }
+   },
+   "pnl_gbp": -27.18
   }
  },
  "created": "2026-11-06T14:07:44.404822+00:00",
- "updated": "2026-12-24T07:50:20.231538-05:00",
+ "updated": "2026-12-24T07:55:20.250248-05:00",
  "tg_chat": "-5265949283",
  "tg_hello": "2026-11-06T09:11:55.080480-05:00",
  "tg_offset": 620043535,
