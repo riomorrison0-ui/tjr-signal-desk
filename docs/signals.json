@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T12:25:20.347196-05:00",
+ "updated": "2026-12-24T12:30:20.364743-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3630.91,
-   "feed": "real-time gold (PAXG, matched to spot +20.24)",
-   "time": "2026-12-24T12:20:00-05:00"
+   "price": 3631.11,
+   "feed": "real-time gold (PAXG, matched to spot +22.00)",
+   "time": "2026-12-24T12:25:00-05:00"
   }
  },
  "stats": {
@@ -250,9 +250,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Britain wants to prepare 100,000 veterans for war. Only 17,000 have responded - Defence24.com",
-    "Ukraine and Russia observe a Christmas ceasefire - WBUR",
-    "Christmas ceasefire with Ukraine generally 'being observed by both sides': Putin - Anadolu Ajans\u0131"
+    "Ukraine keeps troops on alert as Russia accused of breaching Christmas ceasefire - London Business News",
+    "Myanmar\u2019s Civil War Passed a Grim Milestone in 2026 - Bloomberg.com",
+    "Britain wants to prepare 100,000 veterans for war. Only 17,000 have responded - Defence24.com"
    ]
   },
   "today": [],
