@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T03:45:20.324573-05:00",
+ "updated": "2026-12-24T03:50:20.321009-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3653.99,
-   "feed": "real-time gold (PAXG, matched to spot +23.21)",
-   "time": "2026-12-24T03:40:00-05:00"
+   "price": 3655.3,
+   "feed": "real-time gold (PAXG, matched to spot +23.19)",
+   "time": "2026-12-24T03:45:00-05:00"
   }
  },
  "stats": {
@@ -244,11 +244,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "EA-War and Politics 24 VideoCast: Summarizing 2026 \u2014 \u201cUkraine Still Stands\u201d - EA WorldView",
-    "Is Saudi Arabia Facing a New Houthi Missile Threat to Its Oil Infrastructure? - Modern Diplomacy",
-    "US to monitor Christmas ceasefire in Ukraine - A News"
+    "Zelensky: Ukraine-Russia ceasefire should continue after Christmas - The Times",
+    "Ukraine says US launched mechanism to monitor compliance with Christmas ceasefire - Anadolu Ajans\u0131",
+    "European leaders challenge Putin to extend Ukraine Christmas ceasefire - The Independent"
    ]
   },
   "today": [],
