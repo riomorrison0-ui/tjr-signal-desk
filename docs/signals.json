@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T01:40:20.295119-05:00",
+ "updated": "2026-12-24T01:45:20.312255-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3655.95,
-   "feed": "real-time gold (PAXG, matched to spot +22.83)",
-   "time": "2026-12-24T01:35:00-05:00"
+   "price": 3655.18,
+   "feed": "real-time gold (PAXG, matched to spot +23.89)",
+   "time": "2026-12-24T01:40:00-05:00"
   }
  },
  "stats": {
@@ -246,7 +246,7 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Cambridge war graves to be lit up to 'reflect on the past' - BBC",
+    "Is the US-China Trade Truce Hiding a Bigger Semiconductor War? - Modern Diplomacy",
     "Ukraine proposes extending holiday ceasefire with Russia into a long-term truce - The New Voice of Ukraine",
     "Not Just Surviving: Why Ukrainians Are Adapting to War, According to Top Pollster (Part II) - Kyiv Post"
    ]
