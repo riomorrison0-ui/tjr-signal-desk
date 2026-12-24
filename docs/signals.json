@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T18:30:20.215707-05:00",
+ "updated": "2026-12-24T18:35:20.258513-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +22.70)",
-   "time": "2026-12-24T18:25:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +22.21)",
+   "time": "2026-12-24T18:30:00-05:00"
   }
  },
  "stats": {
@@ -254,9 +254,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "From Bethlehem to Kyiv, Christmas brings a moment of hope after years of war - Ynetnews",
     "War in Ukraine: Christmas truce holds despite violations - Le Monde.fr",
-    "6 Kata\u2019ib Hezbollah Members Killed in Suspected Airstrike South of Baghdad - The Media Line"
+    "6 Kata\u2019ib Hezbollah Members Killed in Suspected Airstrike South of Baghdad - The Media Line",
+    "Pope warns of Cold War era tensions in Christmas peace plea - The Independent"
    ]
   },
   "today": [],
