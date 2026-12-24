@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T15:35:20.759636-05:00",
+ "updated": "2026-12-24T15:40:20.351029-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +24.93)",
-   "time": "2026-12-24T15:30:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +25.17)",
+   "time": "2026-12-24T15:35:00-05:00"
   }
  },
  "stats": {
@@ -252,11 +252,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "EXCLUSIVE: Turkey set to transfer Russian S-400 missile systems to Indonesia, sources say - Reuters",
-    "No Christmas Ceasefire in ICE\u2019s War on Immigrants - Austin Kocher | Substack",
-    "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians - BBC"
+    "Bethlehem celebrates Christmas with hopes for brighter post-war future - Al-Monitor",
+    "Airstrike reportedly targets vehicles linked to Iran-backed Kataib Hezbollah in Iraq - Anadolu Ajans\u0131",
+    "No Christmas Ceasefire in ICE\u2019s War on Immigrants - Austin Kocher | Substack"
    ]
   },
   "today": [],
