@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T04:20:20.232100-05:00",
+ "updated": "2026-12-24T04:25:20.252235-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3660.27,
-   "feed": "real-time gold (PAXG, matched to spot +22.89)",
-   "time": "2026-12-24T04:15:00-05:00"
+   "price": 3658.0,
+   "feed": "real-time gold (PAXG, matched to spot +22.01)",
+   "time": "2026-12-24T04:20:00-05:00"
   }
  },
  "stats": {
@@ -246,9 +246,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine and Europe Call on Russia to Extend Truce, as Fragile Ceasefire Holds - ASHARQ AL-AWSAT English",
-    "Russia and Ukraine begin ceasefire as Starlink admits limiting drone speeds - The National",
-    "Andy Burnham backs call for Ukraine-Russia ceasefire to continue after Christmas - The Times"
+    "Ukraine Christmas ceasefire chance for lasting peace, say European leaders as Zelenskyy proposes extension - LBC",
+    "Perseus brings Buda missile factory online, eyes hundreds a month - Dealroom",
+    "Ukraine and Europe Call on Russia to Extend Truce, as Fragile Ceasefire Holds - ASHARQ AL-AWSAT English"
    ]
   },
   "today": [],
