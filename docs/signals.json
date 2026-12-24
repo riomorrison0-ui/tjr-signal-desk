@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T11:10:20.343240-05:00",
+ "updated": "2026-12-24T11:15:20.349048-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3635.65,
-   "feed": "real-time gold (PAXG, matched to spot +22.34)",
-   "time": "2026-12-24T11:05:00-05:00"
+   "price": 3633.62,
+   "feed": "real-time gold (PAXG, matched to spot +22.54)",
+   "time": "2026-12-24T11:10:00-05:00"
   }
  },
  "stats": {
@@ -248,11 +248,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Russia and Ukraine accuse each other of violating Christmas ceasefire - Los Angeles Times",
-    "Ukrainians doubtful of lasting ceasefire, but it provides a glimmer of hope - CNN",
-    "Ukraine and Russia both claim violations to Christmas ceasefire - NBC News"
+    "Ukraine Russia Christmas ceasefire appears to hold as Europe calls for extension - Channel 4",
+    "Bethlehem celebrates Christmas, hoping \u2018peace will prevail\u2019 after years of war - The Times of Israel",
+    "Tactical Lessons from the Gaza War: 2023\u20132026 - Modern War Institute -"
    ]
   },
   "today": [],
