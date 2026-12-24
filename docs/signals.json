@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T14:15:20.358153-05:00",
+ "updated": "2026-12-24T14:20:20.364826-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +22.91)",
-   "time": "2026-12-24T14:10:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +22.90)",
+   "time": "2026-12-24T14:15:00-05:00"
   }
  },
  "stats": {
@@ -254,9 +254,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine and Russia accuse each other of breaching holiday ceasefire - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+    "Putin insists Christmas ceasefire is 'generally being observed' - after both sides accuse the other of 'violation' - www.lbc.co.uk",
     "Ukraine proposes extension of Christmas ceasefire - DW.com",
-    "Watch Ukraine Ceasefire Offers No Sign of Lasting Peace: Matviichuk - Bloomberg.com"
+    "Ukraine and Russia accuse each other of breaching holiday ceasefire - ABC News & Headlines \u2013 Australian Broadcasting Corporation"
    ]
   },
   "today": [],
