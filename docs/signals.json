@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T08:00:20.211726-05:00",
+ "updated": "2026-12-24T08:05:20.282967-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3638.61,
-   "feed": "real-time gold (PAXG, matched to spot +23.74)",
-   "time": "2026-12-24T07:55:00-05:00"
+   "price": 3642.57,
+   "feed": "real-time gold (PAXG, matched to spot +23.27)",
+   "time": "2026-12-24T08:00:00-05:00"
   }
  },
  "stats": {
@@ -250,9 +250,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ceasefire largely holds as Ukrainian cities work to recover from missile attack - The Northern Echo",
-    "Russia, Ukraine trade accusations of violating Christmas ceasefire - Anadolu Ajans\u0131",
-    "When Christmas Carols Were Class War - Jacobin"
+    "Fitch Says EU Sanctions Pose Limited Risk to Turkmen State Bank - The Times Of Central Asia",
+    "European leaders call for extended Ukraine holiday ceasefire - A News",
+    "Ceasefire largely holds as Ukrainian cities work to recover from missile attack - Halstead Gazette"
    ]
   },
   "today": [],
