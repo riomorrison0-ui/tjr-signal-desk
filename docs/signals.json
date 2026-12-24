@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-24T13:30:20.358811-05:00",
+ "updated": "2026-12-24T13:35:20.388305-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
    "feed": "real-time gold (PAXG, matched to spot +20.87)",
-   "time": "2026-12-24T13:25:00-05:00"
+   "time": "2026-12-24T13:30:00-05:00"
   }
  },
  "stats": {
-  "trades": 56,
-  "wins": 30,
-  "win_rate": 53.6,
-  "total_r": -5.47,
-  "avg_r": -0.098,
-  "balance": 1873.85,
+  "trades": 57,
+  "wins": 31,
+  "win_rate": 54.4,
+  "total_r": -5.34,
+  "avg_r": -0.094,
+  "balance": 1877.54,
   "start_balance": 2000.0,
   "curve": [
    {
@@ -240,6 +240,10 @@
    {
     "t": "2026-12-24T07:55:00-05:00",
     "balance": 1873.85
+   },
+   {
+    "t": "2026-12-24T13:35:00-05:00",
+    "balance": 1877.54
    }
   ]
  },
@@ -247,8 +251,8 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
     "Ukraine and Russia accuse each other of violating Christmas ceasefire - Al Jazeera",
     "Eisenkot Says Israel\u2019s War Objectives Remain Unmet After Three Years - ClashReport",
@@ -6909,12 +6913,14 @@
    "bias": "",
    "killzone": "",
    "valid_until": "2026-12-24T11:00:00-05:00",
-   "status": "open",
+   "status": "win",
    "fill_time": "2026-12-24T11:00:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
+   "exit_time": "2026-12-24T13:35:00-05:00",
+   "exit_price": 3636.39,
+   "r": 0.129,
+   "notes": [
+    "legs: TP1 early, TP3 early"
+   ],
    "strategy": "rsi2",
    "entry_type": "market",
    "hold_until": "2026-12-24T13:30:00-05:00",
@@ -6932,20 +6938,27 @@
      "tp": 3642.73,
      "r_mult": 0.5,
      "lots": 0.01,
-     "status": "open"
+     "status": "early",
+     "exit_price": 3636.39,
+     "exit_time": "2026-12-24T13:35:00-05:00",
+     "r": 0.131
     },
     {
      "n": 3,
      "tp": 3660.73,
      "r_mult": 1.5,
      "lots": 0.01,
-     "status": "open"
+     "status": "early",
+     "exit_price": 3636.39,
+     "exit_time": "2026-12-24T13:35:00-05:00",
+     "r": 0.131
     }
    ],
    "news": {
     "risk": "high",
     "next": null
-   }
+   },
+   "pnl_gbp": 3.69
   },
   {
    "id": "XAUUSD-rsi2-20261224-0455-BUY",
