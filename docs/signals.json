@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T09:54:50.809096-05:00",
+ "updated": "2026-12-24T09:56:02.692203-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3634.36,
-   "feed": "real-time gold (PAXG, matched to spot +19.63)",
-   "time": "2026-12-24T09:45:00-05:00"
+   "price": 3636.89,
+   "feed": "real-time gold (PAXG, matched to spot +24.55)",
+   "time": "2026-12-24T09:50:00-05:00"
   }
  },
  "stats": {
@@ -247,13 +247,9 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 6,
-   "examples": [
-    "A fragile Christmas truce in Myanmar, still ravaged by war - Vatican News",
-    "Former Israeli FM Sa\u2019ar disputes claims over lifting of EU sanctions - AzerNews",
-    "EU Adopts Broad 22nd Sanctions Package and Extends Validity of Sanctions Through 2029 - Morgan Lewis"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [],
   "ok_calendar": true,
@@ -263,8 +259,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.04,
-  "gbpusd": 1.27595
+  "stop_cap_usd": 51.19,
+  "gbpusd": 1.27977
  },
  "backtest": {
   "portfolio": {
