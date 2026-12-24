@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T12:45:20.335720-05:00",
+ "updated": "2026-12-24T12:50:20.372999-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3632.74,
-   "feed": "real-time gold (PAXG, matched to spot +23.22)",
-   "time": "2026-12-24T12:40:00-05:00"
+   "price": 3628.26,
+   "feed": "real-time gold (PAXG, matched to spot +21.55)",
+   "time": "2026-12-24T12:45:00-05:00"
   }
  },
  "stats": {
@@ -250,9 +250,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Western oil firms\u2019 profits likely to top $200bn this year amid Iran war - The Guardian",
     "Ukraine keeps troops on alert as Russia accused of breaching Christmas ceasefire - London Business News",
-    "Myanmar\u2019s Civil War Passed a Grim Milestone in 2026 - Bloomberg.com",
-    "Britain wants to prepare 100,000 veterans for war. Only 17,000 have responded - Defence24.com"
+    "Myanmar\u2019s Civil War Passed a Grim Milestone in 2026 - Bloomberg.com"
    ]
   },
   "today": [],
