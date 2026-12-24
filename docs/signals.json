@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T05:25:20.221797-05:00",
+ "updated": "2026-12-24T05:30:20.227720-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3650.1,
-   "feed": "real-time gold (PAXG, matched to spot +23.97)",
-   "time": "2026-12-24T05:20:00-05:00"
+   "price": 3647.93,
+   "feed": "real-time gold (PAXG, matched to spot +23.76)",
+   "time": "2026-12-24T05:25:00-05:00"
   }
  },
  "stats": {
@@ -246,9 +246,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "European leaders call for extended Ukraine holiday ceasefire - Anadolu Ajans\u0131",
     "Middle East war: Strait of Hormuz remains volatile chokepoint as 2026 ends - https://www.engine.online/",
-    "Russia claims Ukraine violating current Christmas ceasefire - Anadolu Ajans\u0131",
-    "Rocket Lab to launch Lockheed missile defence test - UK Defence Journal"
+    "Russia claims Ukraine violating current Christmas ceasefire - Anadolu Ajans\u0131"
    ]
   },
   "today": [],
