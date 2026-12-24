@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T05:10:20.262842-05:00",
+ "updated": "2026-12-24T05:15:20.226647-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3652.39,
-   "feed": "real-time gold (PAXG, matched to spot +23.27)",
-   "time": "2026-12-24T05:05:00-05:00"
+   "price": 3651.97,
+   "feed": "real-time gold (PAXG, matched to spot +24.03)",
+   "time": "2026-12-24T05:10:00-05:00"
   }
  },
  "stats": {
@@ -244,11 +244,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Zelenskyy Warned Trump of Russia\u2019s Massive Pre-Christmas Attack Hours Before It Began - UNITED24 Media",
-    "Putin defies Trump with strikes hours before Christmas ceasefire - The Telegraph",
-    "Ukraine marks Christmas with temporary ceasefire with Russia - NPR"
+    "Middle East war: Strait of Hormuz remains volatile chokepoint as 2026 ends - https://www.engine.online/",
+    "Russia claims Ukraine violating current Christmas ceasefire - Anadolu Ajans\u0131",
+    "Rocket Lab to launch Lockheed missile defence test - UK Defence Journal"
    ]
   },
   "today": [],
