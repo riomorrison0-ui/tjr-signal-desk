@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T13:45:20.339378-05:00",
+ "updated": "2026-12-24T13:50:20.343900-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +23.20)",
-   "time": "2026-12-24T13:40:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +22.48)",
+   "time": "2026-12-24T13:45:00-05:00"
   }
  },
  "stats": {
@@ -251,12 +251,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 6,
    "examples": [
-    "Ukraine and Russia accuse each other of violating Christmas ceasefire - Al Jazeera",
-    "Eisenkot Says Israel\u2019s War Objectives Remain Unmet After Three Years - ClashReport",
-    "Turkiye begins transfer of Russian S-400 missile systems - Al Jazeera"
+    "Watch Ukraine Ceasefire Offers No Sign of Lasting Peace: Matviichuk - Bloomberg.com",
+    "Zelenskyy and Putin address Christmas ceasefire in Ukraine - Sky News",
+    "Ukraine and Russia accuse each other of violating Christmas ceasefire - Al Jazeera"
    ]
   },
   "today": [],
