@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T05:40:20.261007-05:00",
+ "updated": "2026-12-24T05:45:20.206916-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3646.43,
-   "feed": "real-time gold (PAXG, matched to spot +22.66)",
-   "time": "2026-12-24T05:35:00-05:00"
+   "price": 3648.19,
+   "feed": "real-time gold (PAXG, matched to spot +24.96)",
+   "time": "2026-12-24T05:40:00-05:00"
   }
  },
  "stats": {
@@ -246,9 +246,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "European leaders call for extended Ukraine holiday ceasefire - Anadolu Ajans\u0131",
-    "Middle East war: Strait of Hormuz remains volatile chokepoint as 2026 ends - https://www.engine.online/",
-    "Russia claims Ukraine violating current Christmas ceasefire - Anadolu Ajans\u0131"
+    "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold - Al Jazeera",
+    "European leaders call for \u2018full and continuous\u2019 Ukraine Christmas ceasefire - The Independent",
+    "Christmas Eve Travel Challenges, 2026 Holiday Spending, Ukraine Christmas Ceasefire - NPR"
    ]
   },
   "today": [],
