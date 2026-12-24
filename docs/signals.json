@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T06:10:20.213036-05:00",
+ "updated": "2026-12-24T06:15:20.235112-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3646.23,
-   "feed": "real-time gold (PAXG, matched to spot +22.99)",
-   "time": "2026-12-24T06:05:00-05:00"
+   "price": 3647.5,
+   "feed": "real-time gold (PAXG, matched to spot +23.75)",
+   "time": "2026-12-24T06:10:00-05:00"
   }
  },
  "stats": {
@@ -244,11 +244,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "UNICEF: 31 children killed in Gaza since early November, 387 since ceasefire - Middle East Monitor",
-    "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold - Al Jazeera",
-    "Tusk joins major European powers\u2019 call for expanded ceasefire in Ukraine - TVP World"
+    "'Unique opportunity' \u2014 Europe wants Christmas ceasefire in Ukraine to last beyond holidays - The Kyiv Independent",
+    "Ceasefire holds as Ukrainian cities work to recover from missile attack - Harrow Times",
+    "Is Israel bluffing over Gaza as it returns to a \u2018shadow war\u2019 with Iran? - South China Morning Post"
    ]
   },
   "today": [],
