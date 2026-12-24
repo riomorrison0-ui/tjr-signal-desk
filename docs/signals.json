@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T06:40:20.231349-05:00",
+ "updated": "2026-12-24T06:45:20.232962-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3645.4,
-   "feed": "real-time gold (PAXG, matched to spot +23.63)",
-   "time": "2026-12-24T06:35:00-05:00"
+   "price": 3644.9,
+   "feed": "real-time gold (PAXG, matched to spot +24.24)",
+   "time": "2026-12-24T06:40:00-05:00"
   }
  },
  "stats": {
@@ -246,9 +246,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Serbia in 2026: War Criminal\u2019s Grand Funeral Provokes Chorus of Condemnation - Balkan Insight",
-    "'Unique opportunity' \u2014 Europe wants Christmas ceasefire in Ukraine to last beyond holidays - The Kyiv Independent",
-    "Events in the world: Fifa World Cup, Iran-US war, natural disasters and some events wey happun for 2026 - BBC"
+    "Ceasefire holds as Ukrainian cities work to recover from missile attack - Dunfermline Press",
+    "Russia and Ukraine begin holiday ceasefire - Financial Times",
+    "Bishop of Kharkiv: In times of war, Ukrainians draw close to their priests - Vatican News"
    ]
   },
   "today": [],
