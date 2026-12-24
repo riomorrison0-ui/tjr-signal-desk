@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T01:10:20.358521-05:00",
+ "updated": "2026-12-24T01:15:20.340391-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3653.02,
-   "feed": "real-time gold (PAXG, matched to spot +22.70)",
-   "time": "2026-12-24T01:05:00-05:00"
+   "price": 3653.72,
+   "feed": "real-time gold (PAXG, matched to spot +22.33)",
+   "time": "2026-12-24T01:10:00-05:00"
   }
  },
  "stats": {
@@ -246,9 +246,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes - Al Jazeera",
-    "Two-day Christmas ceasefire between Ukraine and Russia appears to hold - BBC",
-    "Turkish government imposes poverty wage and war budget as union confederations block opposition - World Socialist Web Site"
+    "Two-day Christmas ceasefire between Russia and Ukraine appears to hold - LBC",
+    "How five years of war have changed Christmas in a frontline Ukrainian city \u2013 Iryna Rushetskaya - The Scotsman",
+    "Trump has broken Maga \u2013 now a civil war has begun to salvage it - The i Paper"
    ]
   },
   "today": [],
