@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T01:45:20.226496-05:00",
+ "updated": "2026-12-25T01:50:20.248568-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
    "feed": "real-time gold (PAXG, matched to spot +23.64)",
-   "time": "2026-12-25T01:40:00-05:00"
+   "time": "2026-12-25T01:45:00-05:00"
   }
  },
  "stats": {
@@ -251,12 +251,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite - Reuters",
-    "Former commander criticises US 'hubris' over Iran war - www.thenationalnews.com",
-    "Khartoum\u2019s Christians look to church for hope after years of Sudan war - Al Jazeera"
+    "The World in Brief: Russia-Ukraine Christmas ceasefire frays; America and China extend trade truce - The Economist",
+    "General Staff: Despite the ceasefire, the enemy did not stop assaults, kamikaze drone strikes, or shelling - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce - AOL.co.uk"
    ]
   },
   "today": [
