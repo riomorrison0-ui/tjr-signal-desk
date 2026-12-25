@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T20:00:20.319374-05:00",
+ "updated": "2026-12-24T20:05:20.265573-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +24.37)",
-   "time": "2026-12-24T19:55:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +24.38)",
+   "time": "2026-12-24T20:00:00-05:00"
   }
  },
  "stats": {
@@ -254,7 +254,7 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Ukrainian front-line soldiers welcome holiday ceasefire as brief respite - The Jerusalem Post",
+    "Pope Leo speaks with Zelensky and expresses hope for a lasting ceasefire - Vatican News",
     "Christmas ceasefire brings brief pause to Ukraine War - NBC News",
     "Russia 'violates' Ukraine Christmas ceasefire as Zelensky reveals deaths and injuries - AOL.co.uk"
    ]
