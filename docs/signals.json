@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T15:15:20.237711-05:00",
+ "updated": "2026-12-25T15:20:20.216177-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
    "feed": "real-time gold (PAXG, matched to spot +19.45)",
-   "time": "2026-12-25T15:10:00-05:00"
+   "time": "2026-12-25T15:15:00-05:00"
   }
  },
  "stats": {
@@ -263,9 +263,13 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 5,
+   "examples": [
+    "What happens next after Finland shot down a Russian missile? The investigation and Russia's reply - Nacionale",
+    "War, wildlife and sport: Jack Hill\u2019s pictures of the year - The Times",
+    "Miliband calls for halt to Russia\u2019s \u2018reckless actions\u2019 after Finland missile incident - Newswav"
+   ]
   },
   "today": [
    {
