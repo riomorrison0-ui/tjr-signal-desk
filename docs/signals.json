@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T19:00:20.244451-05:00",
+ "updated": "2026-12-24T19:05:20.244745-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +23.29)",
-   "time": "2026-12-24T18:55:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +23.24)",
+   "time": "2026-12-24T19:00:00-05:00"
   }
  },
  "stats": {
@@ -252,14 +252,23 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "North Korea\u2019s Arms Pipeline to Russia Dries Up as War in Ukraine Shifts - Bloomberg.com",
     "From Bethlehem to Kyiv, Christmas brings a moment of hope after years of war - Ynetnews",
-    "War in Ukraine: Christmas truce holds despite violations - Le Monde.fr",
-    "6 Kata\u2019ib Hezbollah Members Killed in Suspected Airstrike South of Baghdad - The Media Line"
+    "War in Ukraine: Christmas truce holds despite violations - Le Monde.fr"
    ]
   },
-  "today": [],
+  "today": [
+   {
+    "title": "Bank Holiday",
+    "country": "USD",
+    "impact": "Holiday",
+    "time": "2026-12-25T13:00:00+00:00",
+    "forecast": "",
+    "previous": ""
+   }
+  ],
   "ok_calendar": true,
   "ok_headlines": true
  },
