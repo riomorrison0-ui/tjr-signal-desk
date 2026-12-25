@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T02:55:20.226756-05:00",
+ "updated": "2026-12-25T03:00:20.248637-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
    "feed": "real-time gold (PAXG, matched to spot +23.18)",
-   "time": "2026-12-25T02:50:00-05:00"
+   "time": "2026-12-25T02:55:00-05:00"
   }
  },
  "stats": {
@@ -6930,7 +6930,7 @@
    "notes": [],
    "strategy": "rsi2",
    "entry_type": "market",
-   "hold_until": "2027-01-04T02:30:00-05:00",
+   "hold_until": "2026-12-25T03:00:00-05:00",
    "why": "Sharp dip (RSI(2) 9) against the 30min trend: fade it back to the 5-bar average",
    "sent_at": "2026-12-25T02:30:20.231401-05:00",
    "initial_status": "open",
