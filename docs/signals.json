@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T04:45:20.339998-05:00",
+ "updated": "2026-12-25T04:50:20.298937-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
    "feed": "real-time gold (PAXG, matched to spot +24.51)",
-   "time": "2026-12-25T04:40:00-05:00"
+   "time": "2026-12-25T04:45:00-05:00"
   }
  },
  "stats": {
@@ -258,9 +258,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Bethlehem holds Christmas festivities after Gaza war disruption - TVP World",
-    "Russia Accuses Ukraine of 3,210 Ceasefire Violations - The Moscow Times",
-    "Ukraine war, latest news. Trump: \u2018The Patriots will be arriving in Kyiv; they desperately need them. Let\u2019s hope the agreement holds.\u2019 - Il Sole 24 ORE"
+    "Ukraine war, latest news. Trump: \u2018The Patriots will be arriving in Kyiv; they desperately need them. Let\u2019s hope the agreement holds.\u2019 - Il Sole 24 ORE",
+    "Russia Launches Over 4,000 Attack Drones in 24 Hours Despite Christmas Ceasefire - UNITED24 Media",
+    "Bethlehem holds Christmas festivities after Gaza war disruption - TVP World"
    ]
   },
   "today": [
