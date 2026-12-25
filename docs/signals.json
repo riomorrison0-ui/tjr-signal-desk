@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T07:50:20.283470-05:00",
+ "updated": "2026-12-25T07:55:20.301179-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +21.80)",
-   "time": "2026-12-25T07:45:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +21.79)",
+   "time": "2026-12-25T07:50:00-05:00"
   }
  },
  "stats": {
@@ -262,9 +262,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Finnish jets shot down likely Russian cruise missile - UK Defence Journal",
-    "Pope\u2019s Christmas message laments suffering of children in war-torn countries - Falmouth Packet",
-    "Is Finland at war with Russia after downing a likely Russian missile? No, Stubb says no direct threat - Nacionale"
+    "Finland says downed object 'highly likely' Russian missile - France 24",
+    "Finland downed a very likely Russian cruise missile near its own explosives depot, but so far sees no deliberate attack - Euromaidan Press",
+    "Finland says it shot down a Russian missile \u2014 the first time it has fired on a hostile target within its borders since World War II - Meduza"
    ]
   },
   "today": [
