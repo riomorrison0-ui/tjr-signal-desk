@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:12:34.869521-05:00",
+ "updated": "2026-12-25T03:14:05.869074-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
@@ -256,11 +256,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
+    "Is Sudan\u2019s Civil War Spreading Across Borders as Fighting Reaches Ethiopia? - Modern Diplomacy",
     "EA on Pakistan TV: No, Russia Does Not Want A Ceasefire In Ukraine - EA WorldView",
-    "Missile War Monitor: Russian strike blacks out Kramatorsk on first day of Christmas truce - IntelliNews",
-    "Queen, Bowie and the Beatles: British invasion sweeps Brazil\u2019s carnival groups - The Guardian"
+    "Missile War Monitor: Russian strike blacks out Kramatorsk on first day of Christmas truce - IntelliNews"
    ]
   },
   "today": [
@@ -280,8 +280,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.13,
-  "gbpusd": 1.27831
+  "stop_cap_usd": 51.12,
+  "gbpusd": 1.27794
  },
  "backtest": {
   "portfolio": {
