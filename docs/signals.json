@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T07:20:20.340806-05:00",
+ "updated": "2026-12-25T07:25:20.328469-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +22.40)",
-   "time": "2026-12-25T07:15:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +22.82)",
+   "time": "2026-12-25T07:20:00-05:00"
   }
  },
  "stats": {
@@ -260,11 +260,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Stubb: A Russian Kh-101 cruise missile was most likely shot down in Finland on December 23 - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "Fragile peace across Ukraine but clock ticks on ceasefire deadline - AOL.co.uk",
-    "Finland shoots down suspected Russian cruise missile in rare NATO incident - Ynetnews"
+    "Finland Says Downed Object Was a Russian Cruise Missile - Modern Diplomacy",
+    "Finland confirms downed object was a live Russian cruise missile - The Independent",
+    "Finland says downed unmanned object likely Russian missile, unlikely deliberate - South China Morning Post"
    ]
   },
   "today": [
