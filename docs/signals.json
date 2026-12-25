@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T08:40:20.314206-05:00",
+ "updated": "2026-12-25T08:45:20.361274-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
    "feed": "real-time gold (PAXG, matched to spot +23.70)",
-   "time": "2026-12-25T08:35:00-05:00"
+   "time": "2026-12-25T08:40:00-05:00"
   }
  },
  "stats": {
@@ -262,9 +262,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Iran threatens to turn US AI infrastructure \u2018into ashes\u2019 if war resumes - Middle East Eye",
-    "The Christmas ceasefire enters its second day. Russia and Ukraine accuse each other of minor violations, but there have been no large-scale strikes. - Meduza",
-    "Ukraine Says Homegrown FP-7 Ballistic Missile Hit Russian Target - The Defense Post"
+    "IRGC: US Has Failed to Defeat Iran Through War or Sanctions - WANA News Agency",
+    "Russia says ceasefire holding as both sides report thousands of violations - Al Jazeera",
+    "Finland says object it shot down was likely to have been a Russian cruise missile - Reuters"
    ]
   },
   "today": [
