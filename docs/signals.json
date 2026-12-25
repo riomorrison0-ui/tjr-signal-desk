@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T06:35:20.291847-05:00",
+ "updated": "2026-12-25T06:40:20.319986-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +22.57)",
-   "time": "2026-12-25T06:30:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +22.58)",
+   "time": "2026-12-25T06:35:00-05:00"
   }
  },
  "stats": {
@@ -259,12 +259,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "Russian attacks kill 2, injure 10 across Ukraine despite ceasefire, strike Kherson apartment building on Christmas Eve - The Kyiv Independent",
-    "Russian cruise missile shot down over Finland, says president - The Telegraph",
-    "Israel restricted Gaza aid for months in breach of Trump ceasefire deal, military data shows - Middle East Eye"
+    "Kyiv, Moscow trade blame over ceasefire violations - France 24",
+    "Donetsk Strikes Kill Two, Wound Six Despite Christmas Ceasefire - ClashReport",
+    "Russian attacks kill 2, injure 10 across Ukraine despite ceasefire, strike Kherson apartment building on Christmas Eve - The Kyiv Independent"
    ]
   },
   "today": [
