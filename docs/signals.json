@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T12:45:20.219231-05:00",
+ "updated": "2026-12-25T12:50:20.268131-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +20.99)",
-   "time": "2026-12-25T12:40:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +20.98)",
+   "time": "2026-12-25T12:45:00-05:00"
   }
  },
  "stats": {
@@ -264,11 +264,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "UK 'stands in complete solidarity' with Finland after suspected missile shot down, Foreign Secretary says - Manchester Evening News",
-    "UK expresses solidarity with Finland after airspace violated by Russian missile - North Norfolk News",
-    "UK expresses solidarity with Finland after airspace violated by Russian missile - LBC"
+    "Russia\u2019s Full-Scale War Has Damaged Nearly 5,000 Kyiv Residential Buildings Since 2022 - UNITED24 Media",
+    "Sudan war: Drone strikes damage Blue Nile youth centre and historic sports club - Dabanga Radio TV Online",
+    "Christmas ceasefire is holding, US European Command says - Arab News"
    ]
   },
   "today": [
