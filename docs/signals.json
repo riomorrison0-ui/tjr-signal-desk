@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:40:20.218285-05:00",
+ "updated": "2026-12-25T14:44:49.456390-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
@@ -263,12 +263,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
+    "Fin RUS missile ok - European Interest",
     "Russian attacks kill two in Ukraine as Moscow and Kyiv trade ceasefire accusations - Nacionale",
-    "Finland says downed object was probably a Russian cruise missile - Financial Times",
-    "Finland's president says object shot down 'likely' a Russian missile - upi"
+    "Finland says downed object was probably a Russian cruise missile - Financial Times"
    ]
   },
   "today": [
