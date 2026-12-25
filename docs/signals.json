@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T03:55:20.312595-05:00",
+ "updated": "2026-12-25T04:00:20.304646-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +23.69)",
-   "time": "2026-12-25T03:50:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +23.70)",
+   "time": "2026-12-25T03:55:00-05:00"
   }
  },
  "stats": {
@@ -256,10 +256,10 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Russia Violated the Christmas Ceasefire More Than 100 Times \u2014 Ukrainian General Staff - \u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439",
     "IDF Probe Finds Hostage Tamir Nimrodi Likely Killed by Israeli Airstrike - ClashReport",
-    "The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms - War on the Rocks",
     "Russia Gambled on Fog and a Christmas Ceasefire\u2014Its Massive Armored Offensive Ended in Failure - UNITED24 Media"
    ]
   },
