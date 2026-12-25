@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T16:15:20.225233-05:00",
+ "updated": "2026-12-25T16:20:20.213582-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
    "feed": "real-time gold (PAXG, matched to spot +19.66)",
-   "time": "2026-12-25T16:10:00-05:00"
+   "time": "2026-12-25T16:15:00-05:00"
   }
  },
  "stats": {
@@ -263,12 +263,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "Finland says downed object \u2018highly likely\u2019 Russian cruise missile - The Times of Israel",
-    "Carney condemns Russia after suspected missile downed in Finnish airspace - Global News",
-    "Russia Slashes Anti-Poverty Funding by Two-Thirds, Prioritizes Ukraine War Veterans - UNITED24 Media"
+    "Christmas truce between Russia and Ukraine ends with no reports of major strikes - BBC",
+    "Nato vows to boost defences after Russian missile shot down over Finland - The Telegraph",
+    "Finland says downed object \u2018highly likely\u2019 Russian cruise missile - The Times of Israel"
    ]
   },
   "today": [
