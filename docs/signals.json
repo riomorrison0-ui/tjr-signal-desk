@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T07:35:20.308374-05:00",
+ "updated": "2026-12-25T07:40:20.304363-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +21.35)",
-   "time": "2026-12-25T07:30:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +21.79)",
+   "time": "2026-12-25T07:35:00-05:00"
   }
  },
  "stats": {
@@ -262,9 +262,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Finland Says Downed Object Was a Russian Cruise Missile - Modern Diplomacy",
-    "Finland confirms downed object was a live Russian cruise missile - The Independent",
-    "Finland says downed unmanned object likely Russian missile, unlikely deliberate - South China Morning Post"
+    "Finnish jets shot down likely Russian cruise missile - UK Defence Journal",
+    "Pope\u2019s Christmas message laments suffering of children in war-torn countries - Falmouth Packet",
+    "Is Finland at war with Russia after downing a likely Russian missile? No, Stubb says no direct threat - Nacionale"
    ]
   },
   "today": [
