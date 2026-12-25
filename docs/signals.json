@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:55:20.289864-05:00",
+ "updated": "2026-12-25T08:58:41.989075-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
@@ -262,9 +262,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "IRGC: US Has Failed to Defeat Iran Through War or Sanctions - WANA News Agency",
-    "Russia says ceasefire holding as both sides report thousands of violations - Al Jazeera",
-    "Finland says object it shot down was likely to have been a Russian cruise missile - Reuters"
+    "German minister praises Finland for downing suspected Russian missile - A News",
+    "Russia Says it Remains Committed to Ukraine Ceasefire - Fana News -",
+    "Russian oligarchs prepare for the war to continue until the end of 2028 after a closed-door meeting with Putin \u2013 The Bell - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
    ]
   },
   "today": [
