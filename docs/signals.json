@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T08:20:20.307711-05:00",
+ "updated": "2026-12-25T08:25:20.314805-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
    "feed": "real-time gold (PAXG, matched to spot +23.57)",
-   "time": "2026-12-25T08:15:00-05:00"
+   "time": "2026-12-25T08:20:00-05:00"
   }
  },
  "stats": {
@@ -262,9 +262,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Finland says object shot down over its territory was likely Russian cruise missile - Anadolu Ajans\u0131",
-    "Flickering tribute of light at Christmas to those lost in war - Portsmouth News",
-    "Finland says it shot down a Russian cruise missile that violated its airspace - CNN"
+    "Iran threatens to turn US AI infrastructure \u2018into ashes\u2019 if war resumes - Middle East Eye",
+    "The Christmas ceasefire enters its second day. Russia and Ukraine accuse each other of minor violations, but there have been no large-scale strikes. - Meduza",
+    "Ukraine Says Homegrown FP-7 Ballistic Missile Hit Russian Target - The Defense Post"
    ]
   },
   "today": [
