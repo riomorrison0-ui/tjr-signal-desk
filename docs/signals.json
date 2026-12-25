@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T15:45:20.247665-05:00",
+ "updated": "2026-12-25T15:50:20.195775-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
    "feed": "real-time gold (PAXG, matched to spot +19.46)",
-   "time": "2026-12-25T15:40:00-05:00"
+   "time": "2026-12-25T15:45:00-05:00"
   }
  },
  "stats": {
@@ -266,8 +266,8 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom - Japan Today",
-    "Ukrainians fear renewed attacks as Christmas ceasefire ends - Al Jazeera",
+    "Russia Slashes Anti-Poverty Funding by Two-Thirds, Prioritizes Ukraine War Veterans - UNITED24 Media",
+    "Zaporizhzhia Lights Its Main Christmas Tree for the First Time Since Russia's Full-Scale Invasion - UNITED24 Media",
     "As Trump again threatens Iran, what are the war\u2019s prospects in 2027? - Al Jazeera"
    ]
   },
