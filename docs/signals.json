@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T02:15:20.238412-05:00",
+ "updated": "2026-12-25T02:20:20.251592-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
    "feed": "real-time gold (PAXG, matched to spot +23.45)",
-   "time": "2026-12-25T02:10:00-05:00"
+   "time": "2026-12-25T02:15:00-05:00"
   }
  },
  "stats": {
@@ -254,9 +254,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Iran Hails Uzbekistan for Support during US-Israeli War of Aggression - Tasnim",
-    "Pope Leo speaks with Zelensky and expresses hope for a lasting ceasefire - Vatican News",
-    "Russia and Ukraine accuse each other of breaching fragile Christmas ceasefire, Putin says it holds - AOL.co.uk"
+    "Ukraine War, Day 1,765: Zelensky \u2014 Ceasefire Largely Holds But Some Russian Violations - EA WorldView",
+    "Russia expands entry ban list in response to EU sanctions - chinadailyhk",
+    "Hollywood legends star in 'powerful' war film now on ITV - AOL.co.uk"
    ]
   },
   "today": [
