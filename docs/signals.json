@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T11:00:20.315079-05:00",
+ "updated": "2026-12-25T11:05:20.216723-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
    "feed": "real-time gold (PAXG, matched to spot +21.51)",
-   "time": "2026-12-25T10:55:00-05:00"
+   "time": "2026-12-25T11:00:00-05:00"
   }
  },
  "stats": {
@@ -266,9 +266,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Pope speaks of \u2018darkness\u2019 of war in Christmas peace plea - The Independent",
     "Russian Oligarchs Expect Two More Years of War in Ukraine After Closed-Door Meeting With Putin - UNITED24 Media",
-    "A Russian missile was heading straight for an arms depot in Finland \u2013 Air Force commander explains decision to shoot it down - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "Finland says it likely shot down an armed Russian cruise missile - Al Jazeera"
+    "A Russian missile was heading straight for an arms depot in Finland \u2013 Air Force commander explains decision to shoot it down - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
    ]
   },
   "today": [
