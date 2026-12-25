@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T03:40:20.316470-05:00",
+ "updated": "2026-12-25T03:45:20.283093-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
    "feed": "real-time gold (PAXG, matched to spot +22.28)",
-   "time": "2026-12-25T03:35:00-05:00"
+   "time": "2026-12-25T03:40:00-05:00"
   }
  },
  "stats": {
@@ -258,9 +258,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russia Keeps Fighting Despite Christmas Truce, Losing Nearly 1,200 Troops in One Day - UNITED24 Media",
-    "Is Sudan\u2019s Civil War Spreading Across Borders as Fighting Reaches Ethiopia? - Modern Diplomacy",
-    "EA on Pakistan TV: No, Russia Does Not Want A Ceasefire In Ukraine - EA WorldView"
+    "IDF Probe Finds Hostage Tamir Nimrodi Likely Killed by Israeli Airstrike - ClashReport",
+    "The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms - War on the Rocks",
+    "Russia Gambled on Fog and a Christmas Ceasefire\u2014Its Massive Armored Offensive Ended in Failure - UNITED24 Media"
    ]
   },
   "today": [
