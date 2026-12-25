@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T06:15:20.357604-05:00",
+ "updated": "2026-12-25T06:20:20.355450-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +22.98)",
-   "time": "2026-12-25T06:10:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +22.86)",
+   "time": "2026-12-25T06:15:00-05:00"
   }
  },
  "stats": {
@@ -262,9 +262,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Column: Peace on Earth won't begin with war on Cuba - Los Angeles Times",
-    "A new model for Ukraine\u2019s post-war economy - Defence24.com",
-    "Trump tells troops that they are \u2018loving every moment\u2019 of Iran war deployment - The Independent"
+    "Russian attacks kill 2, injure 10 across Ukraine despite ceasefire, strike Kherson apartment building on Christmas Eve - The Kyiv Independent",
+    "Russian cruise missile shot down over Finland, says president - The Telegraph",
+    "Israel restricted Gaza aid for months in breach of Trump ceasefire deal, military data shows - Middle East Eye"
    ]
   },
   "today": [
