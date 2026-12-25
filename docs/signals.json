@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T22:30:20.210538-05:00",
+ "updated": "2026-12-24T22:35:20.270499-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
    "feed": "real-time gold (PAXG, matched to spot +23.74)",
-   "time": "2026-12-24T22:25:00-05:00"
+   "time": "2026-12-24T22:30:00-05:00"
   }
  },
  "stats": {
@@ -254,9 +254,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Translating the Cambodia-Thailand ceasefire into lasting peace - Asia Times",
-    "Egypt welcomes U.S. President\u2019s announcement of ceasefire between Russia and Ukraine - Egypt Today",
-    "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home - WSJ"
+    "Gaza\u2019s Christians celebrate Christmas amid pain of war and hope for peace - Anadolu Ajans\u0131",
+    "Zelensky proposes extending ceasefire with Russia for two weeks - \u5df4\u58eb\u7684\u5831",
+    "Ukraine war briefing: Christmas ceasefire a \u2018breath of fresh air\u2019 say soldiers on the frontline - The Guardian"
    ]
   },
   "today": [
