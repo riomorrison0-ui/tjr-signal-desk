@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T04:10:20.353535-05:00",
+ "updated": "2026-12-25T04:15:20.358267-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
    "feed": "real-time gold (PAXG, matched to spot +24.60)",
-   "time": "2026-12-25T04:05:00-05:00"
+   "time": "2026-12-25T04:10:00-05:00"
   }
  },
  "stats": {
@@ -258,9 +258,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Russia Violated the Christmas Ceasefire More Than 100 Times \u2014 Ukrainian General Staff - \u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439",
-    "IDF Probe Finds Hostage Tamir Nimrodi Likely Killed by Israeli Airstrike - ClashReport",
-    "Russia Gambled on Fog and a Christmas Ceasefire\u2014Its Massive Armored Offensive Ended in Failure - UNITED24 Media"
+    "Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says - The Kyiv Independent",
+    "Ukraine and Russia say Christmas ceasefire largely holding - The Times",
+    "Zelenskiy and European leaders call for Russia-Ukraine ceasefire extension - The Irish Times"
    ]
   },
   "today": [
