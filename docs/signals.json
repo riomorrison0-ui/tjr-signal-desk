@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T14:44:49.456390-05:00",
+ "updated": "2026-12-25T14:45:39.315626-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
    "feed": "real-time gold (PAXG, matched to spot +19.27)",
-   "time": "2026-12-25T14:35:00-05:00"
+   "time": "2026-12-25T14:40:00-05:00"
   }
  },
  "stats": {
@@ -266,9 +266,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Fin RUS missile ok - European Interest",
-    "Russian attacks kill two in Ukraine as Moscow and Kyiv trade ceasefire accusations - Nacionale",
-    "Finland says downed object was probably a Russian cruise missile - Financial Times"
+    "War, wildlife and sport: Jack Hill\u2019s pictures of the year - The Times",
+    "Miliband calls for halt to Russia\u2019s \u2018reckless actions\u2019 after Finland missile incident - The Independent",
+    "Fin RUS missile ok - European Interest"
    ]
   },
   "today": [
