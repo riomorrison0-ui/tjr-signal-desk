@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T08:58:41.989075-05:00",
+ "updated": "2026-12-25T09:01:20.412477-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +23.92)",
-   "time": "2026-12-25T08:50:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +23.93)",
+   "time": "2026-12-25T08:55:00-05:00"
   }
  },
  "stats": {
@@ -262,9 +262,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "German minister praises Finland for downing suspected Russian missile - A News",
     "Russia Says it Remains Committed to Ukraine Ceasefire - Fana News -",
-    "Russian oligarchs prepare for the war to continue until the end of 2028 after a closed-door meeting with Putin \u2013 The Bell - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
+    "Russian oligarchs prepare for the war to continue until the end of 2028 after a closed-door meeting with Putin \u2013 The Bell - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "AI, war and climate crisis dominate UK Christmas sermons as Archbishop of York warns world is \u2018on the brink\u2019 - Yahoo News New Zealand"
    ]
   },
   "today": [
@@ -284,8 +284,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.12,
-  "gbpusd": 1.27794
+  "stop_cap_usd": 51.17,
+  "gbpusd": 1.27917
  },
  "backtest": {
   "portfolio": {
