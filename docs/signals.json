@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T23:45:20.260635-05:00",
+ "updated": "2026-12-24T23:50:20.225040-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +23.94)",
-   "time": "2026-12-24T23:40:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +23.50)",
+   "time": "2026-12-24T23:45:00-05:00"
   }
  },
  "stats": {
@@ -252,11 +252,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
-    "Russia, Ukraine trade ceasefire violation claims on first day of holiday truce - \u5df4\u58eb\u7684\u5831",
+    "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations - Sky News",
     "Trump welcomes Russia-Ukraine Christmas ceasefire - Al Jazeera",
-    "Pope Leo speaks with Zelensky and expresses hope for a lasting ceasefire - Vatican News"
+    "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations - V2 Radio"
    ]
   },
   "today": [
