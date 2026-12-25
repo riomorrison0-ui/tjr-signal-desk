@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T22:10:20.218915-05:00",
+ "updated": "2026-12-24T22:15:20.237933-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
    "feed": "real-time gold (PAXG, matched to spot +23.72)",
-   "time": "2026-12-24T22:05:00-05:00"
+   "time": "2026-12-24T22:10:00-05:00"
   }
  },
  "stats": {
@@ -252,11 +252,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
     "Translating the Cambodia-Thailand ceasefire into lasting peace - Asia Times",
     "Egypt welcomes U.S. President\u2019s announcement of ceasefire between Russia and Ukraine - Egypt Today",
-    "Ukraine war briefing: Russia has received \u2018no other\u2019 truce requests, Putin says, as first ceasefire appears to hold - The Guardian"
+    "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home - WSJ"
    ]
   },
   "today": [
