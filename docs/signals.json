@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T00:30:20.219840-05:00",
+ "updated": "2026-12-25T00:35:20.242932-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
    "feed": "real-time gold (PAXG, matched to spot +22.30)",
-   "time": "2026-12-25T00:25:00-05:00"
+   "time": "2026-12-25T00:30:00-05:00"
   }
  },
  "stats": {
@@ -254,9 +254,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Ukrainians from frontline Donetsk region seize the opportunity of ceasefire to evacuate - EUalive",
     "DW News. . A fragile Christmas ceasefire is in force in Ukraine, even as both Kyiv and Moscow have accused the other of violations. Some Ukrainians expressed hope of a lasting peace, though most are doubtful after years of war.\n\n#DWNews - Facebook",
-    "Capturing Christmas joy in Kyiv as a ceasefire brings temporary peace - The Guardian",
-    "Threats, Sanctions Undermine Diplomacy: Iranian President - Tasnim"
+    "Capturing Christmas joy in Kyiv as a ceasefire brings temporary peace - The Guardian"
    ]
   },
   "today": [
