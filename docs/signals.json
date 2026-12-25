@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T19:30:20.290571-05:00",
+ "updated": "2026-12-24T19:35:20.236597-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +24.59)",
-   "time": "2026-12-24T19:25:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +24.63)",
+   "time": "2026-12-24T19:30:00-05:00"
   }
  },
  "stats": {
@@ -254,9 +254,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Christmas ceasefire brings brief pause to Ukraine War - NBC News",
     "Russia 'violates' Ukraine Christmas ceasefire as Zelensky reveals deaths and injuries - The Mirror",
-    "North Korea\u2019s Arms Pipeline to Russia Dries Up as War in Ukraine Shifts - Bloomberg.com",
-    "From Bethlehem to Kyiv, Christmas brings a moment of hope after years of war - Ynetnews"
+    "North Korea\u2019s Arms Pipeline to Russia Dries Up as War in Ukraine Shifts - Bloomberg.com"
    ]
   },
   "today": [
