@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T06:50:20.290029-05:00",
+ "updated": "2026-12-25T06:55:20.304218-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
    "feed": "real-time gold (PAXG, matched to spot +22.58)",
-   "time": "2026-12-25T06:45:00-05:00"
+   "time": "2026-12-25T06:50:00-05:00"
   }
  },
  "stats": {
@@ -259,12 +259,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Kyiv, Moscow trade blame over ceasefire violations - France 24",
-    "Donetsk Strikes Kill Two, Wound Six Despite Christmas Ceasefire - ClashReport",
-    "Russian attacks kill 2, injure 10 across Ukraine despite ceasefire, strike Kherson apartment building on Christmas Eve - The Kyiv Independent"
+    "Stubb Says Finland Shot Down a Likely Russian Missile This Week - Howl.link",
+    "Finland says downed unmanned object likely Russian missile - Euronews.com",
+    "\u2018We pray to stop war\u2019: Gaza\u2019s Christians mark Christmas amid uncertainty - Al Jazeera"
    ]
   },
   "today": [
