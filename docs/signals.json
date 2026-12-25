@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T05:15:20.325397-05:00",
+ "updated": "2026-12-25T05:20:20.327511-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +24.51)",
-   "time": "2026-12-25T05:10:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +24.52)",
+   "time": "2026-12-25T05:15:00-05:00"
   }
  },
  "stats": {
@@ -258,9 +258,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine war, latest news. Trump: \u2018The Patriots will be arriving in Kyiv; they desperately need them. Let\u2019s hope the agreement holds.\u2019 - Il Sole 24 ORE",
-    "Russia Launches Over 4,000 Attack Drones in 24 Hours Despite Christmas Ceasefire - UNITED24 Media",
-    "Ukraine reports 101 clashes at front during Christmas ceasefire, General Staff says - The New Voice of Ukraine"
+    "Putin unleashes drone attack on tower block despite festive ceasefire as tyrant is slammed over Christmas 'terror' - The Sun",
+    "Pope prays for \u2018peace of Christmas\u2019 amid Russia and Ukraine ceasefire - The Independent",
+    "Ukraine war, latest news. Trump: \u2018The Patriots will be arriving in Kyiv; they desperately need them. Let\u2019s hope the agreement holds.\u2019 - Il Sole 24 ORE"
    ]
   },
   "today": [
