@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T11:30:20.254530-05:00",
+ "updated": "2026-12-25T11:35:20.221987-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +20.22)",
-   "time": "2026-12-25T11:25:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +20.17)",
+   "time": "2026-12-25T11:30:00-05:00"
   }
  },
  "stats": {
@@ -266,9 +266,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Finnish president says downed object was likely a Russian cruise missile - Los Angeles Times",
-    "Finland says downed object 'highly likely' Russian missile - AFP.com",
-    "Pope speaks of \u2018darkness\u2019 of war in Christmas peace plea - The Independent"
+    "Finland Summons Russian Ambassador Over Missile Incursion, Ukraine Offers Air Defense Assistance - UNITED24 Media",
+    "Finland Says Downed Object Was \u2018Likely\u2019 a Russian Cruise Missile - The New York Times",
+    "Finnish president says downed object was likely a Russian cruise missile - Los Angeles Times"
    ]
   },
   "today": [
