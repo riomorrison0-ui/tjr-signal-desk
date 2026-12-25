@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T10:15:20.240714-05:00",
+ "updated": "2026-12-25T10:20:20.294378-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +21.96)",
-   "time": "2026-12-25T10:10:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +22.09)",
+   "time": "2026-12-25T10:15:00-05:00"
   }
  },
  "stats": {
@@ -266,9 +266,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Zelensky Says Ukraine Ready to End War, Urges Ceasefire to Jan. 8 - ClashReport",
-    "Finland Says Downed Object Was Very Likely a Russian Kh-101 Cruise Missile - ClashReport",
-    "'Highly likely' object shot down by Finland's fighter jets was Russian cruise missile, president says - Sky News"
+    "Finland Says Downed Unmanned Object Likely Russian Missile - Kyiv Post",
+    "Russian cruise missile 'shot down in Finland's airspace' in 'serious and exceptional' escalation against Nato state - The Sun",
+    "How Ukraine fights cyber war legally [INTERVIEW] - Defence24.com"
    ]
   },
   "today": [
