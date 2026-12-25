@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T01:30:20.236411-05:00",
+ "updated": "2026-12-25T01:35:20.234651-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
    "feed": "real-time gold (PAXG, matched to spot +23.34)",
-   "time": "2026-12-25T01:25:00-05:00"
+   "time": "2026-12-25T01:30:00-05:00"
   }
  },
  "stats": {
@@ -251,12 +251,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
+    "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite - Reuters",
     "Former commander criticises US 'hubris' over Iran war - www.thenationalnews.com",
-    "Khartoum\u2019s Christians look to church for hope after years of Sudan war - Al Jazeera",
-    "Ukrainians from frontline Donetsk region seize the opportunity of ceasefire to evacuate - EUalive"
+    "Khartoum\u2019s Christians look to church for hope after years of Sudan war - Al Jazeera"
    ]
   },
   "today": [
