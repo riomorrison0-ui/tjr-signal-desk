@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T02:35:20.240836-05:00",
+ "updated": "2026-12-25T02:40:20.255544-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +24.23)",
-   "time": "2026-12-25T02:30:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +24.07)",
+   "time": "2026-12-25T02:35:00-05:00"
   }
  },
  "stats": {
@@ -252,11 +252,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Ukraine War, Day 1,765: Zelensky \u2014 Ceasefire Largely Holds But Some Russian Violations - EA WorldView",
-    "Russia expands entry ban list in response to EU sanctions - chinadailyhk",
-    "Hollywood legends star in 'powerful' war film now on ITV - AOL.co.uk"
+    "How a year of war, protests and blockade reshaped Iran's political landscape - Al-Monitor",
+    "Russia launches blitz on Ukraine before ceasefire, insists it is winning - Al Jazeera",
+    "The German prisoner of war whose friendship with a British family has lasted 80 years - Yahoo Lifestyle Canada"
    ]
   },
   "today": [
