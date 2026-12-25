@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T01:00:20.221940-05:00",
+ "updated": "2026-12-25T01:05:20.196633-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +23.13)",
-   "time": "2026-12-25T00:55:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +23.12)",
+   "time": "2026-12-25T01:00:00-05:00"
   }
  },
  "stats": {
@@ -252,7 +252,7 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
     "Khartoum\u2019s Christians look to church for hope after years of Sudan war - Al Jazeera",
     "Ukrainians from frontline Donetsk region seize the opportunity of ceasefire to evacuate - EUalive",
