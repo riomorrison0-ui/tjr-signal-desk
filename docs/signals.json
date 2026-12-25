@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T02:50:20.232360-05:00",
+ "updated": "2026-12-25T02:55:20.226756-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +24.07)",
-   "time": "2026-12-25T02:45:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +23.18)",
+   "time": "2026-12-25T02:50:00-05:00"
   }
  },
  "stats": {
@@ -252,7 +252,7 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
     "How a year of war, protests and blockade reshaped Iran's political landscape - Al-Monitor",
     "Russia launches blitz on Ukraine before ceasefire, insists it is winning - Al Jazeera",
