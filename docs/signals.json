@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T05:30:20.299615-05:00",
+ "updated": "2026-12-25T05:35:20.297136-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +24.51)",
-   "time": "2026-12-25T05:25:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +24.52)",
+   "time": "2026-12-25T05:30:00-05:00"
   }
  },
  "stats": {
@@ -258,9 +258,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Putin unleashes drone attack on tower block despite festive ceasefire as tyrant is slammed over Christmas 'terror' - The Sun",
-    "Pope prays for \u2018peace of Christmas\u2019 amid Russia and Ukraine ceasefire - The Independent",
-    "Ukraine war, latest news. Trump: \u2018The Patriots will be arriving in Kyiv; they desperately need them. Let\u2019s hope the agreement holds.\u2019 - Il Sole 24 ORE"
+    "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza - Anadolu Ajans\u0131",
+    "Russia, Ukraine trade accusations of violating Christmas ceasefire - Anadolu Ajans\u0131",
+    "Eisenkot: War aims remain unmet as Mossad declares readiness to fight - Middle East Monitor"
    ]
   },
   "today": [
