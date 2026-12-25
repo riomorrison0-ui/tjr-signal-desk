@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T12:15:20.245063-05:00",
+ "updated": "2026-12-25T12:20:20.232585-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
    "feed": "real-time gold (PAXG, matched to spot +20.21)",
-   "time": "2026-12-25T12:10:00-05:00"
+   "time": "2026-12-25T12:15:00-05:00"
   }
  },
  "stats": {
@@ -266,9 +266,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russian Business Leaders Expect Ukraine War to Last Two More Years - ClashReport",
-    "Russian Kh-101 Missile Shot Down Over Finland Was Heading Toward Weapons Depot - UNITED24 Media",
-    "Finland\u2019s Stubb: Armed Russian Cruise Missile Violated Finnish Airspace - Kyiv Post"
+    "UK expresses solidarity with Finland after airspace violated by Russian missile - LBC",
+    "Eisenkot: Israel, U.S. to Establish Forum to Discuss Long-Term Iran War Goals - Haaretz",
+    "What workers have learned from five years of Putin\u2019s war - The Militant"
    ]
   },
   "today": [
