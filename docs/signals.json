@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T13:20:20.241954-05:00",
+ "updated": "2026-12-25T13:25:20.316173-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +18.96)",
-   "time": "2026-12-25T13:15:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +18.11)",
+   "time": "2026-12-25T13:20:00-05:00"
   }
  },
  "stats": {
@@ -263,9 +263,13 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 5,
+   "examples": [
+    "Ukraine says two killed during ceasefire as both sides claim violations - The Times",
+    "Russia\u2019s Full-Scale War Has Damaged Nearly 5,000 Kyiv Residential Buildings Since 2022 - UNITED24 Media",
+    "Sudan war: Drone strikes damage Blue Nile youth centre and historic sports club - Dabanga Radio TV Online"
+   ]
   },
   "today": [
    {
