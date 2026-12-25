@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T00:15:20.235911-05:00",
+ "updated": "2026-12-25T00:20:20.245146-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +22.28)",
-   "time": "2026-12-25T00:10:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +22.60)",
+   "time": "2026-12-25T00:15:00-05:00"
   }
  },
  "stats": {
@@ -252,11 +252,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
-    "Threats, Sanctions Undermine Diplomacy: Iranian President - Tasnim",
-    "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations - Sky News",
-    "Russia, Ukraine trade ceasefire violation claims on first day of holiday truce - \u5df4\u58eb\u7684\u5831"
+    "DW News. . A fragile Christmas ceasefire is in force in Ukraine, even as both Kyiv and Moscow have accused the other of violations. Some Ukrainians expressed hope of a lasting peace, though most are doubtful after years of war.\n\n#DWNews - Facebook",
+    "Capturing Christmas joy in Kyiv as a ceasefire brings temporary peace - The Guardian",
+    "Threats, Sanctions Undermine Diplomacy: Iranian President - Tasnim"
    ]
   },
   "today": [
