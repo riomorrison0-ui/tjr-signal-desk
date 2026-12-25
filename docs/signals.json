@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T09:25:20.212025-05:00",
+ "updated": "2026-12-25T09:30:20.224261-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +22.98)",
-   "time": "2026-12-25T09:20:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +22.91)",
+   "time": "2026-12-25T09:25:00-05:00"
   }
  },
  "stats": {
@@ -262,9 +262,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Object shot down in Finnish airspace 'highly likely' Russian Kh-101 cruise missile, Stubb says - The Kyiv Independent",
-    "Finland Says Missile It Shot Down Dec. 23 Was Likely Russian - Bloomberg.com",
-    "Finland says object it shot down was likely to have been a Russian cruise missile - Reuters"
+    "Finland Says Downed Object Was Likely a Russian Kh-101 Cruise Missile - The Defense Post",
+    "Germany Prepares for Possible War, Leaves Citizens in Dark: WELT - ClashReport",
+    "Object shot down in Finnish airspace 'highly likely' Russian Kh-101 cruise missile, Stubb says - The Kyiv Independent"
    ]
   },
   "today": [
@@ -6938,7 +6938,7 @@
    "notes": [],
    "strategy": "rsi2",
    "entry_type": "market",
-   "hold_until": "2027-01-04T08:30:00-05:00",
+   "hold_until": "2026-12-25T09:30:00-05:00",
    "why": "Sharp dip (RSI(2) 20) against the 30min trend: fade it back to the 5-bar average",
    "sent_at": "2026-12-25T08:30:20.307449-05:00",
    "initial_status": "open",
