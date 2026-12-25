@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T09:55:20.226294-05:00",
+ "updated": "2026-12-25T10:00:20.256422-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
    "feed": "real-time gold (PAXG, matched to spot +21.96)",
-   "time": "2026-12-25T09:50:00-05:00"
+   "time": "2026-12-25T09:55:00-05:00"
   }
  },
  "stats": {
@@ -264,11 +264,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "'Highly likely' object shot down by Finland's fighter jets was Russian cruise missile, president says - Sky News",
-    "What Did Thailand\u2019s War on Cambodian Scams Achieve? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
-    "Nato vows to strengthen defences after \u2018Russian missile\u2019 shot down in Finland - The Times"
+    "Zelensky Says Ukraine Ready to End War, Urges Ceasefire to Jan. 8 - ClashReport",
+    "Finland Says Downed Object Was Very Likely a Russian Kh-101 Cruise Missile - ClashReport",
+    "'Highly likely' object shot down by Finland's fighter jets was Russian cruise missile, president says - Sky News"
    ]
   },
   "today": [
