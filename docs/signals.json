@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T12:30:20.220874-05:00",
+ "updated": "2026-12-25T12:35:20.238041-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
    "feed": "real-time gold (PAXG, matched to spot +20.21)",
-   "time": "2026-12-25T12:25:00-05:00"
+   "time": "2026-12-25T12:30:00-05:00"
   }
  },
  "stats": {
@@ -266,9 +266,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "UK expresses solidarity with Finland after airspace violated by Russian missile - LBC",
-    "Eisenkot: Israel, U.S. to Establish Forum to Discuss Long-Term Iran War Goals - Haaretz",
-    "What workers have learned from five years of Putin\u2019s war - The Militant"
+    "UK 'stands in complete solidarity' with Finland after suspected missile shot down, Foreign Secretary says - Manchester Evening News",
+    "UK expresses solidarity with Finland after airspace violated by Russian missile - North Norfolk News",
+    "UK expresses solidarity with Finland after airspace violated by Russian missile - LBC"
    ]
   },
   "today": [
