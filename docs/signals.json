@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T08:02:34.346873-05:00",
+ "updated": "2026-12-26T13:48:41.869176-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +21.85)",
-   "time": "2026-12-26T07:55:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +19.43)",
+   "time": "2026-12-26T13:40:00-05:00"
   }
  },
  "stats": {
@@ -266,9 +266,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russian strikes leave large parts of Kyiv without water as Christmas truce ends | ITV News - ITVX",
-    "Missile attack on Kyiv after end of Christmas truce - Nessma TV",
-    "Nato to boost defences after suspected Russian missile shot down in Finland - Metro.co.uk"
+    "Ukraine\u2019s Christmas ceasefire ends with missiles and drones - The Washington Post",
+    "Gulf states condemn Riyadh missile attack that killed two women - Middle East Eye",
+    "Debris from Houthi missile kills two, wounds over 20 in Riyadh - The New Region"
    ]
   },
   "today": [],
