@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T02:16:27.052951-05:00",
+ "updated": "2026-12-26T08:02:34.346873-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +23.88)",
-   "time": "2026-12-26T02:10:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +21.85)",
+   "time": "2026-12-26T07:55:00-05:00"
   }
  },
  "stats": {
@@ -266,9 +266,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Sudan says alleged Ethiopian \u2018aggression\u2019 through RSF is \u2018declaration of war\u2019 - Anadolu Ajans\u0131",
-    "Ukraine Accuses Russia of Nearly 7,400 Ceasefire Violations During Christmas Truce - Kyiv Post",
-    "Russia bombards Ukraine an hour after Christmas ceasefire ends - The Telegraph"
+    "Russian strikes leave large parts of Kyiv without water as Christmas truce ends | ITV News - ITVX",
+    "Missile attack on Kyiv after end of Christmas truce - Nessma TV",
+    "Nato to boost defences after suspected Russian missile shot down in Finland - Metro.co.uk"
    ]
   },
   "today": [],
