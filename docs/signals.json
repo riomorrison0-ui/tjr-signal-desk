@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T20:30:20.207800-05:00",
+ "updated": "2026-12-26T02:16:27.052951-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +21.93)",
-   "time": "2026-12-25T20:25:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +23.88)",
+   "time": "2026-12-26T02:10:00-05:00"
   }
  },
  "stats": {
@@ -264,11 +264,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Iranians mark Christmas amid war and economic hardship - Al Jazeera",
-    "Russia may have deliberately directed a missile toward Finland \u2013 what circumstances point to this and what the Kremlin\u2019s goal may have been - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "Russia Strikes Kyiv Minutes After Christmas Ceasefire Ends - ClashReport"
+    "Sudan says alleged Ethiopian \u2018aggression\u2019 through RSF is \u2018declaration of war\u2019 - Anadolu Ajans\u0131",
+    "Ukraine Accuses Russia of Nearly 7,400 Ceasefire Violations During Christmas Truce - Kyiv Post",
+    "Russia bombards Ukraine an hour after Christmas ceasefire ends - The Telegraph"
    ]
   },
   "today": [],
@@ -279,8 +279,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.17,
-  "gbpusd": 1.27917
+  "stop_cap_usd": 51.19,
+  "gbpusd": 1.27964
  },
  "backtest": {
   "portfolio": {
