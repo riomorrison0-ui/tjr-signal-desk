@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T18:20:20.433252-05:00",
+ "updated": "2026-12-27T18:25:20.457081-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3629.57,
-   "feed": "real-time gold (PAXG, matched to spot +23.67)",
-   "time": "2026-12-27T18:15:00-05:00"
+   "price": 3630.39,
+   "feed": "real-time gold (PAXG, matched to spot +24.56)",
+   "time": "2026-12-27T18:20:00-05:00"
   }
  },
  "stats": {
@@ -275,9 +275,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Air Force did not properly prepare for Iran war, report says - MS NOW",
     "Ukraine Ballistic Missile Strike on Russia: What the FP-7 Is and What International Law Allows - Diplomacy and Law",
-    "Ecological war crimes in Ukraine are becoming the focus of an unprecedented legal battle - Le Monde.fr",
-    "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats - CNBC"
+    "Ecological war crimes in Ukraine are becoming the focus of an unprecedented legal battle - Le Monde.fr"
    ]
   },
   "today": [],
