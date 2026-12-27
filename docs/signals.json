@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T12:52:32.559072-05:00",
+ "updated": "2026-12-27T18:00:20.430088-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +17.04)",
-   "time": "2026-12-27T12:45:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +15.24)",
+   "time": "2026-12-27T17:55:00-05:00"
   }
  },
  "stats": {
@@ -275,9 +275,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine strikes Russia with domestic ballistic missiles for first time - DW.com",
-    "Internal report reveals US Air Force was unprepared for war with Iran - Israel Hayom",
-    "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says - CNN"
+    "WAR IN INSTALLMENTS \u27e9 How NATO Could De-escalate Its Way Into a War With Russia - The Baltic Sentinel",
+    "One of the largest finds of World War II munitions: around a ton of shells discovered in Poland - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "Finland identifies downed object as Russian cruise missile - NHK\u30cb\u30e5\u30fc\u30b9"
    ]
   },
   "today": [],
