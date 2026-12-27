@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T18:35:20.426814-05:00",
+ "updated": "2026-12-27T18:38:40.516566-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3624.2,
-   "feed": "real-time gold (PAXG, matched to spot +24.99)",
+   "price": 3624.28,
+   "feed": "real-time gold (PAXG, matched to spot +25.07)",
    "time": "2026-12-27T18:30:00-05:00"
   }
  },
@@ -275,9 +275,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "South Africa: Cardinal protests at the 'war on children' in Christmas homily - Independent Catholic News",
     "Air Force did not properly prepare for Iran war, report says - MS NOW",
-    "Ukraine Ballistic Missile Strike on Russia: What the FP-7 Is and What International Law Allows - Diplomacy and Law",
-    "Ecological war crimes in Ukraine are becoming the focus of an unprecedented legal battle - Le Monde.fr"
+    "Ukraine Ballistic Missile Strike on Russia: What the FP-7 Is and What International Law Allows - Diplomacy and Law"
    ]
   },
   "today": [],
