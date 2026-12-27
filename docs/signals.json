@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T18:05:20.439361-05:00",
+ "updated": "2026-12-27T18:10:20.423592-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3637.34,
-   "feed": "real-time gold (PAXG, matched to spot +24.77)",
-   "time": "2026-12-27T18:00:00-05:00"
+   "price": 3635.32,
+   "feed": "real-time gold (PAXG, matched to spot +23.94)",
+   "time": "2026-12-27T18:05:00-05:00"
   }
  },
  "stats": {
@@ -275,9 +275,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "WAR IN INSTALLMENTS \u27e9 How NATO Could De-escalate Its Way Into a War With Russia - The Baltic Sentinel",
-    "One of the largest finds of World War II munitions: around a ton of shells discovered in Poland - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "Finland identifies downed object as Russian cruise missile - NHK\u30cb\u30e5\u30fc\u30b9"
+    "Ukraine Ballistic Missile Strike on Russia: What the FP-7 Is and What International Law Allows - Diplomacy and Law",
+    "Ecological war crimes in Ukraine are becoming the focus of an unprecedented legal battle - Le Monde.fr",
+    "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats - CNBC"
    ]
   },
   "today": [],
