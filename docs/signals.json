@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T19:34:46.004595-05:00",
+ "updated": "2026-12-27T01:20:20.439281-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +19.92)",
-   "time": "2026-12-26T19:25:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +20.30)",
+   "time": "2026-12-27T01:15:00-05:00"
   }
  },
  "stats": {
@@ -261,14 +261,23 @@
  },
  "news": {
   "blackout": null,
-  "next": [],
+  "next": [
+   {
+    "title": "FOMC Meeting Minutes",
+    "country": "USD",
+    "impact": "High",
+    "time": "2026-12-30T19:00:00+00:00",
+    "forecast": "",
+    "previous": ""
+   }
+  ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "Russian missile that Finland shot down was likely sent on purpose, analysts believe. After launch, it turned and headed straight for ammunition depots - Euromaidan Press",
-    "Iran War Cost: $1 Trillion Estimate Dwarfs Pentagon\u2019s $47.1 Billion - ClashReport",
-    "Russian strikes pummel Ukraine as Christmas ceasefire expires - NBC News"
+    "Is NATO ready for a full-scale war with Russia on day one? Real capabilities and vulnerabilities - UkrMedia News",
+    "Deadlock, denial and disowning war: how international law was undermined in 2026 - The Guardian",
+    "Putin is failing in Ukraine \u2013 but the end of the war won\u2019t be won on the battlefield - The Independent"
    ]
   },
   "today": [],
