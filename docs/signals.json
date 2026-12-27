@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T07:06:26.837409-05:00",
+ "updated": "2026-12-27T12:52:32.559072-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3636.39,
-   "feed": "real-time gold (PAXG, matched to spot +20.38)",
-   "time": "2026-12-27T07:00:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +17.04)",
+   "time": "2026-12-27T12:45:00-05:00"
   }
  },
  "stats": {
@@ -275,9 +275,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Debris from intercepted Houthi missile kills two women in Riyadh, officials say - BBC",
-    "The week in sanctions: Santillan receives record seven-year ban - Inside The Games",
-    "Iran prioritises military spending as war squeezes finances - Reuters"
+    "Ukraine strikes Russia with domestic ballistic missiles for first time - DW.com",
+    "Internal report reveals US Air Force was unprepared for war with Iran - Israel Hayom",
+    "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says - CNN"
    ]
   },
   "today": [],
