@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T02:10:20.301545-05:00",
+ "updated": "2026-12-28T02:15:20.258199-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3603.47,
-   "feed": "real-time gold (PAXG, matched to spot +19.09)",
-   "time": "2026-12-28T02:05:00-05:00"
+   "price": 3600.92,
+   "feed": "real-time gold (PAXG, matched to spot +18.80)",
+   "time": "2026-12-28T02:10:00-05:00"
   }
  },
  "stats": {
@@ -275,9 +275,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Saudi war on Yemen seeks to weaken resistance, not bring peace: Analyst - PressTV",
-    "US Sends Iran Direct Talks Proposal to Prevent Escalation - Caspian Post",
-    "Monday briefing: \u2018It doesn\u2019t feel like a ceasefire\u2019 \u2013 the reality of daily life in Gaza - The Guardian"
+    "Sudan recalls ambassador to Ethiopia amid border escalation - The Arab Weekly",
+    "Lavrov Says Lasting Peace Would Be 'Fatal' for Zelenskyy, Rejects Permanent Ceasefire - Open Magazine",
+    "Russian tycoons expect another two years of war as Putin shows little appetite for peace: Reports - Korea JoongAng Daily"
    ]
   },
   "today": [
