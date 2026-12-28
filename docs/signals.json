@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T00:15:20.395942-05:00",
+ "updated": "2026-12-28T00:20:20.375923-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3611.3,
-   "feed": "real-time gold (PAXG, matched to spot +22.46)",
-   "time": "2026-12-28T00:10:00-05:00"
+   "price": 3608.47,
+   "feed": "real-time gold (PAXG, matched to spot +22.44)",
+   "time": "2026-12-28T00:15:00-05:00"
   }
  },
  "stats": {
@@ -275,9 +275,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Taiwan rejects Trump\u2019s reported remarks on Chinese invasion - Arab News",
-    "17 Years Ago, HBO Quietly Delivered the Most Accurate War Miniseries Ever - Comic Book Resources",
-    "US Air Force Was Unprepared for Iran War, Secret RAND Study Found: Report - The Defense Post"
+    "Donald Trump Jr admits he\u2019s \u2018not a fan\u2019 of Iran war - The Telegraph",
+    "'Like a fishing game': How ground drones are changing Ukraine's war - Responsible Statecraft",
+    "Washington's 'war on terrorism' memorial is born from a lie - Responsible Statecraft"
    ]
   },
   "today": [
