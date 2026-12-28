@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T06:10:20.236057-05:00",
+ "updated": "2026-12-28T06:12:15.318619-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3599.18,
-   "feed": "real-time gold (PAXG, matched to spot +18.70)",
+   "price": 3599.32,
+   "feed": "real-time gold (PAXG, matched to spot +18.84)",
    "time": "2026-12-28T06:05:00-05:00"
   }
  },
@@ -279,9 +279,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "How the Russia-Ukraine War Has Shifted - Foreign Policy",
-    "5 Key Stats on Conflict in 2026 - Foreign Policy",
-    "Stop the War Statement on Cuba - Stop the War"
+    "US military strike on Cuba targeting drone, missile program - Anadolu Ajans\u0131",
+    "Bulgaria\u2019s Foreign Ministry warns of \u2018complicated situation\u2019 in Cuba after US airstrike in Havana - The Sofia Globe",
+    "Cuba responds after Trump launches missile strikes on Havana - The Independent"
    ]
   },
   "today": [
@@ -309,8 +309,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.07,
-  "gbpusd": 1.27672
+  "stop_cap_usd": 51.1,
+  "gbpusd": 1.27758
  },
  "backtest": {
   "portfolio": {
