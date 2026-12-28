@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T08:30:20.390732-05:00",
+ "updated": "2026-12-28T08:35:20.351650-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3582.87,
-   "feed": "real-time gold (PAXG, matched to spot +15.82)",
-   "time": "2026-12-28T08:25:00-05:00"
+   "price": 3586.32,
+   "feed": "real-time gold (PAXG, matched to spot +17.28)",
+   "time": "2026-12-28T08:30:00-05:00"
   }
  },
  "stats": {
@@ -277,11 +277,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 8,
    "examples": [
-    "Iran Says Direct Talks With U.S. Are Meaningless Without Sanctions Relief - ClashReport",
-    "Military facility in Havana 'destroyed' after US missile strike - ITVX",
-    "What a Year of War and Sky-High Costs Revealed About Air Travel - Skift"
+    "Ukraine warns of massive Russian missile strike in 48 hours - UkrMedia News",
+    "In war-torn Goma, a young man refuses to let children be forgotten - TRT Afrika",
+    "Trump\u2019s war on Cuba will further destroy US power - The Independent"
    ]
   },
   "today": [
