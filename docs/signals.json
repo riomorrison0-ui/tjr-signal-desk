@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T08:15:20.348530-05:00",
+ "updated": "2026-12-28T08:20:20.767432-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3591.86,
-   "feed": "real-time gold (PAXG, matched to spot +17.78)",
-   "time": "2026-12-28T08:10:00-05:00"
+   "price": 3588.61,
+   "feed": "real-time gold (PAXG, matched to spot +16.34)",
+   "time": "2026-12-28T08:15:00-05:00"
   }
  },
  "stats": {
@@ -277,11 +277,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 8,
+   "count": 7,
    "examples": [
-    "U.S. military launches strikes against Cuba following weeks of anticipated action - CBS News",
-    "Cuba is Trump\u2019s vanity war - New Statesman",
-    "The Missing Middle: Why NATO Struggles to Deter Russia\u2019s Hybrid War - International Centre for Defence and Security"
+    "Iran Says Direct Talks With U.S. Are Meaningless Without Sanctions Relief - ClashReport",
+    "Military facility in Havana 'destroyed' after US missile strike - ITVX",
+    "What a Year of War and Sky-High Costs Revealed About Air Travel - Skift"
    ]
   },
   "today": [
