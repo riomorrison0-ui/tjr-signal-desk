@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T19:55:20.818997-05:00",
+ "updated": "2026-12-27T20:00:20.797001-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3626.7,
-   "feed": "real-time gold (PAXG, matched to spot +25.98)",
-   "time": "2026-12-27T19:50:00-05:00"
+   "price": 3632.24,
+   "feed": "real-time gold (PAXG, matched to spot +21.62)",
+   "time": "2026-12-27T19:55:00-05:00"
   }
  },
  "stats": {
@@ -272,12 +272,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 4,
    "examples": [
+    "Japan's 'overseas homage to war criminals' reveals its fangs of cognitive warfare - China Military Online",
     "Saudi Arabia and five countries urge Sudan de-escalation as UN warns of new displacement in Gedaref - https://houseofsaud.com/",
-    "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed - AP News",
-    "Russia resumes deadly strikes on Ukraine as Christmas ceasefire ends - Ynetnews"
+    "Trump Warns Chinese Invasion of Taiwan \u2018Inevitable\u2019 Due to Chip Bill - WSJ"
    ]
   },
   "today": [
