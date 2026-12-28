@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T07:25:20.364522-05:00",
+ "updated": "2026-12-28T07:30:20.379675-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3596.11,
-   "feed": "real-time gold (PAXG, matched to spot +17.88)",
-   "time": "2026-12-28T07:20:00-05:00"
+   "price": 3592.3,
+   "feed": "real-time gold (PAXG, matched to spot +17.07)",
+   "time": "2026-12-28T07:25:00-05:00"
   }
  },
  "stats": {
@@ -279,9 +279,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Israel turns to former army spokesman Hagari to repair global image after Gaza war - Anadolu Ajans\u0131",
-    "Deal | World War II from the command tent: Unique strategy game under $2 on Steam - Notebookcheck",
-    "Why Has the US Struck Cuba, and Could the Escalation Trigger a Wider Crisis? - Modern Diplomacy"
+    "'Another illegal war': US military attack on Cuba draws global condemnation - Middle East Eye",
+    "Iran dismisses US proposal of direct talks as propaganda to \u2018prepare ground for another attack\u2019 - The Guardian",
+    "Trump bombs Cuba, unleashing a new war for the new year - Responsible Statecraft"
    ]
   },
   "today": [
