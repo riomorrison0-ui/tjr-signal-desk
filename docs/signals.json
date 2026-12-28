@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T14:45:20.339877-05:00",
+ "updated": "2026-12-28T14:50:20.327474-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3587.88,
-   "feed": "real-time gold (PAXG, matched to spot +17.95)",
-   "time": "2026-12-28T14:40:00-05:00"
+   "price": 3589.56,
+   "feed": "real-time gold (PAXG, matched to spot +19.68)",
+   "time": "2026-12-28T14:45:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "US talks pointless without sanctions relief, lifting of blockade: Iran - TRT World",
-    "Trump\u2019s war on Cuba is impulsive, ill-conceived and disastrous - The Guardian",
-    "Life inside Cuba under US sanctions is daily struggle as millions face poverty and food shortages - The Mirror"
+    "Iran war latest: Trump says Tehran is in its \u2018final period\u2019 - thenationalnews.com",
+    "Trump\u2019s war on Cuba is impulsive, ill-conceived and disastrous | Moira Donegan - The Guardian",
+    "Ukraine\u2019s Defense Ministry analyzes how Russia exploited Christmas ceasefire - Ukrinform"
    ]
   },
   "today": [
