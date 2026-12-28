@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T16:50:20.339122-05:00",
+ "updated": "2026-12-28T16:55:20.420495-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3594.07,
-   "feed": "real-time gold (PAXG, matched to spot +20.05)",
-   "time": "2026-12-28T16:45:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +19.56)",
+   "time": "2026-12-28T16:50:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
-    "Trump says \u2018we\u2019re not finished\u2019 after U.S. strikes Cuba - NPR",
-    "Brazil leads leftwing Latin America in denouncing Trump\u2019s Cuba attack - The Guardian",
-    "Putin admits Russian missile strayed into Finland - UK Defence Journal"
+    "Iran says direct talks with US \u2018meaningless\u2019 without addressing sanctions - A News",
+    "Putin acknowledges 'responsibility' over missile incursion into Finland - A News",
+    "Trump says \u2018we\u2019re not finished\u2019 after U.S. strikes Cuba - NPR"
    ]
   },
   "today": [
