@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T18:25:20.308773-05:00",
+ "updated": "2026-12-28T18:30:20.294998-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3599.37,
-   "feed": "real-time gold (PAXG, matched to spot +19.93)",
-   "time": "2026-12-28T18:20:00-05:00"
+   "price": 3603.15,
+   "feed": "real-time gold (PAXG, matched to spot +20.68)",
+   "time": "2026-12-28T18:25:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 8,
    "examples": [
+    "Iran war latest: Trump says Tehran is in its \u2018final period\u2019 - thenationalnews.com",
     "Putin admits Russian missile was shot down over Finland in call with Finnish president - Anadolu Ajans\u0131",
-    "ASELSAN Updates the Maximum Range for G\u00d6KSUR Missile - TURDEF",
-    "EU warns of escalation as border clashes threaten Sudan and Ethiopia stability - The Brussels Times"
+    "From the Spanish-American War to Trump\u2019s airstrikes: The long, troubled history of U.S.-Cuba relations - Texas Public Radio | TPR"
    ]
   },
   "today": [
