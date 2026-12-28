@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T16:20:20.292438-05:00",
+ "updated": "2026-12-28T16:25:20.310110-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3594.68,
-   "feed": "real-time gold (PAXG, matched to spot +19.66)",
-   "time": "2026-12-28T16:15:00-05:00"
+   "price": 3594.45,
+   "feed": "real-time gold (PAXG, matched to spot +18.87)",
+   "time": "2026-12-28T16:20:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine becomes 13th country worldwide and second in Europe with ballistic missile capabilities \u2013 Zelensky - Ukrinform",
     "Putin admits Russian missile strayed into Finland - UK Defence Journal",
-    "Putin makes rare admission after Russian missile shot down in Finland - The Independent"
+    "Putin makes rare admission after Russian missile shot down in Finland - The Independent",
+    "Putin admits Russian missile crossed into Finland last week, says it was an \u2018unintentional\u2019 incident - AP News"
    ]
   },
   "today": [
