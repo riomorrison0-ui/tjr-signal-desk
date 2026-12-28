@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T22:15:20.371365-05:00",
+ "updated": "2026-12-27T22:20:20.411402-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3592.31,
-   "feed": "real-time gold (PAXG, matched to spot +19.53)",
-   "time": "2026-12-27T22:10:00-05:00"
+   "price": 3592.55,
+   "feed": "real-time gold (PAXG, matched to spot +19.03)",
+   "time": "2026-12-27T22:15:00-05:00"
   }
  },
  "stats": {
@@ -272,9 +272,13 @@
    }
   ],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 5,
+   "examples": [
+    "An Egregious Crime: Russia\u2019s Trump-Enabled War of Aggression Against Ukraine - Modern Diplomacy",
+    "What would happen if China attacked Taiwan? Blockade, strike or invasion, and the cost - Nacionale",
+    "Hezbollah's second-most influential leader was buried in Beirut \u2013 the group warns of a new escalation - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
+   ]
   },
   "today": [
    {
