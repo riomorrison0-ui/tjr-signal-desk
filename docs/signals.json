@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T11:20:20.374702-05:00",
+ "updated": "2026-12-28T11:25:20.848588-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3593.41,
-   "feed": "real-time gold (PAXG, matched to spot +18.73)",
-   "time": "2026-12-28T11:15:00-05:00"
+   "price": 3591.57,
+   "feed": "real-time gold (PAXG, matched to spot +17.62)",
+   "time": "2026-12-28T11:20:00-05:00"
   }
  },
  "stats": {
@@ -276,12 +276,10 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 7,
+   "level": "normal",
+   "count": 1,
    "examples": [
-    "Death toll in Israel\u2019s genocidal war on Gaza rises to 75,000 - Al Jazeera",
-    "Photos show scenes in Havana and Miami after U.S. strikes on Cuba - AP News",
-    "Minister warns of \u201ccivil war\u201d on national roads as Christmas death toll rises - Portugal Resident"
+    "Crude oil, gold prices fall in early US trade amid geopolitical tensions following US strike on Cuba - ANI News"
    ]
   },
   "today": [
