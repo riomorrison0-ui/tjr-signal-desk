@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T12:25:20.319907-05:00",
+ "updated": "2026-12-28T12:30:20.300928-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3589.36,
-   "feed": "real-time gold (PAXG, matched to spot +19.30)",
-   "time": "2026-12-28T12:20:00-05:00"
+   "price": 3590.41,
+   "feed": "real-time gold (PAXG, matched to spot +19.90)",
+   "time": "2026-12-28T12:25:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 8,
    "examples": [
-    "Putin Blames Technical Malfunction for Kh-101 Missile in Finland - ClashReport",
-    "Iranians caught between war and repression, one year on from mass protests - RFI",
-    "War and Sanctions Are Driving Iran Into the Arms of the Taliban - Crude Oil Prices Today | OilPrice.com"
+    "EU leaders call for de-escalation in Cuba after US strikes - Politico",
+    "Cuba Severs Diplomatic Ties With US After Airstrike on Havana - Bloomberg.com",
+    "Palestinian death toll from the Gaza war has reached 75,000 - The New Arab"
    ]
   },
   "today": [
