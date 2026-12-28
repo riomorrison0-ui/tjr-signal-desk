@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T01:40:20.218083-05:00",
+ "updated": "2026-12-28T01:45:20.233711-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3606.67,
-   "feed": "real-time gold (PAXG, matched to spot +21.12)",
-   "time": "2026-12-28T01:35:00-05:00"
+   "price": 3608.65,
+   "feed": "real-time gold (PAXG, matched to spot +18.42)",
+   "time": "2026-12-28T01:40:00-05:00"
   }
  },
  "stats": {
@@ -273,11 +273,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Russian strikes kill three in Ukraine as Moscow rejects permanent ceasefire - TRT World",
-    "Classified U.S. Air Force Study Exposes Major Iran War Failures - Warns Forces Far From Ready to Face China - Military Watch Magazine",
-    "The AI bill Trump\u2019s team warned could end in \u2018World War III\u2019 is about to become law - PinkNews"
+    "Monday briefing: \u2018It doesn\u2019t feel like a ceasefire\u2019 \u2013 the reality of daily life in Gaza - The Guardian",
+    "US War on Iran, Day 304: Vance and Bessent Seek Talks With Tehran - EA WorldView",
+    "Trump says chip export curbs make Chinese invasion of Taiwan 'inevitable' - Korea JoongAng Daily"
    ]
   },
   "today": [
