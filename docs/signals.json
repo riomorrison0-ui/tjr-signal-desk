@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T23:45:20.402189-05:00",
+ "updated": "2026-12-27T23:50:20.363369-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3613.43,
-   "feed": "real-time gold (PAXG, matched to spot +21.35)",
-   "time": "2026-12-27T23:40:00-05:00"
+   "price": 3613.54,
+   "feed": "real-time gold (PAXG, matched to spot +23.96)",
+   "time": "2026-12-27T23:45:00-05:00"
   }
  },
  "stats": {
@@ -277,7 +277,7 @@
    "examples": [
     "US Air Force Was Unprepared for Iran War, Secret RAND Study Found: Report - The Defense Post",
     "Yemen\u2019s Red Sea Fuel Imports Fell 70 Percent Amid Houthi Shipping War, Study Says - The Defense Post",
-    "Trump claims Cuba is expanding its drone, missile arsenal - A News"
+    "Ukraine-Russia war latest: Kyiv strikes Russian missile plant with own ballistic missiles, says Zelensky - Yahoo News UK"
    ]
   },
   "today": [
