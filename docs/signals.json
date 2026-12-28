@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T22:30:20.374812-05:00",
+ "updated": "2026-12-27T22:35:20.582043-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3594.04,
-   "feed": "real-time gold (PAXG, matched to spot +20.31)",
-   "time": "2026-12-27T22:25:00-05:00"
+   "price": 3593.13,
+   "feed": "real-time gold (PAXG, matched to spot +19.16)",
+   "time": "2026-12-27T22:30:00-05:00"
   }
  },
  "stats": {
@@ -275,9 +275,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "An Egregious Crime: Russia\u2019s Trump-Enabled War of Aggression Against Ukraine - Modern Diplomacy",
-    "What would happen if China attacked Taiwan? Blockade, strike or invasion, and the cost - Nacionale",
-    "Hezbollah's second-most influential leader was buried in Beirut \u2013 the group warns of a new escalation - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
+    "How Rapid Dragon Turns Cargo Planes Into Missile Launchers - The Defense Post",
+    "How the Iran war tested China, Trump and Asia: top 10 SCMP analysis pieces from 2026 - South China Morning Post",
+    "SOM Cruise Missile by the Numbers: Turkey\u2019s Standoff Strike Weapon - The Defense Post"
    ]
   },
   "today": [
