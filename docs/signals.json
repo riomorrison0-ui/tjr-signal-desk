@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T14:00:20.368127-05:00",
+ "updated": "2026-12-28T14:05:21.606359-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3587.84,
-   "feed": "real-time gold (PAXG, matched to spot +18.80)",
-   "time": "2026-12-28T13:55:00-05:00"
+   "price": 3587.36,
+   "feed": "real-time gold (PAXG, matched to spot +19.33)",
+   "time": "2026-12-28T14:00:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Iran war latest: Trump says Tehran is in its \u2018final period\u2019 - thenationalnews.com",
-    "Russian missile intercepted over Finland: Putin makes rare apology as NATO tensions mount - Ynetnews",
-    "Putin apologises to Finnish president for rogue missile launch - The Telegraph"
+    "Analysis: The year Russia's war hit a dead end on the battlefield - The Kyiv Independent",
+    "The Only Real Way To Deter A War In Space - Forbes",
+    "Putin admits missile in Finnish airspace was Russian - POLITICO.eu"
    ]
   },
   "today": [
