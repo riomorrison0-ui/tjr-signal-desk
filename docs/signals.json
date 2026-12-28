@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T06:55:20.362606-05:00",
+ "updated": "2026-12-28T07:00:20.354929-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3596.86,
-   "feed": "real-time gold (PAXG, matched to spot +18.85)",
-   "time": "2026-12-28T06:50:00-05:00"
+   "price": 3598.21,
+   "feed": "real-time gold (PAXG, matched to spot +20.50)",
+   "time": "2026-12-28T06:55:00-05:00"
   }
  },
  "stats": {
@@ -279,9 +279,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "US trying to drag Americans into 'another war that will cause massive loss of life,' Cuba warns - Anadolu Ajans\u0131",
-    "Cuban Missile Crisis: How T\u00fcrkiye Nearly Changed History - Frontline Magazine",
-    "Russia Warns Poland and Romania They Could Become Its First Targets in a War With NATO - UNITED24 Media"
+    "Iran says direct talks with US \u2018meaningless\u2019 without addressing sanctions - Anadolu Ajans\u0131",
+    "Cuba warns US is dragging Americans into another war; Trump signals openness to talks with Havana - Ynetnews",
+    "US Hits Cuba With \u2018Precision Strike\u2019 in Dramatic Escalation - Bloomberg.com"
    ]
   },
   "today": [
