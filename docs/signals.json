@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T19:05:20.762460-05:00",
+ "updated": "2026-12-27T19:10:20.802756-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3620.21,
-   "feed": "real-time gold (PAXG, matched to spot +26.04)",
-   "time": "2026-12-27T19:00:00-05:00"
+   "price": 3621.61,
+   "feed": "real-time gold (PAXG, matched to spot +26.17)",
+   "time": "2026-12-27T19:05:00-05:00"
   }
  },
  "stats": {
@@ -275,12 +275,29 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russia resumes deadly strikes on Ukraine as Christmas ceasefire ends - Ynetnews",
-    "South Africa: Cardinal protests at the 'war on children' in Christmas homily - Independent Catholic News",
-    "Air Force did not properly prepare for Iran war, report says - MS NOW"
+    "Iran war live: Tehran to boost defence spending, claims to down US drone - Al Jazeera",
+    "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed - AP News",
+    "Russia resumes deadly strikes on Ukraine as Christmas ceasefire ends - Ynetnews"
    ]
   },
-  "today": [],
+  "today": [
+   {
+    "title": "Goods Trade Balance",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-28T13:30:00+00:00",
+    "forecast": "-145.7B",
+    "previous": "-149.5B"
+   },
+   {
+    "title": "Prelim Wholesale Inventories m/m",
+    "country": "USD",
+    "impact": "Low",
+    "time": "2026-12-28T13:30:00+00:00",
+    "forecast": "0.5%",
+    "previous": "0.9%"
+   }
+  ],
   "ok_calendar": true,
   "ok_headlines": true
  },
