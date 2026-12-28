@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T00:40:20.244773-05:00",
+ "updated": "2026-12-28T00:45:20.509566-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3602.75,
-   "feed": "real-time gold (PAXG, matched to spot +20.49)",
-   "time": "2026-12-28T00:35:00-05:00"
+   "price": 3605.3,
+   "feed": "real-time gold (PAXG, matched to spot +20.73)",
+   "time": "2026-12-28T00:40:00-05:00"
   }
  },
  "stats": {
@@ -275,9 +275,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Donald Trump Jr admits he\u2019s \u2018not a fan\u2019 of Iran war - The Telegraph",
-    "'Like a fishing game': How ground drones are changing Ukraine's war - Responsible Statecraft",
-    "Washington's 'war on terrorism' memorial is born from a lie - Responsible Statecraft"
+    "Classified U.S. Air Force Study Exposes Major Iran War Failures - Warns Forces Far From Ready to Face China - Military Watch Magazine",
+    "Lavrov Rejects Lasting Ukraine Ceasefire as Russian Drones Reportedly Kill 7 - ClashReport",
+    "Donald Trump Jr admits he\u2019s \u2018not a fan\u2019 of Iran war - The Telegraph"
    ]
   },
   "today": [
