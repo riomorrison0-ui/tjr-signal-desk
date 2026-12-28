@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T21:10:20.384241-05:00",
+ "updated": "2026-12-27T21:15:20.386172-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3610.05,
-   "feed": "real-time gold (PAXG, matched to spot +19.08)",
-   "time": "2026-12-27T21:05:00-05:00"
+   "price": 3609.62,
+   "feed": "real-time gold (PAXG, matched to spot +19.61)",
+   "time": "2026-12-27T21:10:00-05:00"
   }
  },
  "stats": {
@@ -273,11 +273,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Secret Air Force study finds US vulnerable to a China war and unprepared for Trump\u2019s Iran foray: report - The Independent",
-    "Analysis \u2022 After years of war, Lebanon is caught in another conflict it never wanted - Haaretz",
-    "Japan's 'overseas homage to war criminals' reveals its fangs of cognitive warfare - China Military Online"
+    "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles - The Guardian",
+    "US and China secure trade truce extension, staving off damaging tariff war - Shipping Telegraph",
+    "Europe Hasn\u2019t Made This Many Weapons Since the Cold War. It\u2019s Still Not Enough. - WSJ"
    ]
   },
   "today": [
