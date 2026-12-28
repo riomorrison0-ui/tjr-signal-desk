@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T14:15:20.299329-05:00",
+ "updated": "2026-12-28T14:20:20.312094-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3590.94,
-   "feed": "real-time gold (PAXG, matched to spot +20.78)",
-   "time": "2026-12-28T14:10:00-05:00"
+   "price": 3592.4,
+   "feed": "real-time gold (PAXG, matched to spot +19.58)",
+   "time": "2026-12-28T14:15:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 7,
    "examples": [
+    "US talks pointless without sanctions relief, lifting of blockade: Iran - TRT World",
     "Analysis: The year Russia's war hit a dead end on the battlefield - The Kyiv Independent",
-    "The Only Real Way To Deter A War In Space - Forbes",
-    "Putin admits missile in Finnish airspace was Russian - POLITICO.eu"
+    "The Only Real Way To Deter A War In Space - Forbes"
    ]
   },
   "today": [
