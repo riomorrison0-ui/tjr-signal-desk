@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T10:45:20.764484-05:00",
+ "updated": "2026-12-28T10:50:20.358998-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3592.82,
-   "feed": "real-time gold (PAXG, matched to spot +17.88)",
-   "time": "2026-12-28T10:40:00-05:00"
+   "price": 3589.9,
+   "feed": "real-time gold (PAXG, matched to spot +18.62)",
+   "time": "2026-12-28T10:45:00-05:00"
   }
  },
  "stats": {
@@ -279,9 +279,9 @@
    "level": "high",
    "count": 7,
    "examples": [
+    "Photos show scenes in Havana and Miami after U.S. strikes on Cuba - AP News",
     "Minister warns of \u201ccivil war\u201d on national roads as Christmas death toll rises - Portugal Resident",
-    "U.S. military launches strikes against Cuba following weeks of anticipated action - CBS News",
-    "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack - Oregon Public Broadcasting - OPB"
+    "Cuba has cobalt and oil to be explored, but sanctions and lack of fuel are stalling projects - BNamericas"
    ]
   },
   "today": [
