@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T08:45:20.577378-05:00",
+ "updated": "2026-12-28T08:50:20.374736-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3588.86,
-   "feed": "real-time gold (PAXG, matched to spot +14.87)",
-   "time": "2026-12-28T08:40:00-05:00"
+   "price": 3587.74,
+   "feed": "real-time gold (PAXG, matched to spot +17.71)",
+   "time": "2026-12-28T08:45:00-05:00"
   }
  },
  "stats": {
@@ -277,11 +277,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 8,
+   "count": 7,
    "examples": [
-    "Ukraine warns of massive Russian missile strike in 48 hours - UkrMedia News",
-    "In war-torn Goma, a young man refuses to let children be forgotten - TRT Afrika",
-    "Trump\u2019s war on Cuba will further destroy US power - The Independent"
+    "Death toll from Israel\u2019s war of genocide in Gaza nears 75,000 - \u0633\u0627\u0646\u0627",
+    "Israel set to allocate quarter of state budget to military as war costs threaten tax hikes - Anadolu Ajans\u0131",
+    "Ukraine Takes War Against Russia Global With Covert Missions From Sudan to Syria - The Defense Post"
    ]
   },
   "today": [
@@ -300,6 +300,14 @@
     "time": "2026-12-28T13:30:00+00:00",
     "forecast": "0.5%",
     "previous": "0.9%"
+   },
+   {
+    "title": "President Trump Speaks",
+    "country": "USD",
+    "impact": "Medium",
+    "time": "2026-12-28T14:30:00+00:00",
+    "forecast": "",
+    "previous": ""
    }
   ],
   "ok_calendar": true,
