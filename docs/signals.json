@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T09:00:20.556171-05:00",
+ "updated": "2026-12-28T09:05:20.779278-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3590.97,
-   "feed": "real-time gold (PAXG, matched to spot +16.04)",
-   "time": "2026-12-28T08:55:00-05:00"
+   "price": 3595.07,
+   "feed": "real-time gold (PAXG, matched to spot +17.34)",
+   "time": "2026-12-28T09:00:00-05:00"
   }
  },
  "stats": {
@@ -277,11 +277,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 5,
    "examples": [
-    "Death toll from Israel\u2019s war of genocide in Gaza nears 75,000 - \u0633\u0627\u0646\u0627",
-    "Israel set to allocate quarter of state budget to military as war costs threaten tax hikes - Anadolu Ajans\u0131",
-    "Ukraine Takes War Against Russia Global With Covert Missions From Sudan to Syria - The Defense Post"
+    "Bitter nightmare: Guardiola's farewell and the threat of sanctions dominate Manchester City's 2026 - Goal.com",
+    "Finland\u2019s Stubb says briefed Zelensky on downed Russian cruise missile - Macau Business",
+    "T\u00fcrkiye enhances strategic deterrence with Tayfun missile\u2019s salvo launch capability - Anadolu Ajans\u0131"
    ]
   },
   "today": [
