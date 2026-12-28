@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T11:00:20.362551-05:00",
+ "updated": "2026-12-28T11:05:20.414670-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3597.09,
-   "feed": "real-time gold (PAXG, matched to spot +18.12)",
-   "time": "2026-12-28T10:55:00-05:00"
+   "price": 3596.69,
+   "feed": "real-time gold (PAXG, matched to spot +17.77)",
+   "time": "2026-12-28T11:00:00-05:00"
   }
  },
  "stats": {
@@ -279,9 +279,9 @@
    "level": "high",
    "count": 7,
    "examples": [
+    "Death toll in Israel\u2019s genocidal war on Gaza rises to 75,000 - Al Jazeera",
     "Photos show scenes in Havana and Miami after U.S. strikes on Cuba - AP News",
-    "Minister warns of \u201ccivil war\u201d on national roads as Christmas death toll rises - Portugal Resident",
-    "Cuba has cobalt and oil to be explored, but sanctions and lack of fuel are stalling projects - BNamericas"
+    "Minister warns of \u201ccivil war\u201d on national roads as Christmas death toll rises - Portugal Resident"
    ]
   },
   "today": [
