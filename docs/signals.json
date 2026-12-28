@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T07:10:20.803834-05:00",
+ "updated": "2026-12-28T07:15:20.376494-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3595.5,
-   "feed": "real-time gold (PAXG, matched to spot +17.32)",
-   "time": "2026-12-28T07:05:00-05:00"
+   "price": 3592.93,
+   "feed": "real-time gold (PAXG, matched to spot +17.42)",
+   "time": "2026-12-28T07:10:00-05:00"
   }
  },
  "stats": {
@@ -277,11 +277,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
-    "Iran says direct talks with US \u2018meaningless\u2019 without addressing sanctions - Anadolu Ajans\u0131",
-    "Cuba warns US is dragging Americans into another war; Trump signals openness to talks with Havana - Ynetnews",
-    "US Hits Cuba With \u2018Precision Strike\u2019 in Dramatic Escalation - Bloomberg.com"
+    "Israel turns to former army spokesman Hagari to repair global image after Gaza war - Anadolu Ajans\u0131",
+    "Deal | World War II from the command tent: Unique strategy game under $2 on Steam - Notebookcheck",
+    "Why Has the US Struck Cuba, and Could the Escalation Trigger a Wider Crisis? - Modern Diplomacy"
    ]
   },
   "today": [
