@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T17:55:20.355429-05:00",
+ "updated": "2026-12-28T18:00:20.357130-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3594.07,
-   "feed": "real-time gold (PAXG, matched to spot +17.77)",
-   "time": "2026-12-28T17:50:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +17.89)",
+   "time": "2026-12-28T17:55:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 9,
    "examples": [
-    "\u2018We do not want to see another war\u2019: Albanese says Australia doesn\u2019t support Donald Trump\u2019s strikes on Cuba - The Guardian",
-    "Oppose the criminal US war of aggression against Cuba! - World Socialist Web Site",
-    "\u2018We do not want to see another war\u2019: Albanese says Australia doesn\u2019t support Donald Trump\u2019s strikes on Cuba - AOL.co.uk"
+    "ASELSAN Updates the Maximum Range for G\u00d6KSUR Missile - TURDEF",
+    "EU warns of escalation as border clashes threaten Sudan and Ethiopia stability - The Brussels Times",
+    "\u2018We do not want to see another war\u2019: Albanese says Australia doesn\u2019t support Donald Trump\u2019s strikes on Cuba - The Guardian"
    ]
   },
   "today": [
