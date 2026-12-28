@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T10:30:20.415609-05:00",
+ "updated": "2026-12-28T10:35:20.722803-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3590.78,
-   "feed": "real-time gold (PAXG, matched to spot +19.78)",
-   "time": "2026-12-28T10:25:00-05:00"
+   "price": 3596.38,
+   "feed": "real-time gold (PAXG, matched to spot +17.46)",
+   "time": "2026-12-28T10:30:00-05:00"
   }
  },
  "stats": {
@@ -277,11 +277,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
-    "European countries voice concern over US strikes on Cuba, urge de-escalation - Anadolu Ajans\u0131",
-    "Zelensky: Russia planning new massive missile strike - AzerNews",
-    "Dollar Extends Gain as US Strike on Cuba Triggers Haven Demand - Bloomberg.com"
+    "Minister warns of \u201ccivil war\u201d on national roads as Christmas death toll rises - Portugal Resident",
+    "U.S. military launches strikes against Cuba following weeks of anticipated action - CBS News",
+    "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack - Oregon Public Broadcasting - OPB"
    ]
   },
   "today": [
