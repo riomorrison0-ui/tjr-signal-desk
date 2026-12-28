@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T10:15:20.408160-05:00",
+ "updated": "2026-12-28T10:20:20.611589-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3596.07,
-   "feed": "real-time gold (PAXG, matched to spot +20.34)",
-   "time": "2026-12-28T10:10:00-05:00"
+   "price": 3593.24,
+   "feed": "real-time gold (PAXG, matched to spot +18.30)",
+   "time": "2026-12-28T10:15:00-05:00"
   }
  },
  "stats": {
@@ -277,11 +277,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Iran Sets Conditions for US Talks, Demands End to Sanctions and Naval Blockade - Modern Diplomacy",
-    "Can Sudan\u2019s war finally end in 2027? - Al Jazeera",
-    "Russian strikes kill 4 in Ukraine ahead of 2nd temporary ceasefire - Global News"
+    "European countries voice concern over US strikes on Cuba, urge de-escalation - Anadolu Ajans\u0131",
+    "Zelensky: Russia planning new massive missile strike - AzerNews",
+    "Dollar Extends Gain as US Strike on Cuba Triggers Haven Demand - Bloomberg.com"
    ]
   },
   "today": [
