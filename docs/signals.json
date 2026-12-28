@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T00:00:20.392052-05:00",
+ "updated": "2026-12-28T00:05:20.372211-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3616.47,
-   "feed": "real-time gold (PAXG, matched to spot +22.55)",
-   "time": "2026-12-27T23:55:00-05:00"
+   "price": 3612.17,
+   "feed": "real-time gold (PAXG, matched to spot +21.94)",
+   "time": "2026-12-28T00:00:00-05:00"
   }
  },
  "stats": {
@@ -273,11 +273,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "US Air Force Was Unprepared for Iran War, Secret RAND Study Found: Report - The Defense Post",
-    "Yemen\u2019s Red Sea Fuel Imports Fell 70 Percent Amid Houthi Shipping War, Study Says - The Defense Post",
-    "Ukraine-Russia war latest: Kyiv strikes Russian missile plant with own ballistic missiles, says Zelensky - Yahoo News UK"
+    "Taiwan rejects Trump\u2019s reported remarks on Chinese invasion - Arab News",
+    "17 Years Ago, HBO Quietly Delivered the Most Accurate War Miniseries Ever - Comic Book Resources",
+    "US Air Force Was Unprepared for Iran War, Secret RAND Study Found: Report - The Defense Post"
    ]
   },
   "today": [
