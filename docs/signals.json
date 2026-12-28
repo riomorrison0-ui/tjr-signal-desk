@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T09:30:20.820508-05:00",
+ "updated": "2026-12-28T09:35:20.351801-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3590.67,
-   "feed": "real-time gold (PAXG, matched to spot +15.99)",
-   "time": "2026-12-28T09:25:00-05:00"
+   "price": 3588.11,
+   "feed": "real-time gold (PAXG, matched to spot +19.93)",
+   "time": "2026-12-28T09:30:00-05:00"
   }
  },
  "stats": {
@@ -279,9 +279,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Europe Hasn\u2019t Made This Many Weapons Since the Cold War. It\u2019s Still Not Enough. - tovima.com",
-    "Bitter nightmare: Guardiola's farewell and the threat of sanctions dominate Manchester City's 2026 - Goal.com",
-    "Finland\u2019s Stubb says briefed Zelensky on downed Russian cruise missile - Macau Business"
+    "Opinion | Trump\u2019s Cuba attack is a war in search of a justification - The Washington Post",
+    "Austria\u2019s Neutrality Does Not Exempt It From Preparing for War With Russia, Chancellor Says - UNITED24 Media",
+    "Russia preparing 'another massive strike,' Ukraine's military intelligence warns as New Year ceasefire approaches - The Kyiv Independent"
    ]
   },
   "today": [
