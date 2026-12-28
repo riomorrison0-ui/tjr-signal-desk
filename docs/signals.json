@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T07:45:20.338745-05:00",
+ "updated": "2026-12-28T07:50:20.359310-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3591.3,
-   "feed": "real-time gold (PAXG, matched to spot +18.00)",
-   "time": "2026-12-28T07:40:00-05:00"
+   "price": 3592.39,
+   "feed": "real-time gold (PAXG, matched to spot +19.10)",
+   "time": "2026-12-28T07:45:00-05:00"
   }
  },
  "stats": {
@@ -277,11 +277,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 8,
    "examples": [
+    "The Missing Middle: Why NATO Struggles to Deter Russia\u2019s Hybrid War - International Centre for Defence and Security",
     "'Another illegal war': US military attack on Cuba draws global condemnation - Middle East Eye",
-    "Iran dismisses US proposal of direct talks as propaganda to \u2018prepare ground for another attack\u2019 - The Guardian",
-    "Trump bombs Cuba, unleashing a new war for the new year - Responsible Statecraft"
+    "Pete Hegseth says U.S. strike against Cuba targeting its drone and missile program - NPR"
    ]
   },
   "today": [
