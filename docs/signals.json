@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T22:45:20.818666-05:00",
+ "updated": "2026-12-27T22:50:20.389953-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3592.38,
-   "feed": "real-time gold (PAXG, matched to spot +18.17)",
-   "time": "2026-12-27T22:40:00-05:00"
+   "price": 3590.64,
+   "feed": "real-time gold (PAXG, matched to spot +17.98)",
+   "time": "2026-12-27T22:45:00-05:00"
   }
  },
  "stats": {
@@ -276,7 +276,7 @@
    "count": 5,
    "examples": [
     "How Rapid Dragon Turns Cargo Planes Into Missile Launchers - The Defense Post",
-    "How the Iran war tested China, Trump and Asia: top 10 SCMP analysis pieces from 2026 - South China Morning Post",
+    "How the Iran war tested China, Trump and Asia: top 10 SCMP analyses from 2026 - South China Morning Post",
     "SOM Cruise Missile by the Numbers: Turkey\u2019s Standoff Strike Weapon - The Defense Post"
    ]
   },
