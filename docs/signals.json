@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T15:30:20.308939-05:00",
+ "updated": "2026-12-28T15:35:20.351665-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3591.11,
-   "feed": "real-time gold (PAXG, matched to spot +17.68)",
-   "time": "2026-12-28T15:25:00-05:00"
+   "price": 3591.38,
+   "feed": "real-time gold (PAXG, matched to spot +17.75)",
+   "time": "2026-12-28T15:30:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Putin blames technical malfunction for Russian missile that violated Finnish airspace - T\u00fcrkiye Today",
-    "WOLA condemns U.S. military strikes on Cuba, calls for diplomacy over escalation - Washington Office on Latin America | WOLA",
-    "Stubb says Putin apologised for Russian cruise missile entering Finland - A News"
+    "Iran war latest: Trump says Tehran is in its \u2018final period\u2019 - thenationalnews.com",
+    "Putin admits Russian missile strayed into Finland - UK Defence Journal",
+    "Putin makes rare admission after Russian missile shot down in Finland - The Independent"
    ]
   },
   "today": [
