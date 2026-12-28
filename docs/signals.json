@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T09:45:20.362423-05:00",
+ "updated": "2026-12-28T09:50:20.386842-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3584.32,
-   "feed": "real-time gold (PAXG, matched to spot +17.36)",
-   "time": "2026-12-28T09:40:00-05:00"
+   "price": 3584.55,
+   "feed": "real-time gold (PAXG, matched to spot +18.14)",
+   "time": "2026-12-28T09:45:00-05:00"
   }
  },
  "stats": {
@@ -277,11 +277,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 5,
    "examples": [
-    "Opinion | Trump\u2019s Cuba attack is a war in search of a justification - The Washington Post",
-    "Austria\u2019s Neutrality Does Not Exempt It From Preparing for War With Russia, Chancellor Says - UNITED24 Media",
-    "Russia preparing 'another massive strike,' Ukraine's military intelligence warns as New Year ceasefire approaches - The Kyiv Independent"
+    "War around the world in 2026: Conflict deepens humanitarian crises - upi",
+    "Trump's farm bill opens new 'cheese war' front - Le Monde.fr",
+    "Opinion | Trump\u2019s Cuba attack is a war in search of a justification - The Washington Post"
    ]
   },
   "today": [
