@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T00:55:20.241885-05:00",
+ "updated": "2026-12-28T01:00:20.230073-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3605.08,
-   "feed": "real-time gold (PAXG, matched to spot +21.85)",
-   "time": "2026-12-28T00:50:00-05:00"
+   "price": 3605.15,
+   "feed": "real-time gold (PAXG, matched to spot +20.66)",
+   "time": "2026-12-28T00:55:00-05:00"
   }
  },
  "stats": {
@@ -275,9 +275,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Classified U.S. Air Force Study Exposes Major Iran War Failures - Warns Forces Far From Ready to Face China - Military Watch Magazine",
-    "Lavrov Rejects Lasting Ukraine Ceasefire as Russian Drones Reportedly Kill 7 - ClashReport",
-    "Donald Trump Jr admits he\u2019s \u2018not a fan\u2019 of Iran war - The Telegraph"
+    "The ones who knock: Russia\u2019s securocrats are using the war to crack down on the government itself - https://theins.press/en",
+    "Russia won't agree to a permanent ceasefire, Lavrov tells TASS - The Business Standard",
+    "Hezbollah\u2019s protests revive Lebanon\u2019s civil war trauma, with risks for Israel - Ynetnews"
    ]
   },
   "today": [
