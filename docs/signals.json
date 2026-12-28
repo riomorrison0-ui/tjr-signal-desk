@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T23:30:20.825617-05:00",
+ "updated": "2026-12-27T23:35:20.356495-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3596.01,
-   "feed": "real-time gold (PAXG, matched to spot +20.75)",
-   "time": "2026-12-27T23:25:00-05:00"
+   "price": 3601.23,
+   "feed": "real-time gold (PAXG, matched to spot +21.23)",
+   "time": "2026-12-27T23:30:00-05:00"
   }
  },
  "stats": {
@@ -273,11 +273,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Russia won't agree to a permanent ceasefire, Lavrov tells TASS - Reuters",
-    "Trump Warns Chinese Invasion of Taiwan \u2018Inevitable\u2019 Due to Chip Bill - WSJ",
-    "How Rapid Dragon Turns Cargo Planes Into Missile Launchers - The Defense Post"
+    "US Air Force Was Unprepared for Iran War, Secret RAND Study Found: Report - The Defense Post",
+    "Yemen\u2019s Red Sea Fuel Imports Fell 70 Percent Amid Houthi Shipping War, Study Says - The Defense Post",
+    "Trump claims Cuba is expanding its drone, missile arsenal - A News"
    ]
   },
   "today": [
