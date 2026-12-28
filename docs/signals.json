@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T13:45:20.329470-05:00",
+ "updated": "2026-12-28T13:50:20.326203-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3587.16,
-   "feed": "real-time gold (PAXG, matched to spot +17.35)",
-   "time": "2026-12-28T13:40:00-05:00"
+   "price": 3583.79,
+   "feed": "real-time gold (PAXG, matched to spot +17.56)",
+   "time": "2026-12-28T13:45:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland - Al Jazeera",
-    "Gaza War Death Toll Reaches 75,000, Says Health Ministry - ASHARQ AL-AWSAT English",
-    "Putin says missile crossed into Finland last week in \u2018unintentional\u2019 incident - dudleynews.co.uk"
+    "Iran war latest: Trump says Tehran is in its \u2018final period\u2019 - thenationalnews.com",
+    "Russian missile intercepted over Finland: Putin makes rare apology as NATO tensions mount - Ynetnews",
+    "Putin apologises to Finnish president for rogue missile launch - The Telegraph"
    ]
   },
   "today": [
