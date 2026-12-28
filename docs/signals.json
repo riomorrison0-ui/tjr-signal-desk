@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T04:00:20.235739-05:00",
+ "updated": "2026-12-28T04:05:20.235503-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3600.44,
-   "feed": "real-time gold (PAXG, matched to spot +20.12)",
-   "time": "2026-12-28T03:55:00-05:00"
+   "price": 3601.44,
+   "feed": "real-time gold (PAXG, matched to spot +21.26)",
+   "time": "2026-12-28T04:00:00-05:00"
   }
  },
  "stats": {
@@ -272,13 +272,9 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 6,
-   "examples": [
-    "Military facility in Havana 'destroyed' claims Trump after US missile strike - ITVX",
-    "AI-powered hacking fuels Korea\u2019s war for cybersecurity talent - KED Global",
-    "Secret study says failures left US unprepared for Iran war: NYT - Yeni Safak English"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
