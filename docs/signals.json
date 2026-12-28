@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T05:45:20.228588-05:00",
+ "updated": "2026-12-28T05:50:20.277341-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3598.89,
-   "feed": "real-time gold (PAXG, matched to spot +19.52)",
-   "time": "2026-12-28T05:40:00-05:00"
+   "price": 3597.03,
+   "feed": "real-time gold (PAXG, matched to spot +18.11)",
+   "time": "2026-12-28T05:45:00-05:00"
   }
  },
  "stats": {
@@ -277,11 +277,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
-    "Economy minister calls for shift from 'war economy' to development economy - PressTV",
-    "Trump\u2019s war on Cuba will further destroy US power - The Independent",
-    "US-Cuba tensions: From nuclear weapons to a failed invasion and Trump\u2019s strikes - The Independent"
+    "7,383 Violations in 48 Hours. How Russia Tried to Exploit the Christmas Ceasefire in Ukraine - UNITED24 Media",
+    "Presidents of Finland, Ukraine discuss Russian cruise missile incident - Reuters",
+    "T\u00fcrkiye successfully completes batch acceptance tests for 2 Tayfun ballistic missile variants - Anadolu Ajans\u0131"
    ]
   },
   "today": [
