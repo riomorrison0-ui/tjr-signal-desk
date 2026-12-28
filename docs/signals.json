@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T06:00:20.233915-05:00",
+ "updated": "2026-12-28T06:05:20.252348-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3601.89,
-   "feed": "real-time gold (PAXG, matched to spot +20.27)",
-   "time": "2026-12-28T05:55:00-05:00"
+   "price": 3600.35,
+   "feed": "real-time gold (PAXG, matched to spot +19.00)",
+   "time": "2026-12-28T06:00:00-05:00"
   }
  },
  "stats": {
@@ -279,9 +279,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "7,383 Violations in 48 Hours. How Russia Tried to Exploit the Christmas Ceasefire in Ukraine - UNITED24 Media",
-    "Presidents of Finland, Ukraine discuss Russian cruise missile incident - Reuters",
-    "T\u00fcrkiye successfully completes batch acceptance tests for 2 Tayfun ballistic missile variants - Anadolu Ajans\u0131"
+    "How the Russia-Ukraine War Has Shifted - Foreign Policy",
+    "5 Key Stats on Conflict in 2026 - Foreign Policy",
+    "Stop the War Statement on Cuba - Stop the War"
    ]
   },
   "today": [
