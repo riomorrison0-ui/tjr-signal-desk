@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T12:10:20.302372-05:00",
+ "updated": "2026-12-28T12:15:20.297996-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3590.18,
-   "feed": "real-time gold (PAXG, matched to spot +20.31)",
-   "time": "2026-12-28T12:05:00-05:00"
+   "price": 3590.75,
+   "feed": "real-time gold (PAXG, matched to spot +20.19)",
+   "time": "2026-12-28T12:10:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Putin Tells Finland a Malfunction Sent Missile Into Its Airspace: What to Know - Around Prague",
-    "Putin tells Finnish president Russian missile entered its airspace by mistake - The Kyiv Independent",
-    "Slovak PM Fico criticizes EU sanctions during Kremlin meeting with Putin - EUalive"
+    "Putin Blames Technical Malfunction for Kh-101 Missile in Finland - ClashReport",
+    "Iranians caught between war and repression, one year on from mass protests - RFI",
+    "War and Sanctions Are Driving Iran Into the Arms of the Taliban - Crude Oil Prices Today | OilPrice.com"
    ]
   },
   "today": [
