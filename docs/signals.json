@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T02:40:20.246227-05:00",
+ "updated": "2026-12-28T02:45:20.236068-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3594.26,
-   "feed": "real-time gold (PAXG, matched to spot +19.15)",
-   "time": "2026-12-28T02:35:00-05:00"
+   "price": 3592.8,
+   "feed": "real-time gold (PAXG, matched to spot +18.35)",
+   "time": "2026-12-28T02:40:00-05:00"
   }
  },
  "stats": {
@@ -275,9 +275,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine War, Day 1,768: Kyiv's 1st Strike Inside Russia With Only Domestically-Made Missiles - EA WorldView",
-    "Sudan recalls ambassador to Ethiopia amid border escalation - The Arab Weekly",
-    "Lavrov Says Lasting Peace Would Be 'Fatal' for Zelenskyy, Rejects Permanent Ceasefire - Open Magazine"
+    "Trump announces US military strike on Cuba, claims drone and missile facilities destroyed - Gulf Business",
+    "UK Russia Sanctions: High Court Upholds Paramount Energy Ruling - Solicitor News",
+    "Trump announces US military strike on Cuba targeting drone, missile program - Anadolu Ajans\u0131"
    ]
   },
   "today": [
