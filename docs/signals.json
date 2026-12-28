@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T03:40:20.234153-05:00",
+ "updated": "2026-12-28T03:45:20.245898-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3599.49,
-   "feed": "real-time gold (PAXG, matched to spot +20.07)",
-   "time": "2026-12-28T03:35:00-05:00"
+   "price": 3605.4,
+   "feed": "real-time gold (PAXG, matched to spot +21.91)",
+   "time": "2026-12-28T03:40:00-05:00"
   }
  },
  "stats": {
@@ -275,9 +275,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Trump says US launched strikes on Cuba\u2019s drone and missile programme - Dunfermline Press",
-    "Trump announces US military strike on Cuba targeting drone, missile program - Anadolu Ajans\u0131",
-    "Lavrov: Russia Will Not Agree to a Permanent Ceasefire... - www.jordannews.jo"
+    "Military facility in Havana 'destroyed' claims Trump after US missile strike - ITVX",
+    "AI-powered hacking fuels Korea\u2019s war for cybersecurity talent - KED Global",
+    "Secret study says failures left US unprepared for Iran war: NYT - Yeni Safak English"
    ]
   },
   "today": [
