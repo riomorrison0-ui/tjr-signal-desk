@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T13:30:20.295569-05:00",
+ "updated": "2026-12-28T13:35:20.287107-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3588.88,
-   "feed": "real-time gold (PAXG, matched to spot +16.61)",
-   "time": "2026-12-28T13:25:00-05:00"
+   "price": 3586.3,
+   "feed": "real-time gold (PAXG, matched to spot +17.54)",
+   "time": "2026-12-28T13:30:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 8,
+   "count": 7,
    "examples": [
-    "Palestinian death toll since start of Gaza war has reached 75,000, Hamas-run Health Ministry says - The Times of Israel",
-    "Putin blames technical fault for Russian missile incursion into Finland: Stubb - TRT World",
-    "Putin confirms Russian missile crossed into Finland last week in \u2018unintentional\u2019 incident - Los Angeles Times"
+    "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland - Al Jazeera",
+    "Gaza War Death Toll Reaches 75,000, Says Health Ministry - ASHARQ AL-AWSAT English",
+    "Putin says missile crossed into Finland last week in \u2018unintentional\u2019 incident - dudleynews.co.uk"
    ]
   },
   "today": [
