@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T04:45:20.241073-05:00",
+ "updated": "2026-12-28T04:50:20.242408-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3602.11,
-   "feed": "real-time gold (PAXG, matched to spot +20.34)",
-   "time": "2026-12-28T04:40:00-05:00"
+   "price": 3603.61,
+   "feed": "real-time gold (PAXG, matched to spot +19.83)",
+   "time": "2026-12-28T04:45:00-05:00"
   }
  },
  "stats": {
@@ -275,9 +275,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Israel keeps Iran in its sights while US assesses cost of war - middle-east-online.com",
-    "Edinburgh motorcycle thefts soar as police 'losing the war' on bike crime - Edinburgh Live",
-    "Russia won't agree to a permanent ceasefire with Ukraine, warns Kremlin, as strikes continue - LBC"
+    "Ukraine helped topple Assad: Inside Zelensky\u2019s secret war against Putin - Ynetnews",
+    "Live: Strike on Cuba targeted drone, missile sites, US says - RTE.ie",
+    "IDF at Odds With Defense Minister Lieberman Over Push for Israel Missile Force - Haaretz"
    ]
   },
   "today": [
