@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T09:15:20.353220-05:00",
+ "updated": "2026-12-28T09:20:20.374287-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3597.44,
-   "feed": "real-time gold (PAXG, matched to spot +19.08)",
-   "time": "2026-12-28T09:10:00-05:00"
+   "price": 3596.74,
+   "feed": "real-time gold (PAXG, matched to spot +17.47)",
+   "time": "2026-12-28T09:15:00-05:00"
   }
  },
  "stats": {
@@ -277,11 +277,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 7,
    "examples": [
+    "Europe Hasn\u2019t Made This Many Weapons Since the Cold War. It\u2019s Still Not Enough. - tovima.com",
     "Bitter nightmare: Guardiola's farewell and the threat of sanctions dominate Manchester City's 2026 - Goal.com",
-    "Finland\u2019s Stubb says briefed Zelensky on downed Russian cruise missile - Macau Business",
-    "T\u00fcrkiye enhances strategic deterrence with Tayfun missile\u2019s salvo launch capability - Anadolu Ajans\u0131"
+    "Finland\u2019s Stubb says briefed Zelensky on downed Russian cruise missile - Macau Business"
    ]
   },
   "today": [
