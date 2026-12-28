@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T04:25:20.726562-05:00",
+ "updated": "2026-12-28T04:30:20.474066-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3604.32,
-   "feed": "real-time gold (PAXG, matched to spot +20.25)",
-   "time": "2026-12-28T04:20:00-05:00"
+   "price": 3603.03,
+   "feed": "real-time gold (PAXG, matched to spot +18.96)",
+   "time": "2026-12-28T04:25:00-05:00"
   }
  },
  "stats": {
@@ -6949,6 +6949,59 @@
   "runtime_s": 2986
  },
  "signals": [
+  {
+   "id": "XAUUSD-rsi2-20261228-0425-SELL",
+   "instrument": "XAUUSD",
+   "side": "SELL",
+   "level_name": "rsi2",
+   "level": 3603.03,
+   "sweep_time": "2026-12-28T04:30:00-05:00",
+   "confirm_time": "2026-12-28T04:30:00-05:00",
+   "entry": 3603.03,
+   "stop": 3627.31,
+   "target": 3578.75,
+   "rr": 1.0,
+   "bias": "",
+   "killzone": "",
+   "valid_until": "2026-12-28T04:30:00-05:00",
+   "status": "open",
+   "fill_time": "2026-12-28T04:30:00-05:00",
+   "exit_time": null,
+   "exit_price": null,
+   "r": null,
+   "notes": [],
+   "strategy": "rsi2",
+   "entry_type": "market",
+   "hold_until": "2027-01-07T04:30:00-05:00",
+   "why": "Sharp rally (RSI(2) 86) against the 30min trend: fade it back to the 5-bar average",
+   "sent_at": "2026-12-28T04:30:20.474066-05:00",
+   "initial_status": "open",
+   "feed": "real-time gold (PAXG, matched to spot +18.96)",
+   "gbpusd": 1.27672,
+   "account_gbp": 1865.09,
+   "lots": 0.01,
+   "risk_pct": 2.0,
+   "legs": [
+    {
+     "n": 2,
+     "tp": 3578.75,
+     "r_mult": 1.0,
+     "lots": 0.01,
+     "status": "open"
+    }
+   ],
+   "news": {
+    "risk": "high",
+    "next": {
+     "title": "FOMC Meeting Minutes",
+     "country": "USD",
+     "impact": "High",
+     "time": "2026-12-30T19:00:00+00:00",
+     "forecast": "",
+     "previous": ""
+    }
+   }
+  },
   {
    "id": "XAUUSD-rsi2-20261225-0825-BUY",
    "instrument": "XAUUSD",
