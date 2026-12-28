@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-28T05:30:20.237061-05:00",
+ "updated": "2026-12-28T05:35:20.263546-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3600.1,
-   "feed": "real-time gold (PAXG, matched to spot +19.51)",
-   "time": "2026-12-28T05:25:00-05:00"
+   "price": 3597.86,
+   "feed": "real-time gold (PAXG, matched to spot +18.85)",
+   "time": "2026-12-28T05:30:00-05:00"
   }
  },
  "stats": {
-  "trades": 60,
-  "wins": 31,
-  "win_rate": 51.7,
-  "total_r": -5.69,
-  "avg_r": -0.095,
-  "balance": 1865.09,
+  "trades": 61,
+  "wins": 32,
+  "win_rate": 52.5,
+  "total_r": -5.5,
+  "avg_r": -0.09,
+  "balance": 1868.9,
   "start_balance": 2000.0,
   "curve": [
    {
@@ -256,6 +256,10 @@
    {
     "t": "2026-12-25T09:35:00-05:00",
     "balance": 1865.09
+   },
+   {
+    "t": "2026-12-28T05:35:00-05:00",
+    "balance": 1868.9
    }
   ]
  },
@@ -273,11 +277,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 7,
    "examples": [
-    "Trump cannot bomb Cuba into a democracy, but invasion would be a catastrophic mistake - The Telegraph",
-    "Kim Jong Un\u2019s Daughter Hits the Slopes on Luxury Swiss Skis Despite International Sanctions - UNITED24 Media",
-    "Moscow rules out permanent ceasefire 'regardless of the talks,' Lavrov says - The Kyiv Independent"
+    "Economy minister calls for shift from 'war economy' to development economy - PressTV",
+    "Trump\u2019s war on Cuba will further destroy US power - The Independent",
+    "US-Cuba tensions: From nuclear weapons to a failed invasion and Trump\u2019s strikes - The Independent"
    ]
   },
   "today": [
@@ -6964,12 +6968,14 @@
    "bias": "",
    "killzone": "",
    "valid_until": "2026-12-28T04:30:00-05:00",
-   "status": "open",
+   "status": "win",
    "fill_time": "2026-12-28T04:30:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
+   "exit_time": "2026-12-28T05:35:00-05:00",
+   "exit_price": 3597.86,
+   "r": 0.198,
+   "notes": [
+    "legs: TP2 early"
+   ],
    "strategy": "rsi2",
    "entry_type": "market",
    "hold_until": "2026-12-28T05:30:00-05:00",
@@ -6987,7 +6993,10 @@
      "tp": 3578.75,
      "r_mult": 1.0,
      "lots": 0.01,
-     "status": "open"
+     "status": "early",
+     "exit_price": 3597.86,
+     "exit_time": "2026-12-28T05:35:00-05:00",
+     "r": 0.201
     }
    ],
    "news": {
@@ -7000,7 +7009,8 @@
      "forecast": "",
      "previous": ""
     }
-   }
+   },
+   "pnl_gbp": 3.81
   },
   {
    "id": "XAUUSD-rsi2-20261225-0825-BUY",
