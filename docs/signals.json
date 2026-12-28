@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T05:00:20.213703-05:00",
+ "updated": "2026-12-28T05:05:20.280225-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3602.97,
-   "feed": "real-time gold (PAXG, matched to spot +17.87)",
-   "time": "2026-12-28T04:55:00-05:00"
+   "price": 3603.91,
+   "feed": "real-time gold (PAXG, matched to spot +18.85)",
+   "time": "2026-12-28T05:00:00-05:00"
   }
  },
  "stats": {
@@ -273,11 +273,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
-    "Ukraine helped topple Assad: Inside Zelensky\u2019s secret war against Putin - Ynetnews",
-    "Live: Strike on Cuba targeted drone, missile sites, US says - RTE.ie",
-    "IDF at Odds With Defense Minister Lieberman Over Push for Israel Missile Force - Haaretz"
+    "The Cuba Strike Could Leave Washington More Isolated Than the Iran War Did - Vocal",
+    "The War May End. The Migration May Not. - Vocal",
+    "Israeli attacks kill 1 Palestinian, injure 2 in Gaza despite ceasefire - Anadolu Ajans\u0131"
    ]
   },
   "today": [
