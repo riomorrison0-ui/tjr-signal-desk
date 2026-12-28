@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T15:00:20.323955-05:00",
+ "updated": "2026-12-28T15:05:20.300859-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3589.53,
-   "feed": "real-time gold (PAXG, matched to spot +17.99)",
-   "time": "2026-12-28T14:55:00-05:00"
+   "price": 3591.61,
+   "feed": "real-time gold (PAXG, matched to spot +19.29)",
+   "time": "2026-12-28T15:00:00-05:00"
   }
  },
  "stats": {
@@ -284,8 +284,8 @@
    "count": 6,
    "examples": [
     "Iran war latest: Trump says Tehran is in its \u2018final period\u2019 - thenationalnews.com",
-    "Trump\u2019s war on Cuba is impulsive, ill-conceived and disastrous | Moira Donegan - The Guardian",
-    "Ukraine\u2019s Defense Ministry analyzes how Russia exploited Christmas ceasefire - Ukrinform"
+    "Putin admits 'responsibility' for missile entering Finland - The New Arab",
+    "Trump\u2019s war on Cuba is impulsive, ill-conceived and disastrous | Moira Donegan - The Guardian"
    ]
   },
   "today": [
