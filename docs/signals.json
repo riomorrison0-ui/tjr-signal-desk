@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T03:25:20.244237-05:00",
+ "updated": "2026-12-28T03:30:20.257118-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3598.98,
-   "feed": "real-time gold (PAXG, matched to spot +18.94)",
-   "time": "2026-12-28T03:20:00-05:00"
+   "price": 3598.6,
+   "feed": "real-time gold (PAXG, matched to spot +19.46)",
+   "time": "2026-12-28T03:25:00-05:00"
   }
  },
  "stats": {
@@ -275,9 +275,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Statement by the National Association of Small Farmers (ANAP) in response to the escalation of threats of military aggression by the United States against Cuba - La Via Campesina",
-    "Hezbollah vows to continue street protests despite Israeli military escalation - Arab News",
-    "Trump says US launched strikes on Cuba drone and missile program - Korea JoongAng Daily"
+    "Trump says US launched strikes on Cuba\u2019s drone and missile programme - Dunfermline Press",
+    "Trump announces US military strike on Cuba targeting drone, missile program - Anadolu Ajans\u0131",
+    "Lavrov: Russia Will Not Agree to a Permanent Ceasefire... - www.jordannews.jo"
    ]
   },
   "today": [
