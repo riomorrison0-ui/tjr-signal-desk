@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T20:55:20.371343-05:00",
+ "updated": "2026-12-27T21:00:20.376647-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3610.65,
-   "feed": "real-time gold (PAXG, matched to spot +21.16)",
-   "time": "2026-12-27T20:50:00-05:00"
+   "price": 3617.76,
+   "feed": "real-time gold (PAXG, matched to spot +22.27)",
+   "time": "2026-12-27T20:55:00-05:00"
   }
  },
  "stats": {
@@ -275,9 +275,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Secret Air Force study finds US vulnerable to a China war and unprepared for Trump\u2019s Iran foray: report - The Independent",
     "Analysis \u2022 After years of war, Lebanon is caught in another conflict it never wanted - Haaretz",
-    "Japan's 'overseas homage to war criminals' reveals its fangs of cognitive warfare - China Military Online",
-    "Sudan Recalls Its Ambassador to Ethiopia After Border Airstrike - Bloomberg.com"
+    "Japan's 'overseas homage to war criminals' reveals its fangs of cognitive warfare - China Military Online"
    ]
   },
   "today": [
