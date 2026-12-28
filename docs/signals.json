@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T21:40:20.396446-05:00",
+ "updated": "2026-12-27T21:45:20.388416-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3604.02,
-   "feed": "real-time gold (PAXG, matched to spot +20.45)",
-   "time": "2026-12-27T21:35:00-05:00"
+   "price": 3602.11,
+   "feed": "real-time gold (PAXG, matched to spot +16.38)",
+   "time": "2026-12-27T21:40:00-05:00"
   }
  },
  "stats": {
@@ -275,9 +275,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "What would happen if China attacked Taiwan? Blockade, strike or invasion, and the cost - Nacionale",
     "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles - The Guardian",
-    "US and China secure trade truce extension, staving off damaging tariff war - Shipping Telegraph",
-    "Europe Hasn\u2019t Made This Many Weapons Since the Cold War. It\u2019s Still Not Enough. - WSJ"
+    "US and China secure trade truce extension, staving off damaging tariff war - Shipping Telegraph"
    ]
   },
   "today": [
