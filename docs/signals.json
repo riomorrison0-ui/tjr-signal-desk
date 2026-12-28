@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T17:05:20.299978-05:00",
+ "updated": "2026-12-28T17:10:20.337845-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3594.07,
-   "feed": "real-time gold (PAXG, matched to spot +19.49)",
-   "time": "2026-12-28T17:00:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +19.22)",
+   "time": "2026-12-28T17:05:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Iran says direct talks with US \u2018meaningless\u2019 without addressing sanctions - A News",
-    "Putin acknowledges 'responsibility' over missile incursion into Finland - A News",
-    "Trump says \u2018we\u2019re not finished\u2019 after U.S. strikes Cuba - NPR"
+    "75,000 Palestinians killed in Israel\u2019s genocidal war on Gaza - Al Jazeera",
+    "Yearender: Sudan in 2026 -- mass returns shadowed by economic crisis, widening war - Xinhua",
+    "Iran says direct talks with US \u2018meaningless\u2019 without addressing sanctions - A News"
    ]
   },
   "today": [
