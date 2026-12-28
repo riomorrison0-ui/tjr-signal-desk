@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T04:30:20.474066-05:00",
+ "updated": "2026-12-28T04:35:20.237044-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3603.03,
-   "feed": "real-time gold (PAXG, matched to spot +18.96)",
-   "time": "2026-12-28T04:25:00-05:00"
+   "price": 3602.82,
+   "feed": "real-time gold (PAXG, matched to spot +18.34)",
+   "time": "2026-12-28T04:30:00-05:00"
   }
  },
  "stats": {
@@ -275,9 +275,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Leo's response to war, SSPX defiance: NCR's top 10 most read news stories of 2026 - National Catholic Reporter",
-    "Trump warns: The chip war with China could ignite World War III - Ynetnews",
-    "\u2018Trump bent on global anarchy\u2019: US lawmakers warn against \u2018war of choice\u2019 on Cuba, cite Iran experience - PressTV"
+    "Israel keeps Iran in its sights while US assesses cost of war - middle-east-online.com",
+    "Edinburgh motorcycle thefts soar as police 'losing the war' on bike crime - Edinburgh Live",
+    "Russia won't agree to a permanent ceasefire with Ukraine, warns Kremlin, as strikes continue - LBC"
    ]
   },
   "today": [
