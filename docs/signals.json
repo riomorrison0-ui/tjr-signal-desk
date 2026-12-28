@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T19:40:20.366345-05:00",
+ "updated": "2026-12-27T19:45:20.778903-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3618.24,
-   "feed": "real-time gold (PAXG, matched to spot +23.87)",
-   "time": "2026-12-27T19:35:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +24.33)",
+   "time": "2026-12-27T19:40:00-05:00"
   }
  },
  "stats": {
@@ -273,7 +273,7 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
     "Saudi Arabia and five countries urge Sudan de-escalation as UN warns of new displacement in Gedaref - https://houseofsaud.com/",
     "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed - AP News",
