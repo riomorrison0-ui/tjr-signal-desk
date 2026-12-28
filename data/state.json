@@ -3783,7 +3783,7 @@
    "notes": [],
    "strategy": "rsi2",
    "entry_type": "market",
-   "hold_until": "2027-01-07T11:00:00-05:00",
+   "hold_until": "2026-12-28T11:30:00-05:00",
    "why": "Sharp rally (RSI(2) 85) against the 30min trend: fade it back to the 5-bar average",
    "sent_at": "2026-12-28T11:00:20.362551-05:00",
    "initial_status": "open",
@@ -3798,7 +3798,10 @@
      "tp": 3587.83,
      "r_mult": 0.5,
      "lots": 0.01,
-     "status": "open"
+     "status": "tp",
+     "exit_price": 3587.83,
+     "exit_time": "2026-12-28T11:30:00-05:00",
+     "r": 0.484
     },
     {
      "n": 3,
@@ -3822,7 +3825,7 @@
   }
  },
  "created": "2026-11-06T14:07:44.404822+00:00",
- "updated": "2026-12-28T11:25:20.848588-05:00",
+ "updated": "2026-12-28T11:30:20.370087-05:00",
  "tg_chat": "-5265949283",
  "tg_hello": "2026-11-06T09:11:55.080480-05:00",
  "tg_offset": 620043535,
