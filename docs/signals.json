@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T15:15:20.302852-05:00",
+ "updated": "2026-12-28T15:20:20.326783-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3592.18,
-   "feed": "real-time gold (PAXG, matched to spot +18.09)",
-   "time": "2026-12-28T15:10:00-05:00"
+   "price": 3590.51,
+   "feed": "real-time gold (PAXG, matched to spot +17.54)",
+   "time": "2026-12-28T15:15:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Iran war latest: Trump says Tehran is in its \u2018final period\u2019 - thenationalnews.com",
-    "Putin admits 'responsibility' for missile entering Finland - The New Arab",
-    "Trump\u2019s war on Cuba is impulsive, ill-conceived and disastrous | Moira Donegan - The Guardian"
+    "Putin blames technical malfunction for Russian missile that violated Finnish airspace - T\u00fcrkiye Today",
+    "WOLA condemns U.S. military strikes on Cuba, calls for diplomacy over escalation - Washington Office on Latin America | WOLA",
+    "Stubb says Putin apologised for Russian cruise missile entering Finland - A News"
    ]
   },
   "today": [
