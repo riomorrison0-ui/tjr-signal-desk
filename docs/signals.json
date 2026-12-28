@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T17:35:20.308816-05:00",
+ "updated": "2026-12-28T17:40:20.323574-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3594.07,
-   "feed": "real-time gold (PAXG, matched to spot +19.17)",
-   "time": "2026-12-28T17:30:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +18.49)",
+   "time": "2026-12-28T17:35:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 9,
    "examples": [
-    "Yearender: Sudan in 2026 -- mass returns shadowed by economic crisis, widening war - Xinhua",
-    "Iran says direct talks with US \u2018meaningless\u2019 without addressing sanctions - A News",
-    "Putin acknowledges 'responsibility' over missile incursion into Finland - A News"
+    "Iran war latest: Trump says Tehran is in its \u2018final period\u2019 - thenationalnews.com",
+    "\u2018We do not want to see another war\u2019: Albanese says Australia doesn\u2019t support Donald Trump\u2019s strikes on Cuba - The Guardian",
+    "\u2018We do not want to see another war\u2019: Albanese says Australia doesn\u2019t support Donald Trump\u2019s strikes on Cuba - AOL.co.uk"
    ]
   },
   "today": [
