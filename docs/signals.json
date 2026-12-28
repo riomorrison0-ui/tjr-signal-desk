@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T13:10:20.298930-05:00",
+ "updated": "2026-12-28T13:15:20.318024-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3587.75,
-   "feed": "real-time gold (PAXG, matched to spot +18.79)",
-   "time": "2026-12-28T13:05:00-05:00"
+   "price": 3589.7,
+   "feed": "real-time gold (PAXG, matched to spot +19.23)",
+   "time": "2026-12-28T13:10:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 8,
    "examples": [
-    "Putin blames Finland missile incursion on 'technical malfunction,' Finnish president says - Euronews.com",
-    "US Hits Cuba With \u2018Precision Strike\u2019 in Dramatic Escalation - Bloomberg.com",
-    "Putin says missile crossed into Finland last week in \u2018unintentional\u2019 incident - East London and West Essex Guardian"
+    "Palestinian death toll since start of Gaza war has reached 75,000, Hamas-run Health Ministry says - The Times of Israel",
+    "Putin blames technical fault for Russian missile incursion into Finland: Stubb - TRT World",
+    "Putin confirms Russian missile crossed into Finland last week in \u2018unintentional\u2019 incident - Los Angeles Times"
    ]
   },
   "today": [
