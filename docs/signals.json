@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T01:10:20.224152-05:00",
+ "updated": "2026-12-28T01:15:20.281046-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3607.88,
-   "feed": "real-time gold (PAXG, matched to spot +20.89)",
-   "time": "2026-12-28T01:05:00-05:00"
+   "price": 3606.31,
+   "feed": "real-time gold (PAXG, matched to spot +22.01)",
+   "time": "2026-12-28T01:10:00-05:00"
   }
  },
  "stats": {
@@ -273,11 +273,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Russia rejects permanent ceasefire with Ukraine, Lavrov says - UkrMedia News",
     "The ones who knock: Russia\u2019s securocrats are using the war to crack down on the government itself - https://theins.press/en",
-    "Russia won't agree to a permanent ceasefire, Lavrov tells TASS - The Business Standard",
-    "Hezbollah\u2019s protests revive Lebanon\u2019s civil war trauma, with risks for Israel - Ynetnews"
+    "Russia won't agree to a permanent ceasefire, Lavrov tells TASS - The Business Standard"
    ]
   },
   "today": [
