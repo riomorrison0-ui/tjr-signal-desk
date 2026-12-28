@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:42:33.980262-05:00",
+ "updated": "2026-12-28T17:44:02.197917-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
@@ -283,8 +283,8 @@
    "level": "high",
    "count": 9,
    "examples": [
-    "Iran war latest: Trump says Tehran is in its \u2018final period\u2019 - thenationalnews.com",
     "\u2018We do not want to see another war\u2019: Albanese says Australia doesn\u2019t support Donald Trump\u2019s strikes on Cuba - The Guardian",
+    "Oppose the criminal US war of aggression against Cuba! - World Socialist Web Site",
     "\u2018We do not want to see another war\u2019: Albanese says Australia doesn\u2019t support Donald Trump\u2019s strikes on Cuba - AOL.co.uk"
    ]
   },
@@ -321,8 +321,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.07,
-  "gbpusd": 1.27667
+  "stop_cap_usd": 51.1,
+  "gbpusd": 1.27747
  },
  "backtest": {
   "portfolio": {
