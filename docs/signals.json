@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T06:25:20.747041-05:00",
+ "updated": "2026-12-28T06:30:20.361796-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3598.26,
-   "feed": "real-time gold (PAXG, matched to spot +18.67)",
-   "time": "2026-12-28T06:20:00-05:00"
+   "price": 3597.86,
+   "feed": "real-time gold (PAXG, matched to spot +19.26)",
+   "time": "2026-12-28T06:25:00-05:00"
   }
  },
  "stats": {
@@ -277,11 +277,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
+    "Russians prepare for \u2018modest\u2019 New Year as war drives up costs - Arab News",
     "US military strike on Cuba targeting drone, missile program - Anadolu Ajans\u0131",
-    "Bulgaria\u2019s Foreign Ministry warns of \u2018complicated situation\u2019 in Cuba after US airstrike in Havana - The Sofia Globe",
-    "Cuba responds after Trump launches missile strikes on Havana - The Independent"
+    "Iran War, a $3 Trillion Saudi-UAE Rift and a Trump Bet at Risk - Bloomberg.com"
    ]
   },
   "today": [
