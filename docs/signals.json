@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T03:10:20.223310-05:00",
+ "updated": "2026-12-28T03:15:20.295026-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3601.75,
-   "feed": "real-time gold (PAXG, matched to spot +20.75)",
-   "time": "2026-12-28T03:05:00-05:00"
+   "price": 3600.78,
+   "feed": "real-time gold (PAXG, matched to spot +19.78)",
+   "time": "2026-12-28T03:10:00-05:00"
   }
  },
  "stats": {
@@ -275,9 +275,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Iran Emerges Stronger from US-Israeli War: IRGC General - Tasnim",
-    "Trump says US has launched strikes on Cuba\u2019s drone and missile program - AP News",
-    "Trump announces US military strike on Cuba, claims drone and missile facilities destroyed - Gulf Business"
+    "Statement by the National Association of Small Farmers (ANAP) in response to the escalation of threats of military aggression by the United States against Cuba - La Via Campesina",
+    "Hezbollah vows to continue street protests despite Israeli military escalation - Arab News",
+    "Trump says US launched strikes on Cuba drone and missile program - Korea JoongAng Daily"
    ]
   },
   "today": [
