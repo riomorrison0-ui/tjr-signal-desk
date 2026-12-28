@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T11:50:20.347766-05:00",
+ "updated": "2026-12-28T11:55:20.337046-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3591.91,
-   "feed": "real-time gold (PAXG, matched to spot +20.05)",
-   "time": "2026-12-28T11:45:00-05:00"
+   "price": 3590.34,
+   "feed": "real-time gold (PAXG, matched to spot +20.52)",
+   "time": "2026-12-28T11:50:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
+    "Putin tells Finnish president Russian missile entered its airspace by mistake - The Kyiv Independent",
     "Slovak PM Fico criticizes EU sanctions during Kremlin meeting with Putin - EUalive",
-    "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says - France 24",
-    "US war on Cuba can and must be halted - Morning Star | The People\u2019s Daily | Morning Star"
+    "International condemnation of US strikes on Cuba grows as EU urges 'rapid de-escalation' - Euronews.com"
    ]
   },
   "today": [
