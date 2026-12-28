@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T10:00:20.558681-05:00",
+ "updated": "2026-12-28T10:05:21.165056-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3590.41,
-   "feed": "real-time gold (PAXG, matched to spot +20.10)",
-   "time": "2026-12-28T09:55:00-05:00"
+   "price": 3592.8,
+   "feed": "real-time gold (PAXG, matched to spot +18.38)",
+   "time": "2026-12-28T10:00:00-05:00"
   }
  },
  "stats": {
@@ -279,9 +279,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "War around the world in 2026: Conflict deepens humanitarian crises - upi",
-    "Trump's farm bill opens new 'cheese war' front - Le Monde.fr",
-    "Opinion | Trump\u2019s Cuba attack is a war in search of a justification - The Washington Post"
+    "Iran Sets Conditions for US Talks, Demands End to Sanctions and Naval Blockade - Modern Diplomacy",
+    "Can Sudan\u2019s war finally end in 2027? - Al Jazeera",
+    "Russian strikes kill 4 in Ukraine ahead of 2nd temporary ceasefire - Global News"
    ]
   },
   "today": [
