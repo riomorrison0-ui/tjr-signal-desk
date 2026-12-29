@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T08:35:20.249427-05:00",
+ "updated": "2026-12-29T08:40:20.273430-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3597.84,
-   "feed": "real-time gold (PAXG, matched to spot +18.12)",
-   "time": "2026-12-29T08:30:00-05:00"
+   "price": 3590.94,
+   "feed": "real-time gold (PAXG, matched to spot +17.21)",
+   "time": "2026-12-29T08:35:00-05:00"
   }
  },
  "stats": {
@@ -280,12 +280,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 6,
    "examples": [
-    "Appeal over Post Hill Prisoner of War Camp mystery photos - West Leeds Dispatch",
-    "Iran Says Direct US Talks Meaningless Without Sanctions, Blockade Relief - The Defense Post",
-    "Turkish Ballistic Missile That Hunts Moving Targets Enters Service - The Defense Post"
+    "Iran war latest: Two seafarers confirmed dead after tanker struck off Oman - The National",
+    "Iran war drives more than $16B in extra fuel costs for UK drivers, businesses in 2026: Study - Anadolu Ajans\u0131",
+    "T\u00fcrkiye's homegrown Tayfun Block-3 missile officially enters service - TRT World"
    ]
   },
   "today": [
