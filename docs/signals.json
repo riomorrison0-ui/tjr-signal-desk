@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T11:25:20.306329-05:00",
+ "updated": "2026-12-29T11:35:20.766473-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3562.05,
-   "feed": "real-time gold (PAXG, matched to spot +17.65)",
-   "time": "2026-12-29T11:20:00-05:00"
+   "price": 3556.17,
+   "feed": "real-time gold (PAXG, matched to spot +16.44)",
+   "time": "2026-12-29T11:30:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Finland boosts air defences after shooting down Russian missile - Al Jazeera",
-    "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war - The Washington Post",
-    "Ending the war with Iran - Arab News"
+    "Prayers for \u2018definitive ceasefire\u2019 after Christmas truce in Ukraine - The Tablet",
+    "Russia and Ukraine will swap more POWs as Kyiv warns of major missile strike - Tampa Bay 28",
+    "Rezaei Says Cuba Strike Reveals US 'Despair' Over Iran War - Kurdistan24"
    ]
   },
   "today": [
