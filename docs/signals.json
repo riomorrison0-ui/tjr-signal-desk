@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T19:00:20.316484-05:00",
+ "updated": "2026-12-28T19:05:20.323141-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3604.03,
-   "feed": "real-time gold (PAXG, matched to spot +19.94)",
-   "time": "2026-12-28T18:55:00-05:00"
+   "price": 3606.05,
+   "feed": "real-time gold (PAXG, matched to spot +19.81)",
+   "time": "2026-12-28T19:00:00-05:00"
   }
  },
  "stats": {
@@ -283,33 +283,33 @@
    "level": "high",
    "count": 8,
    "examples": [
-    "The Crosswinds of the Iran War: Ukraine Between Opportunity and Neglect - Columbia Political Review",
-    "Putin admits Russian missile was shot down over Finland in call with Finnish president - Anadolu Ajans\u0131",
-    "From the Spanish-American War to Trump\u2019s airstrikes: The long, troubled history of U.S.-Cuba relations - Texas Public Radio | TPR"
+    "US strikes Cuba in a major escalation leading to a diplomatic rupture - AP News",
+    "Trump\u2019s war on Cuba is impulsive, ill-conceived and disastrous | Moira Donegan - The Guardian",
+    "The Crosswinds of the Iran War: Ukraine Between Opportunity and Neglect - Columbia Political Review"
    ]
   },
   "today": [
    {
-    "title": "Goods Trade Balance",
+    "title": "HPI m/m",
     "country": "USD",
     "impact": "Low",
-    "time": "2026-12-28T13:30:00+00:00",
-    "forecast": "-145.7B",
-    "previous": "-149.5B"
+    "time": "2026-12-29T14:00:00+00:00",
+    "forecast": "0.1%",
+    "previous": "0.0%"
    },
    {
-    "title": "Prelim Wholesale Inventories m/m",
+    "title": "S&P/CS Composite-20 HPI y/y",
     "country": "USD",
     "impact": "Low",
-    "time": "2026-12-28T13:30:00+00:00",
-    "forecast": "0.5%",
-    "previous": "0.9%"
+    "time": "2026-12-29T14:00:00+00:00",
+    "forecast": "2.4%",
+    "previous": "2.6%"
    },
    {
-    "title": "President Trump Speaks",
+    "title": "API Weekly Statistical Bulletin",
     "country": "USD",
-    "impact": "Medium",
-    "time": "2026-12-28T14:30:00+00:00",
+    "impact": "Low",
+    "time": "2026-12-29T21:30:00+00:00",
     "forecast": "",
     "previous": ""
    }
