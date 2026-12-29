@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T11:01:29.162314-05:00",
+ "updated": "2026-12-29T11:03:02.719825-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3563.47,
-   "feed": "real-time gold (PAXG, matched to spot +17.46)",
+   "price": 3563.22,
+   "feed": "real-time gold (PAXG, matched to spot +17.21)",
    "time": "2026-12-29T10:55:00-05:00"
   }
  },
@@ -283,8 +283,8 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Ending the war with Iran - Arab News",
     "Trump lashes out at Democrats over plans to curtail war against Iran - The Independent",
-    "The New York Times. . The chaos, confusion and death during the early days of America\u2019s conflict in Iran were the tragic results of rushed planning and misjudgments as the U.S. and Israel barreled into a war their leaders suggested would yield a quick victory. Nicholas Kulish, our reporter covering warfare, explains. - Facebook",
     "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war - The Washington Post"
    ]
   },
@@ -321,8 +321,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.16,
-  "gbpusd": 1.2789
+  "stop_cap_usd": 51.1,
+  "gbpusd": 1.2776
  },
  "backtest": {
   "portfolio": {
