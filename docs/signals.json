@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T12:15:20.290376-05:00",
+ "updated": "2026-12-29T12:20:20.349047-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3557.39,
-   "feed": "real-time gold (PAXG, matched to spot +16.93)",
-   "time": "2026-12-29T12:10:00-05:00"
+   "price": 3558.8,
+   "feed": "real-time gold (PAXG, matched to spot +16.61)",
+   "time": "2026-12-29T12:15:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Deployed Maintainers Complete Expeditionary Refueling Boom Replacement - U.S. Department of War (.gov)",
-    "Why an Air Force officer left the military over the Iran war - The Washington Post",
-    "\u2018I wouldn\u2019t have known where to begin\u2019: how our journalists combined skills to investigate Russia\u2019s war deaths - The Guardian"
+    "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war - The Washington Post",
+    "Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says - The Kyiv Independent",
+    "Finland's president responds to Russian missile incursion | BBC News - Modern Ghana"
    ]
   },
   "today": [
