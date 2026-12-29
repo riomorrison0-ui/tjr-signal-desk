@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T06:30:20.229124-05:00",
+ "updated": "2026-12-29T06:35:20.233068-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3592.14,
-   "feed": "real-time gold (PAXG, matched to spot +18.08)",
-   "time": "2026-12-29T06:25:00-05:00"
+   "price": 3594.12,
+   "feed": "real-time gold (PAXG, matched to spot +19.00)",
+   "time": "2026-12-29T06:30:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "'Stop the war. The world needs peace' - Cristiano Ronaldo - BBC",
-    "Is Yemen Heading Back Towards a Wider War After Deadly Mocha Airstrike? - Modern Diplomacy",
-    "Three Russians and two Lithuanians are suspected of circumventing sanctions against Russia - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 \u043f\u0440\u0430\u0432\u0434\u0430"
+    "Algeria in the Calculations of Sudan\u2019s War: - EU Reporter",
+    "Cuba shows war is lame duck Trump\u2019s hallmark \u2013 despite what US voters want - The Guardian",
+    "Fresh violence erupts in Indian \u2018civil war\u2019 that poses major challenge for Modi - The Independent"
    ]
   },
   "today": [
