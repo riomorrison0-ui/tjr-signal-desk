@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T03:20:20.355006-05:00",
+ "updated": "2026-12-29T03:25:20.340490-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3619.99,
-   "feed": "real-time gold (PAXG, matched to spot +20.46)",
-   "time": "2026-12-29T03:15:00-05:00"
+   "price": 3619.77,
+   "feed": "real-time gold (PAXG, matched to spot +19.47)",
+   "time": "2026-12-29T03:20:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Gaza death toll reaches 75,000 as Israeli attacks continue despite ceasefire - T\u00fcrkiye Today",
-    "Cuba is Trump\u2019s third \u2018illegal war\u2019. Will there be any repercussions? - The Times",
-    "Putin issues rare apology to Finland after 'dangerous' Russian missile mistake - The Mirror"
+    "Canada Expands Sanctions Targeting West Bank Settlers - Legal 500",
+    "Russia's Vladimir Putin acknowledges missile crossed into Finland in rare admission, blames \"technical malfunction\" - CBS News",
+    "Putin apologises to Finnish PM over missile - as Finland reveals it will buy $85 million anti-drone radar system - LBC"
    ]
   },
   "today": [
