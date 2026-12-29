@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T06:45:20.233509-05:00",
+ "updated": "2026-12-29T06:50:20.223277-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3594.28,
-   "feed": "real-time gold (PAXG, matched to spot +17.69)",
-   "time": "2026-12-29T06:40:00-05:00"
+   "price": 3591.7,
+   "feed": "real-time gold (PAXG, matched to spot +18.48)",
+   "time": "2026-12-29T06:45:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 8,
    "examples": [
-    "Algeria in the Calculations of Sudan\u2019s War: - EU Reporter",
-    "Cuba shows war is lame duck Trump\u2019s hallmark \u2013 despite what US voters want - The Guardian",
-    "Fresh violence erupts in Indian \u2018civil war\u2019 that poses major challenge for Modi - The Independent"
+    "A world weary of war needs leaders willing to choose peace - middle-east-online.com",
+    "Putin\u2019s apology for the Finland missile means nothing. We must get ready for war - The Telegraph",
+    "Algeria in the Calculations of Sudan\u2019s War: - EU Reporter"
    ]
   },
   "today": [
