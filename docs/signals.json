@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T08:50:20.246711-05:00",
+ "updated": "2026-12-29T08:55:20.226988-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3591.7,
-   "feed": "real-time gold (PAXG, matched to spot +17.41)",
-   "time": "2026-12-29T08:45:00-05:00"
+   "price": 3591.01,
+   "feed": "real-time gold (PAXG, matched to spot +18.43)",
+   "time": "2026-12-29T08:50:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Iran war latest: Two seafarers confirmed dead after tanker struck off Oman - The National",
     "Iran war drives more than $16B in extra fuel costs for UK drivers, businesses in 2026: Study - Anadolu Ajans\u0131",
-    "T\u00fcrkiye's homegrown Tayfun Block-3 missile officially enters service - TRT World"
+    "T\u00fcrkiye's homegrown Tayfun Block-3 missile officially enters service - TRT World",
+    "Putin\u2019s rare admission raises new questions over Russian missile incursion - NBC News"
    ]
   },
   "today": [
