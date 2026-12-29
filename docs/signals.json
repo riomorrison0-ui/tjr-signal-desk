@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T16:45:20.332150-05:00",
+ "updated": "2026-12-29T16:47:33.585001-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3543.82,
-   "feed": "real-time gold (PAXG, matched to spot +15.20)",
+   "price": 3543.3,
+   "feed": "real-time gold (PAXG, matched to spot +14.68)",
    "time": "2026-12-29T16:40:00-05:00"
   }
  },
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Hezbollah military commander Bilal Abu Issa killed in Israeli airstrike near Beirut, militant group says - Sky News",
     "The Iran War, an Army Deal, and Alice Huang: Our Top 10 Investigations of the Year - Kharon",
-    "Cuba condemns US airstrike, vows to defend sovereignty - A News",
-    "Zelensky warns Russia planning massive attack before New Year ceasefire - Macau Business"
+    "Cuba condemns US airstrike, vows to defend sovereignty - A News"
    ]
   },
   "today": [
