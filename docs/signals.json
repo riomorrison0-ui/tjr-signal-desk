@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T13:05:20.319152-05:00",
+ "updated": "2026-12-29T13:10:20.434854-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3550.24,
-   "feed": "real-time gold (PAXG, matched to spot +15.94)",
-   "time": "2026-12-29T13:00:00-05:00"
+   "price": 3551.6,
+   "feed": "real-time gold (PAXG, matched to spot +17.18)",
+   "time": "2026-12-29T13:05:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
-    "Why an Air Force officer left the military over the Iran war - The Washington Post",
-    "Years of U.S. Sanctions Didn\u2019t Stop This Man From Helping Iran - WSJ",
-    "Zelensky warns of massive Russian missile strike before New Year truce - dukagjini.com"
+    "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire - The Washington Post",
+    "Cuba condemns US airstrike, vows to defend sovereignty - Anadolu Ajans\u0131",
+    "Why an Air Force officer left the military over the Iran war - The Washington Post"
    ]
   },
   "today": [
