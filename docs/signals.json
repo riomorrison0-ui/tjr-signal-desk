@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T15:10:20.542051-05:00",
+ "updated": "2026-12-29T15:15:20.634787-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3540.82,
-   "feed": "real-time gold (PAXG, matched to spot +14.98)",
-   "time": "2026-12-29T15:05:00-05:00"
+   "price": 3542.55,
+   "feed": "real-time gold (PAXG, matched to spot +14.95)",
+   "time": "2026-12-29T15:10:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "FACTBOX - From Cold War coups to Cuba strikes: A history of US intervention in Latin America - Anadolu Ajans\u0131",
-    "Zelensky warns Russia planning massive pre-ceasefire attack - Yahoo News Singapore",
-    "Democrats plan war-powers resolution to block Trump aggression against Cuba - Morning Star | The People\u2019s Daily | Morning Star"
+    "Saudi-led coalition says it destroyed Houthi missile, drone component workshops - Anadolu Ajans\u0131",
+    "Zelensky warns Russia planning massive pre-ceasefire attack - Arab News",
+    "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war - The Washington Post"
    ]
   },
   "today": [
