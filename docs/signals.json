@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T09:55:20.276023-05:00",
+ "updated": "2026-12-29T10:00:20.275133-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3580.88,
-   "feed": "real-time gold (PAXG, matched to spot +15.71)",
-   "time": "2026-12-29T09:50:00-05:00"
+   "price": 3575.24,
+   "feed": "real-time gold (PAXG, matched to spot +17.71)",
+   "time": "2026-12-29T09:55:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Why an Air Force officer left the military over the Iran war - The Washington Post",
-    "Russia criticizes Austrian chancellor\u2019s remarks on risk of war with EU - Anadolu Ajans\u0131",
-    "'I haven't noticed a ceasefire': Russian attacks continue in Ukraine - Sky News"
+    "Hoylake RNLI defends title in Boxing Day Tug o\u2019War and raises over \u00a31,200 - RNLI",
+    "Putin Wants One Million New Soldiers in 2027 as Russia Ramps Up Its War Against Ukraine - UNITED24 Media",
+    "US Pressured Cuba to Give up Control of Industries for Sanctions Relief - Novara Media"
    ]
   },
   "today": [
