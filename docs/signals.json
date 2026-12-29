@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T09:05:20.247826-05:00",
+ "updated": "2026-12-29T09:10:20.240861-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3592.24,
-   "feed": "real-time gold (PAXG, matched to spot +19.76)",
-   "time": "2026-12-29T09:00:00-05:00"
+   "price": 3587.47,
+   "feed": "real-time gold (PAXG, matched to spot +18.14)",
+   "time": "2026-12-29T09:05:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Iran war drives more than $16B in extra fuel costs for UK drivers, businesses in 2026: Study - Anadolu Ajans\u0131",
-    "T\u00fcrkiye's homegrown Tayfun Block-3 missile officially enters service - TRT World",
-    "Putin\u2019s rare admission raises new questions over Russian missile incursion - NBC News"
+    "Iran war latest: Two seafarers confirmed dead after tanker struck off Oman - The National",
+    "Why an Air Force officer left the military over the Iran war - The Washington Post",
+    "\u2018Cubans want change, but not through war and death\u2019 - Belfast businessman condemns US attack - The Irish News"
    ]
   },
   "today": [
