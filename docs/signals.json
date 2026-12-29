@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T14:05:20.672817-05:00",
+ "updated": "2026-12-29T14:10:20.626726-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3543.53,
-   "feed": "real-time gold (PAXG, matched to spot +14.00)",
-   "time": "2026-12-29T14:00:00-05:00"
+   "price": 3544.79,
+   "feed": "real-time gold (PAXG, matched to spot +14.28)",
+   "time": "2026-12-29T14:05:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "The Iran War Didn\u2019t Break Global Oil Markets - The Dispatch",
     "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war - The Washington Post",
-    "The chip war has entered a dangerous new phase - The Economist"
+    "Oil Dips On Iran War Fatigue, But Alarm Sounds On Potential New Cuba/U.S. Waterway Choke Point - Ship & Bunker",
+    "Trump \u2018seriously considering renewing Iran war\u2019 \u2014 report - The Times of Israel"
    ]
   },
   "today": [
