@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T02:20:20.374540-05:00",
+ "updated": "2026-12-29T02:25:20.335800-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3617.7,
-   "feed": "real-time gold (PAXG, matched to spot +17.69)",
-   "time": "2026-12-29T02:15:00-05:00"
+   "price": 3619.9,
+   "feed": "real-time gold (PAXG, matched to spot +20.14)",
+   "time": "2026-12-29T02:20:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
-    "War in Iran \u2018has added more than \u00a313bn to petrol and diesel bills in the UK\u2019 - Radio News Hub",
-    "Netflix World War Two drama hailed \u2018absolute must see\u2019 - Daily Express",
-    "\u2018Deeply moving\u2019 Holocaust war drama on Netflix is \u2018just like Schindler\u2019s List\u2019 - Liverpool Echo"
+    "COMMENTARY: Fed wins war of independence, but brickbats keep coming - Reuters",
+    "We asked military experts what to expect from Russia's war in Ukraine in 2027 \u2014 here is their outlook - The Kyiv Independent",
+    "Saudi airstrike on Yemeni market kills at least 15, injures dozens - PressTV"
    ]
   },
   "today": [
