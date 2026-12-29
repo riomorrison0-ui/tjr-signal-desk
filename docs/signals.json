@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T03:55:20.340122-05:00",
+ "updated": "2026-12-29T04:00:20.334605-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3618.6,
-   "feed": "real-time gold (PAXG, matched to spot +19.75)",
-   "time": "2026-12-29T03:50:00-05:00"
+   "price": 3615.59,
+   "feed": "real-time gold (PAXG, matched to spot +18.70)",
+   "time": "2026-12-29T03:55:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Ahead of New Year Ceasefire, Russia Attempts a Breakthrough Toward Dnipropetrovsk Region and Fails - UNITED24 Media",
     "Putin admits Russian missile violated Finnish airspace and blames a technical malfunction - dukagjini.com",
-    "War in Iran \u2018has added more than \u00a313bn to petrol and diesel bills in the UK\u2019 - www.lbc.co.uk",
-    "2026 in review: A year of war, dictatorship and the growth of the class struggle - World Socialist Web Site"
+    "War in Iran \u2018has added more than \u00a313bn to petrol and diesel bills in the UK\u2019 - LBC"
    ]
   },
   "today": [
