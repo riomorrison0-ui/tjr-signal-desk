@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T04:25:20.341411-05:00",
+ "updated": "2026-12-29T04:30:20.353344-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3614.76,
-   "feed": "real-time gold (PAXG, matched to spot +20.21)",
-   "time": "2026-12-29T04:20:00-05:00"
+   "price": 3614.43,
+   "feed": "real-time gold (PAXG, matched to spot +20.24)",
+   "time": "2026-12-29T04:25:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Israel\u2019s expanding war machine: is its economy approaching a breaking point? | Altaf Moti | AW - The Arab Weekly",
-    "Most Read Cogs of War Articles of 2026 - War on the Rocks",
-    "Iran war 'adds more than \u00a313bn to UK petrol and diesel bills' - Sky News"
+    "December set to be worst month for shipping attacks since Iran war began - Lloyd's List",
+    "Finland to buy \u20ac80mn anti-drone radar after Russian missile incursion - Euronews.com",
+    "Palestine voices solidarity with Cuba, calls for de-escalation - Anadolu Ajans\u0131"
    ]
   },
   "today": [
