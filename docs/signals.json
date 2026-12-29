@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T05:45:20.241115-05:00",
+ "updated": "2026-12-29T05:50:20.290503-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3590.61,
-   "feed": "real-time gold (PAXG, matched to spot +19.57)",
-   "time": "2026-12-29T05:40:00-05:00"
+   "price": 3592.14,
+   "feed": "real-time gold (PAXG, matched to spot +17.61)",
+   "time": "2026-12-29T05:45:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Middle East war: Oil above $90/bbl as more vessels come under attack - www.engine.online",
-    "Yemen's Houthis say Saudi airstrike kills 28 in Mocha - Reuters",
-    "More than a year after ceasefire, Gaza still lies in ruins - anews - A News"
+    "T\u00fcrkiye Delivers TAYFUN Ballistic Missile to Turkish Armed Forces - ClashReport",
+    "Putin insists cruise missile that crossed into Finland malfunctioned; analysts are less sure - CNN",
+    "Middle East war: Oil above $90/bbl as more vessels come under attack - www.engine.online"
    ]
   },
   "today": [
