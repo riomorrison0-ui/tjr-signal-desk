@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T02:50:20.329048-05:00",
+ "updated": "2026-12-29T02:55:20.366393-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3615.58,
-   "feed": "real-time gold (PAXG, matched to spot +19.56)",
-   "time": "2026-12-29T02:45:00-05:00"
+   "price": 3614.6,
+   "feed": "real-time gold (PAXG, matched to spot +19.64)",
+   "time": "2026-12-29T02:50:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "War, climate crisis, and the politics of whose childhood matters - Middle East Monitor",
     "Seoul extends naval mission despite warnings over Iran war - Middle East Online",
-    "Trump's war in Iran causes nightmare increase in UK petrol and diesel prices - The Mirror",
-    "Moving Netflix Holocaust war film viewers say \u2018deserves to be seen\u2019 - The Mirror"
+    "Trump's war in Iran causes nightmare increase in UK petrol and diesel prices - The Mirror"
    ]
   },
   "today": [
