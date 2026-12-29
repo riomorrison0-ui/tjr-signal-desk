@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T21:50:20.337300-05:00",
+ "updated": "2026-12-28T21:55:20.332190-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3609.14,
-   "feed": "real-time gold (PAXG, matched to spot +17.46)",
-   "time": "2026-12-28T21:45:00-05:00"
+   "price": 3609.29,
+   "feed": "real-time gold (PAXG, matched to spot +18.02)",
+   "time": "2026-12-28T21:50:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "President Kennedy\u2019s address during Cuban Missile Crisis in 1962 - NBC News",
-    "Putin Apologizes to Finland Over Russian Missile Airspace Breach - ClashReport",
-    "Macron and UN say US strikes on Cuba violated international law - BBC"
+    "Morocco\u2019s Israel ties face public opposition over Gaza war - Al Jazeera",
+    "US strikes Cuba in a major escalation leading to a diplomatic rupture - AP News",
+    "President Kennedy\u2019s address during Cuban Missile Crisis in 1962 - NBC News"
    ]
   },
   "today": [
