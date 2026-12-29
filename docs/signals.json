@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T14:55:20.313227-05:00",
+ "updated": "2026-12-29T15:00:20.311782-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3543.01,
-   "feed": "real-time gold (PAXG, matched to spot +14.64)",
-   "time": "2026-12-29T14:50:00-05:00"
+   "price": 3540.21,
+   "feed": "real-time gold (PAXG, matched to spot +13.66)",
+   "time": "2026-12-29T14:55:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
-    "Democrats plan war-powers resolution to block Trump aggression against Cuba - Morning Star | The People\u2019s Daily | Morning Star",
-    "Netanyahu's pressure, Trump's miscalculations: Inside the failures of the Iran war - Ynetnews",
-    "Russia is preparing a new missile strike on the eve of the New Year's truce \u2014 Zelenskyy names the enemy's \"targets\" - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
+    "FACTBOX - From Cold War coups to Cuba strikes: A history of US intervention in Latin America - Anadolu Ajans\u0131",
+    "Zelensky warns Russia planning massive pre-ceasefire attack - Yahoo News Singapore",
+    "Democrats plan war-powers resolution to block Trump aggression against Cuba - Morning Star | The People\u2019s Daily | Morning Star"
    ]
   },
   "today": [
