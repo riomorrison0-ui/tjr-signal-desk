@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T19:30:20.317932-05:00",
+ "updated": "2026-12-28T19:35:20.320419-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3598.24,
-   "feed": "real-time gold (PAXG, matched to spot +19.11)",
-   "time": "2026-12-28T19:25:00-05:00"
+   "price": 3599.63,
+   "feed": "real-time gold (PAXG, matched to spot +19.85)",
+   "time": "2026-12-28T19:30:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Russia\u2019s Putin admits Finland missile incursion, blames technical fault - The Japan Times",
-    "War in Iran \u2018has added more than \u00a313bn to petrol and diesel bills in the UK\u2019 - LBC",
-    "War in Iran adds \u00a313bn to Brits\u2019 fuel costs - The Times"
+    "Iran war latest: Trump says Tehran is in its \u2018final period\u2019 - thenationalnews.com",
+    "U.S. military launches strikes against Cuba following weeks of anticipated action - CBS News",
+    "The Iran war tested crypto. Here's how Dubai and bitcoin fared - CNBC"
    ]
   },
   "today": [
