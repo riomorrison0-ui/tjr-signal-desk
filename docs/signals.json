@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T22:50:20.289261-05:00",
+ "updated": "2026-12-28T22:55:20.335296-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3612.17,
-   "feed": "real-time gold (PAXG, matched to spot +20.25)",
-   "time": "2026-12-28T22:45:00-05:00"
+   "price": 3613.52,
+   "feed": "real-time gold (PAXG, matched to spot +19.20)",
+   "time": "2026-12-28T22:50:00-05:00"
   }
  },
  "stats": {
@@ -280,12 +280,12 @@
    }
   ],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "Live Updates: Trump Says Cuba Poses \u2018Direct\u2019 Threat to U.S. as He Seeks to Justify Strikes - The New York Times",
+    "Newspaper headlines: Trump's 'Cuban missile crisis' condemned - BBC",
     "Putin says technical fault caused Russian missile to enter Finnish airspace - chinadailyhk",
-    "WOLA condemns U.S. military strikes on Cuba, calls for diplomacy over escalation - Washington Office on Latin America | WOLA"
+    "Morocco\u2019s Israel ties face public opposition over Gaza war - Al Jazeera"
    ]
   },
   "today": [
