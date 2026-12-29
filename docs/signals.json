@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T18:20:20.354430-05:00",
+ "updated": "2026-12-29T18:25:20.333813-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3545.22,
-   "feed": "real-time gold (PAXG, matched to spot +17.13)",
-   "time": "2026-12-29T18:15:00-05:00"
+   "price": 3545.34,
+   "feed": "real-time gold (PAXG, matched to spot +16.67)",
+   "time": "2026-12-29T18:20:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Leith celebrates the invasion of the big yellow towers - BBC",
-    "Rival demonstrators \u2018come to blows\u2019 at protest over US airstrike on Cuba - The Independent",
-    "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire - The Washington Post"
+    "The EU called Russian strikes between ceasefires cynical and warned Moscow of new sanctions - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "SOM Cruise Missile Family - TURDEF",
+    "Rival demonstrators \u2018come to blows\u2019 at protest over US airstrike on Cuba - The Independent"
    ]
   },
   "today": [
