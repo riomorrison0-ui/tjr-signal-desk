@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T06:00:20.222903-05:00",
+ "updated": "2026-12-29T06:05:20.235315-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3595.11,
-   "feed": "real-time gold (PAXG, matched to spot +19.39)",
-   "time": "2026-12-29T05:55:00-05:00"
+   "price": 3594.92,
+   "feed": "real-time gold (PAXG, matched to spot +18.99)",
+   "time": "2026-12-29T06:00:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "T\u00fcrkiye Delivers TAYFUN Ballistic Missile to Turkish Armed Forces - ClashReport",
-    "Putin insists cruise missile that crossed into Finland malfunctioned; analysts are less sure - CNN",
-    "Middle East war: Oil above $90/bbl as more vessels come under attack - www.engine.online"
+    "Can Sanctions on Israel Stop Illegal West Bank Settlements? - The Intercept",
+    "Saudi Arabia vows to defend its people against missile, drone attacks - Arab News",
+    "T\u00fcrkiye Delivers TAYFUN Ballistic Missile to Turkish Armed Forces - ClashReport"
    ]
   },
   "today": [
