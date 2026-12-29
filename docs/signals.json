@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T16:47:33.585001-05:00",
+ "updated": "2026-12-29T16:49:03.425469-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3543.3,
-   "feed": "real-time gold (PAXG, matched to spot +14.68)",
+   "price": 3543.54,
+   "feed": "real-time gold (PAXG, matched to spot +14.92)",
    "time": "2026-12-29T16:40:00-05:00"
   }
  },
@@ -281,10 +281,10 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
-    "Hezbollah military commander Bilal Abu Issa killed in Israeli airstrike near Beirut, militant group says - Sky News",
     "The Iran War, an Army Deal, and Alice Huang: Our Top 10 Investigations of the Year - Kharon",
+    "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war - The Washington Post",
     "Cuba condemns US airstrike, vows to defend sovereignty - A News"
    ]
   },
@@ -321,8 +321,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.1,
-  "gbpusd": 1.2776
+  "stop_cap_usd": 50.93,
+  "gbpusd": 1.27319
  },
  "backtest": {
   "portfolio": {
