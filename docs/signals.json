@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T07:15:20.259712-05:00",
+ "updated": "2026-12-29T07:20:20.235135-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3589.64,
-   "feed": "real-time gold (PAXG, matched to spot +18.11)",
-   "time": "2026-12-29T07:10:00-05:00"
+   "price": 3590.72,
+   "feed": "real-time gold (PAXG, matched to spot +18.65)",
+   "time": "2026-12-29T07:15:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Degtyarev calls Ukraine war an 'excuse' to sideline Russia from sport - Inside The Games",
-    "Trump\u2019s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
-    "T\u00fcrkiye inducts domestically developed Tayfun Block-3 ballistic missile into military inventory - Anadolu Ajans\u0131"
+    "Ukraine\u2019s Long-Range Sanctions: From Economic Pressure on Russia to Political Pressure on Kyiv - Kyiv Post",
+    "Iran war fuel shock reaches \u00a313.15bn as business costs threaten UK growth - London Business News",
+    "War World One veteran Leopold Sheldrake gets headstone over 100 years after dying in South London workhouse - Southwark News"
    ]
   },
   "today": [
