@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T11:15:20.320984-05:00",
+ "updated": "2026-12-29T11:20:20.304471-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3562.26,
-   "feed": "real-time gold (PAXG, matched to spot +18.04)",
-   "time": "2026-12-29T11:10:00-05:00"
+   "price": 3561.74,
+   "feed": "real-time gold (PAXG, matched to spot +18.13)",
+   "time": "2026-12-29T11:15:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Ending the war with Iran - Arab News",
-    "Trump lashes out at Democrats over plans to curtail war against Iran - The Independent",
-    "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war - The Washington Post"
+    "Finland boosts air defences after shooting down Russian missile - Al Jazeera",
+    "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war - The Washington Post",
+    "Ending the war with Iran - Arab News"
    ]
   },
   "today": [
