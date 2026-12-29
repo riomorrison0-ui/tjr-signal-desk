@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T15:40:20.373158-05:00",
+ "updated": "2026-12-29T15:45:20.716980-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3543.13,
-   "feed": "real-time gold (PAXG, matched to spot +16.23)",
-   "time": "2026-12-29T15:35:00-05:00"
+   "price": 3545.07,
+   "feed": "real-time gold (PAXG, matched to spot +16.27)",
+   "time": "2026-12-29T15:40:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 7,
    "examples": [
+    "Cuba condemns US airstrike, vows to defend sovereignty - A News",
     "Union-backed Cuba group calls for sanctions on US - The Times",
-    "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war - The Washington Post",
-    "Saudi-led coalition says it destroyed Houthi missile, drone component workshops - Anadolu Ajans\u0131"
+    "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war - The Washington Post"
    ]
   },
   "today": [
