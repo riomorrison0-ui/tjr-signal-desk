@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T10:55:20.229125-05:00",
+ "updated": "2026-12-29T11:00:20.251617-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3564.04,
-   "feed": "real-time gold (PAXG, matched to spot +17.38)",
-   "time": "2026-12-29T10:50:00-05:00"
+   "price": 3562.99,
+   "feed": "real-time gold (PAXG, matched to spot +16.98)",
+   "time": "2026-12-29T10:55:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Trump says Russia, Ukraine to exchange 1,400 prisoners of war ahead of New Year - Anadolu Ajans\u0131",
-    "Why an Air Force officer left the military over the Iran war - The Washington Post",
-    "Trump says Iran war would end 'immediately' with bipartisan unity in US - Anadolu Ajans\u0131"
+    "Trump lashes out at Democrats over plans to curtail war against Iran - The Independent",
+    "The New York Times. . The chaos, confusion and death during the early days of America\u2019s conflict in Iran were the tragic results of rushed planning and misjudgments as the U.S. and Israel barreled into a war their leaders suggested would yield a quick victory. Nicholas Kulish, our reporter covering warfare, explains. - Facebook",
+    "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war - The Washington Post"
    ]
   },
   "today": [
