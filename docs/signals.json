@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T05:10:20.385792-05:00",
+ "updated": "2026-12-29T05:15:20.369068-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3608.71,
-   "feed": "real-time gold (PAXG, matched to spot +18.85)",
-   "time": "2026-12-29T05:05:00-05:00"
+   "price": 3606.83,
+   "feed": "real-time gold (PAXG, matched to spot +18.55)",
+   "time": "2026-12-29T05:10:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "\u2018War premium\u2019 paid at the pumps tops \u00a313 billion in 2026 - RAC Foundation",
-    "Finland unveils \u00a366 million move after shooting down Russian missile - The Independent",
-    "In Havana, Cubans are torn between fear of escalation and hope for change - Le Monde.fr"
+    "Iran war has added \u00a313bn to fuel costs - This is Money",
+    "Putin Issues Veiled Nuclear Threat to Finland After Kh-101 Missile Shootdown, ISW Says - UNITED24 Media",
+    "Cuba shows war is lame duck Trump\u2019s hallmark \u2013 despite what US voters want - The Guardian"
    ]
   },
   "today": [
