@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T23:28:41.585011-05:00",
+ "updated": "2026-12-28T23:30:31.370386-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3609.13,
-   "feed": "real-time gold (PAXG, matched to spot +16.03)",
-   "time": "2026-12-28T23:20:00-05:00"
+   "price": 3609.74,
+   "feed": "real-time gold (PAXG, matched to spot +18.55)",
+   "time": "2026-12-28T23:25:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Iran war latest: Trump says Tehran is in its \u2018final period\u2019 - thenationalnews.com",
+    "War in Ukraine: Nearly five years after Russia launched its offensive, Putin's army struggles to recruit - Le Monde.fr",
     "Ukraine-Russia war latest: Putin says Russian missile shot down in Finland \u2018malfunctioned\u2019 - Yahoo News UK",
-    "Newspaper headlines: Trump's 'Cuban missile crisis' condemned - BBC"
+    "Cuba Strikes: Democrats Leave Briefing Unconvinced and Plan War Powers Measure - Around Prague"
    ]
   },
   "today": [
@@ -321,8 +321,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 51.1,
-  "gbpusd": 1.27747
+  "stop_cap_usd": 51.12,
+  "gbpusd": 1.27796
  },
  "backtest": {
   "portfolio": {
