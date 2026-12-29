@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T07:00:20.278084-05:00",
+ "updated": "2026-12-29T07:05:20.226149-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3590.14,
-   "feed": "real-time gold (PAXG, matched to spot +18.49)",
-   "time": "2026-12-29T06:55:00-05:00"
+   "price": 3591.15,
+   "feed": "real-time gold (PAXG, matched to spot +18.99)",
+   "time": "2026-12-29T07:00:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 8,
+   "count": 7,
    "examples": [
-    "A world weary of war needs leaders willing to choose peace - middle-east-online.com",
-    "Putin\u2019s apology for the Finland missile means nothing. We must get ready for war - The Telegraph",
-    "Algeria in the Calculations of Sudan\u2019s War: - EU Reporter"
+    "Degtyarev calls Ukraine war an 'excuse' to sideline Russia from sport - Inside The Games",
+    "Trump\u2019s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+    "T\u00fcrkiye inducts domestically developed Tayfun Block-3 ballistic missile into military inventory - Anadolu Ajans\u0131"
    ]
   },
   "today": [
