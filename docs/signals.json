@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T13:50:20.313394-05:00",
+ "updated": "2026-12-29T13:55:20.312229-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3545.68,
-   "feed": "real-time gold (PAXG, matched to spot +15.02)",
-   "time": "2026-12-29T13:45:00-05:00"
+   "price": 3546.0,
+   "feed": "real-time gold (PAXG, matched to spot +14.61)",
+   "time": "2026-12-29T13:50:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "The chip war has entered a dangerous new phase - The Economist",
-    "Why an Air Force officer left the military over the Iran war - The Washington Post",
-    "UK responds to Putin after Russian missile shot down over Finland - The Independent"
+    "The Iran War Didn\u2019t Break Global Oil Markets - The Dispatch",
+    "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war - The Washington Post",
+    "The chip war has entered a dangerous new phase - The Economist"
    ]
   },
   "today": [
