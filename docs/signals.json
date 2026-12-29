@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T13:35:20.682290-05:00",
+ "updated": "2026-12-29T13:40:20.330680-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3548.59,
-   "feed": "real-time gold (PAXG, matched to spot +15.75)",
-   "time": "2026-12-29T13:30:00-05:00"
+   "price": 3549.43,
+   "feed": "real-time gold (PAXG, matched to spot +14.62)",
+   "time": "2026-12-29T13:35:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Experts split on whether to believe Putin\u2019s claim that Russian missile over Finland simply malfunctioned - theins.press",
-    "Europe must act to defend against Russia\u2019s escalating information war - Atlantic Council",
-    "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire - The Washington Post"
+    "The chip war has entered a dangerous new phase - The Economist",
+    "Why an Air Force officer left the military over the Iran war - The Washington Post",
+    "UK responds to Putin after Russian missile shot down over Finland - The Independent"
    ]
   },
   "today": [
