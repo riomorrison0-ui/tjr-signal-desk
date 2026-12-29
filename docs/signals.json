@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T14:20:20.789133-05:00",
+ "updated": "2026-12-29T14:25:20.708874-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3543.62,
-   "feed": "real-time gold (PAXG, matched to spot +14.60)",
-   "time": "2026-12-29T14:15:00-05:00"
+   "price": 3542.59,
+   "feed": "real-time gold (PAXG, matched to spot +14.73)",
+   "time": "2026-12-29T14:20:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war - The Washington Post",
-    "Oil Dips On Iran War Fatigue, But Alarm Sounds On Potential New Cuba/U.S. Waterway Choke Point - Ship & Bunker",
-    "Trump \u2018seriously considering renewing Iran war\u2019 \u2014 report - The Times of Israel"
+    "US sanctions failed to stop Singapore businessman from aiding Iran\u2019s oil trade - WSJ - Iran International",
+    "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar - London South East",
+    "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war - The Washington Post"
    ]
   },
   "today": [
