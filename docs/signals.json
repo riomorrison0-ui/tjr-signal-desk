@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T16:25:20.307451-05:00",
+ "updated": "2026-12-29T16:30:20.713304-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3539.95,
-   "feed": "real-time gold (PAXG, matched to spot +13.99)",
-   "time": "2026-12-29T16:20:00-05:00"
+   "price": 3542.26,
+   "feed": "real-time gold (PAXG, matched to spot +16.23)",
+   "time": "2026-12-29T16:25:00-05:00"
   }
  },
  "stats": {
@@ -285,7 +285,7 @@
    "examples": [
     "The Iran War, an Army Deal, and Alice Huang: Our Top 10 Investigations of the Year - Kharon",
     "Cuba condemns US airstrike, vows to defend sovereignty - A News",
-    "Union-backed Cuba group calls for sanctions on US - The Times"
+    "Zelensky warns Russia planning massive attack before New Year ceasefire - Macau Business"
    ]
   },
   "today": [
