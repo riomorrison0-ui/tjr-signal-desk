@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T08:05:20.225382-05:00",
+ "updated": "2026-12-29T08:10:20.326435-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3588.04,
-   "feed": "real-time gold (PAXG, matched to spot +17.79)",
-   "time": "2026-12-29T08:00:00-05:00"
+   "price": 3589.53,
+   "feed": "real-time gold (PAXG, matched to spot +17.77)",
+   "time": "2026-12-29T08:05:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Civilian casualties in the Gulf during the Iran war: briefing - Airwars",
-    "Asia-Pacific countries express concern over US airstrikes on Cuba, call for de-escalation - Anadolu Ajans\u0131",
-    "Finland To Acquire Counter-UAS Radars After Russian Missile Incursion - Aviation Week"
+    "Iran war latest: Two seafarers confirmed dead after tanker struck off Oman - The National",
+    "Appeal over Post Hill Prisoner of War Camp mystery photos - West Leeds Dispatch",
+    "Iran Says Direct US Talks Meaningless Without Sanctions, Blockade Relief - The Defense Post"
    ]
   },
   "today": [
