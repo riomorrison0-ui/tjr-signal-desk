@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T10:25:20.250531-05:00",
+ "updated": "2026-12-29T10:30:20.250837-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3562.97,
-   "feed": "real-time gold (PAXG, matched to spot +17.12)",
-   "time": "2026-12-29T10:20:00-05:00"
+   "price": 3564.47,
+   "feed": "real-time gold (PAXG, matched to spot +15.04)",
+   "time": "2026-12-29T10:25:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "DW News. . A Russian cruise missile crossed into NATO member Finland before being shot down by Finnish fighter jets. Now, in a rare admission, Vladimir Putin has acknowledged Russia's responsibility and apologized. \n\n#dwnews - Facebook",
-    "War Graves Directorate Reports 231 Exhumations and Extensive Restoration Work in 2026 - Hungary Today",
-    "China\u2019s space weapon test revives history of U.S. missile defense experiments - SpaceNews"
+    "Trump says Iran war would end 'immediately' with bipartisan unity in US - Anadolu Ajans\u0131",
+    "Iran war 'adds more than \u00a313bn to UK petrol and diesel bills' - Sky News",
+    "Ukraine Has Cut Russia\u2019s Iskander Missile Engine Production by 36%, Drone Forces Chief Says - UNITED24 Media"
    ]
   },
   "today": [
