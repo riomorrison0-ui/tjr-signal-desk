@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T14:40:20.493959-05:00",
+ "updated": "2026-12-29T14:45:20.327562-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3538.86,
-   "feed": "real-time gold (PAXG, matched to spot +15.12)",
-   "time": "2026-12-29T14:35:00-05:00"
+   "price": 3541.15,
+   "feed": "real-time gold (PAXG, matched to spot +15.31)",
+   "time": "2026-12-29T14:40:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
-    "US sanctions failed to stop Singapore businessman from aiding Iran\u2019s oil trade - WSJ - Iran International",
-    "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar - London South East",
-    "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war - The Washington Post"
+    "Democrats plan war-powers resolution to block Trump aggression against Cuba - Morning Star | The People\u2019s Daily | Morning Star",
+    "Netanyahu's pressure, Trump's miscalculations: Inside the failures of the Iran war - Ynetnews",
+    "Russia is preparing a new missile strike on the eve of the New Year's truce \u2014 Zelenskyy names the enemy's \"targets\" - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
    ]
   },
   "today": [
