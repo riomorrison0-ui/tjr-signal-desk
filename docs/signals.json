@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T09:35:20.298241-05:00",
+ "updated": "2026-12-29T09:40:20.304596-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3586.93,
-   "feed": "real-time gold (PAXG, matched to spot +19.97)",
-   "time": "2026-12-29T09:30:00-05:00"
+   "price": 3578.86,
+   "feed": "real-time gold (PAXG, matched to spot +14.27)",
+   "time": "2026-12-29T09:35:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Poland\u2019s Tusk Warns Russia Trying to Divide NATO Over Drone, Missile Incursions - The Defense Post",
-    "Saudi Arabia vows firm defence against missile, drone and maritime threats - Middle East Online",
-    "Putin admits Russian cruise missile entered Finnish airspace - BBC"
+    "Why an Air Force officer left the military over the Iran war - The Washington Post",
+    "Russia criticizes Austrian chancellor\u2019s remarks on risk of war with EU - Anadolu Ajans\u0131",
+    "'I haven't noticed a ceasefire': Russian attacks continue in Ukraine - Sky News"
    ]
   },
   "today": [
