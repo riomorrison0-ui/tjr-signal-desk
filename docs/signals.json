@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T07:35:20.227832-05:00",
+ "updated": "2026-12-29T07:40:20.259128-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3590.44,
-   "feed": "real-time gold (PAXG, matched to spot +19.30)",
-   "time": "2026-12-29T07:30:00-05:00"
+   "price": 3589.38,
+   "feed": "real-time gold (PAXG, matched to spot +18.50)",
+   "time": "2026-12-29T07:35:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Ukraine\u2019s Long-Range Sanctions: From Economic Pressure on Russia to Political Pressure on Kyiv - Kyiv Post",
-    "Iran war fuel shock reaches \u00a313.15bn as business costs threaten UK growth - London Business News",
-    "War World One veteran Leopold Sheldrake gets headstone over 100 years after dying in South London workhouse - Southwark News"
+    "Why an Air Force officer left the military over the Iran war - The Washington Post",
+    "Analysis \u2022 Striking Iran 'within minutes': Does Israel need this Missile Corps? - Haaretz",
+    "Iran war fuel shock reaches \u00a313.15bn as business costs threaten UK growth - London Business News"
    ]
   },
   "today": [
