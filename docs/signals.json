@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T16:10:20.734099-05:00",
+ "updated": "2026-12-29T16:15:20.312074-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3540.34,
-   "feed": "real-time gold (PAXG, matched to spot +14.08)",
-   "time": "2026-12-29T16:05:00-05:00"
+   "price": 3540.86,
+   "feed": "real-time gold (PAXG, matched to spot +14.28)",
+   "time": "2026-12-29T16:10:00-05:00"
   }
  },
  "stats": {
@@ -281,7 +281,7 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
     "The Iran War, an Army Deal, and Alice Huang: Our Top 10 Investigations of the Year - Kharon",
     "Cuba condemns US airstrike, vows to defend sovereignty - A News",
