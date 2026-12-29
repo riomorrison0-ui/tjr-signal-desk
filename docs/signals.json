@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T01:00:20.335770-05:00",
+ "updated": "2026-12-29T01:05:20.773754-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3614.16,
-   "feed": "real-time gold (PAXG, matched to spot +17.57)",
-   "time": "2026-12-29T00:55:00-05:00"
+   "price": 3613.55,
+   "feed": "real-time gold (PAXG, matched to spot +19.42)",
+   "time": "2026-12-29T01:00:00-05:00"
   }
  },
  "stats": {
@@ -281,7 +281,7 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
     "Cuba and the US: From the brink of nuclear war to Trump\u2019s airstrikes - Ynetnews",
     "1962: President Kennedy addresses nation during Cuban Missile Crisis - NBC News",
