@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T19:15:20.323528-05:00",
+ "updated": "2026-12-28T19:20:20.288542-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3601.6,
-   "feed": "real-time gold (PAXG, matched to spot +19.88)",
-   "time": "2026-12-28T19:10:00-05:00"
+   "price": 3604.32,
+   "feed": "real-time gold (PAXG, matched to spot +19.86)",
+   "time": "2026-12-28T19:15:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 8,
+   "count": 7,
    "examples": [
-    "US strikes Cuba in a major escalation leading to a diplomatic rupture - AP News",
-    "Trump\u2019s war on Cuba is impulsive, ill-conceived and disastrous | Moira Donegan - The Guardian",
-    "The Crosswinds of the Iran War: Ukraine Between Opportunity and Neglect - Columbia Political Review"
+    "Russia\u2019s Putin admits Finland missile incursion, blames technical fault - The Japan Times",
+    "War in Iran \u2018has added more than \u00a313bn to petrol and diesel bills in the UK\u2019 - LBC",
+    "War in Iran adds \u00a313bn to Brits\u2019 fuel costs - The Times"
    ]
   },
   "today": [
