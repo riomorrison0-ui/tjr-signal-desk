@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T17:35:20.307093-05:00",
+ "updated": "2026-12-29T17:40:20.292859-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3543.07,
-   "feed": "real-time gold (PAXG, matched to spot +13.01)",
-   "time": "2026-12-29T17:30:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +13.92)",
+   "time": "2026-12-29T17:35:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Give up Marvel movies, read War and Peace \u2014 our cultural resolutions - The Times",
-    "Days After Downing a Russian Missile, Finland Orders \u20ac80 Million in Drone-Detection Radars - UNITED24 Media",
-    "Could Havana invoke Cuba\u2019s \u2018War of the Whole People\u2019 doctrine? - Al Jazeera"
+    "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire - The Washington Post",
+    "Italian warship shoots down ballistic missile - UK Defence Journal",
+    "Give up Marvel movies, read War and Peace \u2014 our cultural resolutions - The Times"
    ]
   },
   "today": [
