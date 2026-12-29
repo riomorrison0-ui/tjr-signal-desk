@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T11:45:20.508958-05:00",
+ "updated": "2026-12-29T11:50:20.318728-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3555.13,
-   "feed": "real-time gold (PAXG, matched to spot +15.64)",
-   "time": "2026-12-29T11:40:00-05:00"
+   "price": 3555.2,
+   "feed": "real-time gold (PAXG, matched to spot +16.37)",
+   "time": "2026-12-29T11:45:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Finland's president says Putin apologised for downed Russian missile - BBC",
     "Prayers for \u2018definitive ceasefire\u2019 after Christmas truce in Ukraine - The Tablet",
-    "Russia and Ukraine will swap more POWs as Kyiv warns of major missile strike - Tampa Bay 28",
-    "Rezaei Says Cuba Strike Reveals US 'Despair' Over Iran War - Kurdistan24"
+    "Russia and Ukraine will swap more POWs as Kyiv warns of major missile strike - Tampa Bay 28"
    ]
   },
   "today": [
