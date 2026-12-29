@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T01:50:20.347528-05:00",
+ "updated": "2026-12-29T01:55:20.503523-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3616.03,
-   "feed": "real-time gold (PAXG, matched to spot +19.28)",
-   "time": "2026-12-29T01:45:00-05:00"
+   "price": 3616.68,
+   "feed": "real-time gold (PAXG, matched to spot +19.71)",
+   "time": "2026-12-29T01:50:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Putin blames malfunction for missile entering Finnish airspace - upi",
-    "Sudan\u2019s civil war may spill beyond its borders in 2027 - Al Majalla",
-    "War in Iran added over \u00a313BILLION to Britain's petrol and diesel bills - GB News"
+    "Putin ADMITS Russian missile breached Finland\u2019s territory & blames \u2018technical issue\u2019 as despot issues rare apology - The Sun",
+    "Iran rules out talks with US unless sanctions are lifted and naval blockade ends - Goa Chronicle",
+    "Putin blames malfunction for missile entering Finnish airspace - upi"
    ]
   },
   "today": [
