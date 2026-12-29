@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T21:05:20.337786-05:00",
+ "updated": "2026-12-28T21:10:20.320792-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3601.61,
-   "feed": "real-time gold (PAXG, matched to spot +19.33)",
-   "time": "2026-12-28T21:00:00-05:00"
+   "price": 3596.26,
+   "feed": "real-time gold (PAXG, matched to spot +16.79)",
+   "time": "2026-12-28T21:05:00-05:00"
   }
  },
  "stats": {
@@ -285,7 +285,7 @@
    "examples": [
     "Putin Apologizes to Finland Over Russian Missile Airspace Breach - ClashReport",
     "Ukraine war briefing: Putin admits Russian missile entered Finland in \u2018unintentional incident\u2019 - The Guardian",
-    "Ukraine: The colors of war - Ynetnews"
+    "Globe at a glance: From Putin's missile apology to Gaza's 75,000 deaths - Firstpost"
    ]
   },
   "today": [
