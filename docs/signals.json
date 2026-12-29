@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T10:10:20.251486-05:00",
+ "updated": "2026-12-29T10:15:20.253431-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3575.64,
-   "feed": "real-time gold (PAXG, matched to spot +17.47)",
-   "time": "2026-12-29T10:05:00-05:00"
+   "price": 3574.53,
+   "feed": "real-time gold (PAXG, matched to spot +16.64)",
+   "time": "2026-12-29T10:10:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Hoylake RNLI defends title in Boxing Day Tug o\u2019War and raises over \u00a31,200 - RNLI",
-    "Putin Wants One Million New Soldiers in 2027 as Russia Ramps Up Its War Against Ukraine - UNITED24 Media",
-    "US Pressured Cuba to Give up Control of Industries for Sanctions Relief - Novara Media"
+    "DW News. . A Russian cruise missile crossed into NATO member Finland before being shot down by Finnish fighter jets. Now, in a rare admission, Vladimir Putin has acknowledged Russia's responsibility and apologized. \n\n#dwnews - Facebook",
+    "War Graves Directorate Reports 231 Exhumations and Extensive Restoration Work in 2026 - Hungary Today",
+    "China\u2019s space weapon test revives history of U.S. missile defense experiments - SpaceNews"
    ]
   },
   "today": [
