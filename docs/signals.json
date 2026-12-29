@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T00:45:20.757640-05:00",
+ "updated": "2026-12-29T00:50:20.354111-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3606.49,
-   "feed": "real-time gold (PAXG, matched to spot +18.96)",
-   "time": "2026-12-29T00:40:00-05:00"
+   "price": 3613.03,
+   "feed": "real-time gold (PAXG, matched to spot +20.32)",
+   "time": "2026-12-29T00:45:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Cuba and the US: From the brink of nuclear war to Trump\u2019s airstrikes - Ynetnews",
     "1962: President Kennedy addresses nation during Cuban Missile Crisis - NBC News",
-    "Russia's Putin admits Finland missile incursion, blames technical fault - Reuters",
-    "Zelensky: What I will do when the war ends - The Telegraph"
+    "Russia's Putin admits Finland missile incursion, blames technical fault - Reuters"
    ]
   },
   "today": [
