@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T23:25:20.300362-05:00",
+ "updated": "2026-12-28T23:28:41.585011-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3610.45,
-   "feed": "real-time gold (PAXG, matched to spot +17.35)",
+   "price": 3609.13,
+   "feed": "real-time gold (PAXG, matched to spot +16.03)",
    "time": "2026-12-28T23:20:00-05:00"
   }
  },
@@ -280,12 +280,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 3,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Newspaper headlines: Trump's 'Cuban missile crisis' condemned - BBC",
-    "Putin says technical fault caused Russian missile to enter Finnish airspace - chinadailyhk",
-    "Why China still uses WWII T-34/85 tanks and Cold War J-8 jets in training drills - South China Morning Post"
+    "Iran war latest: Trump says Tehran is in its \u2018final period\u2019 - thenationalnews.com",
+    "Ukraine-Russia war latest: Putin says Russian missile shot down in Finland \u2018malfunctioned\u2019 - Yahoo News UK",
+    "Newspaper headlines: Trump's 'Cuban missile crisis' condemned - BBC"
    ]
   },
   "today": [
