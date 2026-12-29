@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T02:35:20.360915-05:00",
+ "updated": "2026-12-29T02:40:20.370539-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3616.04,
-   "feed": "real-time gold (PAXG, matched to spot +18.40)",
-   "time": "2026-12-29T02:30:00-05:00"
+   "price": 3614.96,
+   "feed": "real-time gold (PAXG, matched to spot +19.09)",
+   "time": "2026-12-29T02:35:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
-    "COMMENTARY: Fed wins war of independence, but brickbats keep coming - Reuters",
-    "We asked military experts what to expect from Russia's war in Ukraine in 2027 \u2014 here is their outlook - The Kyiv Independent",
-    "Saudi airstrike on Yemeni market kills at least 15, injures dozens - PressTV"
+    "Seoul extends naval mission despite warnings over Iran war - Middle East Online",
+    "Trump's war in Iran causes nightmare increase in UK petrol and diesel prices - The Mirror",
+    "Moving Netflix Holocaust war film viewers say \u2018deserves to be seen\u2019 - The Mirror"
    ]
   },
   "today": [
