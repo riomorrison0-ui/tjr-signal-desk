@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T13:20:20.567557-05:00",
+ "updated": "2026-12-29T13:25:20.783335-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3550.82,
-   "feed": "real-time gold (PAXG, matched to spot +16.75)",
-   "time": "2026-12-29T13:15:00-05:00"
+   "price": 3550.69,
+   "feed": "real-time gold (PAXG, matched to spot +16.09)",
+   "time": "2026-12-29T13:20:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire - The Washington Post",
-    "Cuba condemns US airstrike, vows to defend sovereignty - Anadolu Ajans\u0131",
-    "Why an Air Force officer left the military over the Iran war - The Washington Post"
+    "Experts split on whether to believe Putin\u2019s claim that Russian missile over Finland simply malfunctioned - theins.press",
+    "Europe must act to defend against Russia\u2019s escalating information war - Atlantic Council",
+    "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire - The Washington Post"
    ]
   },
   "today": [
