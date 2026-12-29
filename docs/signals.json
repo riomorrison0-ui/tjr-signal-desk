@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T12:35:20.323266-05:00",
+ "updated": "2026-12-29T12:40:20.301530-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3553.61,
-   "feed": "real-time gold (PAXG, matched to spot +14.76)",
-   "time": "2026-12-29T12:30:00-05:00"
+   "price": 3553.05,
+   "feed": "real-time gold (PAXG, matched to spot +15.43)",
+   "time": "2026-12-29T12:35:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Years of U.S. Sanctions Didn\u2019t Stop This Man From Helping Iran - WSJ",
     "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war - The Washington Post",
-    "Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says - The Kyiv Independent",
-    "Finland's president responds to Russian missile incursion | BBC News - Modern Ghana"
+    "Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says - The Kyiv Independent"
    ]
   },
   "today": [
