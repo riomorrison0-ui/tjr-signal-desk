@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T00:00:20.756996-05:00",
+ "updated": "2026-12-29T00:05:20.756439-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3606.29,
-   "feed": "real-time gold (PAXG, matched to spot +21.22)",
-   "time": "2026-12-28T23:55:00-05:00"
+   "price": 3605.64,
+   "feed": "real-time gold (PAXG, matched to spot +19.21)",
+   "time": "2026-12-29T00:00:00-05:00"
   }
  },
  "stats": {
@@ -283,7 +283,7 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
+    "Henry Kissinger \u2014 great statesman or war criminal? - The Times",
     "War in Ukraine: Nearly five years after Russia launched its offensive, Putin's army struggles to recruit - Le Monde.fr",
     "Ukraine-Russia war latest: Putin says Russian missile shot down in Finland \u2018malfunctioned\u2019 - Yahoo News UK"
    ]
