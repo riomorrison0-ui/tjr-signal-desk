@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T03:05:20.356890-05:00",
+ "updated": "2026-12-29T03:10:20.360947-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3612.73,
-   "feed": "real-time gold (PAXG, matched to spot +20.66)",
-   "time": "2026-12-29T03:00:00-05:00"
+   "price": 3615.58,
+   "feed": "real-time gold (PAXG, matched to spot +19.61)",
+   "time": "2026-12-29T03:05:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "War, climate crisis, and the politics of whose childhood matters - Middle East Monitor",
-    "Seoul extends naval mission despite warnings over Iran war - Middle East Online",
-    "Trump's war in Iran causes nightmare increase in UK petrol and diesel prices - The Mirror"
+    "Gaza death toll reaches 75,000 as Israeli attacks continue despite ceasefire - T\u00fcrkiye Today",
+    "Cuba is Trump\u2019s third \u2018illegal war\u2019. Will there be any repercussions? - The Times",
+    "Putin issues rare apology to Finland after 'dangerous' Russian missile mistake - The Mirror"
    ]
   },
   "today": [
