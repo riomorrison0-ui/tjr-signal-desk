@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T20:00:20.371258-05:00",
+ "updated": "2026-12-28T20:05:20.304452-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3605.13,
-   "feed": "real-time gold (PAXG, matched to spot +21.49)",
-   "time": "2026-12-28T19:55:00-05:00"
+   "price": 3612.72,
+   "feed": "real-time gold (PAXG, matched to spot +22.03)",
+   "time": "2026-12-28T20:00:00-05:00"
   }
  },
  "stats": {
@@ -283,7 +283,7 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Iran war latest: Trump says Tehran is in its \u2018final period\u2019 - thenationalnews.com",
+    "US strikes Cuba in a major escalation leading to a diplomatic rupture - AP News",
     "Theme of the Year: Data centres\u2019 tug of war - Infrastructure Investor",
     "U.S. military launches strikes against Cuba following weeks of anticipated action - CBS News"
    ]
