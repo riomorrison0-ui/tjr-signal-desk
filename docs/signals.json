@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T21:20:20.295969-05:00",
+ "updated": "2026-12-28T21:25:20.345338-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3598.16,
-   "feed": "real-time gold (PAXG, matched to spot +18.45)",
-   "time": "2026-12-28T21:15:00-05:00"
+   "price": 3603.2,
+   "feed": "real-time gold (PAXG, matched to spot +21.38)",
+   "time": "2026-12-28T21:20:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Putin Apologizes to Finland Over Russian Missile Airspace Breach - ClashReport",
-    "Ukraine war briefing: Putin admits Russian missile entered Finland in \u2018unintentional incident\u2019 - The Guardian",
-    "Globe at a glance: From Putin's missile apology to Gaza's 75,000 deaths - Firstpost"
+    "Iran war latest: Trump says Tehran is in its \u2018final period\u2019 - thenationalnews.com",
+    "US strikes Cuba in a major escalation leading to a diplomatic rupture - AP News",
+    "President Kennedy\u2019s address during Cuban Missile Crisis in 1962 - NBC News"
    ]
   },
   "today": [
