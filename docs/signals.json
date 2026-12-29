@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T00:15:20.343707-05:00",
+ "updated": "2026-12-29T00:20:20.359901-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3605.98,
-   "feed": "real-time gold (PAXG, matched to spot +19.87)",
-   "time": "2026-12-29T00:10:00-05:00"
+   "price": 3603.21,
+   "feed": "real-time gold (PAXG, matched to spot +19.55)",
+   "time": "2026-12-29T00:15:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
+    "Zelensky: What I will do when the war ends - The Telegraph",
     "Henry Kissinger \u2014 great statesman or war criminal? - The Times",
-    "War in Ukraine: Nearly five years after Russia launched its offensive, Putin's army struggles to recruit - Le Monde.fr",
-    "Ukraine-Russia war latest: Putin says Russian missile shot down in Finland \u2018malfunctioned\u2019 - Yahoo News UK"
+    "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters"
    ]
   },
   "today": [
