@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T18:50:20.316155-05:00",
+ "updated": "2026-12-29T18:55:20.281733-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3541.53,
-   "feed": "real-time gold (PAXG, matched to spot +15.66)",
-   "time": "2026-12-29T18:45:00-05:00"
+   "price": 3543.04,
+   "feed": "real-time gold (PAXG, matched to spot +15.62)",
+   "time": "2026-12-29T18:50:00-05:00"
   }
  },
  "stats": {
@@ -281,9 +281,9 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 5,
    "examples": [
-    "The EU called Russian strikes between ceasefires cynical and warned Moscow of new sanctions - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "Zelenskyy warns Russia planning significant New Year\u2019s Eve missile attack - Al Jazeera",
     "SOM Cruise Missile Family - TURDEF",
     "Japanese warship fires new anti-ship missile off Iwo Jima - UK Defence Journal"
    ]
