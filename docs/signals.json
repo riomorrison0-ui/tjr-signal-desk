@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T10:40:20.251705-05:00",
+ "updated": "2026-12-29T10:45:20.221753-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3561.95,
-   "feed": "real-time gold (PAXG, matched to spot +15.13)",
-   "time": "2026-12-29T10:35:00-05:00"
+   "price": 3563.1,
+   "feed": "real-time gold (PAXG, matched to spot +16.45)",
+   "time": "2026-12-29T10:40:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Trump says Iran war would end 'immediately' with bipartisan unity in US - Anadolu Ajans\u0131",
-    "Iran war 'adds more than \u00a313bn to UK petrol and diesel bills' - Sky News",
-    "Ukraine Has Cut Russia\u2019s Iskander Missile Engine Production by 36%, Drone Forces Chief Says - UNITED24 Media"
+    "Trump says Russia, Ukraine to exchange 1,400 prisoners of war ahead of New Year - Anadolu Ajans\u0131",
+    "Why an Air Force officer left the military over the Iran war - The Washington Post",
+    "Trump says Iran war would end 'immediately' with bipartisan unity in US - Anadolu Ajans\u0131"
    ]
   },
   "today": [
