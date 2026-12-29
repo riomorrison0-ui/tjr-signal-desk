@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T21:35:20.341698-05:00",
+ "updated": "2026-12-28T21:40:20.323375-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3607.63,
-   "feed": "real-time gold (PAXG, matched to spot +20.25)",
-   "time": "2026-12-28T21:30:00-05:00"
+   "price": 3604.24,
+   "feed": "real-time gold (PAXG, matched to spot +16.58)",
+   "time": "2026-12-28T21:35:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Iran war latest: Trump says Tehran is in its \u2018final period\u2019 - thenationalnews.com",
-    "US strikes Cuba in a major escalation leading to a diplomatic rupture - AP News",
-    "President Kennedy\u2019s address during Cuban Missile Crisis in 1962 - NBC News"
+    "President Kennedy\u2019s address during Cuban Missile Crisis in 1962 - NBC News",
+    "Putin Apologizes to Finland Over Russian Missile Airspace Breach - ClashReport",
+    "Macron and UN say US strikes on Cuba violated international law - BBC"
    ]
   },
   "today": [
