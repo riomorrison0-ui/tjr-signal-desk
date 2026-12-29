@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T04:40:20.353408-05:00",
+ "updated": "2026-12-29T04:45:21.218354-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3609.98,
-   "feed": "real-time gold (PAXG, matched to spot +19.35)",
-   "time": "2026-12-29T04:35:00-05:00"
+   "price": 3609.76,
+   "feed": "real-time gold (PAXG, matched to spot +19.54)",
+   "time": "2026-12-29T04:40:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "December set to be worst month for shipping attacks since Iran war began - Lloyd's List",
-    "Finland to buy \u20ac80mn anti-drone radar after Russian missile incursion - Euronews.com",
-    "Palestine voices solidarity with Cuba, calls for de-escalation - Anadolu Ajans\u0131"
+    "Iran war latest: Drone attack kills Indian sailor on Antigua and Barbuda-flagged ship - The National",
+    "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike - \u5df4\u58eb\u7684\u5831",
+    "December set to be worst month for shipping attacks since Iran war began - Lloyd's List"
    ]
   },
   "today": [
