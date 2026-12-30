@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T12:40:20.215785-05:00",
+ "updated": "2026-12-30T12:45:20.224045-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3517.18,
-   "feed": "real-time gold (PAXG, matched to spot +11.69)",
-   "time": "2026-12-30T12:35:00-05:00"
+   "price": 3515.82,
+   "feed": "real-time gold (PAXG, matched to spot +11.64)",
+   "time": "2026-12-30T12:40:00-05:00"
   }
  },
  "stats": {
@@ -287,9 +287,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Trump misled Americans about \u2018nearly every element of Iran war,\u2019 damning report says - The Independent",
-    "US Air Force was unprepared for Iran war, secret report finds - The New Arab",
-    "Zelenskyy accuses Putin of \u2018hypocrisy\u2019 as Russia strikes Ukraine hours before ceasefire - Channel 4"
+    "INSIDE TRUMP\u2019S DECEPTIVE WAR ON IRAN - The Washington Post",
+    "Missile strike wounds 42 civilians in Yemen's Taiz; Houthis deny responsibility - Anadolu Ajans\u0131",
+    "Far right threat chased off as they target anti-war movement - Socialist Worker"
    ]
   },
   "today": [
