@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T03:25:20.472552-05:00",
+ "updated": "2026-12-30T03:30:20.450580-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3560.2,
-   "feed": "real-time gold (PAXG, matched to spot +14.45)",
-   "time": "2026-12-30T03:20:00-05:00"
+   "price": 3558.16,
+   "feed": "real-time gold (PAXG, matched to spot +15.07)",
+   "time": "2026-12-30T03:25:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "As New Year\u2019s Ceasefire Approaches, Kyiv Comes Under Renewed Russian Attack - UNITED24 Media",
-    "Gaza toll crosses 75,000 as Israel continues to launch attacks despite ceasefire - The Independent",
-    "Russian strikes leave 223 miners trapped underground ahead of New Year truce - TVP World"
+    "Russia and Ukraine are expected to exchange 700 prisoners of war each over the next 2 days - www.lbc.co.uk",
+    "Five updates from the Ukraine-Russia war ahead of 48-hour truce - The Independent",
+    "Turkiye says Russian-made S-400 missile systems leave the country - Al Jazeera"
    ]
   },
   "today": [
