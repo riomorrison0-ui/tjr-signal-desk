@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T11:50:20.228268-05:00",
+ "updated": "2026-12-30T11:55:20.227522-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3525.28,
-   "feed": "real-time gold (PAXG, matched to spot +15.02)",
-   "time": "2026-12-30T11:45:00-05:00"
+   "price": 3523.84,
+   "feed": "real-time gold (PAXG, matched to spot +14.14)",
+   "time": "2026-12-30T11:50:00-05:00"
   }
  },
  "stats": {
@@ -287,9 +287,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "INSIDE TRUMP\u2019S DECEPTIVE WAR ON IRAN - The Washington Post",
-    "Cuba vows never to 'kneel' before US in wake of airstrike - The New Arab",
-    "Largest Russia-Ukraine POW swap since start of war enters final stage - France 24"
+    "Kyiv and Moscow exchange hundreds of prisoners ahead of New Year ceasefire - hours after strikes pound Ukraine - LBC",
+    "Cuba Vows Never to \u2018Kneel\u2019 Before US in Wake of Airstrike - ASHARQ AL-AWSAT English",
+    "Putin faces new missile barrage as Ukraine ballistic missile production surge to strike deeper into Russia - London Business News"
    ]
   },
   "today": [
