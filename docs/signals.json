@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T09:55:20.282548-05:00",
+ "updated": "2026-12-30T10:00:20.241338-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3553.09,
-   "feed": "real-time gold (PAXG, matched to spot +13.57)",
-   "time": "2026-12-30T09:50:00-05:00"
+   "price": 3555.7,
+   "feed": "real-time gold (PAXG, matched to spot +14.32)",
+   "time": "2026-12-30T09:55:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russia and Ukraine begin prisoner swap despite barrages and before brief ceasefire begins - Los Angeles Times",
-    "Kyrgyzstan reports liquidating 96 companies over their involvement in sanctions evasion - https://theins.press/en",
-    "Russia bombards Kyiv with missiles hours before 2nd holiday ceasefire - ABC News - Breaking News, Latest News and Videos"
+    "South Korea voices concern over further escalation following US strikes on Cuba - Anadolu Ajans\u0131",
+    "Trump says he spoke to Putin and has a 'strong feeling' the Russian leader wants to end Ukraine war - DW.com",
+    "Houthi health ministry says Saudi airstrike kills 12 in southern Yemen - Middle East Online"
    ]
   },
   "today": [
