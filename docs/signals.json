@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T15:15:20.243073-05:00",
+ "updated": "2026-12-30T15:20:20.273187-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3519.55,
-   "feed": "real-time gold (PAXG, matched to spot +12.05)",
-   "time": "2026-12-30T15:10:00-05:00"
+   "price": 3524.44,
+   "feed": "real-time gold (PAXG, matched to spot +12.55)",
+   "time": "2026-12-30T15:15:00-05:00"
   }
  },
  "stats": {
@@ -275,9 +275,13 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "elevated",
+   "count": 4,
+   "examples": [
+    "Russian drone attack critically injures 12-day-old baby in Kherson hours before New Year's ceasefire - The Kyiv Independent",
+    "2026 in numbers. War losses, civilian deaths, and staggering political repression in Russia - Mediazona",
+    "\u2018I didn\u2019t want to join a war\u2019: claims of trafficking as Russian military enlists record numbers of foreign fighters - The Guardian"
+   ]
   },
   "today": [
    {
@@ -306,7 +310,7 @@
    }
   ],
   "ok_calendar": true,
-  "ok_headlines": false
+  "ok_headlines": true
  },
  "account": {
   "gbp": 2000.0,
