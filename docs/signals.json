@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T17:40:20.229320-05:00",
+ "updated": "2026-12-30T17:45:20.200818-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3526.45,
-   "feed": "real-time gold (PAXG, matched to spot +5.99)",
-   "time": "2026-12-30T17:35:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +6.00)",
+   "time": "2026-12-30T17:40:00-05:00"
   }
  },
  "stats": {
@@ -276,11 +276,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Russia-Ukraine New Year Ceasefire Takes Effect: What We Know - Around Prague",
-    "Contracts for Dec. 30, 2026 - U.S. Department of War (.gov)",
-    "\u201cAre You Kidding Me?\u201d: Fetterman, Only Dem Who Supports Iran War, Gets Boost From Schumer - The Intercept"
+    "Russia and Ukraine Two-Day Ceasefire Begins - BBC",
+    "Second 48-hour ceasefire between Ukraine and Russia takes effect - Nacionale",
+    "Russia-Ukraine New Year Ceasefire Takes Effect: What We Know - Around Prague"
    ]
   },
   "today": [
