@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T10:35:20.244613-05:00",
+ "updated": "2026-12-30T10:40:20.273027-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3542.16,
-   "feed": "real-time gold (PAXG, matched to spot +12.82)",
-   "time": "2026-12-30T10:30:00-05:00"
+   "price": 3544.05,
+   "feed": "real-time gold (PAXG, matched to spot +14.20)",
+   "time": "2026-12-30T10:35:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Trump speaks with Putin before latest holiday ceasefire in Russia\u2019s war on Ukraine - Politico",
-    "In 2026, China weathered Iran war, deepened Gulf military ties - Al-Monitor",
-    "War costs Ukraine $190 million a day. Can it keep up? - The Kyiv Independent"
+    "Who controls the BBC when Britain goes to war? - tovima.com",
+    "Houthi missile strike kills and wounds civilians in Yemen's Taiz - The New Arab",
+    "In 2026, China weathered Iran war, deepened Gulf military ties - Al-Monitor"
    ]
   },
   "today": [
