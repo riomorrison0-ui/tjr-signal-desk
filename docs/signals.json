@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T08:05:20.257821-05:00",
+ "updated": "2026-12-30T08:10:20.243148-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3525.47,
-   "feed": "real-time gold (PAXG, matched to spot +12.07)",
-   "time": "2026-12-30T08:00:00-05:00"
+   "price": 3525.49,
+   "feed": "real-time gold (PAXG, matched to spot +14.38)",
+   "time": "2026-12-30T08:05:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "World War 2 Veteran Freddie Shares Secrets to Reaching 102 - thecareruk.com",
-    "Turkey's S-400 Exit: How Abandoning Russian Missile Systems Could Reset Ties with the US - Modern Diplomacy",
-    "The end of the American umbrella? How the Iran war redrew the Gulf\u2019s geopolitical map - Middle East Online"
+    "INSIDE TRUMP\u2019S DECEPTIVE WAR ON IRAN - The Washington Post",
+    "Israeli fire kills Palestinian, injures another in latest Gaza ceasefire violations - Anadolu Ajans\u0131",
+    "Ukraine hit by huge missile and drone attack on eve of new year ceasefire - The Guardian"
    ]
   },
   "today": [
