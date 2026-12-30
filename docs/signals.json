@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T14:10:20.223728-05:00",
+ "updated": "2026-12-30T14:15:20.232834-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3530.93,
-   "feed": "real-time gold (PAXG, matched to spot +11.67)",
-   "time": "2026-12-30T14:05:00-05:00"
+   "price": 3533.45,
+   "feed": "real-time gold (PAXG, matched to spot +10.84)",
+   "time": "2026-12-30T14:10:00-05:00"
   }
  },
  "stats": {
@@ -292,11 +292,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "South Africa migration protest, US-Isreal and Iran war, Venezuela president, Trump, Strait of Hormuz, El Nino: Stories dat make 2026 headlines - BBC",
-    "Ukrainians hope for respite ahead of new year ceasefire - BBC",
-    "Russia's Deadly Strikes on Ukraine Ahead of Ceasefire - BBC"
+    "American nuclear missile flies four thousand miles in test - UK Defence Journal",
+    "Russia and Ukraine carry out deadly strikes ahead of New Year ceasefire - Nacionale",
+    "South Africa migration protest, US-Isreal and Iran war, Venezuela president, Trump, Strait of Hormuz, El Nino: Stories dat make 2026 headlines - BBC"
    ]
   },
   "today": [
