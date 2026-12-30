@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T22:10:20.350999-05:00",
+ "updated": "2026-12-29T22:15:20.327709-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3549.88,
-   "feed": "real-time gold (PAXG, matched to spot +14.78)",
-   "time": "2026-12-29T22:05:00-05:00"
+   "price": 3551.97,
+   "feed": "real-time gold (PAXG, matched to spot +16.20)",
+   "time": "2026-12-29T22:10:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Russia, Ukraine to swap 1,400 prisoners as Trump confirms New Year ceasefire - \u5df4\u58eb\u7684\u5831",
-    "GIUK Gap: The Cold War Submarine Gate Where Undersea Cables Are the New Worry - The Defense Post",
-    "How Elon Musk Became a One-Man Superpower in the Ukraine War - WSJ"
+    "Putin Admitted the Missile in Finland. Why Not the Ones in Poland? - Modern Diplomacy",
+    "This Analyst Nailed the Iran War\u2019s Impact on Oil. Here\u2019s What She Thinks Is Next. - WSJ",
+    "Russia, Ukraine to swap 1,400 prisoners as Trump confirms New Year ceasefire - \u5df4\u58eb\u7684\u5831"
    ]
   },
   "today": [
