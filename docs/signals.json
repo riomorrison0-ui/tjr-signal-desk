@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T19:20:20.328532-05:00",
+ "updated": "2026-12-29T19:25:20.330766-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3544.01,
-   "feed": "real-time gold (PAXG, matched to spot +16.59)",
-   "time": "2026-12-29T19:15:00-05:00"
+   "price": 3545.98,
+   "feed": "real-time gold (PAXG, matched to spot +16.99)",
+   "time": "2026-12-29T19:20:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Zelenskyy warns Russia planning significant New Year\u2019s Eve missile attack - Al Jazeera",
-    "Russia attacks Kyiv with ballistic missiles, strikes building - The Kyiv Independent",
-    "SOM Cruise Missile Family - TURDEF"
+    "US and Iran remain at odds over war's end - China Daily Global Edition",
+    "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire - The Washington Post",
+    "Zelenskyy warns Russia planning significant New Year\u2019s Eve missile attack - Al Jazeera"
    ]
   },
   "today": [
