@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T01:05:20.412001-05:00",
+ "updated": "2026-12-30T01:10:20.451739-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3566.6,
-   "feed": "real-time gold (PAXG, matched to spot +14.86)",
-   "time": "2026-12-30T01:00:00-05:00"
+   "price": 3567.8,
+   "feed": "real-time gold (PAXG, matched to spot +17.09)",
+   "time": "2026-12-30T01:05:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Sudan\u2019s year of war in numbers: Drones, displacement and hunger - Al Jazeera",
     "History Unforgotten: Ukraine\u2019s Culture Persevering during Times of War - International Relations Review",
-    "Iran War: Ships Hit Around Strait of Hormuz as U.S. Awaits Answer on Talks - Around Prague",
-    "Russian missile strike on Kyiv injures three people and damages buildings and supermarket - UkrMedia News"
+    "Iran War: Ships Hit Around Strait of Hormuz as U.S. Awaits Answer on Talks - Around Prague"
    ]
   },
   "today": [
