@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T08:55:20.260594-05:00",
+ "updated": "2026-12-30T09:00:20.327474-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3537.2,
-   "feed": "real-time gold (PAXG, matched to spot +13.66)",
-   "time": "2026-12-30T08:50:00-05:00"
+   "price": 3540.13,
+   "feed": "real-time gold (PAXG, matched to spot +15.71)",
+   "time": "2026-12-30T08:55:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russia, Ukraine exchange 700 prisoners of war in first phase of 2-day swap, Moscow says - Anadolu Ajans\u0131",
-    "INSIDE TRUMP\u2019S DECEPTIVE WAR ON IRAN - The Washington Post",
-    "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar - Mining.com"
+    "Vance and Israel to Weigh Resuming Iran War: What It Means for Talks and Oil - Around Prague",
+    "Trump could unleash new horror on Cuba as dire ground invasion warning issued - Daily Express",
+    "Inside the Kh-69, Russia\u2019s Cruise Missile Originally Developed for Its Su-57 Fighter - UNITED24 Media"
    ]
   },
   "today": [
