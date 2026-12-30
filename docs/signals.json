@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T07:05:20.225019-05:00",
+ "updated": "2026-12-30T07:10:20.265107-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3536.93,
-   "feed": "real-time gold (PAXG, matched to spot +14.17)",
-   "time": "2026-12-30T07:00:00-05:00"
+   "price": 3538.05,
+   "feed": "real-time gold (PAXG, matched to spot +15.27)",
+   "time": "2026-12-30T07:05:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "China became Russia\u2019s lifeline for war goods\u2014then the lifeline sent a bigger bill - Euromaidan Press",
-    "Ukraine Neutralizes 350 of 405 Russian Aerial Targets in Combined Missile and Drone Attack - UNITED24 Media",
-    "Russia Recruits Record Over 16,000 Foreigners for War Against Ukraine in 2026 - UNITED24 Media"
+    "Russian LNG tankers gather off Norway as EU sanctions threaten Moscow\u2019a Arctic gas trade - EUobserver",
+    "Russian strikes trap 223 miners underground just hours ahead of New Year ceasefire - TVP World",
+    "China became Russia\u2019s lifeline for war goods\u2014then the lifeline sent a bigger bill - Euromaidan Press"
    ]
   },
   "today": [
