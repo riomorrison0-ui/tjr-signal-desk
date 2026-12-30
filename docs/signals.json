@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T10:50:20.271315-05:00",
+ "updated": "2026-12-30T10:55:20.224195-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3539.07,
-   "feed": "real-time gold (PAXG, matched to spot +12.45)",
-   "time": "2026-12-30T10:45:00-05:00"
+   "price": 3536.84,
+   "feed": "real-time gold (PAXG, matched to spot +13.58)",
+   "time": "2026-12-30T10:50:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Who controls the BBC when Britain goes to war? - tovima.com",
-    "Houthi missile strike kills and wounds civilians in Yemen's Taiz - The New Arab",
-    "In 2026, China weathered Iran war, deepened Gulf military ties - Al-Monitor"
+    "Israel\u2019s genocidal war on Gaza kills over 12,500 women, displaces 1 million women and girls - Anadolu Ajans\u0131",
+    "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire - Al Jazeera",
+    "Russia and Ukraine exchange more prisoners of war ahead of planned 48-hour ceasefire - The Independent"
    ]
   },
   "today": [
