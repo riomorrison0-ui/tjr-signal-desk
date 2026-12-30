@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T23:05:20.418601-05:00",
+ "updated": "2026-12-29T23:10:20.417931-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3548.8,
-   "feed": "real-time gold (PAXG, matched to spot +16.49)",
-   "time": "2026-12-29T23:00:00-05:00"
+   "price": 3549.8,
+   "feed": "real-time gold (PAXG, matched to spot +17.30)",
+   "time": "2026-12-29T23:05:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine-Russia war latest: Putin\u2019s forces launch airstrikes on Kyiv ahead of New Year ceasefire - Yahoo News UK",
-    "Russia attacks Kyiv ahead of New Year ceasefire - DW.com",
-    "Putin Admitted the Missile in Finland. Why Not the Ones in Poland? - Modern Diplomacy"
+    "War, Learning and Strategy: The Top Ten of 2026 - Futura Doctrina | Mick Ryan",
+    "Secret report found U.S. Air Force was unprepared for Iran war - The Japan Times",
+    "Ukraine-Russia war latest: Putin\u2019s forces launch airstrikes on Kyiv ahead of New Year ceasefire - Yahoo News UK"
    ]
   },
   "today": [
