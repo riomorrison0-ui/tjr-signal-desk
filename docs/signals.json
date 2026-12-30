@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T10:20:20.216667-05:00",
+ "updated": "2026-12-30T10:25:20.238889-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3547.97,
-   "feed": "real-time gold (PAXG, matched to spot +13.15)",
-   "time": "2026-12-30T10:15:00-05:00"
+   "price": 3548.7,
+   "feed": "real-time gold (PAXG, matched to spot +12.13)",
+   "time": "2026-12-30T10:20:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russia, Ukraine exchange 700 prisoners of war in phase one of latest swap - Anadolu Ajans\u0131",
-    "South Korea voices concern over further escalation following US strikes on Cuba - Anadolu Ajans\u0131",
-    "Trump says he spoke to Putin and has a 'strong feeling' the Russian leader wants to end Ukraine war - DW.com"
+    "Trump speaks with Putin before latest holiday ceasefire in Russia\u2019s war on Ukraine - Politico",
+    "In 2026, China weathered Iran war, deepened Gulf military ties - Al-Monitor",
+    "War costs Ukraine $190 million a day. Can it keep up? - The Kyiv Independent"
    ]
   },
   "today": [
