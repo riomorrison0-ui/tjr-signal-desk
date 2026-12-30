@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T11:35:20.252297-05:00",
+ "updated": "2026-12-30T11:40:20.229925-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3527.74,
-   "feed": "real-time gold (PAXG, matched to spot +13.42)",
-   "time": "2026-12-30T11:30:00-05:00"
+   "price": 3527.02,
+   "feed": "real-time gold (PAXG, matched to spot +13.28)",
+   "time": "2026-12-30T11:35:00-05:00"
   }
  },
  "stats": {
@@ -287,9 +287,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Largest Russia-Ukraine POW swap since start of war enters final stage - France 24",
-    "Ukraine\u2019s Ballistic-Missile Gap and Russia\u2019s Jet Drones in 2026 - ClashReport",
-    "Russia, Ukraine exchange 700 prisoners of war in phase one of latest swap - Anadolu Ajans\u0131"
+    "INSIDE TRUMP\u2019S DECEPTIVE WAR ON IRAN - The Washington Post",
+    "Cuba vows never to 'kneel' before US in wake of airstrike - The New Arab",
+    "Largest Russia-Ukraine POW swap since start of war enters final stage - France 24"
    ]
   },
   "today": [
