@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T02:10:20.433269-05:00",
+ "updated": "2026-12-30T02:15:20.418463-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3564.56,
-   "feed": "real-time gold (PAXG, matched to spot +15.41)",
-   "time": "2026-12-30T02:05:00-05:00"
+   "price": 3565.7,
+   "feed": "real-time gold (PAXG, matched to spot +16.19)",
+   "time": "2026-12-30T02:10:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "elevated",
    "count": 4,
    "examples": [
-    "Russia launches missile strikes on Kyiv hours before New Year ceasefire - T\u00fcrkiye Today",
-    "British Drivers Hit with \u00a313 Billion Fuel Bill Thanks to War on Iran - \u0627\u0633\u0644\u0627\u0645 \u062a\u0627\u064a\u0645\u0632",
-    "Coalition Destroys Houthi Workshops for Assembling Ballistic Missile and Drone Components - ASHARQ AL-AWSAT English"
+    "Iran Vows to Accelerate Missile and Drone Production - ASHARQ AL-AWSAT English",
+    "\u2018A War on Women\u2019 movie review: Startling scenes of defiance in the face of brutality - Far Out Magazine",
+    "Russia launches missile strikes on Kyiv hours before New Year ceasefire - T\u00fcrkiye Today"
    ]
   },
   "today": [
