@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T13:55:20.238527-05:00",
+ "updated": "2026-12-30T14:00:20.239867-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3525.4,
-   "feed": "real-time gold (PAXG, matched to spot +10.74)",
-   "time": "2026-12-30T13:50:00-05:00"
+   "price": 3525.03,
+   "feed": "real-time gold (PAXG, matched to spot +10.21)",
+   "time": "2026-12-30T13:55:00-05:00"
   }
  },
  "stats": {
@@ -294,9 +294,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "South Africa migration protest, US-Isreal and Iran war, Venezuela president, Trump, Strait of Hormuz, El Nino: Stories dat make 2026 headlines - BBC",
     "Ukrainians hope for respite ahead of new year ceasefire - BBC",
-    "Russia's Deadly Strikes on Ukraine Ahead of Ceasefire - BBC",
-    "3 Palestinians killed, 11 injured in Israeli attacks in Gaza despite ceasefire - Anadolu Ajans\u0131"
+    "Russia's Deadly Strikes on Ukraine Ahead of Ceasefire - BBC"
    ]
   },
   "today": [
@@ -6976,6 +6976,50 @@
   "runtime_s": 2986
  },
  "signals": [
+  {
+   "id": "XAUUSD-rsi2-20261230-1355-SELL",
+   "instrument": "XAUUSD",
+   "side": "SELL",
+   "level_name": "rsi2",
+   "level": 3525.03,
+   "sweep_time": "2026-12-30T14:00:00-05:00",
+   "confirm_time": "2026-12-30T14:00:00-05:00",
+   "entry": 3525.03,
+   "stop": 3551.04,
+   "target": 3499.02,
+   "rr": 1.0,
+   "bias": "",
+   "killzone": "",
+   "valid_until": "2026-12-30T14:00:00-05:00",
+   "status": "skipped",
+   "fill_time": "2026-12-30T14:00:00-05:00",
+   "exit_time": null,
+   "exit_price": null,
+   "r": null,
+   "notes": [
+    "news blackout: FOMC Meeting Minutes"
+   ],
+   "strategy": "rsi2",
+   "entry_type": "market",
+   "hold_until": "2027-01-09T14:00:00-05:00",
+   "why": "Sharp rally (RSI(2) 84) against the 30min trend: fade it back to the 5-bar average",
+   "sent_at": "2026-12-30T14:00:20.239867-05:00",
+   "initial_status": "open",
+   "feed": "real-time gold (PAXG, matched to spot +10.21)",
+   "gbpusd": 1.27196,
+   "account_gbp": 1898.83,
+   "lots": 0.01,
+   "risk_pct": 2.0,
+   "legs": [
+    {
+     "n": 2,
+     "tp": 3499.02,
+     "r_mult": 1.0,
+     "lots": 0.01,
+     "status": "open"
+    }
+   ]
+  },
   {
    "id": "XAUUSD-rsi2-20261230-0925-SELL",
    "instrument": "XAUUSD",
