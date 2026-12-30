@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T11:05:20.240729-05:00",
+ "updated": "2026-12-30T11:10:20.490419-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3532.47,
-   "feed": "real-time gold (PAXG, matched to spot +12.49)",
-   "time": "2026-12-30T11:00:00-05:00"
+   "price": 3533.1,
+   "feed": "real-time gold (PAXG, matched to spot +13.42)",
+   "time": "2026-12-30T11:05:00-05:00"
   }
  },
  "stats": {
@@ -287,9 +287,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Israel\u2019s genocidal war on Gaza kills over 12,500 women, displaces 1 million women and girls - Anadolu Ajans\u0131",
-    "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire - Al Jazeera",
-    "Russia and Ukraine exchange more prisoners of war ahead of planned 48-hour ceasefire - The Independent"
+    "Russia, Ukraine exchange 700 prisoners of war in phase one of latest swap - Anadolu Ajans\u0131",
+    "INSIDE TRUMP\u2019S DECEPTIVE WAR ON IRAN - The Washington Post",
+    "US-Iran war, Hormuz turmoil, OPEC fractures: 2026 in review - Al-Monitor"
    ]
   },
   "today": [
