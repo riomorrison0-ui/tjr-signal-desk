@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T16:50:20.235765-05:00",
+ "updated": "2026-12-30T16:55:20.214241-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3525.44,
-   "feed": "real-time gold (PAXG, matched to spot +10.20)",
-   "time": "2026-12-30T16:45:00-05:00"
+   "price": 3526.45,
+   "feed": "real-time gold (PAXG, matched to spot +9.83)",
+   "time": "2026-12-30T16:50:00-05:00"
   }
  },
  "stats": {
@@ -278,9 +278,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "New Year's ceasefire between Russia, Ukraine goes into effect - Anadolu Ajans\u0131",
-    "Russia launches strikes against Ukraine ahead of ceasefire - NBC News",
-    "Second 48-hour ceasefire between Ukraine and Russia takes effect - BBC"
+    "Russia and Ukraine begin 48-hour New Year ceasefire - Euronews.com",
+    "New Year\u2019s ceasefire between Russia and Ukraine takes effect - Meduza",
+    "Celtic fans risk SPFL ticket sanctions over pyrotechnics after Tannadice display - The Scottish Sun"
    ]
   },
   "today": [
