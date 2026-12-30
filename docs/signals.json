@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T07:50:20.231711-05:00",
+ "updated": "2026-12-30T07:55:20.238347-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3527.78,
-   "feed": "real-time gold (PAXG, matched to spot +12.57)",
-   "time": "2026-12-30T07:45:00-05:00"
+   "price": 3528.41,
+   "feed": "real-time gold (PAXG, matched to spot +13.57)",
+   "time": "2026-12-30T07:50:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "UK House Price Growth Flatlined in 2026 As War on Iran Drove Up Borrowing Costs - Tasnim",
-    "Russia Brings Back Its Hypersonic Kinzhal Missile After More Than Six Months - UNITED24 Media",
-    "From assassination to a peace deal: Ten ways the Russia-Ukraine war could end - The Mirror"
+    "World War 2 Veteran Freddie Shares Secrets to Reaching 102 - thecareruk.com",
+    "Turkey's S-400 Exit: How Abandoning Russian Missile Systems Could Reset Ties with the US - Modern Diplomacy",
+    "The end of the American umbrella? How the Iran war redrew the Gulf\u2019s geopolitical map - Middle East Online"
    ]
   },
   "today": [
