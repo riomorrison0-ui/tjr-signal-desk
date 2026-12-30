@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T23:50:20.449815-05:00",
+ "updated": "2026-12-29T23:55:20.549789-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3553.99,
-   "feed": "real-time gold (PAXG, matched to spot +17.78)",
-   "time": "2026-12-29T23:45:00-05:00"
+   "price": 3554.04,
+   "feed": "real-time gold (PAXG, matched to spot +16.10)",
+   "time": "2026-12-29T23:50:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "War, Learning and Strategy: The Top Ten of 2026 - Futura Doctrina | Mick Ryan",
-    "Ethiopia accuses Sudan\u2019s army of seeking to turn civil war into interstate conflict - A News",
-    "Analysis \u2022 Eisenkot revives the 'war between the wars' before finishing the one in Gaza - Haaretz"
+    "Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasefire - The Guardian",
+    "US bombs Cuba: At UN Security Council, Washington stages an unconvincing reenactment of the 1962 Cuban missile crisis - Le Monde.fr",
+    "War, Learning and Strategy: The Top Ten of 2026 - Futura Doctrina | Mick Ryan"
    ]
   },
   "today": [
