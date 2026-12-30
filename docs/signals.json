@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T18:40:20.218009-05:00",
+ "updated": "2026-12-30T18:45:20.221936-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3522.58,
-   "feed": "real-time gold (PAXG, matched to spot +9.77)",
-   "time": "2026-12-30T18:35:00-05:00"
+   "price": 3521.4,
+   "feed": "real-time gold (PAXG, matched to spot +9.78)",
+   "time": "2026-12-30T18:40:00-05:00"
   }
  },
  "stats": {
@@ -276,11 +276,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
-    "Israeli strikes intensify across Lebanon amid fears of further escalation and continues to illegally occupy southern Lebanon - Muslim News UK - The Muslim News",
-    "New Year Ceasefire Between Russia And Ukraine Takes Effect - Al Arabiya English",
-    "Opinion | Even for Israel's most liberal voices, war in Gaza is the only solution - Haaretz"
+    "New Year ceasefire between Russia and Ukraine begins after deadly strikes - Canadian Affairs",
+    "Zelensky: war will last until the US condemns Putin's cynicism - Around Prague",
+    "Cuba Vows Never To \"Kneel\" Before US In Wake Of Airstrike\" - NDTV"
    ]
   },
   "today": [
