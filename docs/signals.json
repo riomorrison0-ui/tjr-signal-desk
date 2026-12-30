@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T13:10:20.235491-05:00",
+ "updated": "2026-12-30T13:15:20.250528-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3520.26,
-   "feed": "real-time gold (PAXG, matched to spot +11.85)",
-   "time": "2026-12-30T13:05:00-05:00"
+   "price": 3519.14,
+   "feed": "real-time gold (PAXG, matched to spot +11.50)",
+   "time": "2026-12-30T13:10:00-05:00"
   }
  },
  "stats": {
@@ -285,7 +285,7 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
     "INSIDE TRUMP\u2019S DECEPTIVE WAR ON IRAN - The Washington Post",
     "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire - BBC",
