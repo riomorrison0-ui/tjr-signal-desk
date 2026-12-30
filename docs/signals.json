@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T23:35:20.467396-05:00",
+ "updated": "2026-12-29T23:40:20.429976-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3548.78,
-   "feed": "real-time gold (PAXG, matched to spot +16.68)",
-   "time": "2026-12-29T23:30:00-05:00"
+   "price": 3548.74,
+   "feed": "real-time gold (PAXG, matched to spot +15.79)",
+   "time": "2026-12-29T23:35:00-05:00"
   }
  },
  "stats": {
@@ -281,7 +281,7 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
     "War, Learning and Strategy: The Top Ten of 2026 - Futura Doctrina | Mick Ryan",
     "Ethiopia accuses Sudan\u2019s army of seeking to turn civil war into interstate conflict - A News",
