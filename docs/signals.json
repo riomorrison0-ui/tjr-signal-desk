@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T18:25:20.236057-05:00",
+ "updated": "2026-12-30T18:30:20.240236-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3523.68,
-   "feed": "real-time gold (PAXG, matched to spot +11.75)",
-   "time": "2026-12-30T18:20:00-05:00"
+   "price": 3521.99,
+   "feed": "real-time gold (PAXG, matched to spot +10.53)",
+   "time": "2026-12-30T18:25:00-05:00"
   }
  },
  "stats": {
@@ -278,9 +278,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "From the Cuban Missile Crisis to America\u2019s Struggle with Hegemonic Power - Modern Diplomacy",
-    "War moves markets faster than disclosure - NationofChange",
-    "Takeda Hideo\u2019s Genpei: Tattooing the Japanese War Epic - Whitehot Magazine of Contemporary Art"
+    "Israeli strikes intensify across Lebanon amid fears of further escalation and continues to illegally occupy southern Lebanon - Muslim News UK - The Muslim News",
+    "New Year Ceasefire Between Russia And Ukraine Takes Effect - Al Arabiya English",
+    "Opinion | Even for Israel's most liberal voices, war in Gaza is the only solution - Haaretz"
    ]
   },
   "today": [
