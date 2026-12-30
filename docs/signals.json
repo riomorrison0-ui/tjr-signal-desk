@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T22:45:20.420186-05:00",
+ "updated": "2026-12-29T22:50:20.421325-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3550.09,
+   "price": 3550.27,
    "feed": "real-time gold (PAXG, matched to spot +16.17)",
-   "time": "2026-12-29T22:40:00-05:00"
+   "time": "2026-12-29T22:45:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
-    "Putin Admitted the Missile in Finland. Why Not the Ones in Poland? - Modern Diplomacy",
-    "This Analyst Nailed the Iran War\u2019s Impact on Oil. Here\u2019s What She Thinks Is Next. - WSJ",
-    "Russia, Ukraine to swap 1,400 prisoners as Trump confirms New Year ceasefire - \u5df4\u58eb\u7684\u5831"
+    "Ukraine-Russia war latest: Putin\u2019s forces launch airstrikes on Kyiv ahead of New Year ceasefire - Yahoo News UK",
+    "Russia attacks Kyiv ahead of New Year ceasefire - DW.com",
+    "Putin Admitted the Missile in Finland. Why Not the Ones in Poland? - Modern Diplomacy"
    ]
   },
   "today": [
