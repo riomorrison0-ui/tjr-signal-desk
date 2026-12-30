@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T07:35:20.235701-05:00",
+ "updated": "2026-12-30T07:40:20.258443-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3530.02,
-   "feed": "real-time gold (PAXG, matched to spot +13.31)",
-   "time": "2026-12-30T07:30:00-05:00"
+   "price": 3530.72,
+   "feed": "real-time gold (PAXG, matched to spot +13.06)",
+   "time": "2026-12-30T07:35:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "From assassination to a peace deal: Ten ways the Russia-Ukraine war could end - The Mirror",
-    "Ukraine hit by huge missile and drone attack on eve of new year ceasefire - The Guardian",
-    "Russia Attacks Ukraine With Kinzhal Missile for the First Time in Six Months - \u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439"
+    "UK House Price Growth Flatlined in 2026 As War on Iran Drove Up Borrowing Costs - Tasnim",
+    "Russia Brings Back Its Hypersonic Kinzhal Missile After More Than Six Months - UNITED24 Media",
+    "From assassination to a peace deal: Ten ways the Russia-Ukraine war could end - The Mirror"
    ]
   },
   "today": [
