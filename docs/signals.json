@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T20:35:20.317276-05:00",
+ "updated": "2026-12-29T20:40:20.345517-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3549.72,
-   "feed": "real-time gold (PAXG, matched to spot +15.59)",
-   "time": "2026-12-29T20:30:00-05:00"
+   "price": 3550.99,
+   "feed": "real-time gold (PAXG, matched to spot +18.18)",
+   "time": "2026-12-29T20:35:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 8,
    "examples": [
+    "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire - The Washington Post",
     "Russian missiles hit Kyiv hours before New Year ceasefire - www.dukagjini.com",
-    "Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasefire - The Guardian",
-    "Russia targets Ukraine's capital with missile attack hours before New Year truce - TRT World"
+    "Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasefire - The Guardian"
    ]
   },
   "today": [
