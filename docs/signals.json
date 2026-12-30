@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T15:00:20.292289-05:00",
+ "updated": "2026-12-30T15:05:20.243558-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3520.23,
-   "feed": "real-time gold (PAXG, matched to spot +10.09)",
-   "time": "2026-12-30T14:55:00-05:00"
+   "price": 3521.35,
+   "feed": "real-time gold (PAXG, matched to spot +10.69)",
+   "time": "2026-12-30T15:00:00-05:00"
   }
  },
  "stats": {
@@ -275,13 +275,9 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "elevated",
-   "count": 3,
-   "examples": [
-    "Russia intensifies strikes ahead of ceasefires in tactic echoing World War I \u2013 Czech analyst - Ukrinform",
-    "American nuclear missile flies four thousand miles in test - UK Defence Journal",
-    "Russia and Ukraine carry out deadly strikes ahead of New Year ceasefire - Nacionale"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
@@ -310,7 +306,7 @@
    }
   ],
   "ok_calendar": true,
-  "ok_headlines": true
+  "ok_headlines": false
  },
  "account": {
   "gbp": 2000.0,
