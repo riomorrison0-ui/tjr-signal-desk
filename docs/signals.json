@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T20:20:20.376124-05:00",
+ "updated": "2026-12-29T20:25:20.287566-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3539.53,
-   "feed": "real-time gold (PAXG, matched to spot +14.51)",
-   "time": "2026-12-29T20:15:00-05:00"
+   "price": 3538.31,
+   "feed": "real-time gold (PAXG, matched to spot +16.80)",
+   "time": "2026-12-29T20:20:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 8,
+   "count": 7,
    "examples": [
-    "Russian missile attack hits Kyiv hours before New Year ceasefire - France 24",
-    "Ukrainian missiles reportedly strike southern Russian air base - The Kyiv Independent",
-    "The Soldiers on Her Operating Table Show How Drastically the War Has Changed - DER SPIEGEL - The German View"
+    "Russian missiles hit Kyiv hours before New Year ceasefire - www.dukagjini.com",
+    "Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasefire - The Guardian",
+    "Russia targets Ukraine's capital with missile attack hours before New Year truce - TRT World"
    ]
   },
   "today": [
