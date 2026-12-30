@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T17:05:20.202201-05:00",
+ "updated": "2026-12-30T17:10:20.234700-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3526.45,
-   "feed": "real-time gold (PAXG, matched to spot +10.83)",
-   "time": "2026-12-30T17:00:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +10.07)",
+   "time": "2026-12-30T17:05:00-05:00"
   }
  },
  "stats": {
@@ -276,11 +276,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Russia and Ukraine begin 48-hour New Year ceasefire - Euronews.com",
-    "New Year\u2019s ceasefire between Russia and Ukraine takes effect - Meduza",
-    "Celtic fans risk SPFL ticket sanctions over pyrotechnics after Tannadice display - The Scottish Sun"
+    "Yemen council chief says Houthi escalation has displaced over 500,000 - Anadolu Ajans\u0131",
+    "Kim Jong Un Pledges Continued Military Support for Russia\u2019s War Against Ukraine in 2027 - UNITED24 Media",
+    "Turkey\u2019s G\u00d6KSUR Air Defense Missile Fires Straight Up in the Dark for Night Test - The Defense Post"
    ]
   },
   "today": [
