@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T15:45:20.235310-05:00",
+ "updated": "2026-12-30T15:50:20.259140-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3528.35,
-   "feed": "real-time gold (PAXG, matched to spot +10.20)",
-   "time": "2026-12-30T15:40:00-05:00"
+   "price": 3523.01,
+   "feed": "real-time gold (PAXG, matched to spot +9.35)",
+   "time": "2026-12-30T15:45:00-05:00"
   }
  },
  "stats": {
@@ -276,11 +276,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "World bids farewell to year of war, AI fears and climate devastation - France 24",
-    "Russian drone attack critically injures 12-day-old baby in Kherson hours before New Year's ceasefire - The Kyiv Independent",
-    "Second ceasefire period to take effect at 11:01 p.m. today \u2013 General Staff - Ukrinform"
+    "US reports sanctions on over 319 Iran-linked targets as Tehran rules out surrender - Rudaw",
+    "Russia bombards Kyiv with missiles hours before 2nd holiday ceasefire - ABC News - Breaking News, Latest News and Videos",
+    "Looking back: The lasting effects of Trump's tariff war with China - NPR"
    ]
   },
   "today": [
