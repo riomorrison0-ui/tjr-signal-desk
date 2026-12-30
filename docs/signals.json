@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T08:40:20.228599-05:00",
+ "updated": "2026-12-30T08:45:20.227024-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3527.45,
-   "feed": "real-time gold (PAXG, matched to spot +12.49)",
-   "time": "2026-12-30T08:35:00-05:00"
+   "price": 3531.04,
+   "feed": "real-time gold (PAXG, matched to spot +14.10)",
+   "time": "2026-12-30T08:40:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "After EU's unprecedented crypto ban, Kyrgyzstan shuts down 96 companies amid Russia sanctions evasion concerns - The Kyiv Independent",
+    "Russia, Ukraine exchange 700 prisoners of war in first phase of 2-day swap, Moscow says - Anadolu Ajans\u0131",
     "INSIDE TRUMP\u2019S DECEPTIVE WAR ON IRAN - The Washington Post",
-    "Israeli fire kills Palestinian, injures another in latest Gaza ceasefire violations - Anadolu Ajans\u0131"
+    "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar - Mining.com"
    ]
   },
   "today": [
