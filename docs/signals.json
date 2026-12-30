@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T20:05:20.291863-05:00",
+ "updated": "2026-12-29T20:10:20.305485-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3535.65,
-   "feed": "real-time gold (PAXG, matched to spot +13.34)",
-   "time": "2026-12-29T20:00:00-05:00"
+   "price": 3538.47,
+   "feed": "real-time gold (PAXG, matched to spot +17.31)",
+   "time": "2026-12-29T20:05:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 8,
    "examples": [
-    "The Soldiers on Her Operating Table Show How Drastically the War Has Changed - DER SPIEGEL - The German View",
-    "Congress should not try to end the Iranian war - The Pittsburgh Jewish Chronicle",
-    "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire - The Washington Post"
+    "Russian missile attack hits Kyiv hours before New Year ceasefire - France 24",
+    "Ukrainian missiles reportedly strike southern Russian air base - The Kyiv Independent",
+    "The Soldiers on Her Operating Table Show How Drastically the War Has Changed - DER SPIEGEL - The German View"
    ]
   },
   "today": [
