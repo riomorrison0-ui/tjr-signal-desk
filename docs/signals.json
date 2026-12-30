@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T12:55:20.224065-05:00",
+ "updated": "2026-12-30T13:00:20.247302-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3516.05,
-   "feed": "real-time gold (PAXG, matched to spot +12.32)",
-   "time": "2026-12-30T12:50:00-05:00"
+   "price": 3517.07,
+   "feed": "real-time gold (PAXG, matched to spot +12.51)",
+   "time": "2026-12-30T12:55:00-05:00"
   }
  },
  "stats": {
@@ -288,8 +288,8 @@
    "count": 6,
    "examples": [
     "INSIDE TRUMP\u2019S DECEPTIVE WAR ON IRAN - The Washington Post",
-    "Missile strike wounds 42 civilians in Yemen's Taiz; Houthis deny responsibility - Anadolu Ajans\u0131",
-    "Far right threat chased off as they target anti-war movement - Socialist Worker"
+    "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire - BBC",
+    "UK house price growth flatlined in 2026 as Iran war drove up borrowing costs - The Guardian"
    ]
   },
   "today": [
