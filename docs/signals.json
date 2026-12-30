@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T15:30:20.227389-05:00",
+ "updated": "2026-12-30T15:35:20.286117-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3524.89,
-   "feed": "real-time gold (PAXG, matched to spot +11.25)",
-   "time": "2026-12-30T15:25:00-05:00"
+   "price": 3526.98,
+   "feed": "real-time gold (PAXG, matched to spot +11.73)",
+   "time": "2026-12-30T15:30:00-05:00"
   }
  },
  "stats": {
@@ -275,12 +275,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 6,
    "examples": [
+    "World bids farewell to year of war, AI fears and climate devastation - France 24",
     "Russian drone attack critically injures 12-day-old baby in Kherson hours before New Year's ceasefire - The Kyiv Independent",
-    "2026 in numbers. War losses, civilian deaths, and staggering political repression in Russia - Mediazona",
-    "\u2018I didn\u2019t want to join a war\u2019: claims of trafficking as Russian military enlists record numbers of foreign fighters - The Guardian"
+    "Second ceasefire period to take effect at 11:01 p.m. today \u2013 General Staff - Ukrinform"
    ]
   },
   "today": [
