@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T03:40:20.451789-05:00",
+ "updated": "2026-12-30T03:45:20.483833-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3556.76,
-   "feed": "real-time gold (PAXG, matched to spot +13.91)",
-   "time": "2026-12-30T03:35:00-05:00"
+   "price": 3555.86,
+   "feed": "real-time gold (PAXG, matched to spot +13.86)",
+   "time": "2026-12-30T03:40:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russia and Ukraine are expected to exchange 700 prisoners of war each over the next 2 days - www.lbc.co.uk",
-    "Five updates from the Ukraine-Russia war ahead of 48-hour truce - The Independent",
-    "Turkiye says Russian-made S-400 missile systems leave the country - Al Jazeera"
+    "T\u00fcrkiye Says Russian S-400 Missile Systems Have Left Country - Kurdistan24",
+    "Russia and Ukraine are expected to exchange 700 prisoners of war each over the next 2 days - LBC",
+    "Five updates from the Ukraine-Russia war ahead of 48-hour truce - The Independent"
    ]
   },
   "today": [
