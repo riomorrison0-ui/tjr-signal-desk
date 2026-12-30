@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T13:40:20.235948-05:00",
+ "updated": "2026-12-30T13:45:20.244636-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3524.28,
-   "feed": "real-time gold (PAXG, matched to spot +13.72)",
-   "time": "2026-12-30T13:35:00-05:00"
+   "price": 3527.64,
+   "feed": "real-time gold (PAXG, matched to spot +10.49)",
+   "time": "2026-12-30T13:40:00-05:00"
   }
  },
  "stats": {
@@ -292,11 +292,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
+    "Ukrainians hope for respite ahead of new year ceasefire - BBC",
     "Russia's Deadly Strikes on Ukraine Ahead of Ceasefire - BBC",
-    "3 Palestinians killed, 11 injured in Israeli attacks in Gaza despite ceasefire - Anadolu Ajans\u0131",
-    "Six Decades After Cuban Missile Crisis, Rising Tension Returns to Guantanamo Bay - WSJ"
+    "3 Palestinians killed, 11 injured in Israeli attacks in Gaza despite ceasefire - Anadolu Ajans\u0131"
    ]
   },
   "today": [
