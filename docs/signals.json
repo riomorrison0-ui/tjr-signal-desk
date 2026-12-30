@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T02:55:20.449619-05:00",
+ "updated": "2026-12-30T03:00:20.461899-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3559.8,
-   "feed": "real-time gold (PAXG, matched to spot +14.73)",
-   "time": "2026-12-30T02:50:00-05:00"
+   "price": 3564.14,
+   "feed": "real-time gold (PAXG, matched to spot +16.65)",
+   "time": "2026-12-30T02:55:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russian strikes leave 223 miners trapped underground ahead of New Year truce - TVP World",
-    "Russia Attacks Kyiv and Cuts Kharkiv Power Before New Year Ceasefire - ClashReport",
-    "Between blueberries and a \u2018ceasefire\u2019: A year of fighting for life in Gaza - Al Jazeera"
+    "As New Year\u2019s Ceasefire Approaches, Kyiv Comes Under Renewed Russian Attack - UNITED24 Media",
+    "Gaza toll crosses 75,000 as Israel continues to launch attacks despite ceasefire - The Independent",
+    "Russian strikes leave 223 miners trapped underground ahead of New Year truce - TVP World"
    ]
   },
   "today": [
