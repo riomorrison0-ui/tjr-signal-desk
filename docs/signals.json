@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-30T11:00:20.234945-05:00",
+ "updated": "2026-12-30T11:05:20.240729-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3537.44,
-   "feed": "real-time gold (PAXG, matched to spot +12.44)",
-   "time": "2026-12-30T10:55:00-05:00"
+   "price": 3532.47,
+   "feed": "real-time gold (PAXG, matched to spot +12.49)",
+   "time": "2026-12-30T11:00:00-05:00"
   }
  },
  "stats": {
-  "trades": 62,
-  "wins": 33,
-  "win_rate": 53.2,
-  "total_r": -4.99,
-  "avg_r": -0.081,
-  "balance": 1883.72,
+  "trades": 63,
+  "wins": 34,
+  "win_rate": 54.0,
+  "total_r": -4.5,
+  "avg_r": -0.071,
+  "balance": 1898.83,
   "start_balance": 2000.0,
   "curve": [
    {
@@ -264,6 +264,10 @@
    {
     "t": "2026-12-28T11:35:00-05:00",
     "balance": 1883.72
+   },
+   {
+    "t": "2026-12-30T11:05:00-05:00",
+    "balance": 1898.83
    }
   ]
  },
@@ -6980,12 +6984,14 @@
    "bias": "",
    "killzone": "",
    "valid_until": "2026-12-30T09:30:00-05:00",
-   "status": "open",
+   "status": "win",
    "fill_time": "2026-12-30T09:30:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
+   "exit_time": "2026-12-30T11:05:00-05:00",
+   "exit_price": 3532.47,
+   "r": 0.488,
+   "notes": [
+    "legs: TP1 tp, TP3 early"
+   ],
    "strategy": "rsi2",
    "entry_type": "market",
    "hold_until": "2026-12-30T11:00:00-05:00",
@@ -7003,14 +7009,20 @@
      "tp": 3532.9,
      "r_mult": 0.5,
      "lots": 0.01,
-     "status": "open"
+     "status": "tp",
+     "exit_price": 3532.9,
+     "exit_time": "2026-12-30T11:05:00-05:00",
+     "r": 0.484
     },
     {
      "n": 3,
      "tp": 3513.51,
      "r_mult": 1.5,
      "lots": 0.01,
-     "status": "open"
+     "status": "early",
+     "exit_price": 3532.47,
+     "exit_time": "2026-12-30T11:05:00-05:00",
+     "r": 0.506
     }
    ],
    "news": {
@@ -7023,7 +7035,8 @@
      "forecast": "",
      "previous": ""
     }
-   }
+   },
+   "pnl_gbp": 15.11
   },
   {
    "id": "XAUUSD-rsi2-20261228-1055-SELL",
