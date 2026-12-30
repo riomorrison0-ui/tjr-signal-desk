@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T17:55:20.210276-05:00",
+ "updated": "2026-12-30T18:00:20.495406-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3526.45,
-   "feed": "real-time gold (PAXG, matched to spot +7.78)",
-   "time": "2026-12-30T17:50:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +8.26)",
+   "time": "2026-12-30T17:55:00-05:00"
   }
  },
  "stats": {
@@ -278,9 +278,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Russia and Ukraine Two-Day Ceasefire Begins - BBC",
-    "Second 48-hour ceasefire between Ukraine and Russia takes effect - Nacionale",
-    "Russia-Ukraine New Year Ceasefire Takes Effect: What We Know - Around Prague"
+    "Takeda Hideo\u2019s Genpei: Tattooing the Japanese War Epic - Whitehot Magazine of Contemporary Art",
+    "First Footage of Sapsan Missile Launches: What Ukraine's 19th Missile Brigade Revealed About Its Ballistic Missiles - Defense Express",
+    "Ukraine hit by huge missile and drone attack shortly before ceasefire with Russia began - The Guardian"
    ]
   },
   "today": [
