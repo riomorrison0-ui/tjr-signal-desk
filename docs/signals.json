@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T03:55:20.446599-05:00",
+ "updated": "2026-12-30T04:00:20.423108-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3554.26,
-   "feed": "real-time gold (PAXG, matched to spot +14.55)",
-   "time": "2026-12-30T03:50:00-05:00"
+   "price": 3553.49,
+   "feed": "real-time gold (PAXG, matched to spot +15.21)",
+   "time": "2026-12-30T03:55:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "T\u00fcrkiye Says Russian S-400 Missile Systems Have Left Country - Kurdistan24",
-    "Russia and Ukraine are expected to exchange 700 prisoners of war each over the next 2 days - LBC",
-    "Five updates from the Ukraine-Russia war ahead of 48-hour truce - The Independent"
+    "UK house price growth flatlined in 2026 as Iran war drove up borrowing costs - The Guardian",
+    "Saudi project destroys 12,604 mines and other remnants of war in Yemen\u2019s Mukalla district - Arab News",
+    "We\u2019re losing the war on public transport noise - The Spectator"
    ]
   },
   "today": [
