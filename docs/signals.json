@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T14:25:20.226259-05:00",
+ "updated": "2026-12-30T14:30:20.263772-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3528.42,
-   "feed": "real-time gold (PAXG, matched to spot +10.47)",
-   "time": "2026-12-30T14:20:00-05:00"
+   "price": 3528.93,
+   "feed": "real-time gold (PAXG, matched to spot +10.33)",
+   "time": "2026-12-30T14:25:00-05:00"
   }
  },
  "stats": {
@@ -272,31 +272,15 @@
   ]
  },
  "news": {
-  "blackout": {
-   "title": "FOMC Meeting Minutes",
-   "country": "USD",
-   "impact": "High",
-   "time": "2026-12-30T19:00:00+00:00",
-   "forecast": "",
-   "previous": ""
-  },
-  "next": [
-   {
-    "title": "FOMC Meeting Minutes",
-    "country": "USD",
-    "impact": "High",
-    "time": "2026-12-30T19:00:00+00:00",
-    "forecast": "",
-    "previous": ""
-   }
-  ],
+  "blackout": null,
+  "next": [],
   "risk": {
-   "level": "high",
-   "count": 5,
+   "level": "elevated",
+   "count": 4,
    "examples": [
-    "American nuclear missile flies four thousand miles in test - UK Defence Journal",
-    "Russia and Ukraine carry out deadly strikes ahead of New Year ceasefire - Nacionale",
-    "South Africa migration protest, US-Isreal and Iran war, Venezuela president, Trump, Strait of Hormuz, El Nino: Stories dat make 2026 headlines - BBC"
+    "Cuban president vows never to surrender as world leaders condemn Trump\u2019s airstrike - The Guardian",
+    "Russia intensifies strikes ahead of ceasefires in tactic echoing World War I \u2013 Czech analyst - Ukrinform",
+    "American nuclear missile flies four thousand miles in test - UK Defence Journal"
    ]
   },
   "today": [
