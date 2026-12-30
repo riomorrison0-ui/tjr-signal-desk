@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T09:10:20.230077-05:00",
+ "updated": "2026-12-30T09:15:20.466642-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3546.2,
-   "feed": "real-time gold (PAXG, matched to spot +13.38)",
-   "time": "2026-12-30T09:05:00-05:00"
+   "price": 3549.27,
+   "feed": "real-time gold (PAXG, matched to spot +17.18)",
+   "time": "2026-12-30T09:10:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
-    "Vance and Israel to Weigh Resuming Iran War: What It Means for Talks and Oil - Around Prague",
-    "Trump could unleash new horror on Cuba as dire ground invasion warning issued - Daily Express",
-    "Inside the Kh-69, Russia\u2019s Cruise Missile Originally Developed for Its Su-57 Fighter - UNITED24 Media"
+    "Prisoner of war swap begins between Ukraine and Russia before New Year ceasefire - www.thenationalnews.com",
+    "Stop the US war on Cuba - Stop the War",
+    "Russians\u2019 New Year wish: \u2018The war is over\u2019 - CNN"
    ]
   },
   "today": [
