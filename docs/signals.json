@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T12:25:20.273815-05:00",
+ "updated": "2026-12-30T12:30:20.217545-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3518.06,
-   "feed": "real-time gold (PAXG, matched to spot +11.50)",
-   "time": "2026-12-30T12:20:00-05:00"
+   "price": 3517.41,
+   "feed": "real-time gold (PAXG, matched to spot +12.01)",
+   "time": "2026-12-30T12:25:00-05:00"
   }
  },
  "stats": {
@@ -287,9 +287,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Kyiv and Moscow exchange hundreds of prisoners ahead of New Year ceasefire - hours after strikes pound Ukraine - LBC",
-    "Second holiday ceasefire set to begin in Ukraine - WBUR",
-    "Putin faces new missile barrage as Ukraine ballistic missile production surge to strike deeper into Russia - London Business News"
+    "Trump misled Americans about \u2018nearly every element of Iran war,\u2019 damning report says - The Independent",
+    "US Air Force was unprepared for Iran war, secret report finds - The New Arab",
+    "Zelenskyy accuses Putin of \u2018hypocrisy\u2019 as Russia strikes Ukraine hours before ceasefire - Channel 4"
    ]
   },
   "today": [
