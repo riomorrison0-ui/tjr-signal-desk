@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T00:35:20.432690-05:00",
+ "updated": "2026-12-30T00:40:20.484500-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3566.05,
-   "feed": "real-time gold (PAXG, matched to spot +17.05)",
-   "time": "2026-12-30T00:30:00-05:00"
+   "price": 3565.66,
+   "feed": "real-time gold (PAXG, matched to spot +15.66)",
+   "time": "2026-12-30T00:35:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Ukraine War, Day 1,770: Russia Attacks Civilians Just Before New Year\u2019s Ceasefire - EA WorldView",
     "Iran war drags Gulf dealmaking to eight-year low - Financial Times",
-    "Guy Sorman: 'What Donald Trump wants in Cuba is a splendid little war to make everyone forget all his other failures' - Le Monde.fr",
-    "Europe struggles to secure place at talks on Russia-Ukraine war - Financial Times"
+    "Guy Sorman: 'What Donald Trump wants in Cuba is a splendid little war to make everyone forget all his other failures' - Le Monde.fr"
    ]
   },
   "today": [
