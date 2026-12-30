@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T02:40:20.434068-05:00",
+ "updated": "2026-12-30T02:45:20.429506-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3559.73,
-   "feed": "real-time gold (PAXG, matched to spot +14.63)",
-   "time": "2026-12-30T02:35:00-05:00"
+   "price": 3557.62,
+   "feed": "real-time gold (PAXG, matched to spot +14.28)",
+   "time": "2026-12-30T02:40:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "General Staff: Russia has lost 1,713,144 troops in Ukraine since Feb. 24, 2022 - The Kyiv Independent",
-    "Iran Vows to Accelerate Missile and Drone Production - ASHARQ AL-AWSAT English",
-    "US House Democrats to vote next week on Cuba war powers resolution - Anadolu Ajans\u0131"
+    "Russian strikes leave 223 miners trapped underground ahead of New Year truce - TVP World",
+    "Russia Attacks Kyiv and Cuts Kharkiv Power Before New Year Ceasefire - ClashReport",
+    "Between blueberries and a \u2018ceasefire\u2019: A year of fighting for life in Gaza - Al Jazeera"
    ]
   },
   "today": [
