@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T01:25:20.416433-05:00",
+ "updated": "2026-12-30T01:30:20.431503-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3572.07,
-   "feed": "real-time gold (PAXG, matched to spot +16.70)",
-   "time": "2026-12-30T01:20:00-05:00"
+   "price": 3570.61,
+   "feed": "real-time gold (PAXG, matched to spot +16.18)",
+   "time": "2026-12-30T01:25:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Sudan\u2019s year of war in numbers: Drones, displacement and hunger - Al Jazeera",
-    "History Unforgotten: Ukraine\u2019s Culture Persevering during Times of War - International Relations Review",
-    "Iran War: Ships Hit Around Strait of Hormuz as U.S. Awaits Answer on Talks - Around Prague"
+    "Coalition Destroys Houthi Workshops for Assembling Ballistic Missile and Drone Components - ASHARQ AL-AWSAT English",
+    "Funai warned Brazil authorities of risk over a year before invasion of Ituna/Itat\u00e1 Indigenous land - Mongabay",
+    "Leith celebrates the invasion of the big yellow towers - BBC"
    ]
   },
   "today": [
