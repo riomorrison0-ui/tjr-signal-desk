@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T05:05:20.221071-05:00",
+ "updated": "2026-12-30T05:10:20.254191-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3549.07,
-   "feed": "real-time gold (PAXG, matched to spot +14.74)",
-   "time": "2026-12-30T05:00:00-05:00"
+   "price": 3550.49,
+   "feed": "real-time gold (PAXG, matched to spot +16.00)",
+   "time": "2026-12-30T05:05:00-05:00"
   }
  },
  "stats": {
@@ -280,12 +280,12 @@
    }
   ],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 6,
    "examples": [
-    "Russian businesses offered tax breaks to help recruit troops for Ukraine war - TVP World",
-    "Russia hits Ukraine\u2019s power and water supply hours before two-day ceasefire - Financial Times",
-    "Kratos Is Leading Another God Of War After Laufey, Sony Says - IMDb"
+    "INSIDE TRUMP\u2019S DECEPTIVE WAR ON IRAN - The Washington Post",
+    "Iran Eyes Higher Military Spending as War Strains Public Finances - The Defense Post",
+    "Belgium Clears Purchase of Brimstone Missile Launchers for MQ-9B Drones - The Defense Post"
    ]
   },
   "today": [
