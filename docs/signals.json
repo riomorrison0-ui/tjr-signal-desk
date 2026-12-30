@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T16:20:20.236029-05:00",
+ "updated": "2026-12-30T16:25:20.231649-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3521.81,
-   "feed": "real-time gold (PAXG, matched to spot +10.15)",
-   "time": "2026-12-30T16:15:00-05:00"
+   "price": 3520.53,
+   "feed": "real-time gold (PAXG, matched to spot +9.29)",
+   "time": "2026-12-30T16:20:00-05:00"
   }
  },
  "stats": {
@@ -276,11 +276,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Second 48-hour ceasefire between Ukraine and Russia takes effect - BBC",
-    "Ukraine Approves 92% of Arms Export Bids as Value Surpasses Pre-War Levels in 2026 - UNITED24 Media",
-    "US reports sanctions on over 319 Iran-linked targets as Tehran rules out surrender - Rudaw"
+    "New Year's ceasefire between Russia, Ukraine goes into effect - Anadolu Ajans\u0131",
+    "Russia launches strikes against Ukraine ahead of ceasefire - NBC News",
+    "Second 48-hour ceasefire between Ukraine and Russia takes effect - BBC"
    ]
   },
   "today": [
