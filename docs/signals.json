@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T06:50:20.254644-05:00",
+ "updated": "2026-12-30T06:55:20.266477-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3538.68,
-   "feed": "real-time gold (PAXG, matched to spot +13.94)",
-   "time": "2026-12-30T06:45:00-05:00"
+   "price": 3537.93,
+   "feed": "real-time gold (PAXG, matched to spot +14.03)",
+   "time": "2026-12-30T06:50:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "INSIDE TRUMP\u2019S DECEPTIVE WAR ON IRAN - The Washington Post",
-    "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire - BBC",
-    "Russian strikes leave 223 Ukranian miners trapped hours before ceasefire - The Times"
+    "China became Russia\u2019s lifeline for war goods\u2014then the lifeline sent a bigger bill - Euromaidan Press",
+    "Ukraine Neutralizes 350 of 405 Russian Aerial Targets in Combined Missile and Drone Attack - UNITED24 Media",
+    "Russia Recruits Record Over 16,000 Foreigners for War Against Ukraine in 2026 - UNITED24 Media"
    ]
   },
   "today": [
