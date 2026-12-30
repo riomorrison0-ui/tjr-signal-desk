@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T05:35:20.710533-05:00",
+ "updated": "2026-12-30T05:40:20.223249-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3548.36,
-   "feed": "real-time gold (PAXG, matched to spot +15.73)",
-   "time": "2026-12-30T05:30:00-05:00"
+   "price": 3549.7,
+   "feed": "real-time gold (PAXG, matched to spot +16.37)",
+   "time": "2026-12-30T05:35:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "China Sharpens Taiwan Invasion Skills Ahead of 2027, Pentagon Says - ClashReport",
     "Russian strikes trap miners in Zelenskyy\u2019s hometown hours before holiday ceasefire - NBC News",
-    "INSIDE TRUMP\u2019S DECEPTIVE WAR ON IRAN - The Washington Post",
-    "War-torn Sudan launches polio vaccine drive in 12 states - The European Sting"
+    "INSIDE TRUMP\u2019S DECEPTIVE WAR ON IRAN - The Washington Post"
    ]
   },
   "today": [
