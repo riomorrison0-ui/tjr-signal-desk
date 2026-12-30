@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T13:25:20.233075-05:00",
+ "updated": "2026-12-30T13:30:20.223622-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3519.88,
-   "feed": "real-time gold (PAXG, matched to spot +10.68)",
-   "time": "2026-12-30T13:20:00-05:00"
+   "price": 3522.37,
+   "feed": "real-time gold (PAXG, matched to spot +11.34)",
+   "time": "2026-12-30T13:25:00-05:00"
   }
  },
  "stats": {
@@ -272,7 +272,14 @@
   ]
  },
  "news": {
-  "blackout": null,
+  "blackout": {
+   "title": "FOMC Meeting Minutes",
+   "country": "USD",
+   "impact": "High",
+   "time": "2026-12-30T19:00:00+00:00",
+   "forecast": "",
+   "previous": ""
+  },
   "next": [
    {
     "title": "FOMC Meeting Minutes",
@@ -287,9 +294,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "INSIDE TRUMP\u2019S DECEPTIVE WAR ON IRAN - The Washington Post",
-    "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire - BBC",
-    "UK house price growth flatlined in 2026 as Iran war drove up borrowing costs - The Guardian"
+    "Russia's Deadly Strikes on Ukraine Ahead of Ceasefire - BBC",
+    "3 Palestinians killed, 11 injured in Israeli attacks in Gaza despite ceasefire - Anadolu Ajans\u0131",
+    "Six Decades After Cuban Missile Crisis, Rising Tension Returns to Guantanamo Bay - WSJ"
    ]
   },
   "today": [
