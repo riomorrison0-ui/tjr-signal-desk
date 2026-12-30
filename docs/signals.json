@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T04:10:20.435466-05:00",
+ "updated": "2026-12-30T04:15:20.427419-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3554.78,
-   "feed": "real-time gold (PAXG, matched to spot +13.97)",
-   "time": "2026-12-30T04:05:00-05:00"
+   "price": 3553.59,
+   "feed": "real-time gold (PAXG, matched to spot +13.34)",
+   "time": "2026-12-30T04:10:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "UK house price growth flatlined in 2026 as Iran war drove up borrowing costs - The Guardian",
-    "Saudi project destroys 12,604 mines and other remnants of war in Yemen\u2019s Mukalla district - Arab News",
-    "We\u2019re losing the war on public transport noise - The Spectator"
+    "Not Our War, But Our Interests: Britain and Gulf Security - ORF Middle East",
+    "Palestinian factions reject 'selective' Gaza ceasefire terms - The New Arab",
+    "UK house price growth flatlined in 2026 as Iran war drove up borrowing costs - The Guardian"
    ]
   },
   "today": [
