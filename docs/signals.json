@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T06:35:20.248035-05:00",
+ "updated": "2026-12-30T06:40:20.232264-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3540.8,
-   "feed": "real-time gold (PAXG, matched to spot +14.44)",
-   "time": "2026-12-30T06:30:00-05:00"
+   "price": 3540.72,
+   "feed": "real-time gold (PAXG, matched to spot +15.02)",
+   "time": "2026-12-30T06:35:00-05:00"
   }
  },
  "stats": {
@@ -281,11 +281,11 @@
   ],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Turkey Confirms Russian S-400 Missile Systems Have Left the Country - Modern Diplomacy",
-    "How Elon Musk Became a One-Man Superpower in the Ukraine War - tovima.com",
-    "Aldi sales flatline amid holiday price war with Lidl - The Times"
+    "INSIDE TRUMP\u2019S DECEPTIVE WAR ON IRAN - The Washington Post",
+    "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire - BBC",
+    "Russian strikes leave 223 Ukranian miners trapped hours before ceasefire - The Times"
    ]
   },
   "today": [
