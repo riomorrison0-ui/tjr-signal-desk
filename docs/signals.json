@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T04:50:20.274417-05:00",
+ "updated": "2026-12-30T04:55:20.519734-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3548.02,
-   "feed": "real-time gold (PAXG, matched to spot +14.49)",
-   "time": "2026-12-30T04:45:00-05:00"
+   "price": 3548.4,
+   "feed": "real-time gold (PAXG, matched to spot +14.07)",
+   "time": "2026-12-30T04:50:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "elevated",
    "count": 4,
    "examples": [
-    "Kratos Is Leading Another God Of War After Laufey, Sony Says - IMDb",
-    "Drone and missile concerns. Shield of the Americas leaders sign a joint declaration - Defence24.com",
-    "Singapore and Hong Kong Defy US Unilateral Sanctions Against Iran - WANA News Agency"
+    "Russian businesses offered tax breaks to help recruit troops for Ukraine war - TVP World",
+    "Russia hits Ukraine\u2019s power and water supply hours before two-day ceasefire - Financial Times",
+    "Kratos Is Leading Another God Of War After Laufey, Sony Says - IMDb"
    ]
   },
   "today": [
