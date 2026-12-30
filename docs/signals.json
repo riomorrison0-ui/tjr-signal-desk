@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T20:55:20.286551-05:00",
+ "updated": "2026-12-29T21:00:20.285583-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3555.49,
-   "feed": "real-time gold (PAXG, matched to spot +16.93)",
-   "time": "2026-12-29T20:50:00-05:00"
+   "price": 3550.19,
+   "feed": "real-time gold (PAXG, matched to spot +15.90)",
+   "time": "2026-12-29T20:55:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 8,
    "examples": [
+    "Finland strengthens its air defenses after an incident involving a Russian missile and will spend 80 million euros on a new system - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
     "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire - The Washington Post",
-    "Russian missiles hit Kyiv hours before New Year ceasefire - www.dukagjini.com",
-    "Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasefire - The Guardian"
+    "Russian missiles hit Kyiv hours before New Year ceasefire - dukagjini.com"
    ]
   },
   "today": [
