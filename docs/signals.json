@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T05:20:20.236139-05:00",
+ "updated": "2026-12-30T05:25:20.232407-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3548.38,
-   "feed": "real-time gold (PAXG, matched to spot +15.34)",
-   "time": "2026-12-30T05:15:00-05:00"
+   "price": 3546.82,
+   "feed": "real-time gold (PAXG, matched to spot +14.35)",
+   "time": "2026-12-30T05:20:00-05:00"
   }
  },
  "stats": {
@@ -283,9 +283,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Russian strikes trap miners in Zelenskyy\u2019s hometown hours before holiday ceasefire - NBC News",
     "INSIDE TRUMP\u2019S DECEPTIVE WAR ON IRAN - The Washington Post",
-    "Iran Eyes Higher Military Spending as War Strains Public Finances - The Defense Post",
-    "Belgium Clears Purchase of Brimstone Missile Launchers for MQ-9B Drones - The Defense Post"
+    "War-torn Sudan launches polio vaccine drive in 12 states - The European Sting"
    ]
   },
   "today": [
