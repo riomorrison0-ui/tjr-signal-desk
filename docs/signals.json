@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T14:45:20.227277-05:00",
+ "updated": "2026-12-30T14:50:20.234798-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3526.77,
-   "feed": "real-time gold (PAXG, matched to spot +10.86)",
-   "time": "2026-12-30T14:40:00-05:00"
+   "price": 3525.99,
+   "feed": "real-time gold (PAXG, matched to spot +10.95)",
+   "time": "2026-12-30T14:45:00-05:00"
   }
  },
  "stats": {
@@ -276,11 +276,11 @@
   "next": [],
   "risk": {
    "level": "elevated",
-   "count": 4,
+   "count": 3,
    "examples": [
-    "Cuban president vows never to surrender as world leaders condemn Trump\u2019s airstrike - The Guardian",
     "Russia intensifies strikes ahead of ceasefires in tactic echoing World War I \u2013 Czech analyst - Ukrinform",
-    "American nuclear missile flies four thousand miles in test - UK Defence Journal"
+    "American nuclear missile flies four thousand miles in test - UK Defence Journal",
+    "Russia and Ukraine carry out deadly strikes ahead of New Year ceasefire - Nacionale"
    ]
   },
   "today": [
