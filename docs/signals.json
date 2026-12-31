@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T00:40:20.372977-05:00",
+ "updated": "2026-12-31T00:45:20.372008-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3563.35,
-   "feed": "real-time gold (PAXG, matched to spot +16.37)",
-   "time": "2026-12-31T00:35:00-05:00"
+   "price": 3564.6,
+   "feed": "real-time gold (PAXG, matched to spot +17.76)",
+   "time": "2026-12-31T00:40:00-05:00"
   }
  },
  "stats": {
@@ -278,9 +278,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "China fines Meituan, Alibaba platforms amid food-delivery price-war crackdown - MLex",
     "From Gaza to Mexico: Palestinians build new lives after fleeing war - The National",
-    "Wheat Set for First Annual Gain Since 2022 on War Disruptions - Bloomberg.com",
-    "How Tehran\u2019s Secret Plans, and a Critical Mistake, Reshaped the Iran War - The New York Times"
+    "Wheat Set for First Annual Gain Since 2022 on War Disruptions - Bloomberg.com"
    ]
   },
   "today": [
