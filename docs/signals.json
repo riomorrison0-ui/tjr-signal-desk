@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T05:30:20.350064-05:00",
+ "updated": "2026-12-31T05:35:20.390578-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3550.91,
-   "feed": "real-time gold (PAXG, matched to spot +14.36)",
-   "time": "2026-12-31T05:25:00-05:00"
+   "price": 3550.95,
+   "feed": "real-time gold (PAXG, matched to spot +14.98)",
+   "time": "2026-12-31T05:30:00-05:00"
   }
  },
  "stats": {
@@ -278,9 +278,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan - Al Jazeera",
-    "T\u00fcrkiye Says US Must Lift Sanctions, Restrictions After Removal of S-400 Systems - ASHARQ AL-AWSAT English",
-    "Middle East war: Fresh vessel attacks rock Persian Gulf as 2026 draws to a close - www.engine.online"
+    "Russian Army Accuses Ukraine of Violating New Year\u2019s Ceasefire as Prisoner Swap Concludes - The Moscow Times",
+    "Strait of Hormuz traffic remains 81% below pre-war levels amid war, blockades in 2026 - Anadolu Ajans\u0131",
+    "Turkiye says US must lift sanctions, restrictions after removal of Russian-made S-400 systems - Dawn"
    ]
   },
   "today": [
