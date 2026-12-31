@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T08:20:20.340215-05:00",
+ "updated": "2026-12-31T08:25:20.438212-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3551.42,
-   "feed": "real-time gold (PAXG, matched to spot +14.80)",
-   "time": "2026-12-31T08:15:00-05:00"
+   "price": 3556.16,
+   "feed": "real-time gold (PAXG, matched to spot +17.72)",
+   "time": "2026-12-31T08:20:00-05:00"
   }
  },
  "stats": {
@@ -275,9 +275,13 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 7,
+   "examples": [
+    "Turkey wants US to end sanctions \u2018as soon as possible\u2019 - Macau Business",
+    "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends - The Guardian",
+    "LONDON MARKET CLOSE: Muted end to 2026 marked by war and tech turmoil - London South East"
+   ]
   },
   "today": [
    {
@@ -298,7 +302,7 @@
    }
   ],
   "ok_calendar": true,
-  "ok_headlines": false
+  "ok_headlines": true
  },
  "account": {
   "gbp": 2000.0,
