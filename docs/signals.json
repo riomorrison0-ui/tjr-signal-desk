@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T23:40:20.387432-05:00",
+ "updated": "2026-12-30T23:45:20.797211-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3573.3,
-   "feed": "real-time gold (PAXG, matched to spot +13.41)",
-   "time": "2026-12-30T23:35:00-05:00"
+   "price": 3574.09,
+   "feed": "real-time gold (PAXG, matched to spot +14.75)",
+   "time": "2026-12-30T23:40:00-05:00"
   }
  },
  "stats": {
@@ -278,9 +278,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "Portrait of the week: Trump attacks Cuba, Russia agrees a ceasefire and Poundland is sold - The Spectator",
     "New Year ceasefire between Russia and Ukraine takes effect - after two sides exchange prisoners of war - Sky News",
-    "\u2018What If the World Starts Falling Apart?\u2019: Inside a Tech War Room on Y2K - The New York Times",
-    "Duterte trial in The Hague exposes machinery of drug war killings - World Socialist Web Site"
+    "Ukraine-Russia war latest: New Year ceasefire begins after deadly strikes and prisoner swap - Newswav"
    ]
   },
   "today": [
