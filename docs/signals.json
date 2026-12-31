@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T22:05:20.360102-05:00",
+ "updated": "2026-12-30T22:10:20.369532-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3567.91,
-   "feed": "real-time gold (PAXG, matched to spot +13.22)",
-   "time": "2026-12-30T22:00:00-05:00"
+   "price": 3568.49,
+   "feed": "real-time gold (PAXG, matched to spot +14.16)",
+   "time": "2026-12-30T22:05:00-05:00"
   }
  },
  "stats": {
@@ -276,11 +276,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Russia-Ukraine ceasefire takes effect for New Year - NHK\u30cb\u30e5\u30fc\u30b9",
-    "Russia-Ukraine brief ceasefire takes effect after prisoner swap - Al Jazeera",
-    "UK house price growth flatlined in 2026 as Iran war drove up borrowing costs - The Guardian"
+    "Saudi-led coalition intercepts Houthi ballistic missile targeting Riyadh region - Anadolu Ajans\u0131",
+    "Trump signs law banning prediction bets on war, death - Anadolu Ajans\u0131",
+    "Digital creation of helicopter patrol falsely portrayed as Trump's 'Cuba invasion' - AFP Fact Check"
    ]
   },
   "today": [
