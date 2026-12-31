@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T04:25:20.797610-05:00",
+ "updated": "2026-12-31T04:30:20.747848-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3570.07,
-   "feed": "real-time gold (PAXG, matched to spot +16.66)",
-   "time": "2026-12-31T04:20:00-05:00"
+   "price": 3573.27,
+   "feed": "real-time gold (PAXG, matched to spot +16.23)",
+   "time": "2026-12-31T04:25:00-05:00"
   }
  },
  "stats": {
@@ -279,8 +279,8 @@
    "count": 8,
    "examples": [
     "Latest news on the war in the Middle East. Trump is considering a new wave of attacks against Iran - Il Sole 24 ORE",
-    "Turkey says US must lift sanctions, restrictions after removal of S-400 systems - Reuters",
-    "Iron Dome completes test incorporating \u2018lessons from war, new capabilities\u2019 - The Times of Israel"
+    "Iranian hardliners dismiss US overture as others warn silence could mean war - Iran International",
+    "War, cyberattacks, AI shocks cloud investors\u2019 outlook for 2027 - The Arab Weekly"
    ]
   },
   "today": [
