@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T20:15:20.207635-05:00",
+ "updated": "2026-12-30T20:20:20.210915-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3516.68,
-   "feed": "real-time gold (PAXG, matched to spot +9.73)",
-   "time": "2026-12-30T20:10:00-05:00"
+   "price": 3519.36,
+   "feed": "real-time gold (PAXG, matched to spot +8.82)",
+   "time": "2026-12-30T20:15:00-05:00"
   }
  },
  "stats": {
@@ -275,12 +275,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 7,
+   "level": "elevated",
+   "count": 3,
    "examples": [
-    "Why does Gadarif matter in Sudan\u2019s war? - Al Jazeera",
-    "Second New Year Ceasefire in Ukraine War Takes Effect After Prisoner Swap - upday News",
-    "New Year ceasefire between Russia and Ukraine begins after deadly strikes - Yahoo News Singapore"
+    "Gold set for worst year since 2013 amid war, rate hikes - Crypto Briefing",
+    "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite - Bloomberg.com",
+    "NY Gold Futures Fall for Third Straight Session to $3,532; Cuba Airstrike Concerns Fuel Prolonged Inflation Expectations, Annual Drop of 18% Projected - BigGo Finance"
    ]
   },
   "today": [
