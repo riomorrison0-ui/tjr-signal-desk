@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T16:15:20.199705-05:00",
+ "updated": "2026-12-31T16:21:16.828650-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3575.36,
-   "feed": "real-time gold (PAXG, matched to spot +16.57)",
-   "time": "2026-12-31T16:10:00-05:00"
+   "price": 3576.22,
+   "feed": "real-time gold (PAXG, matched to spot +19.22)",
+   "time": "2026-12-31T16:15:00-05:00"
   }
  },
  "stats": {
@@ -279,13 +279,9 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 5,
-   "examples": [
-    "Putin\u2019s shadow war is already here \u2013 and Article 5 is next - TVP World",
-    "Most Read War on the Rocks Articles of 2026 - War on the Rocks",
-    "Oil Ends Wild Year on High Note as War Drums Resume - Energy Intelligence"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
@@ -306,7 +302,7 @@
    }
   ],
   "ok_calendar": true,
-  "ok_headlines": true
+  "ok_headlines": false
  },
  "account": {
   "gbp": 2000.0,
