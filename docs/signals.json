@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T20:45:20.217438-05:00",
+ "updated": "2026-12-30T20:50:20.207237-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3528.8,
-   "feed": "real-time gold (PAXG, matched to spot +8.71)",
-   "time": "2026-12-30T20:40:00-05:00"
+   "price": 3534.42,
+   "feed": "real-time gold (PAXG, matched to spot +9.90)",
+   "time": "2026-12-30T20:45:00-05:00"
   }
  },
  "stats": {
@@ -280,7 +280,7 @@
    "examples": [
     "New Year ceasefire between Russia and Ukraine begins after deadly strikes - The Japan Times",
     "Cuba vows never to \u2018kneel\u2019 before U.S. in wake of airstrike - The Japan Times",
-    "Ukraine war briefing: New Year truce begins after prisoner exchange and deadly strikes - The Guardian"
+    "White House sends war powers notification on Cuba to Congress - ABC News - Breaking News, Latest News and Videos"
    ]
   },
   "today": [
