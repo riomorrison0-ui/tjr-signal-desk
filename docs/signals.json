@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T13:35:20.318089-05:00",
+ "updated": "2026-12-31T13:40:20.308299-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3587.22,
-   "feed": "real-time gold (PAXG, matched to spot +19.23)",
-   "time": "2026-12-31T13:30:00-05:00"
+   "price": 3585.03,
+   "feed": "real-time gold (PAXG, matched to spot +17.87)",
+   "time": "2026-12-31T13:35:00-05:00"
   }
  },
  "stats": {
@@ -280,11 +280,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 8,
+   "count": 9,
    "examples": [
-    "War, Invasion and Herring: How to Write a History Book - Medievalists.net",
-    "The Office of Strategic Capital Signs $250 Million Conditional Loan Commitment With Forge - U.S. Department of War (.gov)",
-    "Merz: The 'nightmare' war in Ukraine must end - DW.com"
+    "Russia strike in Ukraine \u2018kills child during ceasefire\u2019 - The Telegraph",
+    "Iran\u2019s foreign minister says country is primed for more war in 2027 - The Washington Post",
+    "War, Invasion and Herring: How to Write a History Book - Medievalists.net"
    ]
   },
   "today": [
