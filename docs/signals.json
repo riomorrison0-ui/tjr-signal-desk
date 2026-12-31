@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T02:15:20.370557-05:00",
+ "updated": "2026-12-31T02:20:20.381613-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3565.1,
-   "feed": "real-time gold (PAXG, matched to spot +16.60)",
-   "time": "2026-12-31T02:10:00-05:00"
+   "price": 3566.21,
+   "feed": "real-time gold (PAXG, matched to spot +15.91)",
+   "time": "2026-12-31T02:15:00-05:00"
   }
  },
  "stats": {
@@ -276,11 +276,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 8,
+   "count": 7,
    "examples": [
+    "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan - Al Jazeera",
     "Seven buses carrying Ukrainian prisoners of war headed to the border for an exchange - Belarusian \u201cmedia\u201d - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "I study war for a living. Here\u2019s why I\u2019m hopeful about 2027 - Al Jazeera",
-    "CIA found Cuba's drones couldn't reach US, no missile program: Reports - T\u00fcrkiye Today"
+    "I study war for a living. Here\u2019s why I\u2019m hopeful about 2027 - Al Jazeera"
    ]
   },
   "today": [
