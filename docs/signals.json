@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T11:15:20.310931-05:00",
+ "updated": "2026-12-31T11:20:20.297056-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3572.22,
-   "feed": "real-time gold (PAXG, matched to spot +19.54)",
-   "time": "2026-12-31T11:10:00-05:00"
+   "price": 3569.51,
+   "feed": "real-time gold (PAXG, matched to spot +17.97)",
+   "time": "2026-12-31T11:15:00-05:00"
   }
  },
  "stats": {
@@ -282,9 +282,9 @@
    "level": "high",
    "count": 8,
    "examples": [
-    "Iran Says It Is Ready For War As Trump Weighs New Strikes - tovima.com",
-    "Iran says it is ready for renewed war as Trump weighs resuming strikes - Yahoo News UK",
-    "Russia Is Reviving World War II Airfields Near Estonia\u2014Could They Become Drone Bases? - UNITED24 Media"
+    "Russia and Ukraine enter 2-day New Year ceasefire and swap hundreds more prisoners - Los Angeles Times",
+    "Ukraine Rings In New Year With Neptune, Missile That Sank Russia\u2019s Black Sea Fleet Flagship Moskva - UNITED24 Media",
+    "New handbook prepares Polish parishes for war - Crux: Covering all things Catholic"
    ]
   },
   "today": [
