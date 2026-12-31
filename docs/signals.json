@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T14:20:20.339376-05:00",
+ "updated": "2026-12-31T14:25:20.377369-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3577.39,
-   "feed": "real-time gold (PAXG, matched to spot +18.37)",
-   "time": "2026-12-31T14:15:00-05:00"
+   "price": 3576.8,
+   "feed": "real-time gold (PAXG, matched to spot +18.59)",
+   "time": "2026-12-31T14:20:00-05:00"
   }
  },
  "stats": {
@@ -280,11 +280,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 9,
+   "count": 7,
    "examples": [
+    "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes - CBC",
     "Iran war raises security concerns ahead of Times Square ball drop - Scripps News",
-    "Iran\u2019s foreign minister says country is primed for more war in 2027 - The Washington Post",
-    "More Prisoners of War Exchanged During Russia-Ukraine Ceasefire - BBC"
+    "Iran\u2019s foreign minister says country is primed for more war in 2027 - The Washington Post"
    ]
   },
   "today": [
