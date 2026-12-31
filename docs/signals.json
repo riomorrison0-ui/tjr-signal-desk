@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T02:30:20.401377-05:00",
+ "updated": "2026-12-31T02:35:20.813950-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3564.07,
-   "feed": "real-time gold (PAXG, matched to spot +15.94)",
-   "time": "2026-12-31T02:25:00-05:00"
+   "price": 3563.01,
+   "feed": "real-time gold (PAXG, matched to spot +15.23)",
+   "time": "2026-12-31T02:30:00-05:00"
   }
  },
  "stats": {
@@ -276,11 +276,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
-    "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan - Al Jazeera",
-    "Seven buses carrying Ukrainian prisoners of war headed to the border for an exchange - Belarusian \u201cmedia\u201d - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "I study war for a living. Here\u2019s why I\u2019m hopeful about 2027 - Al Jazeera"
+    "Iran war fears send oil prices soaring - Israel Hayom",
+    "On the streets of Sudan, hopes of unity fade as war barrels into 2027 - Al Jazeera",
+    "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan - Al Jazeera"
    ]
   },
   "today": [
