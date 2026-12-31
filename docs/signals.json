@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T11:30:20.326229-05:00",
+ "updated": "2026-12-31T11:35:20.368197-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3572.61,
-   "feed": "real-time gold (PAXG, matched to spot +20.10)",
-   "time": "2026-12-31T11:25:00-05:00"
+   "price": 3578.39,
+   "feed": "real-time gold (PAXG, matched to spot +18.93)",
+   "time": "2026-12-31T11:30:00-05:00"
   }
  },
  "stats": {
@@ -282,9 +282,9 @@
    "level": "high",
    "count": 8,
    "examples": [
-    "Russia and Ukraine enter 2-day New Year ceasefire and swap hundreds more prisoners - Los Angeles Times",
-    "Ukraine Rings In New Year With Neptune, Missile That Sank Russia\u2019s Black Sea Fleet Flagship Moskva - UNITED24 Media",
-    "New handbook prepares Polish parishes for war - Crux: Covering all things Catholic"
+    "Why Putin finally admitted that a Russian cruise missile entered NATO territory - France 24",
+    "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
+    "Gaza's deadly 'ceasefire' drags on despite new Israeli leader Gadi Eisenkot - Le Monde.fr"
    ]
   },
   "today": [
