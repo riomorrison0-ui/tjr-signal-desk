@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T03:15:20.805211-05:00",
+ "updated": "2026-12-31T03:20:20.406369-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3561.49,
-   "feed": "real-time gold (PAXG, matched to spot +17.32)",
-   "time": "2026-12-31T03:10:00-05:00"
+   "price": 3562.27,
+   "feed": "real-time gold (PAXG, matched to spot +16.25)",
+   "time": "2026-12-31T03:15:00-05:00"
   }
  },
  "stats": {
@@ -278,9 +278,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Europe\u2019s Dockworkers Unite Against War: Building a Global Workers\u2019 Movement - Savage Minds | Substack",
-    "Secret RAND Study: US Missile Stocks Run Low - MiGFlug",
-    "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite - Bloomberg.com"
+    "Iran foreign minister says country is ready for war - Arab News",
+    "Iran rations psychiatric drugs and firms cut production as war trauma mounts - Iran International",
+    "Missile War Monitor: New Year truce quietens the long-range war after Russia's 55-missile barrage and a deadly strike on Lgov - IntelliNews"
    ]
   },
   "today": [
