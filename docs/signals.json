@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T12:30:20.373807-05:00",
+ "updated": "2026-12-31T12:35:20.633857-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3577.14,
-   "feed": "real-time gold (PAXG, matched to spot +20.00)",
-   "time": "2026-12-31T12:25:00-05:00"
+   "price": 3574.2,
+   "feed": "real-time gold (PAXG, matched to spot +18.46)",
+   "time": "2026-12-31T12:30:00-05:00"
   }
  },
  "stats": {
@@ -280,11 +280,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 8,
+   "count": 9,
    "examples": [
+    "Russia and Ukraine exchange prisoners but accuse each other of violating ceasefire - NBC News",
     "Russian drone kills teen in Kharkiv amid ceasefire, Ukrainian mayor says - POLITICO.eu",
-    "Russians scale back New Year feasts as war pushes up prices - novanews.co.za",
-    "Ukraine on high alert amid two-day Russia ceasefire and prisoner exchange - Channel 4"
+    "Russians scale back New Year feasts as war pushes up prices - novanews.co.za"
    ]
   },
   "today": [
