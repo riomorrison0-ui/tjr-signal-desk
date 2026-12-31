@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-31T09:25:20.282342-05:00",
+ "updated": "2026-12-31T09:30:20.362285-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3587.85,
-   "feed": "real-time gold (PAXG, matched to spot +17.04)",
-   "time": "2026-12-31T09:20:00-05:00"
+   "price": 3586.97,
+   "feed": "real-time gold (PAXG, matched to spot +22.12)",
+   "time": "2026-12-31T09:25:00-05:00"
   }
  },
  "stats": {
-  "trades": 63,
+  "trades": 64,
   "wins": 34,
-  "win_rate": 54.0,
-  "total_r": -4.5,
-  "avg_r": -0.071,
-  "balance": 1898.83,
+  "win_rate": 53.1,
+  "total_r": -5.5,
+  "avg_r": -0.086,
+  "balance": 1862.96,
   "start_balance": 2000.0,
   "curve": [
    {
@@ -268,6 +268,10 @@
    {
     "t": "2026-12-30T11:05:00-05:00",
     "balance": 1898.83
+   },
+   {
+    "t": "2026-12-31T09:20:00-05:00",
+    "balance": 1862.96
    }
   ]
  },
@@ -275,9 +279,13 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 9,
+   "examples": [
+    "Zelensky Urges Stand Against War Everywhere, Rebukes Russia on Cuba - ClashReport",
+    "How Hard Did Ukraine Hit Russia\u2019s War Machine in 2026? A Year of Deep Strikes in Numbers - UNITED24 Media",
+    "Russia and Ukraine begin two-day ceasefire and swap hundreds more prisoners - The Irish News"
+   ]
   },
   "today": [
    {
@@ -6963,12 +6971,14 @@
    "bias": "",
    "killzone": "",
    "valid_until": "2026-12-31T09:00:00-05:00",
-   "status": "open",
+   "status": "loss",
    "fill_time": "2026-12-31T09:00:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
+   "exit_time": "2026-12-31T09:20:00-05:00",
+   "exit_price": 3590.65,
+   "r": -1.0,
+   "notes": [
+    "legs: TP1 sl, TP3 sl"
+   ],
    "strategy": "rsi2",
    "entry_type": "market",
    "hold_until": "2027-01-10T09:00:00-05:00",
@@ -6986,20 +6996,27 @@
      "tp": 3556.96,
      "r_mult": 0.5,
      "lots": 0.01,
-     "status": "open"
+     "status": "sl",
+     "exit_price": 3590.65,
+     "exit_time": "2026-12-31T09:20:00-05:00",
+     "r": -1.013
     },
     {
      "n": 3,
      "tp": 3534.5,
      "r_mult": 1.5,
      "lots": 0.01,
-     "status": "open"
+     "status": "sl",
+     "exit_price": 3590.65,
+     "exit_time": "2026-12-31T09:20:00-05:00",
+     "r": -1.013
     }
    ],
    "news": {
     "risk": "high",
     "next": null
-   }
+   },
+   "pnl_gbp": -35.87
   },
   {
    "id": "XAUUSD-rsi2-20261230-1355-SELL",
