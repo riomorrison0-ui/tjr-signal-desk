@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T22:50:20.777425-05:00",
+ "updated": "2026-12-30T22:55:20.404185-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3569.39,
-   "feed": "real-time gold (PAXG, matched to spot +16.21)",
-   "time": "2026-12-30T22:45:00-05:00"
+   "price": 3571.09,
+   "feed": "real-time gold (PAXG, matched to spot +16.10)",
+   "time": "2026-12-30T22:50:00-05:00"
   }
  },
  "stats": {
@@ -278,9 +278,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Iran War: Trump Signals No Rush on Strikes as Israel Stays on High Alert - Around Prague",
-    "Before New Year\u2019s ceasefire, Russia plunges most of Kyiv into darkness - Firstpost",
-    "Saudi-led coalition intercepts Houthi ballistic missile targeting Riyadh region - Anadolu Ajans\u0131"
+    "Duterte trial in The Hague exposes machinery of drug war killings - World Socialist Web Site",
+    "For Cubans worn by sanctions, bombs add fear to hunger - China Daily",
+    "Iran War: Trump Signals No Rush on Strikes as Israel Stays on High Alert - Around Prague"
    ]
   },
   "today": [
