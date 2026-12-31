@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T21:50:20.463051-05:00",
+ "updated": "2026-12-30T21:55:20.370650-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3554.09,
-   "feed": "real-time gold (PAXG, matched to spot +15.87)",
-   "time": "2026-12-30T21:45:00-05:00"
+   "price": 3563.64,
+   "feed": "real-time gold (PAXG, matched to spot +15.44)",
+   "time": "2026-12-30T21:50:00-05:00"
   }
  },
  "stats": {
@@ -278,9 +278,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Russia-Ukraine ceasefire takes effect for New Year - NHK\u30cb\u30e5\u30fc\u30b9",
     "Russia-Ukraine brief ceasefire takes effect after prisoner swap - Al Jazeera",
-    "World bids farewell to year of war, AI fears and climate devastation - The Japan Times",
-    "Trump sends formal war powers notification on Cuba to Congress - NBC News"
+    "UK house price growth flatlined in 2026 as Iran war drove up borrowing costs - The Guardian"
    ]
   },
   "today": [
