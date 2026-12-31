@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T06:00:20.342001-05:00",
+ "updated": "2026-12-31T06:05:20.715856-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3551.39,
-   "feed": "real-time gold (PAXG, matched to spot +17.49)",
-   "time": "2026-12-31T05:55:00-05:00"
+   "price": 3553.13,
+   "feed": "real-time gold (PAXG, matched to spot +17.09)",
+   "time": "2026-12-31T06:00:00-05:00"
   }
  },
  "stats": {
@@ -278,9 +278,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Araghchi says Iran ready for war as Trump weighs renewed strikes - Rudaw",
-    "Iran\u2019s foreign minister says his country is ready for war, and other Mideast news - \u5df4\u58eb\u7684\u5831",
-    "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners - Houston Public Media"
+    "Oil prices post biggest daily gain since September amid Iran war fears - T\u00fcrkiye Today",
+    "China's Humanoid Robot Rental Boom Turns Into Price War, Squeezing New Entrants - Yicai Global",
+    "Ukraine and Russia swap more prisoners as New Year's ceasefire takes effect - CBS News"
    ]
   },
   "today": [
