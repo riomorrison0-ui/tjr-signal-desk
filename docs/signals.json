@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T19:25:20.241903-05:00",
+ "updated": "2026-12-30T19:30:20.286858-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3519.12,
-   "feed": "real-time gold (PAXG, matched to spot +9.22)",
-   "time": "2026-12-30T19:20:00-05:00"
+   "price": 3519.64,
+   "feed": "real-time gold (PAXG, matched to spot +9.33)",
+   "time": "2026-12-30T19:25:00-05:00"
   }
  },
  "stats": {
@@ -278,9 +278,9 @@
    "level": "high",
    "count": 7,
    "examples": [
+    "Why does Gadarif matter in Sudan\u2019s war? - Al Jazeera",
     "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines - Al Jazeera",
-    "New Year ceasefire between Russia and Ukraine begins after deadly strikes - Canadian Affairs",
-    "Zelensky: war will last until the US condemns Putin's cynicism - Around Prague"
+    "New Year ceasefire between Russia and Ukraine begins after deadly strikes - Canadian Affairs"
    ]
   },
   "today": [
