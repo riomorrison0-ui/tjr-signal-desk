@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T03:00:20.366656-05:00",
+ "updated": "2026-12-31T03:05:20.365744-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3563.82,
-   "feed": "real-time gold (PAXG, matched to spot +15.43)",
-   "time": "2026-12-31T02:55:00-05:00"
+   "price": 3561.28,
+   "feed": "real-time gold (PAXG, matched to spot +16.06)",
+   "time": "2026-12-31T03:00:00-05:00"
   }
  },
  "stats": {
@@ -278,9 +278,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "A year marine war risk insurance will never forget - Lloyd's List",
-    "New Year Ceasefire Between Russia and Ukraine Appears to Be Holding - albania daily news",
-    "Israeli airstrike, gunfire injure 4 Palestinians in Gaza City in fresh ceasefire violations - Anadolu Ajans\u0131"
+    "Europe\u2019s Dockworkers Unite Against War: Building a Global Workers\u2019 Movement - Savage Minds | Substack",
+    "Secret RAND Study: US Missile Stocks Run Low - MiGFlug",
+    "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite - Bloomberg.com"
    ]
   },
   "today": [
