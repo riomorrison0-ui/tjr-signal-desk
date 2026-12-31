@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T00:55:20.362596-05:00",
+ "updated": "2026-12-31T01:00:20.387098-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3567.78,
-   "feed": "real-time gold (PAXG, matched to spot +16.67)",
-   "time": "2026-12-31T00:50:00-05:00"
+   "price": 3567.65,
+   "feed": "real-time gold (PAXG, matched to spot +14.53)",
+   "time": "2026-12-31T00:55:00-05:00"
   }
  },
  "stats": {
@@ -278,9 +278,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "US monitors New Year ceasefire as 2nd Russia-Ukraine holiday truce underway - The Kyiv Independent",
     "China fines Meituan, Alibaba platforms amid food-delivery price-war crackdown - MLex",
-    "From Gaza to Mexico: Palestinians build new lives after fleeing war - The National",
-    "Wheat Set for First Annual Gain Since 2022 on War Disruptions - Bloomberg.com"
+    "From Gaza to Mexico: Palestinians build new lives after fleeing war - The National"
    ]
   },
   "today": [
