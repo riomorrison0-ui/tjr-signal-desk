@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T00:25:20.567522-05:00",
+ "updated": "2026-12-31T00:30:20.563020-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3569.57,
-   "feed": "real-time gold (PAXG, matched to spot +17.12)",
-   "time": "2026-12-31T00:20:00-05:00"
+   "price": 3561.95,
+   "feed": "real-time gold (PAXG, matched to spot +15.98)",
+   "time": "2026-12-31T00:25:00-05:00"
   }
  },
  "stats": {
@@ -278,9 +278,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "From Gaza to Mexico: Palestinians build new lives after fleeing war - www.thenationalnews.com",
-    "How Tehran\u2019s Secret Plans, and a Critical Mistake, Reshaped the Iran War - The New York Times",
-    "Analysis: Is 2027 the year that Russia\u2019s war in Ukraine finally ends? - CNN"
+    "From Gaza to Mexico: Palestinians build new lives after fleeing war - The National",
+    "Wheat Set for First Annual Gain Since 2022 on War Disruptions - Bloomberg.com",
+    "How Tehran\u2019s Secret Plans, and a Critical Mistake, Reshaped the Iran War - The New York Times"
    ]
   },
   "today": [
