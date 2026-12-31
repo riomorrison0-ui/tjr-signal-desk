@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T04:40:20.373297-05:00",
+ "updated": "2026-12-31T04:45:20.756580-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3569.45,
-   "feed": "real-time gold (PAXG, matched to spot +16.64)",
-   "time": "2026-12-31T04:35:00-05:00"
+   "price": 3567.45,
+   "feed": "real-time gold (PAXG, matched to spot +16.05)",
+   "time": "2026-12-31T04:40:00-05:00"
   }
  },
  "stats": {
@@ -278,9 +278,9 @@
    "level": "high",
    "count": 8,
    "examples": [
-    "Latest news on the war in the Middle East. Trump is considering a new wave of attacks against Iran - Il Sole 24 ORE",
-    "Iranian hardliners dismiss US overture as others warn silence could mean war - Iran International",
-    "War, cyberattacks, AI shocks cloud investors\u2019 outlook for 2027 - The Arab Weekly"
+    "Ten events that defined 2026: War in Iran, French student protests and the US midterms 'blunami' - France 24",
+    "Investors brace for a volatile 2027 amid war, cyber and AI risks - Middle East Online",
+    "Turkey says US must lift sanctions, restrictions after removal of S-400 systems - Reuters"
    ]
   },
   "today": [
