@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T04:55:20.379777-05:00",
+ "updated": "2026-12-31T05:00:20.369000-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3565.31,
-   "feed": "real-time gold (PAXG, matched to spot +13.68)",
-   "time": "2026-12-31T04:50:00-05:00"
+   "price": 3566.01,
+   "feed": "real-time gold (PAXG, matched to spot +16.28)",
+   "time": "2026-12-31T04:55:00-05:00"
   }
  },
  "stats": {
@@ -276,11 +276,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 8,
+   "count": 6,
    "examples": [
-    "Ten events that defined 2026: War in Iran, French student protests and the US midterms 'blunami' - France 24",
-    "Investors brace for a volatile 2027 amid war, cyber and AI risks - Middle East Online",
-    "Turkey says US must lift sanctions, restrictions after removal of S-400 systems - Reuters"
+    "The Machine Invented the Target. Who Answers for It? - Modern War Institute -",
+    "Palestinians hope 2027 finally brings peace after years of Israel\u2019s war - Al Jazeera",
+    "Russia and Ukraine set to begin temporary ceasefire - NPR"
    ]
   },
   "today": [
