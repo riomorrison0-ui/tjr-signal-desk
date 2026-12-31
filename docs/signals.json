@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T09:05:20.363993-05:00",
+ "updated": "2026-12-31T09:10:20.788489-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3574.07,
-   "feed": "real-time gold (PAXG, matched to spot +19.58)",
-   "time": "2026-12-31T09:00:00-05:00"
+   "price": 3583.82,
+   "feed": "real-time gold (PAXG, matched to spot +19.50)",
+   "time": "2026-12-31T09:05:00-05:00"
   }
  },
  "stats": {
@@ -276,11 +276,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 7,
    "examples": [
-    "Test of Iron Dome capabilities, incorporating lessons learned from the war, successfully completed - GOV.IL",
-    "Muted end to 2026 marked by war and tech turmoil - London Evening Standard",
-    "Child killed, 2 other people injured in Kharkiv as Russia violates New Year's ceasefire - The Kyiv Independent"
+    "New Year ceasefire between Russia and Ukraine takes effect - after two sides exchange hundreds of prisoners of war - Sky News",
+    "FTSE 100 broke records in 2026 amid turmoil of Iran war - The Independent",
+    "The Incoming Congress and the Iran War - Gulf International Forum"
    ]
   },
   "today": [
