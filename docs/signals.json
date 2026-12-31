@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T11:45:20.335879-05:00",
+ "updated": "2026-12-31T11:50:20.291424-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3576.24,
-   "feed": "real-time gold (PAXG, matched to spot +18.68)",
-   "time": "2026-12-31T11:40:00-05:00"
+   "price": 3576.29,
+   "feed": "real-time gold (PAXG, matched to spot +18.72)",
+   "time": "2026-12-31T11:45:00-05:00"
   }
  },
  "stats": {
@@ -280,11 +280,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 8,
+   "count": 7,
    "examples": [
+    "Putin New Year Address 2027: War Support Praised, No Truce Mentioned - ClashReport",
     "Why Putin finally admitted that a Russian cruise missile entered NATO territory - France 24",
-    "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
-    "Gaza's deadly 'ceasefire' drags on despite new Israeli leader Gadi Eisenkot - Le Monde.fr"
+    "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters"
    ]
   },
   "today": [
