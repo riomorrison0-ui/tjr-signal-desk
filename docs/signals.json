@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T05:45:20.353978-05:00",
+ "updated": "2026-12-31T05:50:20.348400-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3553.24,
-   "feed": "real-time gold (PAXG, matched to spot +15.29)",
-   "time": "2026-12-31T05:40:00-05:00"
+   "price": 3553.11,
+   "feed": "real-time gold (PAXG, matched to spot +15.78)",
+   "time": "2026-12-31T05:45:00-05:00"
   }
  },
  "stats": {
@@ -278,9 +278,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Russian Army Accuses Ukraine of Violating New Year\u2019s Ceasefire as Prisoner Swap Concludes - The Moscow Times",
-    "Strait of Hormuz traffic remains 81% below pre-war levels amid war, blockades in 2026 - Anadolu Ajans\u0131",
-    "Turkiye says US must lift sanctions, restrictions after removal of Russian-made S-400 systems - Dawn"
+    "Araghchi says Iran ready for war as Trump weighs renewed strikes - Rudaw",
+    "Iran\u2019s foreign minister says his country is ready for war, and other Mideast news - \u5df4\u58eb\u7684\u5831",
+    "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners - Houston Public Media"
    ]
   },
   "today": [
