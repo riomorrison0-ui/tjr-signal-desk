@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T10:25:20.461468-05:00",
+ "updated": "2026-12-31T10:30:20.333097-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3582.79,
-   "feed": "real-time gold (PAXG, matched to spot +18.82)",
-   "time": "2026-12-31T10:20:00-05:00"
+   "price": 3584.28,
+   "feed": "real-time gold (PAXG, matched to spot +21.02)",
+   "time": "2026-12-31T10:25:00-05:00"
   }
  },
  "stats": {
@@ -282,9 +282,9 @@
    "level": "high",
    "count": 8,
    "examples": [
+    "Ukraine and Russia swap more prisoners as New Year's ceasefire takes effect - CBS News",
     "Pezeshkian says Iran faces \u2018full-scale economic war\u2019 - Middle East Eye",
-    "Iran warns it is ready for return to war as Trump said to mull resuming strikes - Reuters",
-    "Iran declares \u2018we are ready for war\u2019 in response to Trump\u2019s new threat - The Independent"
+    "Iran warns it is ready for return to war as Trump said to mull resuming strikes - Reuters"
    ]
   },
   "today": [
