@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T01:30:20.393283-05:00",
+ "updated": "2026-12-31T01:35:20.427381-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3566.21,
-   "feed": "real-time gold (PAXG, matched to spot +15.32)",
-   "time": "2026-12-31T01:25:00-05:00"
+   "price": 3566.29,
+   "feed": "real-time gold (PAXG, matched to spot +17.03)",
+   "time": "2026-12-31T01:30:00-05:00"
   }
  },
  "stats": {
@@ -276,11 +276,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
-    "Gaza in 2027: awaiting a new start amid a post-war power control - Al Majalla",
-    "ABS-CBN News. . Second two-day ceasefire between Ukraine, Russia now in effect #ANCHeadlines - Facebook",
-    "US monitors New Year ceasefire as 2nd Russia-Ukraine holiday truce underway - The Kyiv Independent"
+    "Airstrike in Gaza Kills 2 as Israel Proposes Pilot Plan to Disarm Hamas - ASHARQ AL-AWSAT English",
+    "Could War, Cyberattacks and the AI Race Trigger Another Market Shock in 2027? - Modern Diplomacy",
+    "'Main hittas' named as Toxteth 'turf war' intel shared on TikTok - Liverpool Echo"
    ]
   },
   "today": [
