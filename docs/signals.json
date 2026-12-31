@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T23:05:20.385768-05:00",
+ "updated": "2026-12-30T23:10:20.804486-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3575.76,
-   "feed": "real-time gold (PAXG, matched to spot +14.07)",
-   "time": "2026-12-30T23:00:00-05:00"
+   "price": 3576.32,
+   "feed": "real-time gold (PAXG, matched to spot +16.20)",
+   "time": "2026-12-30T23:05:00-05:00"
   }
  },
  "stats": {
@@ -278,9 +278,9 @@
    "level": "high",
    "count": 6,
    "examples": [
+    "\u2018What If the World Starts Falling Apart?\u2019: Inside a Tech War Room on Y2K - The New York Times",
     "Duterte trial in The Hague exposes machinery of drug war killings - World Socialist Web Site",
-    "For Cubans worn by sanctions, bombs add fear to hunger - China Daily",
-    "Iran War: Trump Signals No Rush on Strikes as Israel Stays on High Alert - Around Prague"
+    "For Cubans worn by sanctions, bombs add fear to hunger - China Daily"
    ]
   },
   "today": [
