@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T12:50:20.353820-05:00",
+ "updated": "2026-12-31T12:55:20.296715-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3572.37,
-   "feed": "real-time gold (PAXG, matched to spot +19.52)",
-   "time": "2026-12-31T12:45:00-05:00"
+   "price": 3573.21,
+   "feed": "real-time gold (PAXG, matched to spot +20.06)",
+   "time": "2026-12-31T12:50:00-05:00"
   }
  },
  "stats": {
@@ -280,11 +280,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 9,
+   "count": 8,
    "examples": [
-    "Russia and Ukraine exchange prisoners but accuse each other of violating ceasefire - NBC News",
-    "Russian drone kills teen in Kharkiv amid ceasefire, Ukrainian mayor says - POLITICO.eu",
-    "Russians scale back New Year feasts as war pushes up prices - novanews.co.za"
+    "Russia and Ukraine enter 2-day New Year\u2019s ceasefire and swap hundreds more prisoners - AP News",
+    "Military Police Hone Emergency Response Tactics in Germany - U.S. Department of War (.gov)",
+    "Ukraine Says 37 of 87 Identified Parts in Russia\u2019s Kh-69 Missile Are US-Made - The Defense Post"
    ]
   },
   "today": [
