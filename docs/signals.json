@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T13:50:20.681352-05:00",
+ "updated": "2026-12-31T13:55:20.300378-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3575.45,
-   "feed": "real-time gold (PAXG, matched to spot +19.76)",
-   "time": "2026-12-31T13:45:00-05:00"
+   "price": 3579.97,
+   "feed": "real-time gold (PAXG, matched to spot +19.58)",
+   "time": "2026-12-31T13:50:00-05:00"
   }
  },
  "stats": {
@@ -282,9 +282,9 @@
    "level": "high",
    "count": 9,
    "examples": [
-    "Russia strike in Ukraine \u2018kills child during ceasefire\u2019 - The Telegraph",
-    "Iran\u2019s foreign minister says country is primed for more war in 2027 - The Washington Post",
-    "War, Invasion and Herring: How to Write a History Book - Medievalists.net"
+    "More Prisoners of War Exchanged During Russia-Ukraine Ceasefire - BBC",
+    "Long Rates Up since War\u2019s Start -Term Spreads Shrinking - Econbrowser",
+    "Russia strike \u2018kills child during ceasefire\u2019 - The Telegraph"
    ]
   },
   "today": [
