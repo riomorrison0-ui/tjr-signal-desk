@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T08:50:20.353040-05:00",
+ "updated": "2026-12-31T08:55:20.351559-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3568.01,
-   "feed": "real-time gold (PAXG, matched to spot +17.62)",
-   "time": "2026-12-31T08:45:00-05:00"
+   "price": 3568.09,
+   "feed": "real-time gold (PAXG, matched to spot +18.87)",
+   "time": "2026-12-31T08:50:00-05:00"
   }
  },
  "stats": {
@@ -276,11 +276,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Kremlin-linked tech is Putin\u2019s secret weapon in Russia\u2019s shadow war - Atlantic Council",
-    "Russia and Ukraine trade ceasefire violation accusations as POWs exchanged - NBC News",
-    "Turkey wants US to end sanctions \u2018as soon as possible\u2019 - Macau Business"
+    "Test of Iron Dome capabilities, incorporating lessons learned from the war, successfully completed - GOV.IL",
+    "Muted end to 2026 marked by war and tech turmoil - London Evening Standard",
+    "Child killed, 2 other people injured in Kharkiv as Russia violates New Year's ceasefire - The Kyiv Independent"
    ]
   },
   "today": [
