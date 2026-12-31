@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T01:45:20.819372-05:00",
+ "updated": "2026-12-31T01:50:20.788678-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3568.51,
-   "feed": "real-time gold (PAXG, matched to spot +14.04)",
-   "time": "2026-12-31T01:40:00-05:00"
+   "price": 3570.57,
+   "feed": "real-time gold (PAXG, matched to spot +15.29)",
+   "time": "2026-12-31T01:45:00-05:00"
   }
  },
  "stats": {
@@ -276,11 +276,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 8,
    "examples": [
-    "Airstrike in Gaza Kills 2 as Israel Proposes Pilot Plan to Disarm Hamas - ASHARQ AL-AWSAT English",
-    "Could War, Cyberattacks and the AI Race Trigger Another Market Shock in 2027? - Modern Diplomacy",
-    "'Main hittas' named as Toxteth 'turf war' intel shared on TikTok - Liverpool Echo"
+    "I study war for a living. Here\u2019s why I\u2019m hopeful about 2027 - Al Jazeera",
+    "CIA found Cuba's drones couldn't reach US, no missile program: Reports - T\u00fcrkiye Today",
+    "Airstrike in Gaza Kills 2 as Israel Proposes Pilot Plan to Disarm Hamas - ASHARQ AL-AWSAT English"
    ]
   },
   "today": [
