@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T21:00:20.204199-05:00",
+ "updated": "2026-12-30T21:05:20.198575-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3531.2,
-   "feed": "real-time gold (PAXG, matched to spot +9.88)",
-   "time": "2026-12-30T20:55:00-05:00"
+   "price": 3532.2,
+   "feed": "real-time gold (PAXG, matched to spot +9.95)",
+   "time": "2026-12-30T21:00:00-05:00"
   }
  },
  "stats": {
@@ -276,11 +276,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 8,
+   "count": 7,
    "examples": [
+    "Is the Cold War Heating Up? - The Times of Israel",
     "New Year ceasefire between Russia and Ukraine begins after deadly strikes - The Japan Times",
-    "Cuba vows never to \u2018kneel\u2019 before U.S. in wake of airstrike - The Japan Times",
-    "White House sends war powers notification on Cuba to Congress - ABC News - Breaking News, Latest News and Videos"
+    "Cuba vows never to \u2018kneel\u2019 before U.S. in wake of airstrike - The Japan Times"
    ]
   },
   "today": [
