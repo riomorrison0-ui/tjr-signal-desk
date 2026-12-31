@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T09:55:20.349682-05:00",
+ "updated": "2026-12-31T10:00:20.324592-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3572.9,
-   "feed": "real-time gold (PAXG, matched to spot +15.13)",
-   "time": "2026-12-31T09:50:00-05:00"
+   "price": 3579.18,
+   "feed": "real-time gold (PAXG, matched to spot +15.74)",
+   "time": "2026-12-31T09:55:00-05:00"
   }
  },
  "stats": {
@@ -282,9 +282,9 @@
    "level": "high",
    "count": 8,
    "examples": [
-    "Ukraine's 2026 in 10 charts: war, strikes, losses and aid - The Kyiv Independent",
-    "Is the China-US Trade War About to Restart? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
-    "Child killed by Russian drone in violation of ceasefire, Kyiv says - The Times"
+    "Iran declares \u2018we are ready for war\u2019 in response to Trump\u2019s new threat - The Independent",
+    "New Year ceasefire: Moscow accuses Kyiv of hundreds of violations - Around Prague",
+    "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold | BBC News - Modern Ghana"
    ]
   },
   "today": [
