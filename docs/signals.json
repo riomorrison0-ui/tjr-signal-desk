@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T02:45:20.366554-05:00",
+ "updated": "2026-12-31T02:50:20.399682-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3561.24,
-   "feed": "real-time gold (PAXG, matched to spot +15.92)",
-   "time": "2026-12-31T02:40:00-05:00"
+   "price": 3562.23,
+   "feed": "real-time gold (PAXG, matched to spot +16.96)",
+   "time": "2026-12-31T02:45:00-05:00"
   }
  },
  "stats": {
@@ -276,11 +276,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
-    "Iran war fears send oil prices soaring - Israel Hayom",
-    "On the streets of Sudan, hopes of unity fade as war barrels into 2027 - Al Jazeera",
-    "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan - Al Jazeera"
+    "A year marine war risk insurance will never forget - Lloyd's List",
+    "New Year Ceasefire Between Russia and Ukraine Appears to Be Holding - albania daily news",
+    "Israeli airstrike, gunfire injure 4 Palestinians in Gaza City in fresh ceasefire violations - Anadolu Ajans\u0131"
    ]
   },
   "today": [
