@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T06:15:20.388831-05:00",
+ "updated": "2026-12-31T06:20:20.342980-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3554.45,
-   "feed": "real-time gold (PAXG, matched to spot +16.74)",
-   "time": "2026-12-31T06:10:00-05:00"
+   "price": 3555.95,
+   "feed": "real-time gold (PAXG, matched to spot +15.20)",
+   "time": "2026-12-31T06:15:00-05:00"
   }
  },
  "stats": {
@@ -278,9 +278,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Oil prices post biggest daily gain since September amid Iran war fears - T\u00fcrkiye Today",
-    "China's Humanoid Robot Rental Boom Turns Into Price War, Squeezing New Entrants - Yicai Global",
-    "Ukraine and Russia swap more prisoners as New Year's ceasefire takes effect - CBS News"
+    "Nostradamus\u2019 2027 predictions revealed - from Black Sea war & chaos in France to hidden treasure find & \u2018celestial fire\u2019 - The Sun",
+    "Finnish President Alexander Stubb: \u201cWe Do Not Want the War to Spread to the Baltic\u201d - Le Figaro",
+    "Turkey wants US to end sanctions 'as soon as possible' - The New Arab"
    ]
   },
   "today": [
