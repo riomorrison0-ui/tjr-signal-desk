@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T09:10:20.788489-05:00",
+ "updated": "2026-12-31T09:11:49.543133-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3583.82,
-   "feed": "real-time gold (PAXG, matched to spot +19.50)",
+   "price": 3583.99,
+   "feed": "real-time gold (PAXG, matched to spot +19.67)",
    "time": "2026-12-31T09:05:00-05:00"
   }
  },
@@ -275,13 +275,9 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 7,
-   "examples": [
-    "New Year ceasefire between Russia and Ukraine takes effect - after two sides exchange hundreds of prisoners of war - Sky News",
-    "FTSE 100 broke records in 2026 amid turmoil of Iran war - The Independent",
-    "The Incoming Congress and the Iran War - Gulf International Forum"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
@@ -308,8 +304,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 50.76,
-  "gbpusd": 1.26908
+  "stop_cap_usd": 50.84,
+  "gbpusd": 1.27105
  },
  "backtest": {
   "portfolio": {
