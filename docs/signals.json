@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T15:40:20.211071-05:00",
+ "updated": "2026-12-31T15:45:20.253044-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3574.86,
-   "feed": "real-time gold (PAXG, matched to spot +18.26)",
-   "time": "2026-12-31T15:35:00-05:00"
+   "price": 3571.85,
+   "feed": "real-time gold (PAXG, matched to spot +16.13)",
+   "time": "2026-12-31T15:40:00-05:00"
   }
  },
  "stats": {
@@ -282,9 +282,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Putin\u2019s shadow war is already here \u2013 and Article 5 is next - TVP World",
     "Most Read War on the Rocks Articles of 2026 - War on the Rocks",
-    "Oil Ends Wild Year on High Note as War Drums Resume - Energy Intelligence",
-    "Iran\u2019s foreign minister says country is primed for more war in 2027 - The Washington Post"
+    "Oil Ends Wild Year on High Note as War Drums Resume - Energy Intelligence"
    ]
   },
   "today": [
