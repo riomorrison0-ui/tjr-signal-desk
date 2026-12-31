@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T14:55:20.295343-05:00",
+ "updated": "2026-12-31T14:56:28.219885-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3577.2,
-   "feed": "real-time gold (PAXG, matched to spot +18.61)",
+   "price": 3577.38,
+   "feed": "real-time gold (PAXG, matched to spot +18.79)",
    "time": "2026-12-31T14:50:00-05:00"
   }
  },
@@ -280,11 +280,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
+    "Will Donald Trump Resume the Iran War? - The National Interest",
     "The Impact of the Gaza War on the Future of Palestine and Israel: Post-War Challenges - Arab Center Washington DC",
-    "Syria, Jordan Gain $75 Million in Airspace Fees as Iran War Reroutes Flights - \u0627\u0644\u062d\u0631\u0629",
-    "Ukrainian military says three killed during New Year ceasefire - TVP World"
+    "Syria, Jordan Gain $75 Million in Airspace Fees as Iran War Reroutes Flights - \u0627\u0644\u062d\u0631\u0629"
    ]
   },
   "today": [
