@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T05:10:20.361118-05:00",
+ "updated": "2026-12-31T05:15:20.785517-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3562.55,
-   "feed": "real-time gold (PAXG, matched to spot +17.00)",
-   "time": "2026-12-31T05:05:00-05:00"
+   "price": 3558.22,
+   "feed": "real-time gold (PAXG, matched to spot +14.77)",
+   "time": "2026-12-31T05:10:00-05:00"
   }
  },
  "stats": {
@@ -276,11 +276,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 7,
    "examples": [
-    "The Machine Invented the Target. Who Answers for It? - Modern War Institute -",
-    "Palestinians hope 2027 finally brings peace after years of Israel\u2019s war - Al Jazeera",
-    "Russia and Ukraine set to begin temporary ceasefire - NPR"
+    "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan - Al Jazeera",
+    "T\u00fcrkiye Says US Must Lift Sanctions, Restrictions After Removal of S-400 Systems - ASHARQ AL-AWSAT English",
+    "Middle East war: Fresh vessel attacks rock Persian Gulf as 2026 draws to a close - www.engine.online"
    ]
   },
   "today": [
