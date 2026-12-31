@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T03:40:20.354180-05:00",
+ "updated": "2026-12-31T03:45:20.344582-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3561.53,
-   "feed": "real-time gold (PAXG, matched to spot +17.22)",
-   "time": "2026-12-31T03:35:00-05:00"
+   "price": 3560.65,
+   "feed": "real-time gold (PAXG, matched to spot +16.35)",
+   "time": "2026-12-31T03:40:00-05:00"
   }
  },
  "stats": {
@@ -276,11 +276,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
-    "\u2018We\u2019d been deceived\u2019 The foreign workers forced to fight Putin's war | The Guardian - newspaper - Magzter",
-    "Iran foreign minister says country is ready for war - Arab News",
-    "Iran rations psychiatric drugs and firms cut production as war trauma mounts - Iran International"
+    "Intense Russian bombardment in Ukraine precedes 2nd ceasefire, prompting questions about peace - CBC",
+    "The Houthis\u2019 war on shipping: a price Yemenis are paying in food, fuel and foreign currency - Atalayar",
+    "\u2018We\u2019d been deceived\u2019 The foreign workers forced to fight Putin's war | The Guardian - newspaper - Magzter"
    ]
   },
   "today": [
