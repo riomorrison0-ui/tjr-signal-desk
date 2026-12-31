@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T14:40:20.304161-05:00",
+ "updated": "2026-12-31T14:45:20.753592-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3576.07,
-   "feed": "real-time gold (PAXG, matched to spot +17.89)",
-   "time": "2026-12-31T14:35:00-05:00"
+   "price": 3575.53,
+   "feed": "real-time gold (PAXG, matched to spot +18.90)",
+   "time": "2026-12-31T14:40:00-05:00"
   }
  },
  "stats": {
@@ -282,9 +282,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes - CBC",
-    "Iran war raises security concerns ahead of Times Square ball drop - Scripps News",
-    "Iran\u2019s foreign minister says country is primed for more war in 2027 - The Washington Post"
+    "The Impact of the Gaza War on the Future of Palestine and Israel: Post-War Challenges - Arab Center Washington DC",
+    "Syria, Jordan Gain $75 Million in Airspace Fees as Iran War Reroutes Flights - \u0627\u0644\u062d\u0631\u0629",
+    "Ukrainian military says three killed during New Year ceasefire - TVP World"
    ]
   },
   "today": [
