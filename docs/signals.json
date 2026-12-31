@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T15:25:20.216589-05:00",
+ "updated": "2026-12-31T15:30:20.208706-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3576.51,
-   "feed": "real-time gold (PAXG, matched to spot +16.86)",
-   "time": "2026-12-31T15:20:00-05:00"
+   "price": 3577.51,
+   "feed": "real-time gold (PAXG, matched to spot +17.70)",
+   "time": "2026-12-31T15:25:00-05:00"
   }
  },
  "stats": {
@@ -280,11 +280,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Iran\u2019s foreign minister says country is primed for more war in 2027 - The Washington Post",
-    "Will Donald Trump Resume the Iran War? - The National Interest",
-    "The Impact of the Gaza War on the Future of Palestine and Israel: Post-War Challenges - Arab Center Washington DC"
+    "Most Read War on the Rocks Articles of 2026 - War on the Rocks",
+    "Oil Ends Wild Year on High Note as War Drums Resume - Energy Intelligence",
+    "Iran\u2019s foreign minister says country is primed for more war in 2027 - The Washington Post"
    ]
   },
   "today": [
