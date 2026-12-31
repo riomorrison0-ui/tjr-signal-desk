@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T03:23:39.473906-05:00",
+ "updated": "2026-12-31T03:25:27.959650-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
-   "price": 3565.66,
-   "feed": "real-time gold (PAXG, matched to spot +19.64)",
-   "time": "2026-12-31T03:15:00-05:00"
+   "price": 3566.36,
+   "feed": "real-time gold (PAXG, matched to spot +16.02)",
+   "time": "2026-12-31T03:20:00-05:00"
   }
  },
  "stats": {
@@ -278,9 +278,9 @@
    "level": "high",
    "count": 7,
    "examples": [
+    "\u2018We\u2019d been deceived\u2019 The foreign workers forced to fight Putin's war | The Guardian - newspaper - Magzter",
     "Iran foreign minister says country is ready for war - Arab News",
-    "Iran rations psychiatric drugs and firms cut production as war trauma mounts - Iran International",
-    "Missile War Monitor: New Year truce quietens the long-range war after Russia's 55-missile barrage and a deadly strike on Lgov - IntelliNews"
+    "Iran rations psychiatric drugs and firms cut production as war trauma mounts - Iran International"
    ]
   },
   "today": [
@@ -308,8 +308,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 50.77,
-  "gbpusd": 1.26921
+  "stop_cap_usd": 50.76,
+  "gbpusd": 1.26908
  },
  "backtest": {
   "portfolio": {
