@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T05:00:20.309697-05:00",
+ "updated": "2027-01-01T05:05:20.273348-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +19.06)",
-   "time": "2027-01-01T04:55:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +19.05)",
+   "time": "2027-01-01T05:00:00-05:00"
   }
  },
  "stats": {
@@ -286,9 +286,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
-    "Houthis confiscate fuel for war effort - Arab News",
-    "Trump is opening the door to a Chinese invasion of Taiwan - The Independent"
+    "Moscow violates New Year ceasefire over 5,000 times as Russian attacks kill at least 6, injure 15 across Ukraine over past day - The Kyiv Independent",
+    "US raises tariff on Canadian autos, intensifying trade war - Reuters",
+    "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters"
    ]
   },
   "today": [
