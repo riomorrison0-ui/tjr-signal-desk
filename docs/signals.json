@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T10:30:20.335301-05:00",
+ "updated": "2027-01-01T10:35:20.298779-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +19.62)",
-   "time": "2027-01-01T10:25:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +20.10)",
+   "time": "2027-01-01T10:30:00-05:00"
   }
  },
  "stats": {
@@ -292,7 +292,7 @@
    "examples": [
     "The MWI Top Ten: Our Most Read Articles of 2026 - Modern War Institute -",
     "\u2018Whose grandmas are these?\u2019 Very polite Texas women inadvertently stage home invasion - Yahoo News UK",
-    "\u2018Sunshine Saturday\u2019: Britons\u2019 holiday plans clouded by Iran war, AI and climate crisis - AOL.co.uk"
+    "Saudi Arabia wants missile warning satellites. How much time could it gain? - Defence24.com"
    ]
   },
   "today": [
