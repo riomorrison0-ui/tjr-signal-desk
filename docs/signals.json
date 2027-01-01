@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T11:50:20.320236-05:00",
+ "updated": "2027-01-01T11:55:20.293171-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +22.16)",
-   "time": "2027-01-01T11:45:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +21.13)",
+   "time": "2027-01-01T11:50:00-05:00"
   }
  },
  "stats": {
@@ -288,10 +288,10 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Russia, Ukraine accuse each other of ceasefire violations - France 24",
     "US intelligence did not believe there was imminent threat from Cuban drones before Havana airstrike - Sky News",
-    "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
     "Ukrainian F-16 spotted carrying British ASRAAM missile for the first time - Air Data News"
    ]
   },
