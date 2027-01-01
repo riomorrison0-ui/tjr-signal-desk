@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T10:00:20.310275-05:00",
+ "updated": "2027-01-01T10:05:20.314720-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +21.50)",
-   "time": "2027-01-01T09:55:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +20.99)",
+   "time": "2027-01-01T10:00:00-05:00"
   }
  },
  "stats": {
@@ -290,9 +290,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russian Soldiers Stage Fake Evacuation to Accuse Ukraine of Ceasefire Violation, Video Shows - UNITED24 Media",
-    "Sudan\u2019s War Reaches the Refugees Who Fled Ethiopia - Foreign Policy in Focus",
-    "Israelis fear internal violence more than war with Iran: Poll - Anadolu Ajans\u0131"
+    "The MWI Top Ten: Our Most Read Articles of 2026 - Modern War Institute -",
+    "Saudi Arabia wants missile warning satellites. How much time could it gain? - Defence24.com",
+    "\u2018Sunshine Saturday\u2019: Britons\u2019 holiday plans clouded by Iran war, AI and climate crisis - The Guardian"
    ]
   },
   "today": [
