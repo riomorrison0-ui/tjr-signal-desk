@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T21:30:20.218652-05:00",
+ "updated": "2026-12-31T21:35:20.250732-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
    "feed": "real-time gold (PAXG, matched to spot +21.02)",
-   "time": "2026-12-31T21:25:00-05:00"
+   "time": "2026-12-31T21:30:00-05:00"
   }
  },
  "stats": {
@@ -282,9 +282,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "European leaders address war, economic challenges in New Year messages - Al Jazeera",
-    "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War - The New York Times",
-    "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows - The Guardian"
+    "Trump triggers Cold War-era anti-communist law to target ties to Cuba - Al Jazeera",
+    "N. Korean leader touts 'pivotal breakthrough' in anti-air missile interception - The Korea Times",
+    "European leaders address war, economic challenges in New Year messages - Al Jazeera"
    ]
   },
   "today": [
