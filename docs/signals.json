@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T12:55:20.300042-05:00",
+ "updated": "2027-01-01T13:00:20.710868-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +19.85)",
-   "time": "2027-01-01T12:50:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +19.84)",
+   "time": "2027-01-01T12:55:00-05:00"
   }
  },
  "stats": {
@@ -288,11 +288,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Congo has agreed to a month-long \"humanitarian\" ceasefire with rebels amid an Ebola outbreak - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "From Sabotage to Sanctions: Top 5 Episodes from 2026 - Irregular Warfare Initiative",
-    "US intelligence did not believe there was imminent threat from Cuban drones before Havana airstrike - Sky News"
+    "Russian and Ukrainian prisoners of war regain their freedom through negotiations in Abu Dhabi - Atalayar",
+    "No short, limited war next time - Tehran Times",
+    "Congo has agreed to a month-long \"humanitarian\" ceasefire with rebels amid an Ebola outbreak - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
    ]
   },
   "today": [
