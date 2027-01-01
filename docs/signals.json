@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T00:20:20.188494-05:00",
+ "updated": "2027-01-01T00:25:20.231074-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +18.88)",
-   "time": "2027-01-01T00:15:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +18.87)",
+   "time": "2027-01-01T00:20:00-05:00"
   }
  },
  "stats": {
@@ -280,7 +280,7 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
     "Attacks on Cuba even less popular than first days of Iran war - Responsible Statecraft",
     "Will the Iran war end in 2027? Why experts see a prolonged standoff - CNBC",
