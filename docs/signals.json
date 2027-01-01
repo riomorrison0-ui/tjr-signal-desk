@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T12:40:20.315138-05:00",
+ "updated": "2027-01-01T12:45:20.383866-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +18.86)",
-   "time": "2027-01-01T12:35:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +18.85)",
+   "time": "2027-01-01T12:40:00-05:00"
   }
  },
  "stats": {
@@ -290,9 +290,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations - Los Angeles Times",
-    "Ukraine and Russia allege ceasefire violations with tense truce under pressure - The Independent",
-    "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters"
+    "Congo has agreed to a month-long \"humanitarian\" ceasefire with rebels amid an Ebola outbreak - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "From Sabotage to Sanctions: Top 5 Episodes from 2026 - Irregular Warfare Initiative",
+    "US intelligence did not believe there was imminent threat from Cuban drones before Havana airstrike - Sky News"
    ]
   },
   "today": [
