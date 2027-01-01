@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T00:55:20.199786-05:00",
+ "updated": "2027-01-01T01:00:20.224614-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +18.87)",
-   "time": "2027-01-01T00:50:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +18.88)",
+   "time": "2027-01-01T00:55:00-05:00"
   }
  },
  "stats": {
@@ -282,9 +282,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Attacks on Cuba even less popular than first days of Iran war - Responsible Statecraft",
-    "Will the Iran war end in 2027? Why experts see a prolonged standoff - CNBC",
-    "PLA Navy unveils new hypersonic missile-carrying Type 052D destroyer, holds drills in Yellow Sea; expert highlights fleet\u2019s growing capabilities - Global Times"
+    "Russia, Ukraine swap 1,400 prisoners of war in Belarus - \u5df4\u58eb\u7684\u5831",
+    "Israel is preparing for a possible resumption of war with Iran in the coming hours, despite Trump's statements \u2013 media - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
+    "Palestinians in Gaza wish for end of war in new year - \u5df4\u58eb\u7684\u5831"
    ]
   },
   "today": [
