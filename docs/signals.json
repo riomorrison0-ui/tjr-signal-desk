@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T06:20:20.278023-05:00",
+ "updated": "2027-01-01T06:25:20.294144-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
    "feed": "real-time gold (PAXG, matched to spot +19.16)",
-   "time": "2027-01-01T06:15:00-05:00"
+   "time": "2027-01-01T06:20:00-05:00"
   }
  },
  "stats": {
@@ -284,11 +284,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
+    "Cuba Missile Threat in Question: US Intelligence Has Found No Evidence \u2013 VIDEO - Modern Diplomacy",
     "DR Congo agrees one-month \u2018humanitarian\u2019 ceasefire with rebel groups - The Guardian",
-    "US war in Iran to blame for falling visitor numbers to Stonehenge, says English Heritage - The Independent",
-    "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack? - Al Jazeera"
+    "US war in Iran to blame for falling visitor numbers to Stonehenge, says English Heritage - The Independent"
    ]
   },
   "today": [
