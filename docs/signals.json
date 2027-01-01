@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T22:00:20.214276-05:00",
+ "updated": "2026-12-31T22:05:20.205903-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
    "feed": "real-time gold (PAXG, matched to spot +21.13)",
-   "time": "2026-12-31T21:55:00-05:00"
+   "time": "2026-12-31T22:00:00-05:00"
   }
  },
  "stats": {
@@ -282,9 +282,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War - The New York Times",
-    "Russia-Ukraine War: 1,400 Prisoners Swapped as New Year 2027 Truce Frays. Why No Peace Deal? - Open Magazine",
-    "No New Year Resolution for the US\u2013Iran Conflict - ORF Middle East"
+    "War wounded against ISIS call for unity and continued struggle in 2027 - ANHA",
+    "China Shows Swimming Armored Vehicle With 12 Missile Tubes on Its Back - NextGen Defense",
+    "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War - The New York Times"
    ]
   },
   "today": [
