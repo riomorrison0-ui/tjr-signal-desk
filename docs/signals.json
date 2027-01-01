@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T07:05:20.270030-05:00",
+ "updated": "2027-01-01T07:10:20.394365-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +19.41)",
-   "time": "2027-01-01T07:00:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +19.40)",
+   "time": "2027-01-01T07:05:00-05:00"
   }
  },
  "stats": {
@@ -286,9 +286,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine condemns Russian attacks as both sides accused of ceasefire violations - Somerset County Gazette",
-    "European leaders call for end to Russia's 'nightmare' war in New Year's speeches, pledge continued support for Ukraine - The Kyiv Independent",
-    "Zelensky Says Ukrainian Ballistic Missile Capability \u2018Was Born\u2019 in 2026 - ClashReport"
+    "Global Missile Shortage Is Forcing Australia to Speed Up Localization of 500-km PrSM Ballistic Missiles - Defense Express",
+    "Ukraine: Russia Killed Six Civilians During Ceasefire... - Jordan News",
+    "Israel's expanding war machine: Is its economy pproaching a breaking point? - Middle East Online"
    ]
   },
   "today": [
