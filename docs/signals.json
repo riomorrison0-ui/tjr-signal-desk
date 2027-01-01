@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T01:10:20.202812-05:00",
+ "updated": "2027-01-01T01:15:20.228047-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +18.88)",
-   "time": "2027-01-01T01:05:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +18.87)",
+   "time": "2027-01-01T01:10:00-05:00"
   }
  },
  "stats": {
@@ -282,9 +282,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russia, Ukraine swap 1,400 prisoners of war in Belarus - \u5df4\u58eb\u7684\u5831",
-    "Israel is preparing for a possible resumption of war with Iran in the coming hours, despite Trump's statements \u2013 media - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "Palestinians in Gaza wish for end of war in new year - \u5df4\u58eb\u7684\u5831"
+    "Putin hails war effort as Russians wish for peace - Al Jazeera",
+    "The Office of Strategic Capital Signs $250 Million Conditional Loan Commitment With Forge - U.S. Department of War (.gov)",
+    "Iran says it is ready for war as Trump weighs fresh strikes, Hormuz shipping faces mounting danger - Firstpost"
    ]
   },
   "today": [
