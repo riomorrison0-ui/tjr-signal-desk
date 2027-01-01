@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T04:30:20.326436-05:00",
+ "updated": "2027-01-01T04:35:20.312176-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
    "feed": "real-time gold (PAXG, matched to spot +19.05)",
-   "time": "2027-01-01T04:25:00-05:00"
+   "time": "2027-01-01T04:30:00-05:00"
   }
  },
  "stats": {
@@ -286,9 +286,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Yemen\u2019s Houthi-run TV says 11 killed in Saudi airstrike north of Sanaa - The Times of Israel",
-    "Trump revives anti-communist Cold War law - DW.com",
-    "Ukraine: Local journalism through another winter of war - European Federation of Journalists"
+    "Video. Russia and Ukraine exchange 700 prisoners of war in New Year truce - Euronews.com",
+    "Six civilians killed as Russia breaches New Year ceasefire nearly 6,000 times - The New Voice of Ukraine",
+    "15 injured since ceasefire began on December 30, Kyiv says - France 24"
    ]
   },
   "today": [
