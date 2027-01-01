@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T14:15:20.236953-05:00",
+ "updated": "2027-01-01T14:20:20.228541-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +19.97)",
-   "time": "2027-01-01T14:10:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +20.04)",
+   "time": "2027-01-01T14:15:00-05:00"
   }
  },
  "stats": {
@@ -290,9 +290,9 @@
    "level": "high",
    "count": 5,
    "examples": [
+    "Turkey's Tayfun ballistic missile passes salvo and moving-target tests as Block-3 enters service - Defence Industry Europe",
     "UK rushes to evacuate staff from Iran as war fears explode - Daily Express",
-    "Russian attacks kill six in Ukraine during New Year ceasefire, Kyiv says - Nacionale",
-    "Outcry after Trump seeks use of cold war-era anti-communist law - The Guardian"
+    "Russian attacks kill six in Ukraine during New Year ceasefire, Kyiv says - Nacionale"
    ]
   },
   "today": [
