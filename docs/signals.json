@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T00:05:20.190962-05:00",
+ "updated": "2027-01-01T00:10:20.184354-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
    "feed": "real-time gold (PAXG, matched to spot +18.87)",
-   "time": "2027-01-01T00:00:00-05:00"
+   "time": "2027-01-01T00:05:00-05:00"
   }
  },
  "stats": {
@@ -282,9 +282,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "Ceasefire after Russia and Ukraine swap prisoners | Western Mail - newspaper - Magzter",
-    "The Belarusian national team has been excluded from the Ice Hockey World Championship due to EU sanctions; Lithuania will take its place - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-    "Reserve Holding of the Dollar, the Euro, and the Impacts of Sanctions and Tariffs - Econbrowser"
+    "Attacks on Cuba even less popular than first days of Iran war - Responsible Statecraft",
+    "Will the Iran war end in 2027? Why experts see a prolonged standoff - CNBC",
+    "PLA Navy unveils new hypersonic missile-carrying Type 052D destroyer, holds drills in Yellow Sea; expert highlights fleet\u2019s growing capabilities - Global Times"
    ]
   },
   "today": [
