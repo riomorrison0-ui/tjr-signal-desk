@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T03:45:20.291610-05:00",
+ "updated": "2027-01-01T03:50:20.280499-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +19.06)",
-   "time": "2027-01-01T03:40:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +19.05)",
+   "time": "2027-01-01T03:45:00-05:00"
   }
  },
  "stats": {
@@ -284,11 +284,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "'Nothing imminent' planned for Iran, says Trump, as Tehran warns 'we are ready for war' - LBC",
-    "Gaza escalation shows Israeli government continuing genocidal policies under Eisenkot: Hamas - Anadolu Ajans\u0131",
-    "Russia, Ukraine tread fragile ceasefire threshold - Nepalnews.com"
+    "Russia and Ukraine Accuse Each Other of Violating New Year\u2019s Ceasefire - The Moscow Times",
+    "Can the Gaza Ceasefire Hold as Israeli Strikes Continue to Claim Palestinian Lives? - Modern Diplomacy",
+    "UAE Official Says Military Escalation Has Failed to Resolve the Iran Crisis - Haaretz"
    ]
   },
   "today": [
