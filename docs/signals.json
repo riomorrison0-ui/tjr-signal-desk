@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T15:30:20.225603-05:00",
+ "updated": "2027-01-01T15:35:20.231444-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
    "feed": "real-time gold (PAXG, matched to spot +20.47)",
-   "time": "2027-01-01T15:25:00-05:00"
+   "time": "2027-01-01T15:30:00-05:00"
   }
  },
  "stats": {
@@ -290,9 +290,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "T\u00fcrkiye condemns Israeli attacks on Gaza in violation of ceasefire - Anadolu Ajans\u0131",
-    "How much Russia\u2019s mass missile attacks cost and whether Ukraine can disrupt ballistic missile production - The New Voice of Ukraine",
-    "Ethiopia\u2019s PM accuses unnamed \u2018external parties\u2019 of exploiting Sudan war - Al Jazeera"
+    "Israel drafts special school plan for possible war with Iran - Anadolu Ajans\u0131",
+    "T\u00fcrkiye condemns Israeli attacks on Gaza in violation of ceasefire - A News",
+    "T\u00fcrkiye condemns Israeli attacks on Gaza in violation of ceasefire - Anadolu Ajans\u0131"
    ]
   },
   "today": [
