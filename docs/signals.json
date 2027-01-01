@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T09:45:20.328051-05:00",
+ "updated": "2027-01-01T09:50:20.298532-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +22.12)",
-   "time": "2027-01-01T09:40:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +21.82)",
+   "time": "2027-01-01T09:45:00-05:00"
   }
  },
  "stats": {
@@ -290,9 +290,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "US Navy seeks industry input on USS Michael Monsoor hypersonic missile upgrade - Shephard Media",
-    "The border war you don\u2019t know about: Texas and Mexico are fighting over who controls tiny islands - Yahoo News UK",
-    "Trump raises Canada car tariffs: Why it\u2019s a major escalation of trade war - Al Jazeera"
+    "Russian Soldiers Stage Fake Evacuation to Accuse Ukraine of Ceasefire Violation, Video Shows - UNITED24 Media",
+    "Sudan\u2019s War Reaches the Refugees Who Fled Ethiopia - Foreign Policy in Focus",
+    "Israelis fear internal violence more than war with Iran: Poll - Anadolu Ajans\u0131"
    ]
   },
   "today": [
