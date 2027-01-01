@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T03:15:20.266203-05:00",
+ "updated": "2027-01-01T03:20:20.301302-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
    "feed": "real-time gold (PAXG, matched to spot +19.49)",
-   "time": "2027-01-01T03:10:00-05:00"
+   "time": "2027-01-01T03:15:00-05:00"
   }
  },
  "stats": {
@@ -284,11 +284,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "UPDATES: US War on Iran, Day 308 \u2014 Israel Kills 10 in Gaza on New Year\u2019s Day - EA WorldView",
-    "Iran Blocks Pickaxe Mountain Landing Areas After 10 Months of War - ClashReport",
-    "Ukraine accuses Russia violating New Year ceasefire as 6 dead and 15 injured in attacks - LBC"
+    "2,700 Missiles, 70,000 Drones: How Russia\u2019s 2026 Air War Turned to Ballistic Strikes Ukraine Can\u2019t Stop - Kyiv Post",
+    "World welcomes 2027 with fireworks, fragile ceasefire and storm warnings - https://novanews.co.za/",
+    "Missile War Monitor: Russian drone kills a child in Kharkiv as the New Year truce halts long-range strikes - IntelliNews"
    ]
   },
   "today": [
