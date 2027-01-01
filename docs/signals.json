@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T23:05:20.197283-05:00",
+ "updated": "2026-12-31T23:10:20.200280-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +20.73)",
-   "time": "2026-12-31T23:00:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +20.74)",
+   "time": "2026-12-31T23:05:00-05:00"
   }
  },
  "stats": {
@@ -284,7 +284,7 @@
    "examples": [
     "Trump says \u2018nothing imminent\u2019 planned on Iran, Tehran warns \u2018ready for war\u2019 - Al Jazeera",
     "\u200bUkraine's Cold War-Era Hawk SAM System Takes Down 318 russian Aerial Targets - Defense Express",
-    "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters"
+    "US raises tariff on Canadian autos, intensifying trade war - Reuters"
    ]
   },
   "today": [
