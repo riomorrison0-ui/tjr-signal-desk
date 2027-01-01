@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T05:15:20.296904-05:00",
+ "updated": "2027-01-01T05:20:20.261393-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
    "feed": "real-time gold (PAXG, matched to spot +19.06)",
-   "time": "2027-01-01T05:10:00-05:00"
+   "time": "2027-01-01T05:15:00-05:00"
   }
  },
  "stats": {
@@ -284,11 +284,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Moscow violates New Year ceasefire over 5,000 times as Russian attacks kill at least 6, injure 15 across Ukraine over past day - The Kyiv Independent",
-    "US raises tariff on Canadian autos, intensifying trade war - Reuters",
-    "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters"
+    "Trump urges investigation into people and groups connected to 'Communist Cuban Regime' with use of Cold War-era law - www.lbc.co.uk",
+    "Russia is breaking ceasefire, Ukraine says - www.politico.eu",
+    "US raises tariff on Canadian autos, intensifying trade war - Reuters"
    ]
   },
   "today": [
