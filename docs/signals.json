@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T11:05:20.297589-05:00",
+ "updated": "2027-01-01T11:10:20.307302-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +19.66)",
-   "time": "2027-01-01T11:00:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +19.65)",
+   "time": "2027-01-01T11:05:00-05:00"
   }
  },
  "stats": {
@@ -288,11 +288,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
+    "Russia stages 530 jet-powered drones as holiday ceasefire expires - UkrMedia News",
     "Carney hits back after Trump reignites trade war - The Telegraph",
-    "Iran on the Brink of War? How China\u2019s Intelligence Circles View the US Drawdown in Qatar - Modern Diplomacy",
-    "The MWI Top Ten: Our Most Read Articles of 2026 - Modern War Institute -"
+    "Iran on the Brink of War? How China\u2019s Intelligence Circles View the US Drawdown in Qatar - Modern Diplomacy"
    ]
   },
   "today": [
