@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T06:00:20.305852-05:00",
+ "updated": "2027-01-01T06:05:20.348584-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +19.45)",
-   "time": "2027-01-01T05:55:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +19.54)",
+   "time": "2027-01-01T06:00:00-05:00"
   }
  },
  "stats": {
@@ -287,8 +287,8 @@
    "count": 5,
    "examples": [
     "DR Congo agrees one-month \u2018humanitarian\u2019 ceasefire with rebel groups - The Guardian",
-    "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack? - Al Jazeera",
-    "Donald Trump reignites trade war by raising tariffs on Canadian cars and auto parts - Sky News"
+    "US war in Iran to blame for falling visitor numbers to Stonehenge, says English Heritage - The Independent",
+    "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack? - Al Jazeera"
    ]
   },
   "today": [
