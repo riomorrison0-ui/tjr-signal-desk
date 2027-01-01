@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T06:50:20.339938-05:00",
+ "updated": "2027-01-01T06:55:20.277355-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
    "feed": "real-time gold (PAXG, matched to spot +19.15)",
-   "time": "2027-01-01T06:45:00-05:00"
+   "time": "2027-01-01T06:50:00-05:00"
   }
  },
  "stats": {
@@ -284,11 +284,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Russia, Ukraine trade accusations of New Year truce violations as ceasefire enters final day - TRT World",
-    "How Elon Musk Became a One-Man Superpower in the Ukraine War - WSJ",
-    "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war - Al Jazeera"
+    "Ukraine condemns Russian attacks as both sides accused of ceasefire violations - Somerset County Gazette",
+    "European leaders call for end to Russia's 'nightmare' war in New Year's speeches, pledge continued support for Ukraine - The Kyiv Independent",
+    "Zelensky Says Ukrainian Ballistic Missile Capability \u2018Was Born\u2019 in 2026 - ClashReport"
    ]
   },
   "today": [
