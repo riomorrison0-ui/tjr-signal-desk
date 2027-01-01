@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T03:30:20.270171-05:00",
+ "updated": "2027-01-01T03:35:20.260297-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +19.32)",
-   "time": "2027-01-01T03:25:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +19.05)",
+   "time": "2027-01-01T03:30:00-05:00"
   }
  },
  "stats": {
@@ -286,9 +286,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "2,700 Missiles, 70,000 Drones: How Russia\u2019s 2026 Air War Turned to Ballistic Strikes Ukraine Can\u2019t Stop - Kyiv Post",
-    "World welcomes 2027 with fireworks, fragile ceasefire and storm warnings - https://novanews.co.za/",
-    "Missile War Monitor: Russian drone kills a child in Kharkiv as the New Year truce halts long-range strikes - IntelliNews"
+    "'Nothing imminent' planned for Iran, says Trump, as Tehran warns 'we are ready for war' - LBC",
+    "Gaza escalation shows Israeli government continuing genocidal policies under Eisenkot: Hamas - Anadolu Ajans\u0131",
+    "Russia, Ukraine tread fragile ceasefire threshold - Nepalnews.com"
    ]
   },
   "today": [
