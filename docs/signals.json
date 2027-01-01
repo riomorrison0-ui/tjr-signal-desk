@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T02:40:20.300982-05:00",
+ "updated": "2027-01-01T02:45:20.311925-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +19.15)",
-   "time": "2027-01-01T02:35:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +19.56)",
+   "time": "2027-01-01T02:40:00-05:00"
   }
  },
  "stats": {
@@ -286,9 +286,9 @@
    "level": "high",
    "count": 7,
    "examples": [
-    "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount - Al Jazeera",
-    "Russia violated the ceasefire more than 5,700 times and killed six civilians \u2014 what US monitors say - \u0413\u043e\u043b\u043e\u0432\u043d\u0435 \u0432 \u0423\u043a\u0440\u0430\u0457\u043d\u0456",
-    "Russia, Ukraine begin two-day New Year ceasefire, exchange 700 prisoners - Al Arabiya English"
+    "Russia, Ukraine swap 1,400 prisoners of war in Belarus - chinadailyhk",
+    "Russia Kills Six in Violation of Ceasefire, Ukraine Says - ASHARQ AL-AWSAT English",
+    "Daily Update: Russia Loses 759 Troops, 9 Artillery Systems and 816 Drones in One Day - UNITED24 Media"
    ]
   },
   "today": [
