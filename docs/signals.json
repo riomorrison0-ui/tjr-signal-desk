@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T09:00:20.317431-05:00",
+ "updated": "2027-01-01T09:05:20.689953-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +19.18)",
-   "time": "2027-01-01T08:55:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +19.25)",
+   "time": "2027-01-01T09:00:00-05:00"
   }
  },
  "stats": {
@@ -284,11 +284,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
+    "Russia violated new year ceasefire killing six people, says Ukraine - The Guardian",
     "Seven\u2014Make That Eight\u2014Critical Questions for Strategists - Modern War Institute -",
-    "DR Congo and FRN agree one-month ceasefire in the east - dukagjini.com",
-    "EXPLAINER - Why Gedaref is emerging as a key front in Sudan\u2019s war - Anadolu Ajans\u0131"
+    "Russians have violated New Year's ceasefire more than 5,000 times, killing 6 civilians - General Staff - Ukranews"
    ]
   },
   "today": [
