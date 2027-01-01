@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T04:15:20.323924-05:00",
+ "updated": "2027-01-01T04:20:20.285766-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
    "feed": "real-time gold (PAXG, matched to spot +19.05)",
-   "time": "2027-01-01T04:10:00-05:00"
+   "time": "2027-01-01T04:15:00-05:00"
   }
  },
  "stats": {
@@ -286,9 +286,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Ukraine: Local journalism through another winter of war - European Federation of Journalists",
-    "Ukraine War, Day 1,772: Russia Murders 6, Including A Child, and Injures 15 During New Year's Ceasefire - EA WorldView",
-    "From Dubai to Mecca, Iran war exposes Gulf tourism divide - Al-Monitor"
+    "Yemen\u2019s Houthi-run TV says 11 killed in Saudi airstrike north of Sanaa - The Times of Israel",
+    "Trump revives anti-communist Cold War law - DW.com",
+    "Ukraine: Local journalism through another winter of war - European Federation of Journalists"
    ]
   },
   "today": [
