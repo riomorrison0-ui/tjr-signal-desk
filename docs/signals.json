@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T16:20:20.250574-05:00",
+ "updated": "2027-01-01T16:25:20.234951-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +23.46)",
-   "time": "2027-01-01T16:15:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +25.70)",
+   "time": "2027-01-01T16:20:00-05:00"
   }
  },
  "stats": {
@@ -287,12 +287,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "elevated",
-   "count": 4,
+   "level": "high",
+   "count": 5,
    "examples": [
-    "Israel drafts special school plan for possible war with Iran - A News",
-    "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes - The Guardian",
-    "Israel drafts special school plan for possible war with Iran - Anadolu Ajans\u0131"
+    "Middle East between war and peace: 2027 test of regional ownership | Daily Sabah - Daily Sabah",
+    "Air defense, investment, and sanctions against Russia: Zaluzhnyi reviews his tenure as UK ambassador - The New Voice of Ukraine",
+    "UK withdraws embassy staff from Iran as Trump weighs major military strikes - CNBC"
    ]
   },
   "today": [
