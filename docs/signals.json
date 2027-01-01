@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T11:20:20.311631-05:00",
+ "updated": "2027-01-01T11:25:20.390956-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +19.78)",
-   "time": "2027-01-01T11:15:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +20.74)",
+   "time": "2027-01-01T11:20:00-05:00"
   }
  },
  "stats": {
@@ -288,11 +288,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Russia stages 530 jet-powered drones as holiday ceasefire expires - UkrMedia News",
-    "Carney hits back after Trump reignites trade war - The Telegraph",
-    "Iran on the Brink of War? How China\u2019s Intelligence Circles View the US Drawdown in Qatar - Modern Diplomacy"
+    "Israeli premier says war remains unfinished, objectives unmet on multiple fronts - Anadolu Ajans\u0131",
+    "Russia Is Dragging Other Countries Into Its War Through Military Operations Abroad, Sybiha Warns - UNITED24 Media",
+    "Ukrainians React as\u2028New Year Ceasefire\u2028Nears End - Al Arabiya English"
    ]
   },
   "today": [
