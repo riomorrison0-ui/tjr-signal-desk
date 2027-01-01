@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T16:35:20.216882-05:00",
+ "updated": "2027-01-01T16:40:20.233124-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +24.94)",
-   "time": "2027-01-01T16:30:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +24.69)",
+   "time": "2027-01-01T16:35:00-05:00"
   }
  },
  "stats": {
@@ -288,11 +288,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 5,
+   "count": 6,
    "examples": [
-    "Middle East between war and peace: 2027 test of regional ownership | Daily Sabah - Daily Sabah",
-    "Air defense, investment, and sanctions against Russia: Zaluzhnyi reviews his tenure as UK ambassador - The New Voice of Ukraine",
-    "UK withdraws embassy staff from Iran as Trump weighs major military strikes - CNBC"
+    "Eye on Africa - DR Congo and rebel alliance agree to month-long ceasefire - France 24",
+    "New Year's ceasefire between Russia, Ukraine expires - Anadolu Ajans\u0131",
+    "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends - NBC News"
    ]
   },
   "today": [
