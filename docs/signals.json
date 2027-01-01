@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T15:45:20.230132-05:00",
+ "updated": "2027-01-01T15:50:20.251901-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +20.33)",
-   "time": "2027-01-01T15:40:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +20.32)",
+   "time": "2027-01-01T15:45:00-05:00"
   }
  },
  "stats": {
@@ -287,12 +287,12 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 6,
+   "level": "elevated",
+   "count": 4,
    "examples": [
+    "Israel drafts special school plan for possible war with Iran - A News",
     "Israel drafts special school plan for possible war with Iran - Anadolu Ajans\u0131",
-    "T\u00fcrkiye condemns Israeli attacks on Gaza in violation of ceasefire - A News",
-    "T\u00fcrkiye condemns Israeli attacks on Gaza in violation of ceasefire - Anadolu Ajans\u0131"
+    "T\u00fcrkiye condemns Israeli attacks on Gaza in violation of ceasefire - A News"
    ]
   },
   "today": [
