@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T13:10:20.322430-05:00",
+ "updated": "2027-01-01T13:15:20.373008-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +19.85)",
-   "time": "2027-01-01T13:05:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +19.80)",
+   "time": "2027-01-01T13:10:00-05:00"
   }
  },
  "stats": {
@@ -290,9 +290,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russian and Ukrainian prisoners of war regain their freedom through negotiations in Abu Dhabi - Atalayar",
-    "No short, limited war next time - Tehran Times",
-    "Congo has agreed to a month-long \"humanitarian\" ceasefire with rebels amid an Ebola outbreak - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)"
+    "UK rushes to evacuate staff from Iran as war fears explode - Daily Express",
+    "Russian attacks kill six in Ukraine during New Year ceasefire, Kyiv says - Nacionale",
+    "Outcry after Trump seeks use of cold war-era anti-communist law - The Guardian"
    ]
   },
   "today": [
