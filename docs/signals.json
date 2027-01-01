@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T06:35:20.277665-05:00",
+ "updated": "2027-01-01T06:40:20.268884-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +19.15)",
-   "time": "2027-01-01T06:30:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +19.16)",
+   "time": "2027-01-01T06:35:00-05:00"
   }
  },
  "stats": {
@@ -284,11 +284,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Cuba Missile Threat in Question: US Intelligence Has Found No Evidence \u2013 VIDEO - Modern Diplomacy",
-    "DR Congo agrees one-month \u2018humanitarian\u2019 ceasefire with rebel groups - The Guardian",
-    "US war in Iran to blame for falling visitor numbers to Stonehenge, says English Heritage - The Independent"
+    "Russia, Ukraine trade accusations of New Year truce violations as ceasefire enters final day - TRT World",
+    "How Elon Musk Became a One-Man Superpower in the Ukraine War - WSJ",
+    "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war - Al Jazeera"
    ]
   },
   "today": [
