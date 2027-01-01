@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:00:20.329030-05:00",
+ "updated": "2027-01-01T14:01:47.986974-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
@@ -288,11 +288,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
     "UK rushes to evacuate staff from Iran as war fears explode - Daily Express",
-    "Russian attacks kill six in Ukraine during New Year ceasefire, Kyiv says - Nacionale"
+    "Russian attacks kill six in Ukraine during New Year ceasefire, Kyiv says - Nacionale",
+    "Outcry after Trump seeks use of cold war-era anti-communist law - The Guardian"
    ]
   },
   "today": [
