@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T15:15:20.330677-05:00",
+ "updated": "2027-01-01T15:20:20.237899-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
    "feed": "real-time gold (PAXG, matched to spot +20.24)",
-   "time": "2027-01-01T15:10:00-05:00"
+   "time": "2027-01-01T15:15:00-05:00"
   }
  },
  "stats": {
@@ -290,9 +290,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "48-hour ceasefire in Ukraine, Kyiv reports six killed and 15 wounded - dukagjini.com",
-    "Finland joins NATO joint air defence network after Kh-101 missile incident - UkrMedia News",
-    "Russia accuses Ukraine of 4,007 ceasefire violations - \u0633\u0627\u0646\u0627"
+    "T\u00fcrkiye condemns Israeli attacks on Gaza in violation of ceasefire - Anadolu Ajans\u0131",
+    "How much Russia\u2019s mass missile attacks cost and whether Ukraine can disrupt ballistic missile production - The New Voice of Ukraine",
+    "Ethiopia\u2019s PM accuses unnamed \u2018external parties\u2019 of exploiting Sudan war - Al Jazeera"
    ]
   },
   "today": [
