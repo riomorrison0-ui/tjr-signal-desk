@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T05:45:20.260933-05:00",
+ "updated": "2027-01-01T05:50:20.340074-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
    "feed": "real-time gold (PAXG, matched to spot +19.43)",
-   "time": "2027-01-01T05:40:00-05:00"
+   "time": "2027-01-01T05:45:00-05:00"
   }
  },
  "stats": {
@@ -286,9 +286,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Donald Trump reignites trade war by raising tariffs on Canadian cars and auto parts - Sky News",
-    "\u2018Feel the silence,\u2019 Zelensky urges Ukrainians, as ceasefire with Russia largely holds - Egypt Independent",
-    "Ukraine says six civilians killed in Russian ceasefire violations - novanews.co.za"
+    "DR Congo agrees one-month \u2018humanitarian\u2019 ceasefire with rebel groups - The Guardian",
+    "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack? - Al Jazeera",
+    "Donald Trump reignites trade war by raising tariffs on Canadian cars and auto parts - Sky News"
    ]
   },
   "today": [
