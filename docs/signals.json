@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T13:25:20.369054-05:00",
+ "updated": "2027-01-01T13:30:20.322979-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +19.80)",
-   "time": "2027-01-01T13:20:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +19.30)",
+   "time": "2027-01-01T13:25:00-05:00"
   }
  },
  "stats": {
@@ -288,7 +288,7 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
     "UK rushes to evacuate staff from Iran as war fears explode - Daily Express",
     "Russian attacks kill six in Ukraine during New Year ceasefire, Kyiv says - Nacionale",
