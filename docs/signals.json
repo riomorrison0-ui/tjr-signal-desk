@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T03:00:20.268820-05:00",
+ "updated": "2027-01-01T03:05:20.305279-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +19.50)",
-   "time": "2027-01-01T02:55:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +19.49)",
+   "time": "2027-01-01T03:00:00-05:00"
   }
  },
  "stats": {
@@ -284,11 +284,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 7,
+   "count": 6,
    "examples": [
-    "Russia, Ukraine swap 1,400 prisoners of war in Belarus - chinadailyhk",
-    "Russia Kills Six in Violation of Ceasefire, Ukraine Says - ASHARQ AL-AWSAT English",
-    "Daily Update: Russia Loses 759 Troops, 9 Artillery Systems and 816 Drones in One Day - UNITED24 Media"
+    "UPDATES: US War on Iran, Day 308 \u2014 Israel Kills 10 in Gaza on New Year\u2019s Day - EA WorldView",
+    "Iran Blocks Pickaxe Mountain Landing Areas After 10 Months of War - ClashReport",
+    "Ukraine accuses Russia violating New Year ceasefire as 6 dead and 15 injured in attacks - LBC"
    ]
   },
   "today": [
