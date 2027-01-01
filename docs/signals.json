@@ -1,20 +1,20 @@
 {
- "updated": "2027-01-01T09:30:20.296879-05:00",
+ "updated": "2027-01-01T09:35:20.293939-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +19.77)",
-   "time": "2027-01-01T09:25:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +21.72)",
+   "time": "2027-01-01T09:30:00-05:00"
   }
  },
  "stats": {
-  "trades": 65,
+  "trades": 66,
   "wins": 34,
-  "win_rate": 52.3,
-  "total_r": -5.62,
-  "avg_r": -0.086,
-  "balance": 1858.81,
+  "win_rate": 51.5,
+  "total_r": -6.62,
+  "avg_r": -0.1,
+  "balance": 1822.34,
   "start_balance": 2000.0,
   "curve": [
    {
@@ -276,6 +276,10 @@
    {
     "t": "2027-01-01T02:35:00-05:00",
     "balance": 1858.81
+   },
+   {
+    "t": "2027-01-01T09:05:00-05:00",
+    "balance": 1822.34
    }
   ]
  },
@@ -286,9 +290,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Fragile Ukraine-Russia ceasefire continues despite claims of violations - The Mirror",
-    "Ukraine\u2019s FP-7 Ballistic Missile Is Already Hitting Russia\u2014and 2027 Is Set to Bring Regular Strikes - UNITED24 Media",
-    "Cuba war fears explode as tanks roll into Havana amid Trump \u2018invasion threat\u2019 - Daily Express"
+    "US Navy seeks industry input on USS Michael Monsoor hypersonic missile upgrade - Shephard Media",
+    "The border war you don\u2019t know about: Texas and Mexico are fighting over who controls tiny islands - Yahoo News UK",
+    "Trump raises Canada car tariffs: Why it\u2019s a major escalation of trade war - Al Jazeera"
    ]
   },
   "today": [
@@ -6967,12 +6971,14 @@
    "bias": "",
    "killzone": "",
    "valid_until": "2027-01-01T09:00:00-05:00",
-   "status": "open",
+   "status": "loss",
    "fill_time": "2027-01-01T09:00:00-05:00",
-   "exit_time": null,
-   "exit_price": null,
-   "r": null,
-   "notes": [],
+   "exit_time": "2027-01-01T09:05:00-05:00",
+   "exit_price": 3576.51,
+   "r": -1.0,
+   "notes": [
+    "legs: TP1 sl, TP2 sl, TP3 sl"
+   ],
    "strategy": "rsi2",
    "entry_type": "market",
    "hold_until": "2027-01-01T09:30:00-05:00",
@@ -6990,27 +6996,37 @@
      "tp": 3575.31,
      "r_mult": 0.5,
      "lots": 0.14,
-     "status": "open"
+     "status": "sl",
+     "exit_price": 3576.51,
+     "exit_time": "2027-01-01T09:05:00-05:00",
+     "r": -1.375
     },
     {
      "n": 2,
      "tp": 3574.91,
      "r_mult": 1.0,
      "lots": 0.14,
-     "status": "open"
+     "status": "sl",
+     "exit_price": 3576.51,
+     "exit_time": "2027-01-01T09:05:00-05:00",
+     "r": -1.375
     },
     {
      "n": 3,
      "tp": 3574.51,
      "r_mult": 1.5,
      "lots": 0.14,
-     "status": "open"
+     "status": "sl",
+     "exit_price": 3576.51,
+     "exit_time": "2027-01-01T09:05:00-05:00",
+     "r": -1.375
     }
    ],
    "news": {
     "risk": "high",
     "next": null
-   }
+   },
+   "pnl_gbp": -36.47
   },
   {
    "id": "XAUUSD-rsi2-20270101-0155-SELL",
