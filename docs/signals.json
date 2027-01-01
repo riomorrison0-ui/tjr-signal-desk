@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:42:52.755385-05:00",
+ "updated": "2026-12-31T20:44:46.599155-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
@@ -279,9 +279,13 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "normal",
-   "count": 0,
-   "examples": []
+   "level": "high",
+   "count": 7,
+   "examples": [
+    "European leaders address war, economic challenges in New Year messages - Al Jazeera",
+    "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows - The Guardian",
+    "Iran\u2019s foreign minister says country is primed for more war in 2027 - The Washington Post"
+   ]
   },
   "today": [
    {
@@ -294,14 +298,14 @@
    }
   ],
   "ok_calendar": true,
-  "ok_headlines": false
+  "ok_headlines": true
  },
  "account": {
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 50.7,
-  "gbpusd": 1.26738
+  "stop_cap_usd": 52.0,
+  "gbpusd": 1.3
  },
  "backtest": {
   "portfolio": {
