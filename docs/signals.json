@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T07:55:20.287254-05:00",
+ "updated": "2027-01-01T08:00:20.338145-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +19.70)",
-   "time": "2027-01-01T07:50:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +19.50)",
+   "time": "2027-01-01T07:55:00-05:00"
   }
  },
  "stats": {
@@ -284,7 +284,7 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
     "Global Missile Shortage Is Forcing Australia to Speed Up Localization of 500-km PrSM Ballistic Missiles - Defense Express",
     "Ukraine: Russia Killed Six Civilians During Ceasefire... - Jordan News",
