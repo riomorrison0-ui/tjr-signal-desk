@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T01:25:20.203942-05:00",
+ "updated": "2027-01-01T01:30:20.190104-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +18.87)",
-   "time": "2027-01-01T01:20:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +18.84)",
+   "time": "2027-01-01T01:25:00-05:00"
   }
  },
  "stats": {
@@ -280,11 +280,11 @@
   "next": [],
   "risk": {
    "level": "high",
-   "count": 6,
+   "count": 5,
    "examples": [
-    "Putin hails war effort as Russians wish for peace - Al Jazeera",
-    "The Office of Strategic Capital Signs $250 Million Conditional Loan Commitment With Forge - U.S. Department of War (.gov)",
-    "Iran says it is ready for war as Trump weighs fresh strikes, Hormuz shipping faces mounting danger - Firstpost"
+    "What Targets Would Iran Strike if War Breaks Out? - WANA News Agency",
+    "Qatari Emir stresses de-escalation in call with Trump - The New Region",
+    "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes - BBC"
    ]
   },
   "today": [
