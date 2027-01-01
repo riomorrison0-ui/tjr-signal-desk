@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T05:30:20.296707-05:00",
+ "updated": "2027-01-01T05:35:20.281576-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +19.08)",
-   "time": "2027-01-01T05:25:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +19.46)",
+   "time": "2027-01-01T05:30:00-05:00"
   }
  },
  "stats": {
@@ -286,9 +286,9 @@
    "level": "high",
    "count": 5,
    "examples": [
-    "Trump urges investigation into people and groups connected to 'Communist Cuban Regime' with use of Cold War-era law - www.lbc.co.uk",
-    "Russia is breaking ceasefire, Ukraine says - www.politico.eu",
-    "US raises tariff on Canadian autos, intensifying trade war - Reuters"
+    "Donald Trump reignites trade war by raising tariffs on Canadian cars and auto parts - Sky News",
+    "\u2018Feel the silence,\u2019 Zelensky urges Ukrainians, as ceasefire with Russia largely holds - Egypt Independent",
+    "Ukraine says six civilians killed in Russian ceasefire violations - novanews.co.za"
    ]
   },
   "today": [
