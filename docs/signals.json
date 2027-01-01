@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T04:00:20.264781-05:00",
+ "updated": "2027-01-01T04:05:20.261336-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
    "feed": "real-time gold (PAXG, matched to spot +19.06)",
-   "time": "2027-01-01T03:55:00-05:00"
+   "time": "2027-01-01T04:00:00-05:00"
   }
  },
  "stats": {
@@ -286,9 +286,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Russia and Ukraine Accuse Each Other of Violating New Year\u2019s Ceasefire - The Moscow Times",
-    "Can the Gaza Ceasefire Hold as Israeli Strikes Continue to Claim Palestinian Lives? - Modern Diplomacy",
-    "UAE Official Says Military Escalation Has Failed to Resolve the Iran Crisis - Haaretz"
+    "Ukraine: Local journalism through another winter of war - European Federation of Journalists",
+    "Ukraine War, Day 1,772: Russia Murders 6, Including A Child, and Injures 15 During New Year's Ceasefire - EA WorldView",
+    "From Dubai to Mecca, Iran war exposes Gulf tourism divide - Al-Monitor"
    ]
   },
   "today": [
