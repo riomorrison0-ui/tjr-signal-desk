@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T16:55:20.229299-05:00",
+ "updated": "2027-01-01T19:46:26.399001-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +25.05)",
-   "time": "2027-01-01T16:50:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +29.10)",
+   "time": "2027-01-01T19:40:00-05:00"
   }
  },
  "stats": {
@@ -290,21 +290,12 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "The New York Times. . With war and conflicts ravaging the globe, Pope Leo XIV celebrated the new year on Friday by calling for peace in a world too often sidetracked by \u201cthe worship of power\u201d and \u201cthe acceleration of technological progress.\u201d https://nytimes.visitlink.me/IROWty - Facebook",
-    "Eye on Africa - DR Congo and rebel alliance agree to month-long ceasefire - France 24",
-    "New Year's ceasefire between Russia, Ukraine expires - Anadolu Ajans\u0131"
+    "UAE says it detected a missile threat - www.marketscreener.com",
+    "Iran war resumes as US and Israel launch new bombing campaign - www.thenationalnews.com",
+    "From Our Own Correspondent | Russians question Putin's war - BBC"
    ]
   },
-  "today": [
-   {
-    "title": "Bank Holiday",
-    "country": "USD",
-    "impact": "Holiday",
-    "time": "2027-01-01T13:00:00+00:00",
-    "forecast": "",
-    "previous": ""
-   }
-  ],
+  "today": [],
   "ok_calendar": true,
   "ok_headlines": true
  },
