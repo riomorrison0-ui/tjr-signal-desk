@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-02T01:32:31.636500-05:00",
+ "updated": "2027-01-02T07:18:41.842005-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +36.24)",
-   "time": "2027-01-02T01:25:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +38.53)",
+   "time": "2027-01-02T07:10:00-05:00"
   }
  },
  "stats": {
@@ -290,9 +290,9 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "Iran weeks from having material for chemical missile, US intelligence says - Iran International",
-    "Escalation \u2018upended outlook\u2019: oil surges, bitcoin tumbles after strikes on Iran - South China Morning Post",
-    "Saudi Arabia calls for de-escalation, resumption of mediation - \u0633\u0627\u0646\u0627"
+    "Middle East conflict: Iran retaliates after US and Israel launch new strikes - thenationalnews.com",
+    "Photos: Aftermath of US-Israeli strikes on Iran - Al Jazeera",
+    "Tehran vows \"crushing response\" as US, Israel relaunch the Iran war - Euronews.com"
    ]
   },
   "today": [
