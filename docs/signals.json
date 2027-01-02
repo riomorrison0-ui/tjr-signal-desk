@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T19:46:26.399001-05:00",
+ "updated": "2027-01-02T01:32:31.636500-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +29.10)",
-   "time": "2027-01-01T19:40:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +36.24)",
+   "time": "2027-01-02T01:25:00-05:00"
   }
  },
  "stats": {
@@ -290,12 +290,21 @@
    "level": "high",
    "count": 6,
    "examples": [
-    "UAE says it detected a missile threat - www.marketscreener.com",
-    "Iran war resumes as US and Israel launch new bombing campaign - www.thenationalnews.com",
-    "From Our Own Correspondent | Russians question Putin's war - BBC"
+    "Iran weeks from having material for chemical missile, US intelligence says - Iran International",
+    "Escalation \u2018upended outlook\u2019: oil surges, bitcoin tumbles after strikes on Iran - South China Morning Post",
+    "Saudi Arabia calls for de-escalation, resumption of mediation - \u0633\u0627\u0646\u0627"
    ]
   },
-  "today": [],
+  "today": [
+   {
+    "title": "President Trump Speaks",
+    "country": "USD",
+    "impact": "Medium",
+    "time": "2027-01-02T14:00:00+00:00",
+    "forecast": "",
+    "previous": ""
+   }
+  ],
   "ok_calendar": true,
   "ok_headlines": true
  },
@@ -303,8 +312,8 @@
   "gbp": 2000.0,
   "max_risk_pct": 2.0,
   "lot": 0.01,
-  "stop_cap_usd": 50.67,
-  "gbpusd": 1.26669
+  "stop_cap_usd": 50.71,
+  "gbpusd": 1.2677
  },
  "backtest": {
   "portfolio": {
