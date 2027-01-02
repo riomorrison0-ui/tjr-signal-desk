@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-02T07:18:41.842005-05:00",
+ "updated": "2027-01-02T13:04:48.950306-05:00",
  "params": "rsi2 {\"tf\": \"30min\", \"lo\": 20, \"hi\": 80, \"sl_atr\": 2.5, \"tp_mult\": 1.0}",
  "prices": {
   "XAUUSD": {
    "price": 3575.71,
-   "feed": "real-time gold (PAXG, matched to spot +38.53)",
-   "time": "2027-01-02T07:10:00-05:00"
+   "feed": "real-time gold (PAXG, matched to spot +43.74)",
+   "time": "2027-01-02T12:55:00-05:00"
   }
  },
  "stats": {
@@ -287,13 +287,9 @@
   "blackout": null,
   "next": [],
   "risk": {
-   "level": "high",
-   "count": 6,
-   "examples": [
-    "Middle East conflict: Iran retaliates after US and Israel launch new strikes - thenationalnews.com",
-    "Photos: Aftermath of US-Israeli strikes on Iran - Al Jazeera",
-    "Tehran vows \"crushing response\" as US, Israel relaunch the Iran war - Euronews.com"
-   ]
+   "level": "normal",
+   "count": 0,
+   "examples": []
   },
   "today": [
    {
